@@ -1,0 +1,40 @@
+{
+  "id": "lake-pleasant-ranch",
+  "slug": "lake-pleasant-ranch",
+  "farm_name": "Lake Pleasant Ranch",
+  "city": "Lake Pleasant Township",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://lakepleasantranchmn.squarespace.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["quarter, half and whole beef", "ground beef"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "This means that they are never fed corn, grain, beet pulp or any feed other than grass, forbs or alfalfa hay.",
+    "source_url": "https://lakepleasantranchmn.squarespace.com/about-our-beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://lakepleasantranchmn.squarespace.com/purchase"
+  },
+  "dairy_products": [],
+  "availability": {
+    "status": "waitlist",
+    "note": "Purchase page shows ground beef sold out and halves and wholes on an interest list; prices and dates on the page are from 2023.",
+    "checked_on": "2026-11-29"
+  },
+  "ordering_url": "https://lakepleasantranchmn.squarespace.com/purchase",
+  "data_source": "web-search",
+  "source_url": "https://lakepleasantranchmn.squarespace.com/about-our-beef",
+  "notes": "Scout 2026-11-29: read the About Our Beef, Purchase and Our Story pages through WebFetch summaries, so the quote came from a summary; Verifier: recheck exact wording. Homepage fetch was blocked (permission timeout). No custom domain found; the farm runs on the Squarespace host. Our Story says the ranch is in Lake Pleasant Township in northern Minnesota (the only MN township of that name is in Red Lake County) and names owners Jordan and Layce Hoefer; cattle are British White and White Galloway, described as 100% lifetime grass-fed. Ordering is by email (lakepleasantranchmn@gmail.com); quarter listed at $625 plus about $125 processing paid to the locker plant, so pickup is presumably at the locker; channel farm-pickup is a best guess, confirm. Purchase page prices are 'effective January 1, 2023' and halves were 'expected August 2023', so the site may be stale; confirm the farm still sells. Purchase page says 'Our ranch is now grass-fed certified!!' without naming the certifier; no certification added. No delivery, shipping, FAQ or market info on the site."
+}

@@ -373,9 +373,8 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Johnson Farms, Picayune: MDAC Market Portal lists grain fed, no website, likely reject 2026-11-27
 - Third-party directory only, no own site seen: Persimmon Ridge Family Farm, Philadelphia; Ladner Livestock, Sebastopol 2026-11-27
 - Shaded Grove Farm Market, Macon (shadedgrovefarmmarket.com): own site showed only an "under maintenance" page 2026-11-28; food trail listing says it raises grass-fed beef and lamb, pastured pork, chicken and eggs, recheck when site is back
-- Morning Dew Pastures, Seminary (morningdewpastures.com): only the pastured-poultry blog page loaded; homepage, location and store pages refused (robots unreachable); sells chicken, beef, pork 2026-11-28
-- Honestly Beef, Magee/Collins (honestlybeef.com): every page redirects to the grazecart.com homepage, store may be lapsed; recheck before rejecting 2026-11-28
-- Blue Sky Farms, Richland (blueskyfarms.org): MDAC listing says grass fed and finished only; site fetch refused (robots unreachable) 2026-11-28
+- Morning Dew Pastures, Seminary (morningdewpastures.com): only the pastured-poultry blog page loaded; homepage, location and store pages refused (robots unreachable); sells chicken, beef, pork 2026-11-28; rechecked 2026-11-29, homepage, location and market pages still blocked, beef feeding unknown; search shows Gulfport Harbor and Downtown Madison farmers markets
+- Blue Sky Farms, Richland (blueskyfarms.org): MDAC listing says grass fed and finished only; site fetch refused (robots unreachable) 2026-11-28; rechecked 2026-11-29, still refused (robots unreachable, permission timeout); Genuine MS lists 44a Old Hwy 49 S, 601-353-7100, grass as primary diet
 - 5H Beef, town unknown (5hbeef.com): title mentions grass and grain fed beef; fetch refused 2026-11-28
 - Rockin' M Farms, town unknown (rockinmfarms.co): pasture-raised beef shares; no town or sales details on site 2026-11-28
 - Falkner Farms, Oxford (falknerfarms.com): beef and eggs per MDAC; Square Online site returned no readable content 2026-11-28
@@ -383,3 +382,11 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - No own website found: 7-Gen Pastures, Clinton (Genuine MS lists grass-finished beef); Golden S Farms, Mendenhall (MDAC, grass fed Brangus cross); Sand Ridge Farm, Lucedale (MDAC, pastured pork 2020 to 2022); Wamego Valley Farm, Terry (Facebook only, eggs) 2026-11-28
 - Genuine MS meat and egg directories read in full 2026-11-28; names still unchecked (detail pages blocked, no sites found by name search): Grazing Way Farm, Pasture & Pine, Hickory Heal Farm, Mississippi Beef Brothers, Breezy Oaks Ranch, Broadhead Beef, Dowdle Family Farms, Line Prairie Farms, Loch Ross Farms, 5D Natural Farm, Thirty West Farms, Good Earth Eats, Coastal Beef Co., Eight Acre Porch and Poultry, Henderson Heritage Homestead, Twelve2 Farm
 - From a takingthekids.com article, not searched: Eubanks Family Ranch, Lucedale; Culbertson Cattle Co., Bogue Chitto; Waverly Beef, Columbus 2026-11-28
+
+## MN
+- Good Earth Farms, Belgrade (goodearthfarms.com, (701) 739-2231): Minnesota Grown lists certified organic grass-fed beef; every fetch refused (robots unreachable) 2026-11-29
+- Minnesota Grown names, not yet checked 2026-11-29: Cannon Valley Ranch Premium Beef (minnesotagrown.com/member/cannon-valley-ranch-premium-beef); BAMF Stock Farms / BAMF Meats (minnesotagrown.com/pick-of-the-month/bamf-stock-farms); Living Song Farm (minnesotagrown.com/member/living-song-farm); Becker Angus Beef (minnesotagrown.com/member/becker-angus-beef-2); Last Chance Ranch; Heusel Acres
+- Own sites seen, not checked 2026-11-29: Sasse Lake Farms (slfangus.com); S & J Farms (sjfarmsmn.com); Locally Raised Beef (pfbeef.com); HD Beef Works (hdbeefworks.ipage.com); Flying J Angus Farm (marketspread.com/vendor/99263/flying-j-angus-farm, own site unknown); Farm on Wheels Grass-Fed Meats (St. Paul Farmers Market vendor, site unknown)
+- No own website found (Facebook only): Bluff Country Beef; Red Barn Meats; Storybook Farm MN; Dry Creek Red Angus, Goodhue County; Blue Dirt Farm 2026-11-29
+- Squarespace placeholder sites, state unknown, not checked 2026-11-29: Otto Land and Livestock (rust-fuchsia-az4l.squarespace.com); Greens Lake Ranch (greenslakeranch.squarespace.com); Prairie Beef (jocelyn-hicks-7ee8.squarespace.com); Tiffin Farm (dandelion-piccolo-necg.squarespace.com)
+- Thousand Hills Cattle Co., Cannon Falls: national brand sold mainly through retailers, likely excluded 2026-11-29

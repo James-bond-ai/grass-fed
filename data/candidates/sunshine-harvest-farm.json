@@ -1,0 +1,37 @@
+{
+  "id": "sunshine-harvest-farm",
+  "slug": "sunshine-harvest-farm",
+  "farm_name": "Sunshine Harvest Farm",
+  "city": "Webster",
+  "state": "MN",
+  "zip": "55088",
+  "address": "2230 35th St West, Webster, MN 55088",
+  "address_public": true,
+  "website": "https://sunshineharvestfarm.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/braucherssunshineharvestfarm/", "https://www.instagram.com/sunshineharvestfarm/"],
+  "species": ["beef", "lamb", "pork", "poultry", "eggs"],
+  "products": ["beef cuts", "quarter beef", "lamb", "pork", "chicken", "eggs", "meat and egg CSA shares", "meat bundles"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is grass-fed (hay in the winter).",
+    "source_url": "https://sunshineharvestfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farmers-market", "csa", "online-order", "farm-pickup"],
+  "farmers_markets": ["Mill City Farmers Market, Minneapolis (Saturdays; winter market on set dates November to April)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Mill City Farmers Market, 750 S 2nd St, Minneapolis"],
+    "source_url": "https://sunshineharvestfarm.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/sunshineharvestfarm/all",
+  "resold_note": "The products page says some beef, pork, lamb and meat chickens are raised by neighboring partner farmers.",
+  "data_source": "web-search",
+  "source_url": "https://millcityfarmersmarket.org/vendors/sunshine-harvest-farm",
+  "notes": "Scout 2026-11-29: read sunshineharvestfarm.com homepage, About, Products, Contact and the 1/4 Beef product page through WebFetch summaries, so the quote came from a summary; Verifier: recheck exact wording. No FAQ or delivery page exists. No finishing language found, so category is grass-fed; homepage says chickens and hogs get non-GMO corn, peas, beans, alfalfa, kelp and minerals and are pastured. CAVEAT: Products page names other local farmers who help raise some of the beef, pork, lamb and meat chickens; Verifier should decide whether enough is raised on this farm. Farm visits by appointment only; homepage lists the farm as a pickup point but gives no hours. Barn2Door shop could not be fetched, so delivery and shipping are unknown. CSA is a six-month meat and egg share (full or half). Mill City market dates on the homepage and contact page differ slightly. No phone on the site; email info@sunshineharvestfarm.com."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "linden-grange-pasture-based-farm",
+  "slug": "linden-grange-pasture-based-farm",
+  "farm_name": "Linden Grange Pasture Based Farm",
+  "city": "Mora",
+  "state": "MN",
+  "zip": "55051",
+  "address": "2212 Quarter St, Mora, MN 55051",
+  "address_public": true,
+  "website": "https://www.lindengrange.com/",
+  "phone": "612-709-3909",
+  "social_urls": ["https://www.facebook.com/lindengrange", "https://www.instagram.com/lindengrange"],
+  "species": ["beef", "lamb", "pork", "poultry", "eggs"],
+  "products": ["beef cuts", "quarter and half beef", "lamb", "pork", "whole chickens", "eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They are 100% grass fed and finished.",
+    "source_url": "https://www.lindengrange.com/our-products"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.lindengrange.com/our-products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://grownby.com/farms/linden-grange-pasture-based-farm/shop",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/linden-grange-pasture-based-farm",
+  "notes": "Scout 2026-11-29: read lindengrange.com Our Products, Our Story, Why We Do This, Bulk Beef Ordering Explained and Contact Us pages through WebFetch summaries, so the quote came from a summary; Verifier: recheck exact wording. Homepage fetch was blocked and no FAQ page was found. The grass-finished quote is from the beef section; the lamb section says the same. Pigs, chickens and laying hens are on pasture with certified organic feed (pastured). Products page offers delivery to your door on orders over $50 but names no delivery area; contact page says delivery schedule and farm pickup hours are in the GrownBy store, which could not be fetched. Bulk beef: quarter and half shares, $200 deposit, processed at Lake Haven Meats. Second phone 612-709-1332. Also sells raw honey (not an animal product listed here)."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "golden-acres-mn",
+  "slug": "golden-acres-mn",
+  "farm_name": "Golden Acres",
+  "city": "Sauk Centre",
+  "state": "MN",
+  "zip": "56378",
+  "address": "13900 US 71, Sauk Centre, MN 56378",
+  "address_public": true,
+  "website": "https://www.goldenacresmn.com/",
+  "phone": "320-304-1419",
+  "social_urls": ["https://www.facebook.com/goldenacresofmn", "https://www.instagram.com/goldenacresmn/"],
+  "species": ["beef"],
+  "products": ["quarter, half and whole beef", "ground beef", "beef cuts", "beef boxes"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed beef with individual cuts, beef boxes, and bulk beef available.",
+    "source_url": "https://www.goldenacresmn.com/grassfedbeef"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.goldenacresmn.com/grassfedbeef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.goldenacresmn.com/grassfedbeef",
+  "data_source": "web-search",
+  "source_url": "https://marketspread.com/vendor/99268/golden-acres-mn",
+  "notes": "Scout 2026-11-29: read the homepage, Grass-Fed & Grass-Finished Beef page and Connect page through WebFetch summaries, so the quote came from a summary; Verifier: recheck exact wording. The Order page failed to load. Beef page title and homepage say grass-fed and grass-finished, so category grass-finished. Ordering is by online reservation form with a $100 deposit per quarter; balance paid before pickup, but the site names no pickup place, delivery or shipping, so channel online-order only. Farm also raises pasture-raised broiler chickens but the site shows no chicken sales, so poultry not listed. Most of the site is about AKC Golden Retriever puppies (separate business line, puppy phone 320-304-2719)."
+}

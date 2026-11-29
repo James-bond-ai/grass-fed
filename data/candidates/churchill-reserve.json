@@ -1,0 +1,37 @@
+{
+  "id": "churchill-reserve",
+  "slug": "churchill-reserve",
+  "farm_name": "Churchill Reserve",
+  "city": "Cannon Falls",
+  "state": "MN",
+  "zip": "55009",
+  "address": "36001 63rd Ave Way, Cannon Falls, MN 55009",
+  "address_public": true,
+  "website": "https://churchillreserve.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["grass-fed beef cuts"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "100% grass fed, no antibiotics, and naturally grazed.",
+    "source_url": "https://churchillreserve.com/churchill-reserve-grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["Goodhue County", "Olmsted County", "Dodge County", "Dakota County", "Scott County", "Hennepin County", "Ramsey County", "Washington County", "Rice County", "Southern Anoka County"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://churchillreserve.com/churchill-reserve-grass-fed-beef/"
+  },
+  "dairy_products": [],
+  "resold_note": "Site says beef is raised by Todd Churchill and nearby rancher friends, so some beef may come from other ranches.",
+  "ordering_url": "https://churchillreserve.com/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/churchill-reserve-100-grassfed-beef",
+  "notes": "Scout 2026-11-29: read churchillreserve.com homepage, Why Churchill, About Us (about-todd), Contact and the Churchill Reserve Premium Grass Fed Beef page through WebFetch summaries, so the quote came from a summary; Verifier: recheck exact wording. Category set cautiously to grass-fed: the Why Churchill page says 100% grass fed beef is raised without grain and that all Churchill Reserve beef is fully finished, which may justify grass-finished on recheck. Shop is a Barn2Door store (app.barn2door.com/churchillreserve) that could not be fetched, so products, prices and any pickup or bulk options were not confirmed. Customers outside the delivery counties are sent to Blue Nest Beef, a third-party seller with free shipping to the lower 48; not recorded as farm shipping because it is unclear whether that beef is Churchill's own. Minnesota Grown lists the farm as MNLocalBeef.com selling ground beef to Minnesota school districts, phone (612) 756-1346 (not on the farm site, so left out). No FAQ page found."
+}

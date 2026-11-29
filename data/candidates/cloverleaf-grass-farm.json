@@ -1,0 +1,35 @@
+{
+  "id": "cloverleaf-grass-farm",
+  "slug": "cloverleaf-grass-farm",
+  "farm_name": "Cloverleaf Grass Farm",
+  "city": "Wadena",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://cloverleafgrassfarm.com/",
+  "phone": "218-639-5968",
+  "social_urls": [],
+  "species": ["beef", "pork"],
+  "products": ["quarter, half and whole beef", "ground beef", "bulk ground beef", "steaks", "organ meats", "bones", "half and whole hogs", "pork cuts", "ham", "spare ribs", "sausages"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They have received NO supplemental grain.",
+    "source_url": "https://cloverleafgrassfarm.com/faqs/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Wadena area", "Rogers", "Maple Grove", "East St. Paul"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://cloverleafgrassfarm.com/faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://cloverleafgrassfarm.com/ordering/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/cloverleaf-grass-farm-2",
+  "notes": "Scout 2026-11-29: read cloverleafgrassfarm.com homepage, About Us, FAQs, Products, Ordering, Beef category, Contact Us and a lamb product page through WebFetch summaries, so the quote came from a summary; Verifier: recheck exact wording. FAQ says beef has eaten grass its entire life and is finished on grass; Products page names it Grass Fed and Finished Beef. Pork is pastured with free-choice non-GMO supplemental grain. About page also mentions grass-finished lamb, but the only lamb listings (half and whole lamb reservations for fall 2024) are out of stock, so lamb was left out. Delivery is within Minnesota only, to Wadena by arrangement and to Rogers, Maple Grove and East St. Paul; the farm says it cannot ship or deliver out of state. 2027 quarter, half and whole beef reservations open with a $100 deposit. Site names Otter Tail County but no town; Wadena comes from Minnesota Grown. Phone is Dayle's cell from the Contact page."
+}
