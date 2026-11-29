@@ -1,0 +1,52 @@
+{
+  "id": "maple-hill-farm",
+  "slug": "maple-hill-farm",
+  "farm_name": "Maple Hill Farm",
+  "city": "Hardwick",
+  "state": "MA",
+  "zip": "01037",
+  "address_public": true,
+  "address": "1278 Prouty Road, Hardwick, MA 01037",
+  "website": "https://maplehillbeef.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/MapleHillBeef/",
+    "https://www.instagram.com/maplehillbeef/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Angus beef cuts"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Maple Hill Farm is dedicated to raising Angus cattle that are grass-fed only",
+    "source_url": "https://maplehillbeef.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Local communities in central and western Massachusetts"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://maplehillbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/maplehillbeef/all",
+  "data_source": "web-search",
+  "source_url": "https://maplehillbeef.com/",
+  "notes": "Verified 2026-11-29 against the homepage, Products, Practices, Our History and Contact pages (Barn2Door shop could not be fetched). Products page quote confirmed; site says 100% grass-fed but nothing explicit about finishing, so kept grass-fed. Homepage says buyers pick pickup or delivery at checkout, serving local communities in central and western Massachusetts. Beef processed at Adams Farm, Athol. No bulk shares or shipping seen.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

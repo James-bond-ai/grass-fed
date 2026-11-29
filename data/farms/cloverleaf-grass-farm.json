@@ -1,0 +1,62 @@
+{
+  "id": "cloverleaf-grass-farm",
+  "slug": "cloverleaf-grass-farm",
+  "farm_name": "Cloverleaf Grass Farm",
+  "city": "Wadena",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://cloverleafgrassfarm.com/",
+  "phone": "218-639-5968",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "ground beef",
+    "bulk ground beef",
+    "steaks",
+    "organ meats",
+    "bones",
+    "half and whole hogs",
+    "pork cuts",
+    "ham",
+    "spare ribs",
+    "sausages"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They have received NO supplemental grain.",
+    "source_url": "https://cloverleafgrassfarm.com/faqs/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Wadena area",
+      "Rogers",
+      "Maple Grove",
+      "East St. Paul"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://cloverleafgrassfarm.com/faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://cloverleafgrassfarm.com/ordering/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/cloverleaf-grass-farm-2",
+  "notes": "Verified 2026-11-29 against homepage, About Us, FAQs, Ordering, Beef category and Contact Us. FAQ says beef ate grass its entire life, was finished on grass and received no supplemental grain; pork is pastured with free-choice non-GMO feed. 2027 quarter, half and whole beef reservations in stock with $100 deposit. Delivers in the Wadena area by arrangement and to Rogers, Maple Grove and East St. Paul; no out-of-state shipping or delivery. Site names Otter Tail County only; Wadena from Minnesota Grown. Lamb left out (only 2 lamb items, earlier found out of stock).",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

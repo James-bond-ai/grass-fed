@@ -1,0 +1,61 @@
+{
+  "id": "shady-acres-farm",
+  "slug": "shady-acres-farm",
+  "farm_name": "Shady Acres Farm",
+  "city": "West Point",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.shadyacresms.com/",
+  "phone": "662-205-6188",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "beef shares",
+    "bundle boxes",
+    "beef subscriptions"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Grass-fed, grain-finished beef from our third-generation family farm.",
+    "source_url": "https://www.shadyacresms.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Starkville farmers market, Fire Station Park, 503 E Lampkin St (Saturdays 8am to 11am, seasonal)",
+    "Columbus farmers market, Hitching Lot, 150 N 2nd St (Saturdays 7am to 10am, seasonal)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "West Point",
+      "Columbus",
+      "Starkville",
+      "surrounding areas"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Farm store, 122 MS-50, Columbus, MS 39705 (Tuesday to Saturday, 11am to 6pm)"
+    ],
+    "source_url": "https://www.shadyacresms.com/contact"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/shadyacresms/all",
+  "data_source": "web-search",
+  "source_url": "https://www.shadyacresms.com/",
+  "notes": "Unpublished 2026-11-29: homepage and Contact confirmed (grass-fed, grain-finished beef, farm store in Columbus, delivery to West Point, Columbus, Starkville, two seasonal markets, half, quarter and whole beef), but the About and Products pages failed to load, so the Scout's doubt is open: About reportedly mentions locally sourced cattle. Next Verifier: read the About page and confirm the farm raises the cattle it sells, then publish.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "livingston-farms",
+  "slug": "livingston-farms",
+  "farm_name": "Livingston Farms",
+  "city": "St. Johns",
+  "state": "MI",
+  "zip": "48879",
+  "address": "2204 Livingston Road, Saint Johns, MI 48879",
+  "address_public": true,
+  "website": "https://www.livingstonfarmsmi.com/",
+  "phone": "989-640-7391",
+  "social_urls": [
+    "http://www.facebook.com/Livingston-Farms-187591248434/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "beef bundles",
+    "beef cuts",
+    "ground beef",
+    "organ meats",
+    "soup bones",
+    "summer sausage",
+    "snack sticks",
+    "jerky"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef are pasture raised and grass-fed their entire lives.",
+    "source_url": "https://www.livingstonfarmsmi.com/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Fabiano's Pizza and Deli, Grand Ledge (retail)"
+    ],
+    "source_url": "https://www.livingstonfarmsmi.com/contact-us"
+  },
+  "dairy_products": [],
+  "availability": {
+    "status": "sold-out",
+    "note": "Sold out of cuts, ground beef and bundles for 2026 (organ meats and bones still available); the 2027 order sheet opens in January 2027.",
+    "checked_on": "2026-11-29"
+  },
+  "ordering_url": "https://www.livingstonfarmsmi.com/contact-us",
+  "data_source": "web-search",
+  "source_url": "https://www.livingstonfarmsmi.com/grass-fed-beef",
+  "notes": "Verified 2026-11-29 against Grass Fed Beef and Contact Us/Ordering pages. Quote confirmed; page also says the beef is NOT grain-finished. Quarter, half and whole beef with a $100 deposit per quarter; retail cuts at the farm and Fabiano's Pizza and Deli. Order pickup is at 2224 Livingston Road (mailing address 2204). USPS shipping applies to maple syrup and mint oils; no beef shipping stated.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

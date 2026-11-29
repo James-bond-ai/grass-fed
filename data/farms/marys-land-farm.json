@@ -1,0 +1,69 @@
+{
+  "id": "marys-land-farm",
+  "slug": "marys-land-farm",
+  "farm_name": "Mary's Land Farm",
+  "city": "Ellicott City",
+  "state": "MD",
+  "zip": "21042",
+  "address_public": true,
+  "address": "4979 Sheppard Lane, Ellicott City, MD 21042",
+  "website": "https://maryslandfarm.com/",
+  "phone": "410-849-4314",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "burgers",
+    "beef sticks",
+    "organ meats",
+    "beef quarters, halves and wholes",
+    "pork chops",
+    "bacon",
+    "sausage",
+    "ribs",
+    "whole chickens",
+    "chicken parts",
+    "chicken eggs",
+    "duck eggs",
+    "Thanksgiving turkeys"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle eat grass from start to finish, with no grain or corn finishing period.",
+    "source_url": "https://maryslandfarm.com/grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Winter Indoor Farmers Market at Mary's Land Farm, Ellicott City (Saturdays 10am to 1pm, November 14 to March 13)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://maryslandfarm.com/food-hub/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.maryslandfood.com/",
+  "data_source": "web-search",
+  "source_url": "https://maryslandfarm.com/grass-fed-beef/",
+  "resold_note": "The farm store also sells seafood, local honey, baked goods, pottery, Secolari oils and vinegars and pantry goods from other businesses.",
+  "notes": "Verified 2026-11-29 against homepage, Farm Store, Grass-Fed Beef, Livestock, beef product overview and the Bulk Beef shop page. Quote confirmed on the Grass-Fed Beef FAQ; bulk page says 100% grass-fed and finished. Quarter, half and whole beef from inventory or preorder with about 40% deposit. Pigs, chickens and ducks get organic grain supplement. Online orders are for store pickup; homepage mentions delivery but no area is given, so delivery left empty. Lamb only in an old Easter preorder, left out.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

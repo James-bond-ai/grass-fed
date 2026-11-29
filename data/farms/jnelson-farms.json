@@ -1,0 +1,57 @@
+{
+  "id": "jnelson-farms",
+  "slug": "jnelson-farms",
+  "farm_name": "JNelson Farms",
+  "city": "Hope",
+  "state": "MI",
+  "zip": "48628",
+  "address": "4240 N Stark Rd, Hope, MI 48628",
+  "address_public": true,
+  "website": "https://jnelsonfarms.com/",
+  "phone": "989-859-9670",
+  "social_urls": [
+    "https://www.pinterest.com/tammyrivettnelson/",
+    "https://www.instagram.com/jnelsonfarms"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Black Angus and Red Angus beef",
+    "beef bundles (quarter and smaller)",
+    "breeding and feeder cattle"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Cattle at JNelson Farms enjoy lush pasture and stored grasses (hay or grass silage) birth to finish",
+    "source_url": "https://jnelsonfarms.com/protocols"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Birch Run pickup, 9515 Birch Run Rd, Birch Run, MI (second Saturday of each month, 9 to 10 AM)",
+      "Berkley pickup (monthly schedule)"
+    ],
+    "source_url": "https://jnelsonfarms.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://jnelsonfarms.com/store",
+  "resold_note": "Also sells pastured pork from Standen Acres in Alpena, MI; the farm market also sells eggs and produce without saying who raises them.",
+  "data_source": "web-search",
+  "source_url": "https://jnelsonfarms.com/",
+  "notes": "Verified 2026-11-29 against home, About, Protocols, FAQ, Market, Birch Run pickup and retail-location pages. Beef grass-fed and grass-finished with a zero grain protocol; market at the farm open dawn to dusk; quarter bundles by appointment; no shipping. Eggs dropped because the site does not say they are from the farm's own hens. Retail pages list Jack's Fruit & Meat Market (Bay City) but do not state it carries JNelson beef.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "natures-gourmet-farm",
+  "slug": "natures-gourmet-farm",
+  "farm_name": "Nature's Gourmet Farm",
+  "city": "Petal",
+  "state": "MS",
+  "zip": "39465",
+  "address": "367 McKenzie Road, Petal, MS 39465",
+  "address_public": true,
+  "website": "https://naturesgourmetfarm.com/",
+  "phone": "(601) 434-9081",
+  "social_urls": [
+    "https://www.facebook.com/naturesgourmetfarm"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "roasts",
+    "beef bundles",
+    "beef bacon",
+    "beef bones",
+    "lamb chops",
+    "leg of lamb",
+    "ground lamb",
+    "lamb organs",
+    "bacon",
+    "sausage",
+    "pork chops",
+    "ribs",
+    "ham",
+    "lard",
+    "chicken",
+    "turkey",
+    "chicken eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grassfed & Finished means NO Grain...Ever!",
+    "source_url": "https://naturesgourmetfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://naturesgourmetfarm.com/farm-store"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://naturesgourmetfarm.com/store/storefront",
+  "resold_note": "Also sells tallow skincare from Covenant Heritage Farm.",
+  "data_source": "web-search",
+  "source_url": "https://naturesgourmetfarm.com/",
+  "notes": "Verified 2026-11-29 against homepage, chicken, eggs and Corner Market retail location pages, with farm store and bulk details from the Scout. Homepage quote confirmed; chicken and hens raised on the farm with non-GMO grain supplement, chicken processed in its on-farm USDA plant. Sold at Corner Market Stores in Petal; homepage mentions route pickup locations but names none. Eggs sold out online on this date.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

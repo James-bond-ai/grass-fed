@@ -1,0 +1,62 @@
+{
+  "id": "crescent-moon-farms",
+  "slug": "crescent-moon-farms",
+  "farm_name": "Crescent Moon Farms",
+  "city": "Hampstead",
+  "state": "MD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://crescentmoonfarmsmd.com/",
+  "phone": "267-992-5281",
+  "social_urls": [
+    "https://www.instagram.com/crescentmoonfarmsmd/",
+    "https://www.facebook.com/crescentmoonfarmsmd"
+  ],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef shares (eighth, quarter, half)",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "short ribs",
+    "brisket",
+    "whole chickens",
+    "chicken parts",
+    "chicken broth",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "No grain finishing, no shortcuts",
+    "source_url": "https://crescentmoonfarmsmd.com/product/grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within 25 to 30 miles of the farm (product pages say 30 miles on orders of $200 or more; contact page says 25-mile radius)"
+    ],
+    "local_radius_miles": 25,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://crescentmoonfarmsmd.com/product/grass-fed-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://crescentmoonfarmsmd.com/shop/",
+  "data_source": "state-program",
+  "source_url": "https://marylandsbest.maryland.gov/producers/crescent-moon-farms/",
+  "notes": "Verified 2026-11-29 against shop, beef and chicken product pages, about, contact and the beef share journal post (homepage redirect loop). Beef page titled 100% Grass-Fed & Finished Beef; pickup at farm or local delivery; beef shares (eighth, quarter, half) by pre-order with farm pickup; no shipping. Delivery radius differs between pages (25 vs 30 miles), recorded 25.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

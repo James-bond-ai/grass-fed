@@ -1,0 +1,52 @@
+{
+  "id": "county-road-cattle",
+  "slug": "county-road-cattle",
+  "farm_name": "County Road Cattle",
+  "city": "Albert Lea",
+  "state": "MN",
+  "zip": "56007",
+  "address": "75079 240th St., Albert Lea, MN 56007",
+  "address_public": true,
+  "website": "https://www.crcbeef.com/",
+  "phone": "(507) 402-5959",
+  "social_urls": [
+    "https://www.instagram.com/countyroadcattle/",
+    "https://www.facebook.com/CountyRoadCattle"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "ground beef",
+    "beef bundle boxes"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are pasture raised and grain finished.",
+    "source_url": "https://www.crcbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Local butcher shop (not named) for quarter, half and whole beef"
+    ],
+    "source_url": "https://www.crcbeef.com/how-to-order"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.crcbeef.com/how-to-order",
+  "data_source": "web-search",
+  "source_url": "https://www.crcbeef.com/",
+  "notes": "Verified 2026-11-29 against the homepage, About, How to Order and Contact pages. Homepage quote confirmed; About says rotational grazing in summer and grain finishing before market. Quarter, half and whole beef at $2.70/lb hanging weight, ordered by phone, picked up at an unnamed local butcher; ground beef and bundle boxes sold from the farm. No delivery or shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

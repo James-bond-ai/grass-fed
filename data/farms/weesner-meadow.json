@@ -1,0 +1,65 @@
+{
+  "id": "weesner-meadow",
+  "slug": "weesner-meadow",
+  "farm_name": "Weesner Meadow",
+  "city": "Holly Springs",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.realgrassfedmeat.com/",
+  "phone": "(662) 504-4214",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "whole grass-fed beef",
+    "steaks",
+    "beef fillet",
+    "brisket",
+    "ground beef",
+    "beef bones, fat and liver",
+    "whole pastured pork",
+    "pork chops",
+    "tenderloin",
+    "bacon",
+    "sausages",
+    "ground pork",
+    "meat boxes",
+    "registered Large Black hogs (live)"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "The meats are from pastured Large Black Hog pork and grass-fed British White/French Tarentaise/Angus beef.",
+    "source_url": "https://www.realgrassfedmeat.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Free delivery on orders over $99 up to 75 miles from Holly Springs, MS",
+      "Bulk delivery at $4/mile in the Mid South region from West TN and East AR to North MS and Northwest AL"
+    ],
+    "local_radius_miles": 75,
+    "ships_to": [],
+    "pickup_locations": [
+      "Bulk orders picked up at the processor of the buyer's choice"
+    ],
+    "source_url": "https://www.realgrassfedmeat.com/shipping-info"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.realgrassfedmeat.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://msmade.msstate.edu/manufacturers/weesner-meadow-farm",
+  "notes": "Verified 2026-11-29 against homepage, Shop, Whole Grass-Fed Beef product, About Bulk Orders, Shipping Info and Livestock pages. Beef called grass-fed with supplemental non-medicated feed depending on weather and finishing not stated, so grass-fed. Pigs free range on grass and woods with supplemental feed. Whole beef and pork by deposit; free on-farm pickup by appointment, local delivery; Shipping Info mentions shipping cuts at checkout but names no states, so no shipping channel.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

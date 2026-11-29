@@ -1,0 +1,80 @@
+{
+  "id": "willowbrook-farms",
+  "slug": "willowbrook-farms",
+  "farm_name": "Willowbrook Farms",
+  "city": "Cassopolis",
+  "state": "MI",
+  "zip": "49031",
+  "address_public": false,
+  "website": "https://willowbrookmi.com/",
+  "phone": "574-386-7550",
+  "social_urls": [
+    "https://www.instagram.com/willowbrookmichigan/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "goat",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "beef organs and bones",
+    "lamb",
+    "goat",
+    "bacon",
+    "pork chops",
+    "ribs",
+    "pork sausage and brats",
+    "ground pork",
+    "chicken",
+    "turkey",
+    "chicken eggs",
+    "duck eggs",
+    "bone broth",
+    "honey",
+    "pet treats"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Raised right here on our farm, our heritage-breed Dexter and Highland cattle are 100% grass-fed from birth.",
+    "source_url": "https://willowbrookmi.com/store/product/beef-porterhouse-steak"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "ships-regional",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Green City Market, 1817 North Clark St, Chicago, IL (Saturdays 7am to 1pm, April to November 23)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://willowbrookmi.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://willowbrookmi.com/store",
+  "availability": {
+    "status": "sold-out",
+    "note": "Beef cuts checked were sold out; lamb, pork, poultry and eggs are listed for sale.",
+    "checked_on": "2026-11-29"
+  },
+  "data_source": "web-search",
+  "source_url": "https://willowbrookmi.com/",
+  "notes": "Verified 2026-11-29 against homepage, About Us, Farm Store, store landing page and porterhouse and goat shank product pages. Beef category is headed 100% Grassfed Beef and product page says grass-fed from birth with no finishing wording, so category is grass-fed (cautious). Cattle are Dexter and Highland raised on the farm. Goat (100% grass fed) added. Ships every Monday and Tuesday to Michigan and surrounding states, but the site names no shipping states. Farm store Tue to Sat; address shown as both 19555 and 19585 Bulhand St.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

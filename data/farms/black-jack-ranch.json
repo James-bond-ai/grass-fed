@@ -1,0 +1,67 @@
+{
+  "id": "black-jack-ranch",
+  "slug": "black-jack-ranch",
+  "farm_name": "Black Jack Ranch",
+  "city": "Wiggins",
+  "state": "MS",
+  "zip": "39577",
+  "address": "853 Oil Well Rd, Wiggins, MS 39577",
+  "address_public": true,
+  "website": "https://blackjackranchms.com/",
+  "phone": "(601) 716-3085",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Wagyu beef",
+    "Angus beef",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "patties",
+    "ribs",
+    "oxtail",
+    "bones",
+    "whole, half and quarter beef reservations",
+    "beef tallow soaps",
+    "baked goods",
+    "housemade sides and sauces"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed and grain-finished to develop the rich marbling, tenderness, and flavor we're known for.",
+    "source_url": "https://blackjackranchms.com/farm-store/what-we-sell/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery"
+  ],
+  "farmers_markets": [
+    "Saturday farmers market at Black Jack Ranch, Wiggins, 8:00 am to 1:30 pm"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Mississippi Gulf Coast (weekly delivery, Tuesdays and Thursdays)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Century 21 Offices, 2137 E Pass Rd, Ste A, Gulfport, MS 39507"
+    ],
+    "source_url": "https://blackjackranchms.com/farm-store/local-delivery/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://blackjackranchms.com/farm-store/beef-reservations/",
+  "data_source": "web-search",
+  "source_url": "https://explorestonecounty.com/shop/black-jack-ranch/",
+  "resold_note": "The farm store and Saturday market also sell produce and eggs from other local growers.",
+  "notes": "Verified 2026-11-29 against homepage, About, What We Sell, Beef Pricing, Beef Reservations, Local Delivery, Farmer's Market and Contact pages. Every page says grass-fed and grain-finished; whole, half, quarter and eighth beef by reservation; store Tue to Fri 9 to 4, Saturday market 8 to 1:30; zip and phone from Contact page; no shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "etta-hills-farm",
+  "slug": "etta-hills-farm",
+  "farm_name": "Etta Hills Farm",
+  "city": "Etta",
+  "state": "MS",
+  "zip": "38627",
+  "address": "90 Co Rd 253, Etta, MS 38627",
+  "address_public": true,
+  "website": "https://ettahillsfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef shares",
+    "steaks",
+    "ground beef",
+    "beef ancestral blend",
+    "lamb cuts",
+    "lamb organs",
+    "pork shares",
+    "pork belly",
+    "chicken",
+    "turkey",
+    "chicken eggs",
+    "meat bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Born, raised, and finished on our pastures",
+    "source_url": "https://ettahillsfarm.com/collections/grass-finished-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Free local delivery within 60 minutes of Etta, MS (one line says 90 minutes), Tuesday and Friday routes"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://ettahillsfarm.com/pages/shipping-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://ettahillsfarm.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://ettahillsfarm.com/",
+  "notes": "Verified 2026-11-29 against homepage, about, all products, grass-finished beef collection, shipping and delivery, and visit pages (beef share page blocked). Beef collection says never grain and is tagged 100% Grass-Finished; lamb sold as grass-finished, pork and poultry pastured. Shipping page still shows Shipping Soon and a coming-soon map while describing lower-48 shipping, so shipping not listed; recheck. No phone on site.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

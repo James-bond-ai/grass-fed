@@ -1,0 +1,68 @@
+{
+  "id": "seawind-meadows",
+  "slug": "seawind-meadows",
+  "farm_name": "Seawind Meadows",
+  "city": "Dennis",
+  "state": "MA",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.seawindmeadows.com/",
+  "phone": "508-776-7150",
+  "social_urls": [
+    "https://www.facebook.com/Seawind-Meadows-328028167285775/"
+  ],
+  "species": [
+    "beef",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "hamburger patties",
+    "ribeye",
+    "NY strip",
+    "sirloin steak tips",
+    "flat iron",
+    "brisket",
+    "short rib",
+    "shoulder roast",
+    "osso buco",
+    "bones",
+    "organs",
+    "suet",
+    "beef sausage",
+    "hot dogs",
+    "chicken eggs",
+    "Highland breeding stock"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Seawind Meadows, LLC is a family-owned and operated grass-fed and grass-finished Highland beef producer.",
+    "source_url": "https://www.seawindmeadows.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "retail"
+  ],
+  "farmers_markets": [
+    "Orleans Farmers Market, 19 Old Colony Way, Orleans (Saturdays 9am to 12pm, May to November)",
+    "Orleans Winter Farmers Market, Lower Cape TV, 5 Namskaket Road, Orleans (twice a month, Saturdays 10am to 12pm, December to April)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.seawindmeadows.com/contact"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.seawindmeadows.com/",
+  "notes": "Verified 2026-11-29 against home, Beef for Sale and Contact pages. Grass-fed and grass-finished Highland beef and eggs from about 50 hens; sold at the Orleans Farmers Market (weekly May to November, twice a month in winter) and year-round at Orleans Whole Food Store and Cape Abilities Farmstand, Dennis. No online ordering, shares, delivery or shipping. Eggs low during molt until March.",
+  "resold_note": "Also sells Great Hill Blue Cheese from another producer.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

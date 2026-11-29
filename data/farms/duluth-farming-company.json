@@ -1,0 +1,65 @@
+{
+  "id": "duluth-farming-company",
+  "slug": "duluth-farming-company",
+  "farm_name": "Duluth Farming Company",
+  "city": "Duluth",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://duluthfarming.co/",
+  "phone": "218-310-2003",
+  "social_urls": [
+    "https://www.instagram.com/duluthfarmingco/",
+    "https://www.facebook.com/duluthfarmingco"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "beef bundles",
+    "ground beef",
+    "burger patties",
+    "steaks",
+    "roasts",
+    "brisket",
+    "soup bones",
+    "beef snack sticks",
+    "wieners"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Pasture raised, rotational grazing, grain finished",
+    "source_url": "https://duluthfarming.co/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Duluth Lawn Care (beef pickup)"
+    ],
+    "source_url": "https://duluthfarming.co/farmstore"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://duluthfarming.co/farmstore",
+  "data_source": "web-search",
+  "source_url": "https://duluthfarming.co/farmstore",
+  "notes": "Verified 2026-11-29 against homepage and Farm Store (practices page blocked by a fetch refusal). Black Angus born and raised by the Juten family in Duluth, grazed on pasture and grain finished. Free pickup at the farm store, delivery for a $20 fee (no area named), beef not shipped; beef stick subscriptions include shipping. Retail channel dropped: dealer list does not say which stores carry meat. Quarter $1,000 and half $2,000 deposits.",
+  "availability": {
+    "status": "sold-out",
+    "note": "Most retail steaks, roasts and ground beef were sold out; quarter, half and whole beef and the 50 lb bundle were available.",
+    "checked_on": "2026-11-29"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

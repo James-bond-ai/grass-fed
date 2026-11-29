@@ -1,0 +1,76 @@
+{
+  "id": "white-sand-homestead",
+  "slug": "white-sand-homestead",
+  "farm_name": "White Sand Homestead",
+  "city": "Poplarville",
+  "state": "MS",
+  "zip": "39470",
+  "address": "33 Los Nogales Boulevard, Poplarville, MS 39470",
+  "address_public": true,
+  "website": "https://whitesandhomestead.com/",
+  "phone": "(601) 463-1951",
+  "social_urls": [
+    "https://www.facebook.com/p/White-Sand-Homestead-61579171650234/",
+    "https://www.instagram.com/wsh.farms/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "brisket",
+    "short ribs",
+    "stew meat",
+    "beef bones",
+    "beef organs",
+    "ground lamb",
+    "lamb chops",
+    "lamb stew meat",
+    "bacon",
+    "pork chops",
+    "sausage",
+    "ham",
+    "pork roasts",
+    "pork ribs",
+    "chicken eggs",
+    "duck eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-fed & finished beef & lamb, pastured pork & eggs.",
+    "source_url": "https://whitesandhomestead.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "online-order",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Crescent City Farmers Market, Uptown Tuesday Market at The Batture, 25 Walnut Street, New Orleans, LA (Tuesdays 8am to noon)",
+    "Crescent City Farmers Market, City Park Sunday Market (New Orleans, LA)",
+    "Camellia City Market (Slidell, LA)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Online pre-order pickup at the Uptown Tuesday Market (The Batture, 25 Walnut Street, New Orleans), City Park Sunday Market and Camellia City Market, Slidell"
+    ],
+    "source_url": "https://whitesandhomestead.com/locations/crescent-city-farmers-market"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://whitesandhomestead.com/store",
+  "data_source": "web-search",
+  "source_url": "https://whitesandhomestead.com/",
+  "notes": "Verified 2026-11-29 against homepage, About, Crescent City market pickup page and ground beef product page (Scout read the store category pages). Beef and lamb grass-fed and finished, pigs forage woods and pasture with non-GMO feed, hens on pasture with non-GMO feed. Sold by online pre-order for pickup at two New Orleans markets and one Slidell market; chefs buy whole and half animals but no consumer bulk shares; no shipping or delivery stated. Pecans and mayhaws dropped from products (not confirmed as sold).",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

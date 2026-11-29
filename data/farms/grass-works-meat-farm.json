@@ -49,8 +49,8 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://grassfedsource.com/state/delaware/grass-fed-beef/",
-  "notes": "Unpublished 2026-11-22: Only the Our Feed page could be read (quote confirmed there); homepage, beef, lamb, poultry and contact pages redirect in a loop between https and http or fail robots checks. Next Verifier should confirm the farm still sells to the public and how (pickup, farm store, delivery), set sales_channels, confirm the phone and confirm the town (Seaford comes from directories, not the farm site).",
+  "notes": "Unpublished 2026-11-22: Only the Our Feed page could be read (quote confirmed there); homepage, beef, lamb, poultry and contact pages redirect in a loop between https and http or fail robots checks. Next Verifier should confirm the farm still sells to the public and how (pickup, farm store, delivery), set sales_channels, confirm the phone and confirm the town (Seaford comes from directories, not the farm site). Recheck 2026-11-29: homepage, beef and contact pages still redirect in a loop between https and http and could not be read; nothing new confirmed.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-22",
+  "last_verified_at": "2026-11-29",
   "verification_method": "auto"
 }

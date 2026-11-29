@@ -1,0 +1,54 @@
+{
+  "id": "stonebridge-beef",
+  "slug": "stonebridge-beef",
+  "farm_name": "StoneBridge Beef",
+  "city": "Long Prairie",
+  "state": "MN",
+  "zip": "56347",
+  "address": "26668 290th Street, Long Prairie, MN 56347",
+  "address_public": true,
+  "website": "https://www.stonebridgebeef.com/",
+  "phone": "320-594-0031",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "20 lb burger pack",
+    "organ meats",
+    "soup bones",
+    "chicken"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are pasture-raised and never fed grains, ensuring premium beef.",
+    "source_url": "https://www.stonebridgebeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "I-94 corridor from Alexandria to the Twin Cities (every other Tuesday)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.stonebridgebeef.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.stonebridgebeef.com/order",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/pick-of-the-month/meet-a-farmer-mike-of-stonebridge-beef",
+  "notes": "Verified 2026-11-29 against homepage, FAQ, locations and Our Beef pages. Quote confirmed; FAQ says no corn or starchy grains are used to fatten cattle, winter feed is farm-grown hay or silage. Delivery every other Tuesday along I-94, farm pickup, quarters and halves; homepage says it does not ship nationwide. Our Beef page names Twin Cities restaurant customers but looks older, so restaurants channel left out. Chicken seasonal and sold fast in 2026; no eggs on site.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

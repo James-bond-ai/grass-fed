@@ -1,0 +1,62 @@
+{
+  "id": "maple-lane-farms",
+  "slug": "maple-lane-farms",
+  "farm_name": "Maple Lane Farms",
+  "city": "Charleston",
+  "state": "ME",
+  "zip": "04422",
+  "address": "224 Upper-Charleston Rd., Charleston, ME 04422",
+  "address_public": true,
+  "website": "https://maplelanefarmsmaine.com/",
+  "phone": "207-285-3591",
+  "social_urls": [
+    "https://www.facebook.com/maplelanefarmsmaine/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef sides",
+    "hind quarters",
+    "fore quarters",
+    "Black Label Reserve beef",
+    "retail beef cuts",
+    "ground beef",
+    "whole and half pigs",
+    "sausage",
+    "meat packages",
+    "hay",
+    "silage",
+    "screened compost",
+    "custom meat processing"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Our animals are grown here locally, on home grown hay, haylege, corn silage, small amounts of soybean meal, and minerals.",
+    "source_url": "https://maplelanefarmsmaine.com/black-label-reserve"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://maplelanefarmsmaine.com/all-natural-beef-2"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://maplelanefarmsmaine.com/all-natural-beef-2",
+  "data_source": "web-search",
+  "resold_note": "Also sells lamb described as locally sourced and chicken described only as locally raised.",
+  "source_url": "https://maplelanefarmsmaine.com/",
+  "notes": "Verified 2026-11-29 against home, Products, All-Natural Beef, Black Label Reserve and Pastured Pork pages. Beef fed home grown hay, haylage, corn silage and some soybean meal, on pasture in summer; site never says grass-fed, so category percentage. Says all meat is raised at the farm; pork sold as whole or half pigs. Retail store with curbside pickup; no delivery or shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

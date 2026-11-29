@@ -1,0 +1,48 @@
+{
+  "id": "real-food-ranch",
+  "slug": "real-food-ranch",
+  "farm_name": "The Real Food Ranch",
+  "city": "Mora",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.therealfoodranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry"
+  ],
+  "products": [
+    "half and whole beef",
+    "pastured chicken"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We feed no grains or antibiotics.",
+    "source_url": "https://www.therealfoodranch.com/grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Butcher south of Isle, MN"
+    ],
+    "source_url": "https://www.therealfoodranch.com/grass-fed-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.therealfoodranch.com/contact/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/real-food-ranch-llc",
+  "notes": "Unpublished 2026-11-29: beef page confirmed (cattle eat fresh grass in season and grass and alfalfa hay in winter; 'We feed no grains or antibiotics.'; half or whole beef picked up from the butcher south of Isle, MN), but the site gives no town, address or phone and no ordering details beyond a contact form. Mora and phone (651) 387-9587 come only from Minnesota Grown. Next Verifier: look for the town on the farm's own site and whether beef is currently available or waitlisted.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

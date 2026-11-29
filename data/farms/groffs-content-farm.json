@@ -1,0 +1,72 @@
+{
+  "id": "groffs-content-farm",
+  "slug": "groffs-content-farm",
+  "farm_name": "Groff's Content Farm",
+  "city": "Rocky Ridge",
+  "state": "MD",
+  "zip": "21778",
+  "address_public": true,
+  "address": "14930 Bollinger Road, Rocky Ridge, MD 21778",
+  "website": "https://groffscontentfarm.com/",
+  "phone": "301-820-7657",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "lamb"
+  ],
+  "products": [
+    "beef cuts",
+    "organ meats",
+    "oxtail",
+    "tallow",
+    "bulk beef (whole, half, quarter, eighth)",
+    "Berkshire pork",
+    "pastured chicken",
+    "pastured turkey",
+    "lamb",
+    "prepared meals"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our grass fed beef is raised on grass from start to finish, living their days grazing in our sustainable, chemical free pastures.",
+    "source_url": "https://groffscontentfarm.grazecart.com/store/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [
+    "Palisades Farmers Market, Washington DC (Sundays)",
+    "Eastern Market Fresh Tuesdays, Washington DC (Tuesdays)",
+    "Riverdale Park Farmers Market, Riverdale Park MD (Thursdays)",
+    "Kent Island Farmers Market, Stevensville MD (Thursdays)",
+    "Chevy Chase Farmers Market, Washington DC (Saturdays)",
+    "Monroe Street Market, Washington DC (Saturdays)",
+    "Mt. Pleasant Farmers Market, Washington DC (Saturdays)",
+    "Bloomingdale Farmers Market, Washington DC (Sundays)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Farmers market pickup at the DC and Maryland markets listed",
+      "Farm pickup, 14930 Bollinger Road, Rocky Ridge MD"
+    ],
+    "source_url": "https://groffscontentfarm.com/bulk-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://groffscontentfarm.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://groffscontentfarm.com/",
+  "notes": "Verified 2026-11-29 against homepage, Markets, Bulk Beef, store home and store beef pages. Beef is 100% grass fed and grass finished; calves born on the farm and finished at a neighbor's custom grazing; winter supplement of local hay and sprouted seed fodder grown on the farm. Chicken and pork non-GMO soy-free, lamb pasture raised. Bulk beef by 50% deposit a few times a year. Site says it ships frozen to the door with free shipping but names no shipping area. Goat not found on site, removed.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "weatherlow-farms",
+  "slug": "weatherlow-farms",
+  "farm_name": "Weatherlow Farms",
+  "city": "Westport",
+  "state": "MA",
+  "zip": "02790",
+  "address_public": true,
+  "address": "845 Sodom Road, Westport, MA 02790",
+  "website": "https://www.weatherlowfarms.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/weatherlow_farms",
+    "https://www.facebook.com/weatherlowfarms"
+  ],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "brisket",
+    "short rib",
+    "ground beef patties",
+    "beef sausage",
+    "bones",
+    "organs",
+    "suet",
+    "whole chickens",
+    "chicken parts",
+    "chicken eggs",
+    "chef-prepared meals"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is entirely grass-fed, and hormone and antibiotic free.",
+    "source_url": "https://www.weatherlowfarms.com/proteinmenu"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.weatherlowfarms.com/thefarmstore"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.weatherlowfarms.com/proteinmenu",
+  "data_source": "web-search",
+  "source_url": "https://www.weatherlowfarms.com/",
+  "resold_note": "Also sells pork, lamb and some chicken from Azuluna Farms, duck from other farms, and local goods and gifts in the farm store.",
+  "notes": "Unpublished 2026-11-29: the protein menu says about 30 cattle a year are bought from other ranches and finished on the farm; check what share of the beef is born and raised at Weatherlow versus bought in, as with other bought-in-cattle holds. Earlier check: Verified 2026-11-29 against home, About, Farm Store and Protein Menu pages. Beef entirely grass-fed; protein menu says about 30 head are bought each year from other ranches and finished on Weatherlow pastures; chicken raised on the farm's pastures. Farm store open Thursday to Sunday 10am to 5pm; online cart, fulfillment not stated; no shipping, delivery or shares.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

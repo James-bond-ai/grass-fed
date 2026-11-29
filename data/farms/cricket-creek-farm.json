@@ -1,0 +1,71 @@
+{
+  "id": "cricket-creek-farm",
+  "slug": "cricket-creek-farm",
+  "farm_name": "Cricket Creek Farm",
+  "city": "Williamstown",
+  "state": "MA",
+  "zip": "",
+  "address_public": true,
+  "address": "1255 Oblong Road, Williamstown, MA",
+  "website": "https://cricketcreekfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "dairy-cow"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "rose veal",
+    "ground veal",
+    "bones and organs",
+    "ground pork",
+    "bacon",
+    "sausage links",
+    "beef, veal and pork half and quarter shares",
+    "raw milk",
+    "farmstead cheeses"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "All of our beef is 96-100% grass-fed.",
+    "source_url": "https://cricketcreekfarm.com/bulk-meat-packages/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "farmers-market",
+    "csa",
+    "retail",
+    "restaurants",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Great Barrington Farmers' Market (Saturdays 9am to 1pm, May to November)",
+    "North Adams Farmers' Market (every other Saturday 9am to 1pm, May to November)",
+    "Williamstown Farmers' Market (every other Saturday 9am to 1pm, May to November)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://cricketcreekfarm.com/bulk-meat-packages/"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cheese"
+  ],
+  "ordering_url": "https://cricketcreekfarm.com/bulk-meat-packages/",
+  "data_source": "web-search",
+  "source_url": "https://cricketcreekfarm.com/bulk-meat-packages/",
+  "resold_note": "The farm store also sells eggs, produce, pickles, preserves, coffee, bread and other goods from other farms and businesses.",
+  "notes": "Verified 2026-11-29 against homepage, Farm Store, About the Farm, The Farm Organism, Farmers' Markets and Beef + Veal + Pork pages. Quote confirmed: beef 96-100% grass-fed, young stock and beef herd get no grain, dairy cows get up to 2% cornmeal and molasses; a 100% grass-fed bundle costs 15% more, so category stays percentage. Pigs get grain mash, whey and cheese ends. Bulk deposit online, pickup at farm. Sells via farm store, year-round CSA, three Berkshire markets (2026 season) and cheese shops, co-ops and restaurants. Raw milk only at the farm store.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

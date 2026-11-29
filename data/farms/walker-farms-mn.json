@@ -1,0 +1,70 @@
+{
+  "id": "walker-farms-mn",
+  "slug": "walker-farms-mn",
+  "farm_name": "Walker Farms",
+  "city": "Princeton",
+  "state": "MN",
+  "zip": "55371",
+  "address": "30851 146th Street NW, Princeton, MN 55371",
+  "address_public": true,
+  "website": "https://walkerfarmsmn.com/",
+  "phone": "763-220-2527",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "beef variety packs",
+    "quarter, half and whole beef",
+    "half and whole hogs",
+    "lamb",
+    "pork cuts",
+    "sausage",
+    "lard",
+    "whole chickens",
+    "beef sticks"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Walker Farms beef is grass-finished, and dry-aged to perfection.",
+    "source_url": "https://walkerfarmsmn.com/products/ground-grassfed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "farmers-market",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Princeton Farmers Market, Princeton Mall parking lot (Saturdays, May to September)",
+    "Zimmerman Farmers Market, Station 1 Event Center (Tuesdays, June to September)",
+    "Winter market, second Saturday October to April (location not given)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Monthly drop site, 10656 188th Ave NW, Elk River, MN",
+      "Princeton Farmers Market",
+      "Zimmerman Farmers Market"
+    ],
+    "source_url": "https://walkerfarmsmn.com/pages/ways-to-shop"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://walkerfarmsmn.com/collections",
+  "resold_note": "Also sells locally sourced dairy products from other producers.",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/wholesaler/walker-farms-mn",
+  "notes": "Verified 2026-11-29 against ground beef product, Ways to Shop, Custom Meat and About pages, with homepage, FAQ and collections from the Scout. Quote confirmed; lamb sold as grass-finished; pigs and chickens pasture-raised (FAQ says currently on GMO feed). On-farm self-serve store open daily 8am to 8pm. Custom beef shares sold out for all listed months, one October hog share month still listed; retail cuts available. No delivery or shipping areas named.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

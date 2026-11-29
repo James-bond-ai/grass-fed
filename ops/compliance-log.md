@@ -141,3 +141,6 @@ All 80 reviewed against each farm's own website and the USDA Organic Integrity s
 
 ## 2026-11-22
 - Organic review: 3 rows from new farms, all with livestock not certified, so no usda-organic label added; all recorded as reviewed (no) without a usda_record link. Barr Farms (KY) possibly matches Barr, Adam (Rhodelia), owner name not confirmed on the farm's site. Guidry Organic Farms (LA) likely matches Guidry Organic Farms LLC (Sunset, same name and town), but that record does not certify livestock. Pond Hill Farms (ME) does not match Skyscraper Hill Farm (Brooks), a different name that only shares the town.
+
+## 2026-11-29
+- Organic review: 2 rows from new farms, neither the same operation and both records with livestock not certified, so no usda-organic label added; both recorded as reviewed (no). Golden Acres (MN) does not match Windy Acres Farm LLC / Rodney Martin (Sauk Centre), a different name that only shares the town. Wailua Meat Co. (HI) does not match Saiva Siddhanta Church dba Wailua River Noni (Kapaa), a noni grower that only shares the town.

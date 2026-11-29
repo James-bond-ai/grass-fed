@@ -1,0 +1,63 @@
+{
+  "id": "b-and-b-farms-mi",
+  "slug": "b-and-b-farms-mi",
+  "farm_name": "B&B Farms",
+  "city": "Alpena",
+  "state": "MI",
+  "zip": "49707",
+  "address_public": true,
+  "address": "9545 Cathro Road, Alpena, MI 49707",
+  "website": "https://www.thegoodnessofgrass.com/",
+  "phone": "(989) 590-7544",
+  "social_urls": [
+    "https://www.facebook.com/thegoodnessofgrass",
+    "https://www.instagram.com/goodnessofgrass/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "stew meat",
+    "soup bones",
+    "organs",
+    "beef by the quarter, half or whole",
+    "pork"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "The herd at B&B Farms is 100% Grass-Finished.",
+    "source_url": "https://www.thegoodnessofgrass.com/our-story"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Downtown Alpena (by appointment)",
+      "Rogers City (library parking lot behind the Painted Lady, on request)",
+      "Sunrise Side Market, Downtown Alpena (1st Saturday of the month)"
+    ],
+    "source_url": "https://www.thegoodnessofgrass.com/pick-up-locations"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.thegoodnessofgrass.com/shop-all",
+  "data_source": "web-search",
+  "source_url": "https://www.thegoodnessofgrass.com/",
+  "notes": "Verified 2026-11-29 against homepage, Our Story, Our Practices, Purchasing Options and Find Our Beef. Our Story says the herd is 100% grass-finished; pigs are pastured but also eat grain (call for availability). Homepage says quarter, half and whole cows are sold out for 2026; cuts still sold at the 24/7 farm store and four Alpena-area retailers. Pickup also at Sunrise Side Market (1st Saturday) and Rogers City. No shipping or delivery. Footer phone is a placeholder; listed phone is from Purchasing Options.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

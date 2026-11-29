@@ -50,8 +50,8 @@
   "ordering_url": "https://puuohokustore.com/pages/beef-venison",
   "data_source": "web-search",
   "source_url": "https://www.puuohoku.com/ranch",
-  "notes": "Unpublished 2026-11-15: confirm that beef is currently for sale and how buyers get it (pickup on Molokai, inter-island or mainland shipping). The ranch page says beef is grass-fed and grass-finished on certified organic pastures and sold through the online store, but the store beef and venison page now only says to call 808-558-8109 or email for current offerings and pricing, the store homepage lists no beef products, the grass-fed beef collection page failed to load and the Hoku Box product page was blocked. Venison is wild axis deer, not raised stock. Organic labels are left to the match script.",
+  "notes": "Unpublished 2026-11-15: confirm that beef is currently for sale and how buyers get it (pickup on Molokai, inter-island or mainland shipping). The ranch page says beef is grass-fed and grass-finished on certified organic pastures and sold through the online store, but the store beef and venison page now only says to call 808-558-8109 or email for current offerings and pricing, the store homepage lists no beef products, the grass-fed beef collection page failed to load and the Hoku Box product page was blocked. Venison is wild axis deer, not raised stock. Organic labels are left to the match script. Recheck 2026-11-29: store beef page still says to call or email for current offerings and pricing; Hoku Box page shows $285 with no stock status and no pickup or shipping text; beef collection page failed. Fulfillment still unknown.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-11-29",
   "verification_method": "auto"
 }

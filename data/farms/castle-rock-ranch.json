@@ -1,0 +1,52 @@
+{
+  "id": "castle-rock-ranch",
+  "slug": "castle-rock-ranch",
+  "farm_name": "Castle Rock Ranch",
+  "city": "Kingston",
+  "state": "ID",
+  "zip": "83839",
+  "address_public": true,
+  "address": "12718 Old River Rd., Kingston, ID 83839",
+  "website": "https://www.cdariverranch.com/",
+  "phone": "208-682-9537",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef (Premium only)",
+    "half beef",
+    "whole beef",
+    "burger cow beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass fed and finished on Regeneratively Managed Pastures.",
+    "source_url": "https://www.cdariverranch.com/beef-sales"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Mountain View Custom Meats, Coeur d'Alene",
+      "Hardy Boys Custom Meats, Blanchard",
+      "Country Meats, Cataldo"
+    ],
+    "source_url": "https://www.cdariverranch.com/butcher-info"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.cdariverranch.com/orderbeef",
+  "data_source": "web-search",
+  "source_url": "https://www.cdariverranch.com/beef-sales",
+  "notes": "Verified 2026-11-29 against homepage, Beef Sales, Order Beef, FAQ and Butcher Info. Beef sales say grass fed and finished and never fed grain (grass, sea kelp, salt only). Premium Grass Finished beef is born on the ranch; the Grass Fed line uses young animals bought locally and finished on the ranch pastures. Quarters (Premium only) go through Mountain View Custom Meats; halves and wholes through the three named butchers, where buyers pay the butcher and pick up. No shipping or delivery.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "rafter-m-farm",
+  "slug": "rafter-m-farm",
+  "farm_name": "Rafter M Farm",
+  "city": "Kasilof",
+  "state": "AK",
+  "zip": "99610",
+  "address_public": false,
+  "website": "https://www.raftermfarm.com/",
+  "phone": "907-252-0607",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "whole and half beef",
+    "whole and half hogs",
+    "pasture raised whole roaster chickens",
+    "chicken eggs",
+    "duck eggs",
+    "raw milk herd shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Pasture raised and Grain finished beef. Finished on Delta Barley, Beets and field peas (no corn, no soy).",
+    "source_url": "https://www.raftermfarm.com/2023-price-lists"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Main farm store just south of Soldotna, open year-round, self-serve"
+    ],
+    "source_url": "https://www.raftermfarm.com/services-8"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://www.raftermfarm.com/2023-price-lists",
+  "data_source": "state-program",
+  "source_url": "https://dnr.alaska.gov/ag/alaskagrown/profile/1489/rafterm-farm",
+  "notes": "Verified 2026-11-29 against homepage, 2026 price sheet (URL says 2023), Farm Stand Stores and Milk Shares pages. Beef pasture raised, hay in winter, finished on Alaska-grown grains; whole or half sides delivered free to the buyer's butcher. Pork half or whole on a no corn, no soy diet. Raw A2A2 cow milk only by herd share (raw milk is legal only in some states). Self-serve year-round store south of Soldotna plus summer farmstand at the farm; no store hours listed; no shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

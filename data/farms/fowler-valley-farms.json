@@ -1,0 +1,59 @@
+{
+  "id": "fowler-valley-farms",
+  "slug": "fowler-valley-farms",
+  "farm_name": "Fowler Valley Farms",
+  "city": "Honor",
+  "state": "MI",
+  "zip": "49640",
+  "address_public": true,
+  "address": "12028 Fowler Road, Honor, MI 49640",
+  "website": "https://fowlervalleyfarms.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef boxes",
+    "beef shares (10 and 15 lb)",
+    "ground beef",
+    "ribeye steak",
+    "NY strip steak",
+    "chuck roast",
+    "burger patties",
+    "tallow skincare"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle graze on pasture their whole lives, then spend their final weeks on a grain diet.",
+    "source_url": "https://fowlervalleyfarms.com/pages/faq-local-beef-delivery-fowlervalleyfarms"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Benzie County",
+      "Leelanau County",
+      "Grand Traverse County"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://fowlervalleyfarms.com/pages/local-beef-delivery-northern-michigan-fowlervalleyfarms"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://fowlervalleyfarms.com/collections/beef-boxes",
+  "data_source": "web-search",
+  "source_url": "https://fowlervalleyfarms.com/",
+  "notes": "Verified 2026-11-29 against home, Our Farm Story, Beef Box FAQ and Beef Boxes pages. Pasture-raised, grain-finished beef from own herd in Honor; Friday local delivery, Saturday farm stand pickup, nationwide shipping Mon to Tue. Bacon is sold but not said to be pork or beef or who raises it, so left out. Boxes are fixed weights, not quarter or half animals.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

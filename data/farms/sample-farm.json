@@ -1,0 +1,57 @@
+{
+  "id": "sample-farm",
+  "slug": "sample-farm",
+  "farm_name": "Sample Farm",
+  "city": "Shreveport",
+  "state": "LA",
+  "zip": "71115",
+  "address_public": true,
+  "address": "1214 LA-1, Shreveport, LA 71115",
+  "website": "https://www.samplefarmla.com/",
+  "phone": "(318) 562-3299",
+  "social_urls": [
+    "https://www.instagram.com/samplefarm/",
+    "https://www.facebook.com/Sample-Farm-1179370322194408"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "pork",
+    "chicken",
+    "chicken eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We utilize managed rotational grazing of pasture grasses.",
+    "source_url": "https://www.samplefarmla.com/history"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Chop Shop, Shreveport (the farm's own food hub storefront, Monday to Saturday)"
+    ],
+    "source_url": "https://www.chopshopshv.com/about"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.chopshopshv.com/",
+  "data_source": "web-search",
+  "source_url": "https://slowfoodnla.squarespace.com/local",
+  "notes": "Verified 2026-11-29 against the samplefarmla.com homepage, history and contact pages and the Chop Shop home, about, backstory and contact pages (craft butchery and quarter cow pages failed to load). History quote confirmed; no grass-only or grain statements, so pastured. Farm is in northern Red River Parish; the Shreveport address on the contact page shares the Chop Shop phone and is likely the store. Chop Shop, started by Scott and Emily Sample, sells the farm's beef, pork, chicken and eggs plus other farms' products.",
+  "resold_note": "The Chop Shop storefront also sells meat, eggs, milk and produce from other local farms.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

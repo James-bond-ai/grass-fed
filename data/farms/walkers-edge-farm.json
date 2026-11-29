@@ -1,0 +1,54 @@
+{
+  "id": "walkers-edge-farm",
+  "slug": "walkers-edge-farm",
+  "farm_name": "Walker's Edge Farm",
+  "city": "Louisburg",
+  "state": "KS",
+  "zip": "66053",
+  "address_public": true,
+  "address": "4120 West 295th Street, Louisburg, KS 66053",
+  "website": "https://walkersedgefarm.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/walkers_edge_farm",
+    "https://www.facebook.com/people/Walkers-Edge-Farm/61564915550157/"
+  ],
+  "species": [
+    "eggs"
+  ],
+  "products": [
+    "chicken eggs",
+    "duck eggs",
+    "pumpkins"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our hens and ducks forage on pasture, and you can taste the difference.",
+    "source_url": "https://walkersedgefarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Farm pickup Mon to Fri 5 to 7 pm, Sat 9 am to noon"
+    ],
+    "source_url": "https://walkersedgefarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://walkersedgefarm.com/order.html",
+  "data_source": "web-search",
+  "source_url": "https://walkersedgefarm.com/",
+  "notes": "Verified 2026-11-29 against the homepage and animals page (order page could not be fetched). Homepage quote confirmed. Chicken eggs $5 a dozen, duck eggs $6 a half dozen; pick up at the farm or have them delivered (no area named). Highland cattle are a breeding program and Kunekune pigs show no pork for sale, so only eggs listed.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

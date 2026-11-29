@@ -1,0 +1,59 @@
+{
+  "id": "churchill-reserve",
+  "slug": "churchill-reserve",
+  "farm_name": "Churchill Reserve",
+  "city": "Cannon Falls",
+  "state": "MN",
+  "zip": "55009",
+  "address": "36001 63rd Ave Way, Cannon Falls, MN 55009",
+  "address_public": true,
+  "website": "https://churchillreserve.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "grass-fed beef cuts",
+    "beef boxes"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "100% grass-fed beef, free from antibiotics, and raised on open pastures where cattle graze naturally.",
+    "source_url": "https://churchillreserve.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Goodhue County",
+      "Olmsted County",
+      "Dodge County",
+      "Dakota County",
+      "Scott County",
+      "Hennepin County",
+      "Ramsey County",
+      "Washington County",
+      "Rice County",
+      "Southern Anoka County"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://churchillreserve.com/"
+  },
+  "dairy_products": [],
+  "resold_note": "Homepage says the cattle are raised by Todd Churchill's family along with a handful of nearby rancher friends.",
+  "ordering_url": "https://app.barn2door.com/e/9KXo7/all",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/churchill-reserve-100-grassfed-beef",
+  "notes": "Verified 2026-11-29 against homepage, Why Churchill and About Us pages. Home delivery to the named Minnesota counties; out-of-area customers are sent to Blue Nest Beef (third party, not recorded as farm shipping). Category kept grass-fed: Why Churchill says the beef is fully finished but no page says grass-finished in plain words. Barn2Door store and the grass-fed beef page were blocked by fetch refusals, so bulk options unconfirmed.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

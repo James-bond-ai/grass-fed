@@ -1,0 +1,54 @@
+{
+  "id": "bp-farms",
+  "slug": "bp-farms",
+  "farm_name": "BP Farms",
+  "city": "Dundee",
+  "state": "MI",
+  "zip": "48131",
+  "address": "6300 N Rea Road, Dundee, MI 48131",
+  "address_public": true,
+  "website": "https://bpfarmsorganic.com/",
+  "phone": "734-430-4261",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef shares",
+    "beef cuts",
+    "pork shares",
+    "pork cuts",
+    "chicken",
+    "chicken eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle eat grass on pasture or hay when pasture isn't available and never get any grain or soy.",
+    "source_url": "https://bpfarmsorganic.com/faq-frequently-asked-questions/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bpfarmsorganic.com/faq-frequently-asked-questions/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bpfarmsorganic.com/reservations/",
+  "data_source": "web-search",
+  "source_url": "https://bpfarmsorganic.com/",
+  "notes": "Verified 2026-11-29 against homepage, FAQ and Products. FAQ says cattle never get grain or soy and beef is 100% grass fed and finished; Red Wattle pigs, chickens and laying hens forage on pasture with organic feed. All orders picked up at the Dundee farm (Mon to Sat 8 am to 7 pm by appointment); no shipping. Beef and pork shares by reservation, in-stock items online. Also sells livestock feed. Organic wording on site; no organic label added by hand.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

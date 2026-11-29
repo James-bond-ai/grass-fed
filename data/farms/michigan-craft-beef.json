@@ -1,0 +1,55 @@
+{
+  "id": "michigan-craft-beef",
+  "slug": "michigan-craft-beef",
+  "farm_name": "Michigan Craft Beef (Moraine Park Farms)",
+  "city": "Zeeland",
+  "state": "MI",
+  "zip": "49464",
+  "address_public": true,
+  "website": "https://michigancraftbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef bundles",
+    "quarter beef bundle",
+    "ground beef",
+    "patties",
+    "steaks",
+    "roasts",
+    "bratwurst"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "In addition to the grasses and legumes that the cattle graze, we also feed grains, vegetables, and unique byproducts such as apple pulp, cherry juice, and spent grain from Michigan breweries.",
+    "source_url": "https://michigancraftbeef.com/faqs/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "ships-regional",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "West Michigan"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://michigancraftbeef.com/faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/3w2D9/all",
+  "data_source": "web-search",
+  "source_url": "https://michigancraftbeef.com/",
+  "notes": "Verified 2026-11-29 against homepage, FAQs, Products and Contact pages. FAQ says cattle graze most of their lives on the family ranch in the western Upper Peninsula and the Zeeland farm and are also fed grains and byproducts, not 100% grassfed; finished at the Lower Michigan farm. Local delivery in West Michigan; ships frozen to 21 states from Minnesota to Massachusetts but the site names no list, so ships_to is empty. The Basic Bundle includes pork chops and sausage with no source stated.",
+  "address": "4747 35th Street, Zeeland, MI 49464",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

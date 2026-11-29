@@ -1,0 +1,52 @@
+{
+  "id": "stack-rock-ranch",
+  "slug": "stack-rock-ranch",
+  "farm_name": "Stack Rock Ranch",
+  "city": "Garden City",
+  "state": "ID",
+  "zip": "83714",
+  "address_public": true,
+  "address": "15405 N Cartwright Road, Garden City, ID 83714",
+  "website": "https://stackrockranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "brisket",
+    "ribs",
+    "beef boxes"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and grass-finished beef raised right here in the Boise Foothills.",
+    "source_url": "https://stackrockranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://stackrockranch.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://stackrockranch.com/collections/shop-all-beef",
+  "data_source": "web-search",
+  "source_url": "https://stackrockranch.com/",
+  "notes": "Verified 2026-11-29 against homepage, About Us, Dear Hungry Boise Neighbor and Shop Beef. Homepage says 100% grass-fed and grass-finished beef raised in the Boise Foothills. Ranch address 15405 N Cartwright Road, Garden City on homepage and About Us. Delivery to your door or pickup at the ranch; no delivery area or shipping named. Shop shows cuts and sampler bundles, no quarter or half beef. Contact page would not load, so phone left empty.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

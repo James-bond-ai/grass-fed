@@ -1,0 +1,55 @@
+{
+  "id": "shaw-farms",
+  "slug": "shaw-farms",
+  "farm_name": "Shaw Farms",
+  "city": "South Paris",
+  "state": "ME",
+  "zip": "04281",
+  "address_public": true,
+  "address": "175 East Oxford Road, South Paris, ME 04281",
+  "website": "https://shawfarmsofmaine.com/",
+  "phone": "207-689-6988",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "100% grass-fed beef steaks",
+    "beef roasts and organ meats",
+    "quarter, half and whole beef",
+    "pastured pork",
+    "pork shares",
+    "pastured chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grass-Fed, Grass-Finished Beef in South Paris, Maine",
+    "source_url": "https://shawfarmsofmaine.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://shawfarmsofmaine.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://shawfarmsofmaine.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://shawfarmsofmaine.com/",
+  "notes": "Verified 2026-11-29 against homepage, Our History, Contact Us and the Shaw Farms Reset blog post (shop product pages still return server errors). Homepage heading says 100% grass-fed, grass-finished beef; pork and chicken pastured, eggs from pastured hens. Store is 100% online with pickup at the farm arranged after checkout; beef and pork by quarter, half or whole. No delivery or shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

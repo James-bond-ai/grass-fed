@@ -1,0 +1,55 @@
+{
+  "id": "carter-and-stevens-farm",
+  "slug": "carter-and-stevens-farm",
+  "farm_name": "Carter & Stevens Farm",
+  "city": "Barre",
+  "state": "MA",
+  "zip": "01005",
+  "address_public": true,
+  "address": "500 West Street, Barre, MA 01005",
+  "website": "https://www.carterandstevensfarm.com/",
+  "phone": "978-355-4940",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "dairy-cow"
+  ],
+  "products": [
+    "grass-fed beef cuts",
+    "raw milk"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We are proud to offer you our healthy, sustainable, grass fed beef.",
+    "source_url": "https://www.carterandstevensfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.carterandstevensfarm.com/farm-store"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "",
+  "availability": {
+    "status": "paused",
+    "note": "Farm store is open seasonally from mid to late April until October; closed for the winter.",
+    "checked_on": "2026-11-29"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.carterandstevensfarm.com/",
+  "resold_note": "The farm store also sells locally made ice cream, local groceries and beer from Stone Cow Brewery.",
+  "notes": "Verified 2026-11-29 against home, Farm, Farm Store and Shop pages. Pasture-based dairy selling its own grass-fed beef and raw milk at a seasonal farm store (April to October); beef sold in bulk cuts but no quarter or half shares named; no delivery or shipping. Site styles the name both Carter & Steven's and Carter and Stevens.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "freedom-valley-farm",
+  "slug": "freedom-valley-farm",
+  "farm_name": "Freedom Valley Farm",
+  "city": "White Hall",
+  "state": "MD",
+  "zip": "21161",
+  "address_public": true,
+  "address": "2523 Bradenbaugh Road, White Hall, MD 21161",
+  "website": "https://freedomvalleyfarmmd.com/",
+  "phone": "443-752-4338",
+  "social_urls": [],
+  "species": [
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "pork chops",
+    "bacon",
+    "sausage",
+    "ham",
+    "roasts",
+    "ribs",
+    "lard",
+    "quarter, half and whole pigs",
+    "whole chickens",
+    "chicken cuts",
+    "bulk chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our chickens and pigs are rotationally grazed, and do get a NON-GMO soy-free feed supplement.",
+    "source_url": "https://freedomvalleyfarmmd.com/farm-store/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "MD",
+      "PA",
+      "VA",
+      "WV",
+      "DE",
+      "NJ",
+      "OH",
+      "NY",
+      "CT",
+      "RI",
+      "MA",
+      "VT",
+      "NH",
+      "ME",
+      "MI",
+      "IN",
+      "KY",
+      "TN",
+      "NC",
+      "SC",
+      "GA",
+      "AL",
+      "FL",
+      "DC"
+    ],
+    "pickup_locations": [
+      "Monthly drop-site at Grace Fellowship Church, 74 E Forrest Ave, Shrewsbury, PA"
+    ],
+    "source_url": "https://freedomvalleyfarmmd.com/locations/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://freedomvalleyfarmmd.com/farm-store/",
+  "data_source": "web-search",
+  "source_url": "https://freedomvalleyfarmmd.com/",
+  "resold_note": "Also sells 100% grass-fed beef raised by partner farms, plus honey, produce and homesteading supplies.",
+  "notes": "Verified 2026-11-29 against homepage, Farm Store, Locations, About Us and Bulk Buys pages (beef page read by Scout). Pork and chicken raised on the farm, rotationally grazed with a non-GMO soy-free ration; beef comes from named partner farms, so it is in resold_note. Farm pickup by appointment, monthly Shrewsbury PA drop-site, weekly UPS shipping to the listed states plus DC; quarter, half and whole pigs and bulk chicken.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

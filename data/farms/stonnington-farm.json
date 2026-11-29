@@ -1,0 +1,66 @@
+{
+  "id": "stonnington-farm",
+  "slug": "stonnington-farm",
+  "farm_name": "Stonnington Farm",
+  "city": "Perkinston",
+  "state": "MS",
+  "zip": "39573",
+  "address": "100 M Price Rd, Perkinston, MS 39573",
+  "address_public": true,
+  "website": "https://stonningtonfarm.com/",
+  "phone": "601-270-7048",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef shares",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "stew meat",
+    "short ribs",
+    "oxtail",
+    "beef organs",
+    "bones",
+    "bone broth",
+    "beef tallow",
+    "meat bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle receive no hormones, no antibiotics, and no grain.",
+    "source_url": "https://stonningtonfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery"
+  ],
+  "farmers_markets": [
+    "Ocean Springs Fresh Market, 1000 Washington Ave., Ocean Springs, MS (Saturdays)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Hattiesburg (free delivery)",
+      "Jackson area (monthly delivery)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Farm pickup in Perkinston by appointment"
+    ],
+    "source_url": "https://stonningtonfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://stonningtonfarm.com/shop/",
+  "resold_note": "A separate page offers grain-finished beef, Japanese wagyu and heritage pork from partner farms.",
+  "data_source": "web-search",
+  "source_url": "https://stonningtonfarm.com/home-2/",
+  "notes": "Verified 2026-11-29 against the homepage, Shop and Pasture Raised Grain Fed Beef pages. Homepage quote confirmed; own herd is grassfed and grass finished on 431 acres, so grass-finished (the grain-finished line is from partner farms and is in resold_note). Quarter, half and whole cow at $7.45/lb plus processing; orders by phone or email. Free delivery to Hattiesburg, monthly to the Jackson area, farm pickup by appointment. Long Beach market dropped as it is no longer on the current pages.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

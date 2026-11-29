@@ -1,0 +1,46 @@
+{
+  "id": "egly-land-and-cattle",
+  "slug": "egly-land-and-cattle",
+  "farm_name": "Egly Land & Cattle",
+  "city": "Paw Paw",
+  "state": "MI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.eglygrassfedbeef.com/",
+  "phone": "269-370-4228",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Red Devon and Devon/Wagyu-cross beef",
+    "breeding stock"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass fed, and grass finished never finished on corn or grain.",
+    "source_url": "https://www.eglygrassfedbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.eglygrassfedbeef.com/contact-us.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.eglygrassfedbeef.com/",
+  "notes": "Unpublished 2026-11-29: site may be abandoned; newest dated content is a January 2021 farm update and a 2021 testimonial, and the price list is only sent by email. Quote confirmed on homepage; all cattle raised on the farm, never fed grain. Next Verifier: look for any sign the farm still sells beef in the current year (updated pages, dates); publish only if found.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

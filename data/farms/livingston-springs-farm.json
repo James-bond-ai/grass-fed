@@ -1,0 +1,63 @@
+{
+  "id": "livingston-springs-farm",
+  "slug": "livingston-springs-farm",
+  "farm_name": "Livingston Springs Farm",
+  "city": "Jackson",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.livingstonspringsfarm.com/",
+  "phone": "601-259-5613",
+  "social_urls": [
+    "https://www.facebook.com/livingstonspringsfarm/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork"
+  ],
+  "products": [
+    "beef shares",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "stew meat",
+    "beef sausage",
+    "beef organs",
+    "bones",
+    "lamb shares",
+    "lamb chops",
+    "ground lamb",
+    "lamb organs",
+    "pork shares",
+    "pork cuts"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Grass Fed Beef, Lamb & Pastured Pork",
+    "source_url": "https://www.livingstonspringsfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Jackson Farmers Market, High Street, Jackson (Saturdays, February to December)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.livingstonspringsfarm.com/contact-us.html",
+  "data_source": "web-search",
+  "source_url": "https://genuinems.com/directory/livingston-springs-farm/",
+  "notes": "Verified 2026-11-29 against homepage, Beef, Lamb, Pork and Contact Us. Only feeding wording is the homepage heading and the Grass Fed lamb heading, so category is grass-fed; pork described as pastured. Sells by the cut at the Jackson Farmers Market on High Street, Saturdays 8 am to 2 pm, February to December; whole, half and quarter beef, whole and half lamb and pork by phone or contact form. Current price lists on every product page. No farm pickup, delivery or shipping details.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

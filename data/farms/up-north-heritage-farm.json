@@ -1,0 +1,69 @@
+{
+  "id": "up-north-heritage-farm",
+  "slug": "up-north-heritage-farm",
+  "farm_name": "Up North Heritage Farm",
+  "city": "Williamsburg",
+  "state": "MI",
+  "zip": "49690",
+  "address_public": false,
+  "website": "https://upnorthheritagefarm.com/",
+  "phone": "231-655-0554",
+  "social_urls": [
+    "https://www.instagram.com/upnorthheritagefarm/",
+    "https://www.facebook.com/UpNorthHeritageFarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "dry-aged Angus beef",
+    "Mangalitsa pork",
+    "chicken",
+    "chicken eggs",
+    "bones and organs",
+    "bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They are 100% grass-fed and grass-finished, which means that they never consume any corn or grain.",
+    "source_url": "https://upnorthheritagefarm.com/store/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Traverse City",
+      "Elk Rapids",
+      "surrounding areas"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Aurora, IL pickup (occasional, next date TBA)"
+    ],
+    "source_url": "https://upnorthheritagefarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://upnorthheritagefarm.com/store",
+  "availability": {
+    "status": "paused",
+    "note": "The farm says it will not restock its online store while it changes over to selling whole and half shares; some beef cuts and boxes remain.",
+    "checked_on": "2026-11-29"
+  },
+  "resold_note": "Also sells lamb from partner farm Back Acre Farm/Pharo Polypay in Rapid City, MI.",
+  "data_source": "web-search",
+  "source_url": "https://upnorthheritagefarm.com/",
+  "notes": "Verified 2026-11-29 against homepage, About Our Farm, Grass-fed Beef store and Aurora, IL location pages. Beef store page says 100% grass-fed and grass-finished, so category raised from grass-fed. Delivers to Traverse City, Elk Rapids and surrounding areas, farm pickup, occasional Aurora, IL pickup; does not ship. Whole and half shares announced but not yet offered, so bulk_shares set false; recheck.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lopes-farm-maui",
+  "slug": "lopes-farm-maui",
+  "farm_name": "Lopes Farm Maui",
+  "city": "Kula",
+  "state": "HI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.lopesfarmmaui.com/",
+  "phone": "808-870-5038",
+  "social_urls": [
+    "https://www.facebook.com/lopes.farm.96"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "goat",
+    "lamb",
+    "eggs"
+  ],
+  "products": [
+    "beef by the whole, half, quarter or eighth",
+    "ground beef",
+    "pork",
+    "free-range chicken",
+    "grass-fed goat",
+    "grass-fed lamb",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Our COWS are fed 70% grass and veggies with 30% being spent grain from Maui Brewing Co.",
+    "source_url": "https://www.lopesfarmmaui.com/animals"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Upcountry Farmer's Market, Pukalani (egg pickup every other Saturday, reserve ahead)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Upcountry Farmer's Market, Pukalani, every other Saturday (eggs)"
+    ],
+    "source_url": "https://www.lopesfarmmaui.com/meat"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.lopesfarmmaui.com/meat",
+  "data_source": "web-search",
+  "source_url": "https://www.lopesfarmmaui.com/meat",
+  "notes": "Unpublished 2026-11-29: homepage, about, meat, animals and contact pages load, feeding quote confirmed (cows 70% grass and veggies, 30% spent grain). Site has no dates, no home town (farms in Kula, Olinda, Haiku and Waihe'e) and no stated way to receive meat besides egg pickup at the Upcountry Farmer's Market; orders by phone or email with a $100 deposit a month ahead. Next Verifier: confirm the site or a farm social page shows current sales, a home town, and how meat orders are delivered or picked up.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

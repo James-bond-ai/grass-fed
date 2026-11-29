@@ -147,6 +147,11 @@
    "date": "2026-10-26",
    "snapshot": "2026-10-01"
   },
+  "golden-acres-mn": {
+   "decision": "no",
+   "date": "2026-11-29",
+   "snapshot": "2026-10-01"
+  },
   "green-dirt-farm": {
    "decision": "no",
    "date": "2026-10-26",
@@ -415,6 +420,11 @@
   "vermont-shepherd": {
    "decision": "no",
    "date": "2026-10-26",
+   "snapshot": "2026-10-01"
+  },
+  "wailua-meat-co": {
+   "decision": "no",
+   "date": "2026-11-29",
    "snapshot": "2026-10-01"
   },
   "white-angus-ranch": {

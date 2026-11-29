@@ -1,0 +1,63 @@
+{
+  "id": "the-farm-at-the-pines",
+  "slug": "the-farm-at-the-pines",
+  "farm_name": "The Farm at the Pines",
+  "city": "Keymar",
+  "state": "MD",
+  "zip": "21757",
+  "address_public": true,
+  "address": "2104 Hagerstown Lane, Keymar, MD 21757",
+  "website": "https://www.thefarmatthepines.com/",
+  "phone": "410-610-1138",
+  "social_urls": [
+    "https://www.facebook.com/TheFarmatthePines/",
+    "https://www.instagram.com/thefarmatthepines/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "beef hot dogs",
+    "ground beef bundles",
+    "beef quarters and halves",
+    "pork chops",
+    "bacon",
+    "sausage",
+    "ribs",
+    "ham",
+    "scrapple",
+    "pork halves"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass fed and grass finished.",
+    "source_url": "https://www.thefarmatthepines.com/about-the-farm"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.thefarmatthepines.com/grass-fed-angus-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.1000ecofarms.com/go/thefarmatthepines",
+  "data_source": "state-program",
+  "source_url": "https://marylandsbest.maryland.gov/producers/the-farm-at-the-pines-grass-fed-beef/",
+  "notes": "Verified 2026-11-29 against About the Farm, Grass Fed Beef, FAQ and Contact pages (Scout also read homepage, pork and bundles pages). Beef 100% grass fed and grass finished, cattle born on the farm, no grain or corn, own hay in winter. Pork has no feeding details. Beef page offers quarters and halves; ground beef bundles were out of stock. On-farm meat shop with flexible hours by appointment; online ordering via 1000ecofarms; no delivery or shipping; no credit cards.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

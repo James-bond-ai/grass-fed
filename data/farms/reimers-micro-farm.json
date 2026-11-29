@@ -1,0 +1,53 @@
+{
+  "id": "reimers-micro-farm",
+  "slug": "reimers-micro-farm",
+  "farm_name": "Reimers Micro Farm",
+  "city": "Wasilla",
+  "state": "AK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://reimersmicrofarm.com/",
+  "phone": "512-576-4009",
+  "social_urls": [],
+  "species": [
+    "lamb",
+    "dairy-sheep"
+  ],
+  "products": [
+    "whole lamb",
+    "mutton",
+    "sheep milk shares"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Raised on a diet of local hay and grains and processed in small batches,",
+    "source_url": "https://reimersmicrofarm.com/meats/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Local pickup for sheep milk shares (Meadow Lakes, Wasilla area; details given after joining)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Bear Mountain Meats, Palmer (lamb pickup from the processor)"
+    ],
+    "source_url": "https://reimersmicrofarm.com/meats/"
+  },
+  "dairy_products": [
+    "milk"
+  ],
+  "ordering_url": "https://reimersmicrofarm.com/meats/",
+  "data_source": "web-search",
+  "source_url": "https://reimersmicrofarm.com/meats/",
+  "notes": "Verified 2026-11-29 against homepage, Meats and Sheep Milk pages. Lamb is called pasture-raised but fed local hay and barley; dairy sheep get hay, alfalfa and pellets, so percentage. Meats page offers whole and half lamb shares (available now) at $16/lb hanging with $100 deposit, though its FAQ says whole only; pickup at Bear Mountain Meats in Palmer after mid-November harvest. Sheep milk shares $50 per gallon, local pickup; page does not say raw. Phone is the homepage Check Availability link (Texas area code).",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

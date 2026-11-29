@@ -1,0 +1,84 @@
+{
+  "id": "finns-ranch",
+  "slug": "finns-ranch",
+  "farm_name": "Finn's Ranch",
+  "city": "Buchanan",
+  "state": "MI",
+  "zip": "49107",
+  "address_public": false,
+  "website": "https://finnsranch.com/",
+  "phone": "(773) 616-0251",
+  "social_urls": [
+    "https://www.facebook.com/FinnsSteakAndEggsRanch/",
+    "https://www.instagram.com/finnsranch/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "burger patties",
+    "beef franks",
+    "organs",
+    "bones",
+    "beef bone stock",
+    "tallow",
+    "ground lamb",
+    "lamb stew meat",
+    "bacon",
+    "pork chops",
+    "pork sausage and brats",
+    "ham",
+    "lard",
+    "whole chicken",
+    "chicken parts",
+    "ground turkey",
+    "chicken eggs",
+    "tallow skincare",
+    "pet food"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our 100% grass-fed and grass-finished beef is raised without antibiotics, added hormones, or GMOs.",
+    "source_url": "https://finnsranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Logan Square, Division & Western, Chicago, IL (Sundays)",
+    "Riverside, 10 Pine Ave, Riverside, IL (Wednesdays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Select ZIP codes in Cook and DuPage counties, IL (Wednesdays)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Neighborhood pickup spots in Chicagoland (shown by ZIP code at checkout)",
+      "Farm porch pickup, Buchanan, Sundays 8 am to noon"
+    ],
+    "source_url": "https://finnsranch.com/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://finnsranch.com/store",
+  "resold_note": "Also sells wild-caught Great Lakes fish from local fishermen.",
+  "data_source": "web-search",
+  "source_url": "https://finnsranch.com/",
+  "notes": "Verified 2026-11-29 against the homepage, About Us, FAQs, Home Delivery, Farmers Markets, Locations and the farm, Logan Square and Riverside location pages (beef store page could not be fetched). Feeding quote replaced with homepage wording. Pork and poultry are pasture-raised with supplemental non-GMO feed including corn and soy. FAQ says it does not ship. Lamb shown on pasture on the About page; sourcing of lamb and pork not stated. Banner: last delivery December 16 before an end-of-year break.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

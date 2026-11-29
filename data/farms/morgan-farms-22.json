@@ -1,0 +1,54 @@
+{
+  "id": "morgan-farms-22",
+  "slug": "morgan-farms-22",
+  "farm_name": "Morgan Farms 22",
+  "city": "Sumrall",
+  "state": "MS",
+  "zip": "39482",
+  "address": "400 J D Broome Rd, Sumrall, MS 39482",
+  "address_public": true,
+  "website": "https://morganfarms22.com/",
+  "phone": "(601) 408-1053",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef",
+    "ground beef",
+    "steaks",
+    "roasts",
+    "brisket",
+    "short ribs",
+    "stew meat",
+    "cube steak",
+    "sausage",
+    "beef tallow"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "We feed on rye grass and finish the cattle on specially blended feed.",
+    "source_url": "https://morganfarms22.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://morganfarms22.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://morganfarms22.com/optimamedia/products/P_31528/88e26fd6-586c-40ff-b8d8-6c717c9f71f3.pdf",
+  "data_source": "state-program",
+  "source_url": "https://agnet.mdac.ms.gov/MarketPortal/MarketPortal_Single?id=582",
+  "notes": "Unpublished 2026-11-29: homepage says it is a BQA certified stocker cattle ranch producing about 5000 head a year (stocker calves are usually bought in), fed on rye grass and finished on blended feed; check whether the custom beef cattle are raised on the farm. Also check how buyers get beef: the site and price list give only text and email for orders, with no pickup, delivery or shipping details, and individual cuts are sold out. Whole, half and quarter custom beef offered.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

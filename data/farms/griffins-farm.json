@@ -1,0 +1,69 @@
+{
+  "id": "griffins-farm",
+  "slug": "griffins-farm",
+  "farm_name": "Griffin's Farm",
+  "city": "Lucedale",
+  "state": "MS",
+  "zip": "39452",
+  "address": "2212 Crossroads Rd, Lucedale, MS 39452",
+  "address_public": true,
+  "website": "https://griffinsfarm.grazecart.com/",
+  "phone": "(228) 365-7654",
+  "social_urls": [
+    "https://www.facebook.com/groups/griffinsfarm/"
+  ],
+  "species": [
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "bacon",
+    "boneless pork chops",
+    "breakfast sausage",
+    "smoked link sausage",
+    "ham steaks",
+    "spare ribs",
+    "whole chickens",
+    "chicken breasts",
+    "wings",
+    "leg quarters",
+    "chicken eggs",
+    "duck eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Every animal on our farm is raised on pasture with care, respect, and attention to sustainable practices.",
+    "source_url": "https://griffinsfarm.grazecart.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Southern Alabama and Mississippi (home delivery every Saturday)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://griffinsfarm.grazecart.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://griffinsfarm.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://griffinsfarm.grazecart.com/",
+  "notes": "Verified 2026-11-29 against homepage, About Us, Store, Pork, Poultry and Pastured Eggs pages. Says every animal is raised on pasture; pork sold as woodland raised, chickens as pastured and non-GMO, chicken and duck eggs as pastured. A whole and half hog link exists but no bulk product is listed, so bulk_shares false. Farm pickup in Lucedale and Saturday home delivery; no shipping.",
+  "availability": {
+    "status": "sold-out",
+    "note": "Nearly all pork, poultry and eggs were marked sold out; only spare ribs were in stock.",
+    "checked_on": "2026-11-29"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

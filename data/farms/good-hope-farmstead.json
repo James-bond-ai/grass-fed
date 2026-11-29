@@ -1,0 +1,65 @@
+{
+  "id": "good-hope-farmstead",
+  "slug": "good-hope-farmstead",
+  "farm_name": "Good Hope Farmstead",
+  "city": "Woodsboro",
+  "state": "MD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://goodhopefarmstead.com/",
+  "phone": "240-367-9676",
+  "social_urls": [
+    "https://www.facebook.com/GoodHopeFarmstead/",
+    "https://instagram.com/goodhopefarmstead/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "lamb"
+  ],
+  "products": [
+    "beef cuts",
+    "pork cuts",
+    "sausage",
+    "chicken",
+    "lamb",
+    "mutton"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and grass-finished beef",
+    "source_url": "https://goodhopefarmstead.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "farmers-market",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Rockville Farmers Market, Rockville (Saturdays, May to November)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Frederick / Mt. Airy / Westminster area",
+      "Rockville / Bethesda / Crofton / Bowie area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Rockville Farmers Market, Rockville"
+    ],
+    "source_url": "https://goodhopefarmstead.com/where-to-buy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://good-hope-farmstead.localline.ca/shop",
+  "data_source": "state-program",
+  "source_url": "https://marylandsbest.maryland.gov/producers/good-hope-farmstead/",
+  "notes": "Verified 2026-11-29 against homepage, About Us and Where to Buy. About Us says 100% grass-fed and grass-finished beef plus pasture-raised non-GMO pork, chicken, lamb and mutton. Free home delivery over $50 (Wednesdays Frederick / Mt. Airy / Westminster, Saturdays Rockville / Bethesda / Crofton / Bowie), Rockville Farmers Market pickup Saturdays May 16 to Nov 21, and Friday curbside farm pickup by preorder; no farm store, no shipping. Local Line store could not be opened, so bulk shares unconfirmed. Town Woodsboro from Maryland's Best; site says Frederick County.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

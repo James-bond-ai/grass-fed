@@ -1,0 +1,58 @@
+{
+  "id": "home-place-pastures",
+  "slug": "home-place-pastures",
+  "farm_name": "Home Place Pastures",
+  "city": "Como",
+  "state": "MS",
+  "zip": "38619",
+  "address_public": true,
+  "website": "https://homeplacepastures.com/",
+  "phone": "662-426-6223",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef shares",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "beef organs",
+    "hog shares",
+    "pork chops",
+    "pork tenderloin",
+    "subscription meat boxes"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and grass-finished beef. Pasture-raised pork.",
+    "source_url": "https://homeplacepastures.com/pages/how-it-works"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://homeplacepastures.com/pages/how-it-works"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://homeplacepastures.com/collections/all",
+  "resold_note": "Also sells beef, pork and lamb raised by a network of partner family farms in the Southeast, and pasture-raised chicken in boxes with no source stated.",
+  "data_source": "web-search",
+  "source_url": "https://homeplacepastures.com/",
+  "notes": "Verified 2026-11-29 against homepage, Our Story, How It Works (with FAQ) and Farm Store pages (Farming Practices page blocked). Beef grass-fed and grass-finished, pork pasture-raised; farm raises its own beef and pork in Como and also sources from Southeast partner farms. Ships to the lower 48; shares are farm pickup only; farm store and butcher shop Tue to Sat 8 to 5.",
+  "address": "1630 Home Place Rd, Como, MS 38619",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

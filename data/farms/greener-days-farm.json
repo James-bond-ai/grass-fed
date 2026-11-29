@@ -1,0 +1,65 @@
+{
+  "id": "greener-days-farm",
+  "slug": "greener-days-farm",
+  "farm_name": "Greener Days Farm",
+  "city": "Waldoboro",
+  "state": "ME",
+  "zip": "04572",
+  "address": "286 Miller Road, Waldoboro, ME 04572",
+  "address_public": true,
+  "website": "https://www.greenerdaysfarm.com/",
+  "phone": "207-406-0392",
+  "social_urls": [
+    "https://www.facebook.com/greenerdaysfarm",
+    "https://www.instagram.com/greenerdaysfarm"
+  ],
+  "species": [
+    "lamb",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "whole lamb",
+    "half lamb",
+    "lamb chops",
+    "lamb roasts",
+    "ground lamb",
+    "heritage pork cuts",
+    "whole and half pigs",
+    "roaster pigs",
+    "feeder and breeder pigs",
+    "pasture-raised whole chicken"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We feed no grain!",
+    "source_url": "https://www.greenerdaysfarm.com/grass-fed-lamb-in-maine.html"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within 20 miles of the farm (free, by appointment)",
+      "Route 1 delivery June to October: Waldoboro, Freeport, Portland, Scarborough, Buxton and stops along the way ($10)",
+      "Route 2 delivery June to October: Waldoboro, Belfast, Ellsworth, Bar Harbor and stops along the way ($10)"
+    ],
+    "local_radius_miles": 20,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.greenerdaysfarm.com/logistics.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.greenerdaysfarm.com/products.html",
+  "data_source": "web-search",
+  "source_url": "https://www.greenerdaysfarm.com/grass-fed-lamb-in-maine.html",
+  "notes": "Verified 2026-11-29 against home, Products, 100% Grass Fed Lamb, Pork Cuts, Pig Feed, Shipping Pickup & Delivery and Contact pages. Lamb is 100% grass fed with no grain (marked Sold Out for 2026); heritage pigs get pasture plus a daily organic grain ration; chicken pasture-raised. No shipping; farm pickup by appointment, free delivery within 20 miles, two summer delivery routes.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

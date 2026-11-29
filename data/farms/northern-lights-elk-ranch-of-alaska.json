@@ -1,0 +1,56 @@
+{
+  "id": "northern-lights-elk-ranch-of-alaska",
+  "slug": "northern-lights-elk-ranch-of-alaska",
+  "farm_name": "Northern Lights Elk Ranch of Alaska",
+  "city": "Palmer",
+  "state": "AK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.northernlightselkranchofalaska.com/",
+  "phone": "(907) 987-7461",
+  "social_urls": [],
+  "species": [
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "pasture-raised eggs",
+    "pasture-raised chicken",
+    "pasture-raised turkeys"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "foraging freely on Alaskan pastureland during the summer months and enjoying a warm, cozy winter home when the snow arrives.",
+    "source_url": "https://www.northernlightselkranchofalaska.com/product-page/farm-fresh-eggs"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Pickup local to Palmer"
+    ],
+    "source_url": "https://www.northernlightselkranchofalaska.com/product-page/farm-fresh-eggs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.northernlightselkranchofalaska.com/product-page/farm-fresh-eggs",
+  "data_source": "web-search",
+  "source_url": "https://www.northernlightselkranchofalaska.com/farmfresheggs",
+  "availability": {
+    "status": "sold-out",
+    "note": "Eggs show out of stock and the turkey page says orders are paused for 2026; chicken was reported sold out on 2026-11-23.",
+    "checked_on": "2026-11-29",
+    "source_url": "https://www.northernlightselkranchofalaska.com/product-page/farm-fresh-eggs"
+  },
+  "notes": "Verified 2026-11-29 against the homepage, farm fresh eggs, egg product and turkey pages (chicken page could not be fetched, so the feeding quote now comes from the egg product page). Eggs $8 a dozen, pickup local to Palmer, currently out of stock. Turkeys pasture raised with local supplemental feed; page says orders paused for 2026 but also that Thanksgiving orders are taken. Elk meat and hunts are not listable species.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

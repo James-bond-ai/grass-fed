@@ -13,24 +13,24 @@
     "beef"
   ],
   "products": [
-    "whole, half, quarter and eighth cow shares",
-    "beef bundles"
+    "whole, half, quarter and eighth cow shares"
   ],
   "feeding_claim": {
     "category": "grass-fed",
-    "verbatim": "Stock your freezer with our grass-fed half cow.",
-    "source_url": "https://www.stewartfarmsbeef.com/"
+    "verbatim": "Our beef is Grass fed, no vaccines or hormones.",
+    "source_url": "https://www.stewartfarmsbeef.com/product-page/whole-cow-share"
   },
   "certifications": [],
   "sales_channels": [
     "local-delivery",
-    "online-order"
+    "online-order",
+    "farm-pickup"
   ],
   "farmers_markets": [],
   "bulk_shares": true,
   "delivery": {
     "local_areas": [
-      "Within 100 miles of Stedman, NC (North Carolina only)"
+      "Within 100 miles of Stedman, NC (homepage); How it works page says within 100 miles of Fayetteville, inside North Carolina only"
     ],
     "local_radius_miles": 100,
     "ships_to": [],
@@ -41,8 +41,8 @@
   "ordering_url": "https://www.stewartfarmsbeef.com/",
   "data_source": "web-search",
   "source_url": "https://www.stewartfarmsbeef.com/",
-  "last_verified_at": "2026-11-02",
+  "last_verified_at": "2026-11-29",
   "verification_method": "auto",
-  "listing_status": "unpublished",
-  "notes": "Unpublished 2026-11-01 because pages could not be read. Re-checked 2026-11-02: homepage confirms phone (910) 874-5930, Stedman, NC and free delivery within 100 miles (How it works page says within 100 miles of Fayetteville, inside North Carolina only). Whole Hog Share and a bundle with chicken and pork are offered, but the site does not say who raises the pork or chicken, so they are not listed. 2026-11-08: How it works and Whole Cow Share pages load and support grass fed beef from the Stewart family with delivery within 100 miles of Fayetteville, but the homepage fetch was refused and the shop page failed, so not every listing rule could be confirmed; the listing says 100 miles of Stedman while How it works says Fayetteville, which needs a recheck. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still unresolved."
+  "listing_status": "published",
+  "notes": "Verified 2026-11-29 against home, how it works, whole cow share and 250 bundle pages. Address 2808 Wade Stedman Rd, Stedman and phone confirmed on homepage; beef from the farm's own herd on North Carolina pastures and hay, with winter silage. Free delivery within 100 miles ($30 fuel fee), NC only; bundle page offers pickup by calling ahead. Pork and chicken in the hog share and bundle have no stated source, so left out. Shop page did not load."
 }

@@ -1,0 +1,62 @@
+{
+  "id": "morell-dairy-farm",
+  "slug": "morell-dairy-farm",
+  "farm_name": "Morell Dairy Farm",
+  "city": "Mooringsport",
+  "state": "LA",
+  "zip": "71060",
+  "address_public": true,
+  "address": "4743 Highway 169, Mooringsport, LA 71060",
+  "website": "https://www.morelldairyfarm.com/",
+  "phone": "",
+  "social_urls": [
+    "http://facebook.com/morelldairyfarm",
+    "http://instagram.com/morelldairyfarm"
+  ],
+  "species": [
+    "dairy-cow",
+    "eggs"
+  ],
+  "products": [
+    "whole Jersey milk (non-homogenized)",
+    "skim milk",
+    "chocolate milk",
+    "heavy cream",
+    "raw milk",
+    "seasonal eggnog",
+    "chicken eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our cows graze freely all year long. However, we supplement with hay in the winter and feed a special blend of feed at twice-daily milking times to make sure our cows are getting proper nutrition.",
+    "source_url": "https://www.morelldairyfarm.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.morelldairyfarm.com/products"
+  },
+  "dairy_products": [
+    "milk",
+    "raw-milk",
+    "cream"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://slowfoodnla.squarespace.com/local",
+  "resold_note": "The farm store also sells Wooldridge meat from another producer.",
+  "notes": "Verified 2026-11-29 against FAQ, Products and Visit pages. Quote confirmed. Products page says eggs come from the farm's own chickens. Raw milk sold at the farm stand only, labeled not for human consumption (raw milk sales are legal only in some states). Farm store open Mon, Wed and Fri 2 to 5pm and Sat 9am to noon; milk also at about 16 area retailers and used by restaurants. No delivery or shipping; no phone listed.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

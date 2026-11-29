@@ -1,0 +1,75 @@
+{
+  "id": "country-meadows-farm",
+  "slug": "country-meadows-farm",
+  "farm_name": "Country Meadows Farm",
+  "city": "Hudson",
+  "state": "IN",
+  "zip": "46747",
+  "address_public": true,
+  "address": "11325 E. 550 S., Hudson, IN 46747",
+  "website": "https://countrymeadowsfarmmkt.com/",
+  "phone": "260-336-2106",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "whole lamb",
+    "half lamb",
+    "lamb cuts",
+    "half hog",
+    "pork cuts",
+    "bacon",
+    "sausage",
+    "chicken",
+    "eggs",
+    "raw milk",
+    "cheese",
+    "butter"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our high quality, grass-fed ground beef comes from our beef animals that are 100% raised and finished on high quality grass pasture and hay.",
+    "source_url": "https://countrymeadowsfarmmkt.com/store/product/ground-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farm-pickup",
+    "local-delivery",
+    "farmers-market"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Home delivery in certain locations (not named)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Howe Town Park, 409 3rd St., Howe, IN (Wednesdays)"
+    ],
+    "source_url": "https://countrymeadowsfarmmkt.com/locations"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cheese",
+    "butter"
+  ],
+  "ordering_url": "https://countrymeadowsfarmmkt.com/store",
+  "resold_note": "Online store also carries products from Best Forage LLC and Grassroots Farmstead.",
+  "data_source": "web-search",
+  "source_url": "https://countrymeadowsfarmmkt.com/about-our-farm",
+  "notes": "Verified 2026-11-29 against homepage, about, store, dairy category, ground beef product and grass-finished protocol pages (beef category page blocked). Homepage labels beef 100% grass-fed and grass finished and lamb 100% grass-fed; protocol page says those animals are never fed grain; Scout saw a beef page line that some beef animals got some grain early in life. Raw A2/A2 milk, butter and cheese from the farm's own cows; raw milk is legal only in some states.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

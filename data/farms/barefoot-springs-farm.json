@@ -1,0 +1,63 @@
+{
+  "id": "barefoot-springs-farm",
+  "slug": "barefoot-springs-farm",
+  "farm_name": "Barefoot Springs Farm",
+  "city": "Pelahatchie",
+  "state": "MS",
+  "zip": "39145",
+  "address_public": false,
+  "website": "https://barefootspringsfarm.net/",
+  "phone": "601-540-1665",
+  "social_urls": [
+    "https://www.facebook.com/barefootspringsfarm",
+    "https://www.instagram.com/barefootspringsfarm"
+  ],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "burger patties",
+    "steaks",
+    "roasts",
+    "brisket",
+    "beef bacon",
+    "beef organs",
+    "bones",
+    "beef fat and suet",
+    "whole chickens",
+    "chicken parts",
+    "chicken eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "our steers are grassfed, grass-finished, and completely free of antibiotics and hormones.",
+    "source_url": "https://barefootspringsfarm.net/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Drop-off pickup locations chosen at account signup (not named on the public pages)"
+    ],
+    "source_url": "https://barefootspringsfarm.net/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://barefootspringsfarm.net/store",
+  "data_source": "web-search",
+  "source_url": "https://barefootspringsfarm.net/",
+  "notes": "Verified 2026-11-29 against the homepage, About Us, store, beef shares and poultry pages. About page quote confirmed word for word; poultry and eggs are labeled Non-GMO Fed & Pastured. Orders online for pickup at the farm's drop-off locations (Locations page could not be fetched). Whole, half and quarter beef by pre-order deposit. Family sized roasters sold out; other chicken cuts available. No shipping or markets.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

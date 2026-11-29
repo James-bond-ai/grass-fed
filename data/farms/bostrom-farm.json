@@ -1,0 +1,65 @@
+{
+  "id": "bostrom-farm",
+  "slug": "bostrom-farm",
+  "farm_name": "Bostrom Farm",
+  "city": "Greenfield",
+  "state": "MA",
+  "zip": "01301",
+  "address_public": true,
+  "address": "701 Colrain Road, Greenfield, MA 01301",
+  "website": "https://bostromfarm.com/",
+  "phone": "413-325-7120",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "brisket",
+    "tenderloin",
+    "top round steaks",
+    "bone broth",
+    "ground pork",
+    "boneless pork chops",
+    "pork sirloin steaks",
+    "bacon",
+    "sausage",
+    "kielbasa",
+    "hot dogs",
+    "smoked ham steaks",
+    "monthly meat CSA share"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We are a Massachusetts farm, producing grass-fed beef and pork.",
+    "source_url": "https://bostromfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "csa",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Greenfield Farmers Market (Saturdays 8am to 12:30pm, May through October)",
+    "Winter market at Four Corners School, Greenfield (10am to 1pm, dates vary)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bostromfarm.com/n/6/Next-CSA-starts-in-Oct"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://buylocalfood.org/directory/listing/bostrom-farm",
+  "notes": "Verified 2026-11-29 against homepage, Meats, About and Farmers Market pages. Quote confirmed. Store open Mon to Fri 10 to 6, Sat 9 to 4; monthly meat CSA (next starts February 2027). Attends Greenfield Farmers Market on Saturdays May to October and a winter market. Farm also keeps a certified organic Jersey herd, but the site does not say its milk is sold, so no dairy listed. No delivery or shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

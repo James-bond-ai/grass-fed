@@ -2,12 +2,12 @@
   "id": "prairie-to-fork-farm",
   "slug": "prairie-to-fork-farm",
   "farm_name": "Prairie to Fork Farm",
-  "city": "Northeast Kansas",
+  "city": "Manhattan",
   "state": "KS",
   "zip": "",
   "address_public": false,
   "website": "https://prairietoforkfarm.com/",
-  "phone": "785-410-7855",
+  "phone": "",
   "social_urls": [],
   "species": [
     "beef",
@@ -15,11 +15,10 @@
     "pork"
   ],
   "products": [
-    "whole beef",
     "ground beef bundle",
-    "whole lamb",
-    "whole hog",
-    "half hog"
+    "quarter, half and whole beef shares",
+    "half and whole lamb",
+    "half and whole hog"
   ],
   "feeding_claim": {
     "category": "grass-finished",
@@ -39,7 +38,7 @@
     "ships_to": [],
     "pickup_locations": [
       "Local pickup in Manhattan, KS (ground beef bundles)",
-      "Simon Meat Locker (processor), 100 Industrial Drive, Olsburg, KS (whole beef, lamb and hog)"
+      "Simon Meat Locker, Olsburg, KS (bulk beef, lamb and pork shares)"
     ],
     "source_url": "https://prairietoforkfarm.com/product/100-grass-fed-ground-beef/"
   },
@@ -47,8 +46,8 @@
   "ordering_url": "https://prairietoforkfarm.com/shop-prairie-to-fork-farm-2/",
   "data_source": "web-search",
   "source_url": "https://prairietoforkfarm.com/product/grass-fed-grass-finished-beef-whole-beef-reservation/",
-  "notes": "Unpublished 2026-11-22: the farm's town is unknown; the site (about, contact, shop and product pages) only says Northeast Kansas, with pickup in Manhattan and processing at Simon Meat Locker in Olsburg. Find the town before publishing. Feeding quote confirmed on the ground beef page; about page says grass-fed and grass-finished beef and lamb and pastured pork. Beef reservation page listed processing dates for summer 2026, so also check current availability.",
-  "listing_status": "unpublished",
-  "last_verified_at": "2026-11-22",
+  "notes": "Verified 2026-11-29 against home, about, contact, shop and beef, lamb, pork and ground beef product pages. About page places the farm near Manhattan, Kansas, about 25 minutes from town. Beef share reservations open for current availability and 2027; lamb and pork reserved for 2027; ground beef bundle out of stock. No phone on site, so phone removed.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
   "verification_method": "auto"
 }

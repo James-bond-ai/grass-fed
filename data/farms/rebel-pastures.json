@@ -1,0 +1,69 @@
+{
+  "id": "rebel-pastures",
+  "slug": "rebel-pastures",
+  "farm_name": "Rebel Pastures",
+  "city": "Rockford",
+  "state": "MI",
+  "zip": "49341",
+  "address_public": true,
+  "website": "https://rebelpastures.com/",
+  "phone": "(616) 818-7198",
+  "social_urls": [
+    "https://www.facebook.com/rebelpastures",
+    "https://www.instagram.com/rebelpastures/",
+    "https://www.linkedin.com/company/rebelpastures/"
+  ],
+  "species": [
+    "lamb",
+    "beef"
+  ],
+  "products": [
+    "lamb chops",
+    "ground lamb",
+    "lamb bratwurst",
+    "lamb stew meat",
+    "steaks",
+    "ground beef",
+    "burger patties",
+    "roasts",
+    "short ribs",
+    "brisket",
+    "snack sticks",
+    "frankfurters",
+    "organs",
+    "bones",
+    "suet",
+    "tallow balm",
+    "bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-fed and grass-finished right here in Michigan.",
+    "source_url": "https://rebelpastures.com/pages/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farm-pickup",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://rebelpastures.com/pages/shipping"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://rebelpastures.com/collections/all",
+  "resold_note": "Also sells beef from partner graziers (including Apsey Farms), chicken from Joe's Farm, pork from Flying W Ranch, eggs from Hehlden Farms and Alaskan seafood from Net to Table.",
+  "data_source": "web-search",
+  "source_url": "https://rebelpastures.com/",
+  "notes": "Verified 2026-11-29 against About, Rebel Farmers, Shipping, lamb collection, half lamb bundle and the help center farm pickup article. Quote confirmed. Lamb raised on its own pastures in West Michigan; beef partly its own herd and partly partner farms. Ships to the lower 48 states; self-serve pickup room at 8750 10 Mile Road NE, Rockford, open daily 7am to 7pm. Lamb 1/2 and 1/4 bundles are boxes of set cuts, so no bulk shares.",
+  "address": "8750 10 Mile Road NE, Rockford, MI 49341",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

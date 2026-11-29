@@ -1,0 +1,66 @@
+{
+  "id": "wolf-creek-farm",
+  "slug": "wolf-creek-farm",
+  "farm_name": "Wolf Creek Farm",
+  "city": "Sidney",
+  "state": "ME",
+  "zip": "04330",
+  "address_public": true,
+  "address": "26 Blake Road, Sidney, ME 04330",
+  "website": "https://www.wcfarm-maine.com/",
+  "phone": "207-446-7220",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "burger patties",
+    "beef sausage",
+    "steaks",
+    "roasts",
+    "stew beef",
+    "shaved steak",
+    "short ribs",
+    "soup and marrow bones",
+    "organ meats",
+    "tallow balm and soap"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our USDA Certified Grass-fed Beef offers numerous benefits.",
+    "source_url": "https://www.wcfarm-maine.com/about"
+  },
+  "certifications": [
+    {
+      "body": "USDA AMS",
+      "program": "usda-svs-grass-fed",
+      "cert_id": "GF5122MHA",
+      "evidence_url": "https://www.ams.usda.gov/sites/default/files/media/LSOfficialListingBeefGrassFedProgram.pdf",
+      "evidence_note": "Listed as \"Wolf Creek Farm\" (Sidney, ME) in USDA's SVS Grass Fed listing revised 2026-11-18.",
+      "verified_on": "2026-11-25",
+      "expires_on": "2027-05-02"
+    }
+  ],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "usda",
+  "source_url": "https://www.ams.usda.gov/sites/default/files/media/LSOfficialListingBeefGrassFedProgram.pdf",
+  "resold_note": "The farm store also sells bratwurst and kielbasa from W.A. Beans, coffee from Tessier Farm Coffee and Tea Co., and chicken, turkey, pork cuts and eggs whose source the site does not state.",
+  "notes": "Verified 2026-11-29 against homepage, about and farm store pages. Quote confirmed; all cattle born and raised on the farm with rotational grazing, no finishing wording, so grass-fed. Store open year-round Wed, Fri, Sat and Sun; no bulk shares, delivery or shipping. Chicken, turkey, pork and eggs carry no source and are left out of species.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

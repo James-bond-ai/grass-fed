@@ -1,0 +1,65 @@
+{
+  "id": "vfr-beef",
+  "slug": "vfr-beef",
+  "farm_name": "VFR Beef (Vaughan Family Ranch)",
+  "city": "Derby",
+  "state": "KS",
+  "zip": "67037",
+  "address_public": true,
+  "address": "14630 E. 44th St. S, Derby, KS 67037",
+  "website": "https://vfrbeef.com/",
+  "phone": "(316) 213-5480",
+  "social_urls": [
+    "https://www.instagram.com/vfrbeef"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "burger patties",
+    "wagyu beef",
+    "beef jerky and sticks",
+    "summer sausage",
+    "hot dogs",
+    "bratwurst",
+    "liver",
+    "oxtail",
+    "bones",
+    "beef fat for tallow",
+    "burger bundles"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "If you prefer grass fed, the KC is a nice cut perfect for the grill.",
+    "source_url": "https://vfrbeef.com/products/akc-strip"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Kansas Grown! Farmers Market"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://vfrbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://vfrbeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://vfrbeef.com/",
+  "notes": "Verified 2026-11-29 against homepage, all products, 90/10 burger, 80/20 burger and KC Strip pages. Sells grain finished beef (burgers say from our grain finished beef) and a grass finished line (KC Strip offered as Akaushi Wagyu, Grain Finished or Grass Finished; Grass Finished Whole Beef Burger), so category is both; grass finished KC sizes were sold out. Fourth generation family ranch in Derby; store pickup Mon to Thu 10 to 6, Fri and Sat 10 to 8. No longer shipping out of state. Kansas Grown! outdoor market closed for winter, indoor markets continue.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

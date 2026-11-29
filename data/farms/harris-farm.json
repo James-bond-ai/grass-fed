@@ -1,0 +1,64 @@
+{
+  "id": "harris-farm",
+  "slug": "harris-farm",
+  "farm_name": "Harris Farm",
+  "city": "Dayton",
+  "state": "ME",
+  "zip": "04005",
+  "address_public": true,
+  "address": "280 Buzzell Rd, Dayton, ME 04005",
+  "website": "https://www.harrisfarm.com/",
+  "phone": "207-499-2678",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "dairy-cow"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "hamburger",
+    "stew meat",
+    "veal",
+    "glass-bottled milk",
+    "flavored milk",
+    "half and half",
+    "heavy cream",
+    "butter"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "finished naturally on a grass-based diet",
+    "source_url": "https://www.harrisfarm.com/beef.html"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "local-delivery",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "coastal southern Maine"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.harrisfarm.com/"
+  },
+  "dairy_products": [
+    "milk",
+    "cream",
+    "butter"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.harrisfarm.com/beef.html",
+  "resold_note": "The farm store also sells eggs from Whippoorwill Farm, cheese from Smith's Farmstead, bacon and sausage from Short Creek Farm, and yogurt and ice cream Sweetcream Dairy makes from Harris Farm milk.",
+  "notes": "Verified 2026-11-29 against homepage, beef, our herd and products pages. Beef page says grass-finished and finished on a grass-based diet; our herd page says the animals are fed grass, hay and grass silage, so grass-finished stands. Farm store open 11 to 5 daily; home delivery in coastal southern Maine through The Maine Milkman; milk not stated raw. No bulk beef.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}

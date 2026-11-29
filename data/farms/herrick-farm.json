@@ -1,0 +1,54 @@
+{
+  "id": "herrick-farm",
+  "slug": "herrick-farm",
+  "farm_name": "Herrick Farm",
+  "city": "Rowley",
+  "state": "MA",
+  "zip": "",
+  "address_public": true,
+  "address": "77 Dodge Road, Rowley, MA",
+  "website": "https://herrickfarm.net/",
+  "phone": "978-992-6246",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "grass-fed beef cuts",
+    "meat chickens",
+    "eggs",
+    "raw milk"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Herrick Farm is now offering grass-fed beef at its 77 Dodge Road location.",
+    "source_url": "https://herrickfarm.net/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://herrickfarm.net/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://herrickfarm.net/",
+  "resold_note": "The farm store also sells honey, maple syrup, cheese, ice cream and produce from other New England farms; most of the dairy herd's milk goes to the Agri-Mark co-op.",
+  "notes": "Verified 2026-11-29 against homepage, About Us, Farm Store and Availability List. Farm store says grass fed beef raised on the farm from about 30 steers; no finishing or grain wording, so grass-fed. Homepage says the farm's own raw milk is sold at the 77 Dodge Road store (raw milk is legal only in some states); About Us says the farm sells farm fresh eggs and recently began raising meat chickens. Farm store hours Thursday to Monday 10 am to 5 pm, Tuesday and Wednesday by appointment. Availability list is dated 2020. Site zip 01696 does not match Rowley, so zip left empty.",
+  "listing_status": "published",
+  "last_verified_at": "2026-11-29",
+  "verification_method": "auto"
+}
