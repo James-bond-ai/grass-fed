@@ -395,3 +395,6 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - No own website found (Facebook only): Bluff Country Beef; Red Barn Meats; Storybook Farm MN; Dry Creek Red Angus, Goodhue County; Blue Dirt Farm 2026-11-29
 - Squarespace placeholder sites, state unknown, not checked 2026-11-29: Otto Land and Livestock (rust-fuchsia-az4l.squarespace.com); Greens Lake Ranch (greenslakeranch.squarespace.com); Prairie Beef (jocelyn-hicks-7ee8.squarespace.com); Tiffin Farm (dandelion-piccolo-necg.squarespace.com)
 - Thousand Hills Cattle Co., Cannon Falls: national brand sold mainly through retailers, likely excluded 2026-11-29
+
+## NE
+- No leads yet. Nebraska is the next state with no farms and no leads in the alphabetical order after MS, MN and MT (MT is at target). After NE come NV, NH, NJ and NM, also with no farms or leads. (Monitor 2026-11-30)
