@@ -64,7 +64,7 @@ The capacity printed on a freezer is its total interior volume. Some of it is ha
 
 ## Will it fit in the freezer you already have?
 
-Probably not, if your only freezer sits above or beside your refrigerator. NC State Extension says the freezer in an average home refrigerator usually holds about one eighth of a beef, roughly 50 to 60 pounds, and only when it is otherwise empty. Anything bigger needs a stand-alone freezer or a second refrigerator-freezer. NC State also notes that a stand-alone freezer can usually hold meat at a colder temperature.
+Probably not, if your only freezer sits above or beside your refrigerator. NC State Extension says the freezer in an average home refrigerator usually holds about one eighth of a beef, roughly 50 to 60 pounds, and only when it is otherwise empty. Anything bigger needs a stand-alone freezer or a second refrigerator-freezer.
 
 Check what kind of freezer you have, too. Clemson Extension separates a true freezer, which holds 0°F or colder, from a freezing compartment (the small box inside some refrigerators), and says food in a freezing compartment keeps for only one to two weeks. A small compartment like that is not a place to store a share.
 
@@ -84,9 +84,9 @@ Consumer Reports says neither type is a clear winner. Here is how they compare, 
 
 Virginia Cooperative Extension says a chest freezer generally uses 10 to 25 percent less energy than an upright, partly because cold air doesn't spill out when you open the lid. The U.S. Department of Energy says chest models are more efficient because they typically have more insulation.
 
-Defrost type matters for energy too. ENERGY STAR says manual-defrost models use half the energy of automatic-defrost ones; Virginia Extension puts the saving at 35 to 40 percent. Either way, manual defrost uses less. Consumer Reports notes that self-defrost uprights tend to be noisier and may cost more to run.
+Defrost type matters for energy too. ENERGY STAR says manual-defrost models use half the energy of automatic-defrost ones; Virginia Extension puts the saving at 35 to 40 percent. Consumer Reports notes that self-defrost uprights tend to be noisier and may cost more to run.
 
-Consumer Reports groups freezers into compact or small (5 to 9 cubic feet), medium (12 to 18) and large (more than 18). Check the EnergyGuide label and current prices before you buy.
+Check the EnergyGuide label and current prices before you buy.
 
 ### Don't buy more freezer than you need
 
@@ -104,7 +104,7 @@ Count the running cost when you compare bulk beef with store prices, as Oklahoma
 
 **Set the temperature.** ENERGY STAR and USDA FSIS (the Food Safety and Inspection Service) both say to keep frozen food at 0°F. The Department of Energy gives a range of -5°F to 0°F and suggests an inexpensive appliance thermometer to check it. Turn a new freezer on a day or two ahead so it is cold when the beef arrives.
 
-**Ask the butcher to freeze it hard.** Home freezers are slow at freezing a large load. Clemson Extension says to add only as much unfrozen food as will freeze within 24 hours, usually 2 to 3 pounds per cubic foot of storage space. For a 5 cubic foot freezer, that is only 10 to 15 pounds a day. Oklahoma State says meat should be frozen at -10°F or lower as quickly as possible, and recommends commercial quick-freezing for large purchases. So ask your processor whether your beef will be frozen solid at pickup. Confirm before pickup day.
+**Ask the butcher to freeze it hard.** Home freezers are slow at freezing a large load. Clemson Extension says to add only as much unfrozen food as will freeze within 24 hours, usually 2 to 3 pounds per cubic foot of storage space. For a 5 cubic foot freezer, that is only 10 to 15 pounds a day. Oklahoma State says meat should be frozen at -10°F or lower as quickly as possible, and recommends commercial quick-freezing for large purchases. So ask your processor whether your beef will be frozen solid at pickup.
 
 **Bring coolers.** Plan how you will keep 100 or more pounds of frozen beef cold on the drive home, and clear the freezer before you leave.
 

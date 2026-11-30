@@ -2,6 +2,24 @@
 
 One entry per review, newest first: date, file, decision (published or returned), and reasons.
 
+## 2026-11-30
+### Weekly compliance run
+Review could not be done. A test WebFetch of a source page (chomps.com meat sourcing, cited by grass-fed-beef-sticks) failed with PROVENANCE_REQUIRED: the permission request was not answered in time, and the error says not to retry. This run is unattended, so nobody could approve it. Per _common.md, web work stopped. No retries and no search or shell route around the block. The failure says nothing about the sites or the claims.
+
+- All 11 in-review drafts NOT decided: butcherbox-grass-fed-review, crowd-cow-grass-fed, butcherbox-vs-crowd-cow, us-wellness-meats-profile, white-oak-pastures-profile, best-grass-fed-milk-and-butter, best-grass-fed-ground-beef-delivery, freezer-space-for-beef, grass-fed-beef-on-a-budget, grass-fed-vs-grain-fed, grass-fed-beef-sticks. No source opened, so none published. None returned, because no fault was found that needs the Writer. All stay `in-review`.
+- Repo-only checks on all 11: validator 0 errors, no em dashes, every internal /guides/ link points to a published article, banned-claim scan clean (the only hits were "climate" in a freezer placement tip and a section heading, "heart" as an organ meat, and "cholesterol" in a CFR title and the FSIS "lean" definition, all fine). Body word counts (prose, excluding link URLs and table markup): ground beef delivery 1,877, milk and butter 1,814, ButcherBox review 1,740, comparison 1,911, Crowd Cow 1,890, freezer space 2,017 before the fix below, budget 1,703, beef sticks 1,756, grass-fed vs grain-fed 1,707, US Wellness 1,850, White Oak 1,889.
+- Small fix made from the repo alone:
+  - freezer-space-for-beef: trimmed to about 1,968 words to sit inside the 2,000 limit. Cut the Consumer Reports freezer size classes, the NC State line that stand-alone freezers hold meat colder, a repeated "manual defrost uses less" sentence and a repeated "confirm before pickup day". No other facts changed.
+- Still to settle when sources open: everything listed under 2026-11-16 and 2026-11-09, plus the Writer's flags on the newer drafts: grass-fed-beef-on-a-budget (AMS price report not read, prices linked rather than restated), grass-fed-vs-grain-fed (FSIS, nutrition, price and carbon sources not read, sections link to other guides), grass-fed-beef-sticks (Paleovalley pack prices unread; New Primal, EPIC, Country Archer and the FSIS Labeling Policy Book not read), best-grass-fed-ground-beef-delivery (check every table price and lean/fat figure against the shop pages and 9 CFR 319.15).
+- Monday audit: none due. All published articles were reviewed 2026-10-26 or later, under 90 days ago.
+- Legal-status content: none in this batch.
+- Google rating matches: data/ratings/google.json has no entries, so 0 pending, 0 confirmed, 0 rejected.
+
+### Farm re-check
+Not done. 352 farms in scope (last_verified_at 2026-11-08: 82, 2026-11-15: 66, 2026-11-22: 106, 2026-11-29: 98), 0 checked, all blocked. No listing changed, no last_verified_at set, nothing unpublished. No random farms were eligible: every other farm was checked within 60 days (oldest 2026-10-27, 33 days).
+CARRY OVER: the next run must include every farm with last_verified_at 2026-11-08 or later, even though those dates are before that run. The 171 farms last checked 2026-10-27 become eligible for the random pick on 2026-12-26.
+NEEDS HARRY: fourth weekly Compliance run in a row with no usable web access (Nov 9, Nov 16 blocked; Nov 23 errored with no log; today blocked). 11 drafts and 352 farm re-checks are waiting, and nothing has been published since Nov 2. Web fetches in unattended runs need the permission prompt pre-approved, or a supervised run is needed to clear the backlog.
+
 ## 2026-11-16
 ### Weekly compliance run
 Review could not be done. A test WebFetch of a farm page failed with PROVENANCE_REQUIRED (the permission request was not answered in time, and the error says not to retry). A search-first route to unlock fetches was refused by the session's permission check as a way around the block, so it was not used. This run is unattended, so nobody could approve access. Per _common.md, web work stopped. The failures say nothing about the sites or the claims.
