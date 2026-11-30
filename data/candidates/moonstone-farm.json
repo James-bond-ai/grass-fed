@@ -1,0 +1,42 @@
+{
+  "id": "moonstone-farm",
+  "slug": "moonstone-farm",
+  "farm_name": "Moonstone Farm",
+  "city": "Montevideo",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://moonstonefarm.net/",
+  "phone": "320-226-2873",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Moonstone grass-fed beef is raised for you on 100% grass and hay",
+    "source_url": "https://moonstonefarm.net/beef.html"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://moonstonefarm.net/beef.html"
+  },
+  "dairy_products": [],
+  "resold_note": "The on-farm shop also sells pork, cheese, honey, preserves, wild rice and other goods from other producers.",
+  "ordering_url": "https://moonstonefarm.net/beef.html",
+  "data_source": "web-search",
+  "source_url": "https://moonstonefarm.net/beef.html",
+  "notes": "Scout 2026-11-30: read only the Grass-Fed Beef page (beef.html) via WebFetch summary; homepage fetch was blocked, and About and Contact were not read. Verifier: read homepage, About and Contact. City Montevideo is NOT from the farm site (beef page only says near the Minnesota River Valley); confirm town or correct it. Category kept at grass-fed although '100% grass and hay' may justify grass-finished; check for explicit finishing wording. Quarters about 200 lb hanging weight at $3.80/lb, halves and wholes offered, cut by local butchers; ordering by PDF order form and email inquiry about availability and delivery; on-farm shop called The Carriage House. Low price suggests the page may be stale; confirm the farm still sells beef. Pork in the shop is named as Kalliroe pork, so treated as resold. Two Scout helpers checked this farm in parallel; the second file replaced the first, which had grass-finished and local-delivery (ask about delivery). Verifier: decide the category and confirm the 2020-dated page is current."
+}

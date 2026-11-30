@@ -1,0 +1,36 @@
+{
+  "id": "cannon-valley-ranch",
+  "slug": "cannon-valley-ranch",
+  "farm_name": "Cannon Valley Ranch",
+  "city": "Goodhue",
+  "state": "MN",
+  "zip": "55027",
+  "address": "14495 390th St, Goodhue, MN 55027",
+  "address_public": true,
+  "website": "https://www.cannonvalleyranch.com/",
+  "phone": "507-298-0820",
+  "social_urls": ["https://www.facebook.com/cannonvalleyranch/", "https://www.instagram.com/cannon_valley_ranch/"],
+  "species": ["beef"],
+  "products": ["Angus beef", "Akaushi (Wagyu) beef", "steaks", "ground beef", "patties", "stew meat", "beef hot dogs", "beef sticks"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Some of the practices that we utilize are rotational grazing pastures",
+    "source_url": "https://www.cannonvalleyranch.com/our-beef.html"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.cannonvalleyranch.com/our-beef.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/cannonvalleyranch/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/cannon-valley-ranch-premium-beef",
+  "notes": "Scout 2026-11-30: read homepage and Shop Meats page (our-beef.html) via WebFetch summaries; quote is a fragment from a summary, Verifier recheck exact wording. Barn2Door shop (app.barn2door.com/cannonvalleyranch) fetch was blocked; check it for product names, finishing wording, bulk options, pickup and delivery. Category is cautious: the farm site only mentions rotational grazing pastures, while the Minnesota Grown listing says cattle graze grass pastures and are finished with hay and some grain, so grain-finished may be correct. Minnesota Grown also mentions quarter, half and whole beef, chicken and sausage (not confirmed on the farm site, so bulk_shares false and chicken left out). Site says it serves SE Minnesota or the Minneapolis/St Paul area without saying if that is delivery or pickup; delivery left empty. Ranch is also a seedstock operation (herd sires, donors, annual sales). Site lists several family phone numbers; 507-298-0820 is LeeAnn's."
+}

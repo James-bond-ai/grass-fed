@@ -384,9 +384,14 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - From a takingthekids.com article, not searched: Eubanks Family Ranch, Lucedale; Culbertson Cattle Co., Bogue Chitto; Waverly Beef, Columbus 2026-11-28
 
 ## MN
-- Good Earth Farms, Belgrade (goodearthfarms.com, (701) 739-2231): Minnesota Grown lists certified organic grass-fed beef; every fetch refused (robots unreachable) 2026-11-29
-- Minnesota Grown names, not yet checked 2026-11-29: Cannon Valley Ranch Premium Beef (minnesotagrown.com/member/cannon-valley-ranch-premium-beef); BAMF Stock Farms / BAMF Meats (minnesotagrown.com/pick-of-the-month/bamf-stock-farms); Living Song Farm (minnesotagrown.com/member/living-song-farm); Becker Angus Beef (minnesotagrown.com/member/becker-angus-beef-2); Last Chance Ranch; Heusel Acres
-- Own sites seen, not checked 2026-11-29: Sasse Lake Farms (slfangus.com); S & J Farms (sjfarmsmn.com); Locally Raised Beef (pfbeef.com); HD Beef Works (hdbeefworks.ipage.com); Flying J Angus Farm (marketspread.com/vendor/99263/flying-j-angus-farm, own site unknown); Farm on Wheels Grass-Fed Meats (St. Paul Farmers Market vendor, site unknown)
+- Good Earth Farms, Belgrade (goodearthfarms.com, (701) 739-2231): Minnesota Grown lists certified organic grass-fed beef; every fetch refused (robots unreachable) 2026-11-29, refused again 2026-11-30
+- BAMF Stock Farms / BAMF Meats (minnesotagrown.com/pick-of-the-month/bamf-stock-farms): Minnesota Grown page blocked, no own site found by search 2026-11-30
+- Living Song Farm (minnesotagrown.com/member/living-song-farm), possibly Wright County: Minnesota Grown page blocked, no own site found; SFA-MN post mentions grassfed beef 2026-11-30
+- Sasse Lake Farms (slfangus.com): homepage, /shipbeef and /thebeefbarn refused (robots unreachable); /about-2 has no grass or pasture wording, mentions shipping; town unknown 2026-11-30
+- Pleasurewoods Farm Natural Grass Fed Beef (pwfnaturalbeef.com): http/https redirect loop, town and state unconfirmed 2026-11-30
+- Nelson Grass Farm, Ogilvie (nelsongrassfarm.com): delivers to Twin Cities, St. Cloud, Rochester; resells many other producers' goods, needs careful split, unchecked 2026-11-30
+- Found by search, not checked (town or state unconfirmed) 2026-11-30: Zweber Family Farms (zweberfarms.com); Y-ker Acres (ykeracres.com); Prairie Pride Farm of Minnesota (prairiepridefarm.com); Snake River Farm (thesnakeriverfarm.com); Great Heritage Farm (greatheritagefarm.com, may be an article); Crockett's Farm (crocketts-farm.com); New Frontier Farms (newfrontierfarms.org); Climbing Stump Farm (climbingstumpfarm.com); Peterson's Farm (minnesotagrown.com/member/petersons-farm); Southern Minnesota Beef (lettuce-dragonfly-a6rt.squarespace.com placeholder)
+- Minnesota Beef Council local beef directory (mnbeef.org/local-beef-directory): not opened, source of more leads 2026-11-30
 - No own website found (Facebook only): Bluff Country Beef; Red Barn Meats; Storybook Farm MN; Dry Creek Red Angus, Goodhue County; Blue Dirt Farm 2026-11-29
 - Squarespace placeholder sites, state unknown, not checked 2026-11-29: Otto Land and Livestock (rust-fuchsia-az4l.squarespace.com); Greens Lake Ranch (greenslakeranch.squarespace.com); Prairie Beef (jocelyn-hicks-7ee8.squarespace.com); Tiffin Farm (dandelion-piccolo-necg.squarespace.com)
 - Thousand Hills Cattle Co., Cannon Falls: national brand sold mainly through retailers, likely excluded 2026-11-29

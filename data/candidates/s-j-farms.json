@@ -1,0 +1,35 @@
+{
+  "id": "s-j-farms",
+  "slug": "s-j-farms",
+  "farm_name": "S & J Farms",
+  "city": "Lake Crystal",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.sjfarmsmn.com/",
+  "phone": "",
+  "social_urls": ["http://www.facebook.com/sjfarmsmn", "http://www.instagram.com/sjfarmsmn"],
+  "species": ["beef"],
+  "products": ["eighth and quarter or more beef", "steaks", "roasts", "ground beef", "brisket", "ribs", "beef bacon", "beef sticks"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "They receive meals of corn, corn silage, alfalfa and grass hay.",
+    "source_url": "https://www.sjfarmsmn.com/the-process"
+  },
+  "certifications": [],
+  "sales_channels": ["farmers-market", "online-order"],
+  "farmers_markets": ["North Mankato (Mondays)", "Lake Crystal (Fridays)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Meat lockers within 30 miles of Lake Crystal, MN (bulk beef)"],
+    "source_url": "https://www.sjfarmsmn.com/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.sjfarmsmn.com/shop-local",
+  "data_source": "web-search",
+  "source_url": "https://www.sjfarmsmn.com/",
+  "notes": "Scout 2026-11-30: Read All About S & J Farms Beef, Shop Local, Our Farm, The Process, FAQs and Contact Us. Cows graze pasture and cornstalks May through December; market calves get corn, corn silage, alfalfa and grass hay, so grain-finished. Bulk beef is delivered to a meat locker within 30 miles of Lake Crystal (others by request) and picked up there. Farmers markets run from early June. 1/8 beef sold ready to pick up; pickup place not stated. No phone on site (contact form only)."
+}
