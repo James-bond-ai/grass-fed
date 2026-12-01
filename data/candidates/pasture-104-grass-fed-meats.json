@@ -1,0 +1,57 @@
+{
+  "id": "pasture-104-grass-fed-meats",
+  "slug": "pasture-104-grass-fed-meats",
+  "farm_name": "Pasture 104 Grass Fed Meats",
+  "city": "Norfolk",
+  "state": "NE",
+  "zip": "",
+  "address_public": false,
+  "website": "https://pasture104.com/",
+  "phone": "(402) 992-9261",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "eighth, quarter, half and whole beef",
+    "ground beef boxes",
+    "steak box",
+    "roast box",
+    "grill box",
+    "soup box",
+    "sampler box"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and grass-finished, we do NOT use corn or other grains, steroids, hormones, medications",
+    "source_url": "https://pasture104.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Norfolk area",
+      "south to Lincoln and Omaha",
+      "north to Yankton, SD and Sioux City, IA"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://pasture104.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://pasture104.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://pasture104.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Every product showed sold out on the online store.",
+    "checked_on": "2026-12-01"
+  },
+  "notes": "Scout 2026-12-01: facts from WebFetch reports by helper agents; Verifier should recheck the exact quote wording. Delivery area stated as 2 hours from Norfolk on the homepage and 2.5 hours on the shop page, so radius left empty. Says it will soon ship anywhere in the US; not shipping yet. Quote is the start of a longer sentence."
+}

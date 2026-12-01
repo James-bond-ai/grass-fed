@@ -1,0 +1,78 @@
+{
+  "id": "tjaden-ranch",
+  "slug": "tjaden-ranch",
+  "farm_name": "Tjaden Ranch",
+  "city": "Grant",
+  "state": "NE",
+  "zip": "69140",
+  "address_public": false,
+  "website": "https://www.tjadenranch.com/",
+  "phone": "(308) 352-4049",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "bundles",
+    "ground beef",
+    "steaks",
+    "roasts",
+    "stew meat",
+    "beef sticks",
+    "jerky"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Tjaden Ranch cattle are raised on pure Nebraska native grass and then finished on high-quality hay and corn that is grown on our farm.",
+    "source_url": "https://www.tjadenranch.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Grant",
+      "Madrid",
+      "Elsie",
+      "Wallace",
+      "Ogallala",
+      "Paxton",
+      "Sutherland",
+      "Hershey",
+      "North Platte",
+      "Imperial"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "North Platte",
+      "Gothenburg",
+      "Cozad",
+      "Lexington",
+      "Kearney",
+      "Grand Island",
+      "York",
+      "Lincoln",
+      "Gretna/Omaha",
+      "Holyoke, CO",
+      "Sterling, CO",
+      "Fort Morgan, CO",
+      "Brighton, CO",
+      "Loveland, CO",
+      "Denver North and South, CO"
+    ],
+    "source_url": "https://www.tjadenranch.com/pickup-points-list"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.tjadenranch.com/local",
+  "data_source": "web-search",
+  "source_url": "https://www.tjadenranch.com/nebraska-beef",
+  "notes": "Scout 2026-12-01: facts from WebFetch reports by helper agents; Verifier should recheck the exact quote wording. Only shipping bundles ship, to the lower 48 by UPS Ground; bulk beef does not ship. Pickup points are in parking lots of named businesses, dates arranged by the ranch. Feeding quote may be split across a line on the page; Verifier confirm."
+}

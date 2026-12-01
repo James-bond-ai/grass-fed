@@ -82,6 +82,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Dittmar Family Farms: every page still a client error 2026-11-23; Rieley Brothers Farm (rieleybrothers.com): bot-check page, state unconfirmed 2026-11-23; NEBPI Delaware beef directory gave no new names 2026-11-23
 
 ## FL
+- Ferguson Farms, Central Florida (fergusonfarms.farm): grass-finished beef and pastured chicken but says it raises and sources from partner farms, also bison, elk, venison and seafood; no town; likely mostly resold 2026-12-01
 - E & C Cattle Ranch; JS2 Cattle; Our Ancestor's Food
 - Nature's Hand Cattle Co., Westville; Sunset Ranch of Escambia: no own website found 2026-11-04
 
@@ -191,6 +192,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Madison County extension 2025 Local Foods List PDF now redirects to extension.mgcafe.uky.edu/madison, not yet used 2026-11-20
 
 ## TX
+- Mullin Farms (mullinfarms.com): 100% grass-fed beef, quarters sold out, waitlist, delivers to North DFW by freezer trailer; site gives no town, only about 2 hours outside DFW 2026-12-01
 - Field to Family, College Station (shopfieldtofamily.com): grass-fed, corn-finished beef, ships, local delivery; own site read 2026-11-09, TX already over 15
 - DMD Ranch, Paige (bison), DMD-Ranch.com: fetch blocked 2026-10-27
 - Jolie Vue Farms (jolievuefarms.com), Dewberry Hills Farm, Mill-King Market & Creamery (dairy): fetch blocked 2026-10-27
@@ -397,4 +399,15 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Thousand Hills Cattle Co., Cannon Falls: national brand sold mainly through retailers, likely excluded 2026-11-29
 
 ## NE
-- No leads yet. Nebraska is the next state with no farms and no leads in the alphabetical order after MS, MN and MT (MT is at target). After NE come NV, NH, NJ and NM, also with no farms or leads. (Monitor 2026-11-30)
+- Long View Pastures, Arnold (Longviewpastures.com, 308-636-8531): Buy Fresh Buy Local profile says 100% grass fed beef, pastured chicken, eggs, delivers to North Platte, Kearney, Lincoln and Omaha; own site fetch refused (permission) 2026-12-01
+- Shalom Farms, Lincoln (shalomfarms.co, 402-314-7098): BFBL profile says 100% grass fed heritage beef and lamb, raw goat milk, eggs; own site fetch refused 2026-12-01
+- Heavican Homestead, Schuyler (heavicanhomestead.com, 402-615-0666): BFBL tags both grass-fed and grain-finished, beef, pork, chicken, eggs; own site fetch refused 2026-12-01
+- Briar Rose Farms, Humboldt (briarrosefarms.com, 402-862-5016): BFBL lists 100% grass fed tag, beef, pork, poultry, eggs, cow milk, cheese, butter, yogurt, CSA and farm store; own site fetch refused 2026-12-01
+- Walnut Range Farms, Alma (308-920-1275): UNL profile says grass fed and finished beef; own website URL not found 2026-12-01
+- Prairie Pride Acres, Grand Island (402-217-2797): UNL profile says grass-fed, grass-finished beef and pork; website URL not found, how to buy unknown 2026-12-01
+- Raikes Beef Co., Ashland (402-944-2474): UNL profile says American Wagyu, grass-fed, grain-finished, ships nationwide; website URL not found 2026-12-01
+- Setting D Ranch, Litchfield: UNL spotlight 2025, grass-fed grain-finished beef and pork, no website shown 2026-12-01
+- Anchor Meadow Farm, Milford: UNL spotlight 2024, KuneKune pork products, no website or feeding wording 2026-12-01
+- Straight Arrow Bison, Nebraska: BFBL page buylocalnebraska.org/straight-arrow-bison-llc-0/ not opened 2026-12-01
+- Oak Ridge Beef (oakridgebeefnebraska.com): redirects to oakridgeroadbeef.com, not followed, confirm same farm 2026-12-01
+- Not opened: Ar-Dot Farmstead Foods, DND Farms, D & D Beef, DS Family Farm, Barada Hills Trading Co, Classen Land & Cattle (all on cms.unl.edu buy-fresh pages) 2026-12-01

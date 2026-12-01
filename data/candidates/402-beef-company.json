@@ -1,0 +1,50 @@
+{
+  "id": "402-beef-company",
+  "slug": "402-beef-company",
+  "farm_name": "402 Beef Company",
+  "city": "Spencer",
+  "state": "NE",
+  "zip": "",
+  "address_public": false,
+  "website": "https://402beefco.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "steaks",
+    "roasts",
+    "ground beef and patties",
+    "brisket",
+    "hot dogs",
+    "jerky",
+    "oxtail",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "All of our beef is Black Angus, Nebraska raised and finished, under 15 months of age, pasture-raised and grain finished.",
+    "source_url": "https://402beefco.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://402beefco.com/about/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/402beefco/all",
+  "data_source": "web-search",
+  "source_url": "https://402beefco.com/",
+  "notes": "Scout 2026-12-01: facts from WebFetch reports by helper agents; Verifier should recheck the exact quote wording. About page says it ships to your door in 50 states. Homepage says grass-fed May to October then a ration of hay and grain grown on the farm. Bacon sold, source not stated, left out. Contact page not read, so no phone or pickup recorded. Accepts SNAP/EBT by contacting the farm."
+}

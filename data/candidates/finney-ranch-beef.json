@@ -1,0 +1,54 @@
+{
+  "id": "finney-ranch-beef",
+  "slug": "finney-ranch-beef",
+  "farm_name": "Finney Ranch Beef",
+  "city": "Mullen",
+  "state": "NE",
+  "zip": "69152",
+  "address_public": false,
+  "website": "https://www.finneyranchbeef.com/",
+  "phone": "(308) 520-2726",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef",
+    "beef bundles",
+    "ground beef",
+    "jerky",
+    "beef sticks",
+    "dry-aged beef"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed and grain-finished.",
+    "source_url": "https://www.finneyranchbeef.com/faq/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within 100 miles of Firth, NE",
+      "within 300 miles of Firth, NE"
+    ],
+    "local_radius_miles": 300,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "McLean Beef Inc., 3208 S. Lincoln Ave, York, NE"
+    ],
+    "source_url": "https://www.finneyranchbeef.com/bulk-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.finneyranchbeef.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://www.finneyranchbeef.com/",
+  "notes": "Scout 2026-12-01: facts from WebFetch reports by helper agents; Verifier should recheck the exact quote wording. Ships bundles and quarters only, UPS Ground within the continental US. Delivery fee $100 within 100 miles or $250 within 300 miles of Firth, where sales are based. Bulk-beef page was marked as a design preview with sample dates; Verifier confirm bulk ordering is live. farm-pickup means pickup at the York processor."
+}
