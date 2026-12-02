@@ -1,0 +1,57 @@
+{
+  "id": "walnut-range-farms",
+  "slug": "walnut-range-farms",
+  "farm_name": "Walnut Range Farms",
+  "city": "Alma",
+  "state": "NE",
+  "zip": "68920",
+  "address": "11305 US Highway 136, Alma, NE 68920",
+  "address_public": true,
+  "website": "https://walnutrangefarms.com/",
+  "phone": "(308) 920-1275",
+  "social_urls": [
+    "https://www.facebook.com/WalnutRangeFarms/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "dry-aged beef cuts",
+    "ground beef",
+    "jerky",
+    "beef bundles",
+    "quarter beef",
+    "pork cuts",
+    "bacon",
+    "lard"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Dry aged, vacuum sealed, grass fed and finished beef.",
+    "source_url": "https://walnutrangefarms.com/shopping-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "South Central NE",
+      "Central NE",
+      "Lincoln area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://walnutrangefarms.com/shopping-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://walnutrangefarms.com/default-shop/",
+  "data_source": "state-program",
+  "source_url": "https://cms.unl.edu/ianr/extension/food/buy-fresh/walnut-range-farms",
+  "notes": "Scout 2026-12-02: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Free delivery area is worded for the quarter offer. Monthly bundles delivered to the doorstep; /shipping-handling/ not read, so shipping left empty. Pork feeding not stated. Many cuts and most pork out of stock on 2026-12-02. Highland and Angus cross cattle."
+}

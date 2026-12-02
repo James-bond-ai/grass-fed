@@ -399,15 +399,16 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Thousand Hills Cattle Co., Cannon Falls: national brand sold mainly through retailers, likely excluded 2026-11-29
 
 ## NE
-- Long View Pastures, Arnold (Longviewpastures.com, 308-636-8531): Buy Fresh Buy Local profile says 100% grass fed beef, pastured chicken, eggs, delivers to North Platte, Kearney, Lincoln and Omaha; own site fetch refused (permission) 2026-12-01
-- Shalom Farms, Lincoln (shalomfarms.co, 402-314-7098): BFBL profile says 100% grass fed heritage beef and lamb, raw goat milk, eggs; own site fetch refused 2026-12-01
-- Heavican Homestead, Schuyler (heavicanhomestead.com, 402-615-0666): BFBL tags both grass-fed and grain-finished, beef, pork, chicken, eggs; own site fetch refused 2026-12-01
-- Briar Rose Farms, Humboldt (briarrosefarms.com, 402-862-5016): BFBL lists 100% grass fed tag, beef, pork, poultry, eggs, cow milk, cheese, butter, yogurt, CSA and farm store; own site fetch refused 2026-12-01
-- Walnut Range Farms, Alma (308-920-1275): UNL profile says grass fed and finished beef; own website URL not found 2026-12-01
-- Prairie Pride Acres, Grand Island (402-217-2797): UNL profile says grass-fed, grass-finished beef and pork; website URL not found, how to buy unknown 2026-12-01
-- Raikes Beef Co., Ashland (402-944-2474): UNL profile says American Wagyu, grass-fed, grain-finished, ships nationwide; website URL not found 2026-12-01
-- Setting D Ranch, Litchfield: UNL spotlight 2025, grass-fed grain-finished beef and pork, no website shown 2026-12-01
+- Raikes Beef Co., Ashland (402-944-2474): UNL profile says American Wagyu, grass-fed, grain-finished, ships nationwide; own website not found by search (raikesbeef.com has no results) 2026-12-02
+- Setting D Ranch, Litchfield: UNL spotlight 2025, grass-fed grain-finished beef and pork, no website shown or found 2026-12-01
 - Anchor Meadow Farm, Milford: UNL spotlight 2024, KuneKune pork products, no website or feeding wording 2026-12-01
-- Straight Arrow Bison, Nebraska: BFBL page buylocalnebraska.org/straight-arrow-bison-llc-0/ not opened 2026-12-01
-- Oak Ridge Beef (oakridgebeefnebraska.com): redirects to oakridgeroadbeef.com, not followed, confirm same farm 2026-12-01
-- Not opened: Ar-Dot Farmstead Foods, DND Farms, D & D Beef, DS Family Farm, Barada Hills Trading Co, Classen Land & Cattle (all on cms.unl.edu buy-fresh pages) 2026-12-01
+- Prairie Pride Acres, Grand Island (402-217-2797): UNL profile says grass-fed, grass-finished beef and pork; website URL not found, how to buy unknown 2026-12-01
+- Straight Arrow Bison, Nebraska: BFBL page buylocalnebraska.org/straight-arrow-bison-llc-0/ refused (permission) 2026-12-02
+- Oak Ridge Beef (oakridgebeefnebraska.com): redirects to oakridgeroadbeef.com; fetch refused 2026-12-02, confirm same farm
+- Little Mountain Ranch and Garden, Fort Calhoun (8565 County Road 41): UNL spotlight says grassfed beef, woodlot pork, pastured poultry, eggs; own website not found (littlemountainranch.com is an unrelated BC, Canada homestead) 2026-12-02
+- Ar-Dot Farmstead Foods, near Scribner: UNL spotlight lists beef, chicken, turkey, eggs, no feeding wording; own site not found 2026-12-02
+- DS Family Farm: UNL spotlight redirect refused, own site unknown 2026-12-02
+- No own website (UNL profile and Facebook only) 2026-12-02: NE-Leigh Farm LLC, Neligh (pastured pork and chicken, farmers markets); Regenesis Acres LLC, Atkinson (pastured chicken, lamb, pork, eggs)
+- Barada Hills Trading Co LLC: UNL profile and spotlight not opened, own site not found by search 2026-12-02
+- Cottonwood Hill Farms, McClelland: in Iowa, not Nebraska (near Omaha); eggs, pastured chicken, raw milk herdshares, beef and pork shares; own site not found 2026-12-02
+- Not opened: Classen Land & Cattle (cms.unl.edu buy-fresh page) 2026-12-01

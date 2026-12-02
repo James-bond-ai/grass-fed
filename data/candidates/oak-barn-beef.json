@@ -1,0 +1,57 @@
+{
+  "id": "oak-barn-beef",
+  "slug": "oak-barn-beef",
+  "farm_name": "Oak Barn Beef",
+  "city": "West Point",
+  "state": "NE",
+  "zip": "68788",
+  "address": "706 S. Lincoln St., West Point, NE 68788",
+  "address_public": true,
+  "website": "https://oakbarnbeef.com/",
+  "phone": "402-512-3643",
+  "social_urls": [
+    "https://www.facebook.com/oakbarnbeef",
+    "https://www.instagram.com/oakbarnbeef",
+    "https://x.com/OakBarnBeef",
+    "https://www.youtube.com/channel/UCbXbrQ2Ztkz7XtKaLmPrxFg"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "dry-aged steaks",
+    "ground beef",
+    "beef bundles",
+    "subscription boxes",
+    "jerky and sticks",
+    "tallow",
+    "quarter, half and whole beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "This means the cattle are grass-fed and corn-finished.",
+    "source_url": "https://oakbarnbeef.com/pages/welcome-to-the-family"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Oak Barn Beef storefront, 706 S. Lincoln St., West Point"
+    ],
+    "source_url": "https://oakbarnbeef.com/pages/shipping-nebraska-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://cms.unl.edu/ianr/extension/food/buy-fresh/oak-barn-beef",
+  "notes": "Scout 2026-12-02: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Ships UPS Ground in the continental US, Alaska and Hawaii by air; FAQ says all 50 states. Storefront is in town (Thursday to Saturday hours), so on-farm-store may need changing to farm-pickup by the Verifier. Cattle moved from the family farm in Unadilla; grain ration from the local co-op. Sells its own cattle, no partner farms stated."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "heavican-homestead",
+  "slug": "heavican-homestead",
+  "farm_name": "Heavican Homestead",
+  "city": "Schuyler",
+  "state": "NE",
+  "zip": "68661",
+  "address": "1527 Road J, Schuyler, NE 68661",
+  "address_public": true,
+  "website": "https://heavicanhomestead.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/people/Heavican-Homestead/61554101743053/",
+    "https://www.instagram.com/heavicanhomestead/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "pork",
+    "chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "they are born in the pasture and eventually brought \"home\" to the homestead to be finished out by hand.",
+    "source_url": "https://heavicanhomestead.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farmers-market",
+    "farm-pickup"
+  ],
+  "farmers_markets": [
+    "Schuyler Farmers Market, Thursdays June to October"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://heavicanhomestead.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/heavicanhomestead/all",
+  "data_source": "web-search",
+  "source_url": "https://heavicanhomestead.com/",
+  "notes": "Scout 2026-12-02: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. BFBL profile tags both grass-fed and grain-finished; own site does not say what cattle are finished on, so category unknown. Eggs copy says hens roam open pastures (paraphrase, not quoted). Poultry page still template text. Delivery to Schuyler, Columbus, Lincoln and Omaha described as coming soon, so not recorded. Farm visits by appointment only."
+}
