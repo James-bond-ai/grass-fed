@@ -58,6 +58,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - The Riley Homestead, Conway (pastured chicken, duck, turkey, eggs; Conway Farmers Market): Facebook only, no website 2026-11-10
 
 ## CA
+- Hole-In-One Ranch, Janesville (holeinoneranch.com, 530-260-2378): checked 2026-12-03 from a Nevada search, 100% grass fed and finished beef and lamb, pastured pork, home delivery by zip around Reno, Tahoe, Sacramento and the Bay Area; ready to write as a CA candidate
 - Llano Seco, Chico (llanoseco.com blocks fetching)
 - California Beef Council directory, grass-fed ranches not yet checked: Arbuckle Cattle Co., Mokelumne Hill; Family Friendly Farms, Grass Valley; Full Circle Ranches, Petaluma; Koopmann Family Beef, Sunol; Marin Coast Ranch, Tomales; McLane Family Farms, Yreka; Muelrath Ranch, Penngrove; Summerfield Cattle Company, Vacaville; Tara Firma Farms, Petaluma; Yolo Land and Cattle, Woodland; Hornitos Beef; Springville Beef; Avenales Ranch, Santa Margarita; Twisselman Ranch; Sloan Ranch Beef, Santa Paula; Reed Valley Ranch, Hemet; Diamond B Ranch, Santa Ysabel
 
@@ -412,3 +413,15 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Barada Hills Trading Co LLC: UNL profile and spotlight not opened, own site not found by search 2026-12-02
 - Cottonwood Hill Farms, McClelland: in Iowa, not Nebraska (near Omaha); eggs, pastured chicken, raw milk herdshares, beef and pork shares; own site not found 2026-12-02
 - Not opened: Classen Land & Cattle (cms.unl.edu buy-fresh page) 2026-12-01
+
+## NV
+- Alpine Ranch Co-op, Reno area (alpine-ranch.com, 775-240-7273): co-op that sells grass-finished beef from partner ranches and lamb from a Smith Valley rancher; only the pigs (Land of Hopes Farm, Washoe Valley) are its own, fed a vegetarian diet; pickups in Reno, Carson City, Las Vegas and California; held back as mainly a reseller 2026-12-03
+- Smiley Beef Ranch, Lamoille area (smileybeefranch.com): about page says Wagyu and Red Angus finished on a non-GMO organic grain ration with pasture grasses; homepage and Order Beef page refused (robots unreachable), so town, channels and shares unknown 2026-12-03
+- SK Meats & Produce, Winnemucca (skmeats.com): Nevada Beef Council tags grass fed and grain finished; every page server error or refused 2026-12-03
+- Bar Diamond X Ranch, Battle Mountain (bardiamondxranch.com): Nevada Beef Council tags grain finished only; fetch refused (permission) 2026-12-03
+- Kennedy Ranch Home-Grown Meats, Lamoille (kennedyranch.net): Shop Made in Nevada page mentions finishing on Lamoille Valley grass; own site refused (permission) 2026-12-03
+- Hasting Heritage Farm, Fernley: Made In Nevada profile, pasture-raised heritage pork, some lamb, goat and turkey, fed alfalfa, grass, grain and produce; Instagram and Facebook only, no own website 2026-12-03
+- Eagle Valley Livestock (Eagle Valley Farm), Carson City: article says grass-fed and grass-finished; own website not found 2026-12-03
+- ALE Sheep Company (alesheepcompany.com): lamb on pasture with occasional grain, ranch in northeast California and northwest Nevada, weekly pickup in Cedarville CA, Reno delivery, ships to West Coast states; no town or address found, homepage refused; decide state before listing 2026-12-03
+- Not checked 2026-12-03: Bently Ranch, Minden (beef; own site not found by search); CountryLiving FRESH (grass-fed beef, Made In Nevada profile, town unknown); rLm Ranch, Winnemucca (Made In Nevada, pasture and hay); Mountain Lake Cattle Co, Reno; Carson Valley Meats and Venturacci Schuler Partners (Made In Nevada grass-fed tag pages)
+- Skip aggregator look-alikes in Nevada results: grassfedsource.com, beefnear.me, bestgroundbeef.com, findfoodforhumans.com, halfacowclub.com, fieldandcattle.com, grassfedjunction.com, bhumifarms.co 2026-12-03

@@ -1,0 +1,60 @@
+{
+  "id": "perigo-hay-and-cattle",
+  "slug": "perigo-hay-and-cattle",
+  "farm_name": "Perigo Hay & Cattle",
+  "city": "Lund",
+  "state": "NV",
+  "zip": "89317",
+  "address_public": false,
+  "website": "https://perigohaycattle.com/",
+  "phone": "(775) 238-0085",
+  "social_urls": [
+    "https://www.facebook.com/perigohaycattle",
+    "https://www.instagram.com/perigohaycattle"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef shares",
+    "beef boxes",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "tallow goods"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "we prepare them for butcher by feeding them a blend of our homegrown alfalfa and steam flaked corn.",
+    "source_url": "https://perigohaycattle.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "White Pine County",
+      "Ely",
+      "McGill",
+      "Lund",
+      "Ruth"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Economy Drug freezer, Ely"
+    ],
+    "source_url": "https://perigohaycattle.com/ranch-raised-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://perigohaycattle.com/ranch-raised-beef",
+  "data_source": "web-search",
+  "source_url": "https://perigohaycattle.com/",
+  "notes": "Scout 2026-12-03: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Beef page heading says pasture raised, corn finished; the word grass does not appear. Ships every Monday or Tuesday by UPS 2nd Day Air but names no area, so shipping left empty. Beef sold at Economy Drug, Ely and Border Inn, Baker; served at its own JT's Steakhouse, Ely, and All in One Truck Stop, Lund. Several items sold out or limited."
+}

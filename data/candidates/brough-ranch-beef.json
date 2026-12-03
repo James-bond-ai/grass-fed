@@ -1,0 +1,62 @@
+{
+  "id": "brough-ranch-beef",
+  "slug": "brough-ranch-beef",
+  "farm_name": "Brough Ranch Beef",
+  "city": "Clover Valley",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.broughranch.com/",
+  "phone": "775-407-0039",
+  "social_urls": [
+    "https://www.facebook.com/broughranch",
+    "http://instagram.com/broughranchbeef",
+    "https://www.youtube.com/channel/UCPCeSEmQHulOtVwTpXJXPpQ"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Wagyu and Angus quarter, half and whole beef",
+    "hot dogs",
+    "jerky",
+    "tallow",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "finished with a free choice of grain and grass.",
+    "source_url": "https://www.broughranch.com/collections/angus-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Elko farmers market, Elko"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Elko County",
+      "Box Elder County, UT",
+      "Cache County, UT"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.broughranch.com/products/deposit"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.broughranch.com/collections/deposits",
+  "data_source": "web-search",
+  "source_url": "https://www.broughranch.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "Taking custom beef orders for 2027; current listings show sold out.",
+    "checked_on": "2026-12-03"
+  },
+  "notes": "Scout 2026-12-03: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Site says Clover Valley, Nevada, Elko County (third-party article gives Wells). Deposit page says cattle graze on grass with free choice finish of grain; Wagyu also given a free choice grain ration. Delivery and drop-offs have a $100 starting fee outside Elko, Box Elder and Cache counties. Shipping policy says frozen items ship Monday or Tuesday but names no area, so shipping left empty. Also sells pork deposits and ranch raised chicken (sold out); origin of pork not stated, so only beef listed. Homepage not read (fetch refused)."
+}

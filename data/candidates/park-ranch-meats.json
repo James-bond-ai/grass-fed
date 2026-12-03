@@ -1,0 +1,56 @@
+{
+  "id": "park-ranch-meats",
+  "slug": "park-ranch-meats",
+  "farm_name": "Park Ranch Meats",
+  "city": "Minden",
+  "state": "NV",
+  "zip": "89423",
+  "address": "1569 US Highway 395 N, Minden, NV 89423",
+  "address_public": true,
+  "website": "https://parkranchmeats.com/",
+  "phone": "(775) 781-9719",
+  "social_urls": [
+    "https://www.instagram.com/parkranchmeats/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter and half beef",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "weekend beef boxes",
+    "tallow goods"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Grass Fed & Grain Finished",
+    "source_url": "https://parkranchmeats.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "restaurants",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://parkranchmeats.com/storefront"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://parkranchmeats.com/storefront",
+  "data_source": "web-search",
+  "source_url": "https://parkranchmeats.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "Bulk quarter and half beef by waitlist; online shop returning soon.",
+    "checked_on": "2026-12-03"
+  },
+  "notes": "Scout 2026-12-03: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Feeding quote is a homepage badge; no fuller feeding sentence found. Retail store Tue to Sat 11am to 6pm; processing plant at 1300 Buckeye Road (harvest line (775) 782-7272). Also sells pork, chicken, honey and spices whose source is not stated, so only beef listed; Verifier should check. Partners page lists restaurants in Reno, Carson and Eastern Sierra and retailers Butcher Boy Meat Market and Lake Tahoe Markets. /shop page failed to load."
+}
