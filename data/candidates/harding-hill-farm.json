@@ -1,0 +1,58 @@
+{
+  "id": "harding-hill-farm",
+  "slug": "harding-hill-farm",
+  "farm_name": "Harding Hill Farm",
+  "city": "Sunapee",
+  "state": "NH",
+  "zip": "03782",
+  "address_public": true,
+  "address": "524 Stagecoach Road, Sunapee, NH 03782",
+  "website": "https://www.hardinghillfarm.com/",
+  "phone": "(603) 863-6493",
+  "social_urls": [
+    "https://www.facebook.com/hardinghillfarmnh/",
+    "https://www.instagram.com/hardinghillfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "half and whole beef",
+    "maple syrup"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "our farm is best suited for them to rotationally graze our pastures throughout the spring, summer, and fall.",
+    "source_url": "https://www.hardinghillfarm.com/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Sunapee Farmers Market (seasonal)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Sunapee Farmers Market (seasonal)"
+    ],
+    "source_url": "https://www.hardinghillfarm.com/grass-fed-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://shop.hardinghillfarm.com",
+  "availability": {
+    "status": "waitlist",
+    "note": "Half and whole beef sold out for 2026 with a waitlist; several cuts sold out.",
+    "checked_on": "2026-12-04"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.hardinghillfarm.com/",
+  "notes": "Scout 2026-12-04: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Belted Galloway herd; winter feed is hay and baleage. Beef sold from the farm by appointment, ordered by email. Quote is a fragment of the sentence. Shop subdomain refused by fetch."
+}

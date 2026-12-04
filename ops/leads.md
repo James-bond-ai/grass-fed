@@ -315,7 +315,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Unused 2026-11-21: shopkansasfarms.com member pages (Griffith Family Farm LLC, Eagle Ridge Ranch, Pasture Raised Products list); Taste of the Land (tasteofthe.land)
 
 ## OK
-- Prairie Creek Farms (prairiecreek.farm): surfaced in an IL search, unchecked 2026-11-14
+- Prairie Creek Farms, Kellyville (prairiecreek.farm): read 2026-12-04 from an NH search; 100% grass-fed and grass-finished beef, pastured pork, chicken and eggs, home delivery and whole or half beef Cattle Club; ready to write as an OK candidate
 
 ## MI
 - Guindon Farms, Cornell (guindonfarms.com, (906) 384-6517): homepage says 100% grass fed and finished Limousin cattle; ordering page guindonfarms.com/order loops on an https to http redirect, so how to buy is unconfirmed 2026-11-27; order page still loops between http and https 2026-11-28
@@ -416,12 +416,20 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 
 ## NV
 - Alpine Ranch Co-op, Reno area (alpine-ranch.com, 775-240-7273): co-op that sells grass-finished beef from partner ranches and lamb from a Smith Valley rancher; only the pigs (Land of Hopes Farm, Washoe Valley) are its own, fed a vegetarian diet; pickups in Reno, Carson City, Las Vegas and California; held back as mainly a reseller 2026-12-03
-- Smiley Beef Ranch, Lamoille area (smileybeefranch.com): about page says Wagyu and Red Angus finished on a non-GMO organic grain ration with pasture grasses; homepage and Order Beef page refused (robots unreachable), so town, channels and shares unknown 2026-12-03
+- Smiley Beef Ranch, Lamoille area (smileybeefranch.com): about and FAQ read 2026-12-04; Wagyu and Red Angus steers on pasture grasses plus a non-GMO organic grain ration, half and whole steers only; no town on site, homepage and order page refused (robots unreachable), so channels unknown 2026-12-04
 - SK Meats & Produce, Winnemucca (skmeats.com): Nevada Beef Council tags grass fed and grain finished; every page server error or refused 2026-12-03
-- Bar Diamond X Ranch, Battle Mountain (bardiamondxranch.com): Nevada Beef Council tags grain finished only; fetch refused (permission) 2026-12-03
 - Kennedy Ranch Home-Grown Meats, Lamoille (kennedyranch.net): Shop Made in Nevada page mentions finishing on Lamoille Valley grass; own site refused (permission) 2026-12-03
 - Hasting Heritage Farm, Fernley: Made In Nevada profile, pasture-raised heritage pork, some lamb, goat and turkey, fed alfalfa, grass, grain and produce; Instagram and Facebook only, no own website 2026-12-03
 - Eagle Valley Livestock (Eagle Valley Farm), Carson City: article says grass-fed and grass-finished; own website not found 2026-12-03
-- ALE Sheep Company (alesheepcompany.com): lamb on pasture with occasional grain, ranch in northeast California and northwest Nevada, weekly pickup in Cedarville CA, Reno delivery, ships to West Coast states; no town or address found, homepage refused; decide state before listing 2026-12-03
 - Not checked 2026-12-03: Bently Ranch, Minden (beef; own site not found by search); CountryLiving FRESH (grass-fed beef, Made In Nevada profile, town unknown); rLm Ranch, Winnemucca (Made In Nevada, pasture and hay); Mountain Lake Cattle Co, Reno; Carson Valley Meats and Venturacci Schuler Partners (Made In Nevada grass-fed tag pages)
 - Skip aggregator look-alikes in Nevada results: grassfedsource.com, beefnear.me, bestgroundbeef.com, findfoodforhumans.com, halfacowclub.com, fieldandcattle.com, grassfedjunction.com, bhumifarms.co 2026-12-03
+
+## NH
+- Normanton Farms, Litchfield (stevenormanton.com): grass-fed beef, also raises Vernon Family Farm's beef; every page refused (robots unreachable) 2026-12-04
+- Pelletier Farms (dreamersfarmnh.com redirects to pelletierfarmsnh.com): fetch refused (permission) 2026-12-04
+- Miles Smith Farm, Loudon (milessmithfarm.com): Highland cattle, grass-fed beef collection empty and no way to buy beef shown; site is mostly farm visits; recheck later 2026-12-04
+- Pinewoods Yankee Farm, Lee (pinewoodsyankeefarm.com, 603-234-7907): grass-fed Belted Galloway herd, but only compost and flower pages readable, no meat sales seen; homepage refused 2026-12-04
+- Manning Hill Farm, Winchester (manninghillfarm.com, Square shop manning-hill-farm-llc.square.site): dairy and meat; homepage refused, shop pages empty 2026-12-04
+- Hurd Farm, Hampton: own website not found (Facebook and directories only) 2026-12-04
+- Diamond B Farm, New Durham: diamondbfarm1994.com is an unrelated Tennessee farm; try bickfordsdiamondbfarm.com 2026-12-04
+- From the NH Farm Bureau meat listing (nhfarmbureau.org/agriculture/meat_listing/, no websites given), grass-fed or pasture wording, not checked 2026-12-04: Arandano Farm, Belmont; Half a Penny Farm, Center Barnstead; HT Farm, Belmont; Earth Haven Farm, Marlborough; JHF Stable & Livestock, Alstead; Serenity Farm, Stratford; Pines Hill Farm, Lisbon; StoneFen Farm, Haverhill; Best Life Farm, Mason; Broken Bow Farm, Hillsborough; Buckeldown Farm, Francestown; Kinney's Farm, Brookline; Leel Farm, New Ipswich; Old Homestead Farm, New Ipswich; Paradise Farm, Lyndeborough; Rocky Meadow Farm, Francestown; AOR Farm, North Sutton; Little Red Hen Farm, Pittsfield; Schroeder Farm, South Newbury; Triple P Acres, Northfield; Gravel Pit Farm, Nottingham; Mandico Cattle Company; His Harvest Farm, Madbury; Coppal House Farm, Lee; Eccardt Farm, Washington; Far View Farm, Langdon; Morrigan's Walk Farm, Newport
