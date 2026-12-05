@@ -1,0 +1,64 @@
+{
+  "id": "brandmoore-farm",
+  "slug": "brandmoore-farm",
+  "farm_name": "Brandmoore Farm",
+  "city": "Rollinsford",
+  "state": "NH",
+  "zip": "03869",
+  "address_public": true,
+  "address": "70 Sligo Road, Rollinsford, NH 03869",
+  "website": "https://www.brandmoorefarm.com/",
+  "phone": "(603) 828-2402",
+  "social_urls": [
+    "https://www.instagram.com/brandmoorefarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "ground beef",
+    "beef bone broth",
+    "pork cuts",
+    "sausage",
+    "eggs",
+    "raw milk",
+    "yogurt",
+    "cheese",
+    "labneh",
+    "organic vegetables"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "They have free choice of a mix of silage and hay that was harvested during the previous growing season on the farm",
+    "source_url": "https://www.brandmoorefarm.com/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "csa"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.brandmoorefarm.com/your-visit"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "yogurt",
+    "cheese"
+  ],
+  "ordering_url": "https://www.brandmoorefarm.com/meat-preorder",
+  "resold_note": "Farm store also sells salami from Short Creek Farm, beans from Baer's Best Beans and other local products.",
+  "data_source": "web-search",
+  "source_url": "https://wokq.com/local-farms-seacoast-meat-sources/",
+  "notes": "Scout 2026-12-05: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Same page says the beef are 100% grass fed; quote is the start of a longer sentence (winter feed). Pigs fed non-GMO grain plus whey and dairy; hens fed non-GMO feed. Self-serve farm store open daily 7 AM to 7 PM; online pre-order meat bundles for farm pickup (bundles out of stock when checked); year-round debit CSA used as store credit. Delivery only through third-party Veggie Go, areas not stated. Meat pre-order page says no whole, half or quarter cow sales, though the shop lists half steer and half pig without prices. Dairy page lists Fresh Raw Milk but also mentions a pasteurizing vat; confirm which products are raw. Pastures described as certified organic, no certifier named; left to organic matcher. Second phone (603) 988-4898."
+}

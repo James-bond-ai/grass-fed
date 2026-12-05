@@ -1,0 +1,56 @@
+{
+  "id": "pelletier-farms",
+  "slug": "pelletier-farms",
+  "farm_name": "Pelletier Farms",
+  "city": "Litchfield",
+  "state": "NH",
+  "zip": "03052",
+  "address_public": true,
+  "address": "226 Charles Bancroft Hwy, Litchfield, NH 03052",
+  "website": "https://pelletierfarmsnh.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/PelletierFarmsNH/",
+    "https://www.instagram.com/pelletierfarmsnh/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "beef sides",
+    "beef cuts",
+    "ground beef",
+    "pork",
+    "chicken",
+    "turkey"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass-fed, grass-finished, and processed under continuous USDA inspection.",
+    "source_url": "https://pelletierfarmsnh.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "restaurants",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://pelletierfarmsnh.com/our-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/pelletierfarmsnh/all",
+  "data_source": "web-search",
+  "source_url": "https://pelletierfarmsnh.com/",
+  "notes": "Scout 2026-12-05: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Resolves the Normanton Farms and Pelletier Farms leads: same Litchfield address, and site files still say Normanton, with the farm manager from the previous ownership. Buys cattle from like-minded farmers and grazes them on organically managed pastures; never fed grain. Pork and chicken pasture-raised on certified organic grain/feed. Farm store Thursdays 3 to 6 PM and Saturdays 10 AM to 2 PM. Beef sides by hanging weight with deposit; 2026 deposits were due May 1, next reservation period by contact. Wholesale to restaurants, butcher shops and markets. No phone published. Barn2Door store refused by fetch."
+}
