@@ -1,0 +1,59 @@
+{
+  "id": "pelletier-farms",
+  "slug": "pelletier-farms",
+  "farm_name": "Pelletier Farms",
+  "city": "Litchfield",
+  "state": "NH",
+  "zip": "03052",
+  "address_public": true,
+  "address": "226 Charles Bancroft Hwy, Litchfield, NH 03052",
+  "website": "https://pelletierfarmsnh.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/PelletierFarmsNH/",
+    "https://www.instagram.com/pelletierfarmsnh/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "beef sides",
+    "beef cuts",
+    "ground beef",
+    "pork",
+    "chicken",
+    "turkey"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass-fed, grass-finished, and processed under continuous USDA inspection.",
+    "source_url": "https://pelletierfarmsnh.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "restaurants",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://pelletierfarmsnh.com/our-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/pelletierfarmsnh/all",
+  "data_source": "web-search",
+  "source_url": "https://pelletierfarmsnh.com/",
+  "notes": "Verified 2026-12-06 against homepage, Our Beef, Practices, Contact, 2026 bulk ordering and wholesale pages. Quote confirmed. Cattle bought from like-minded farmers under a never-ever grain protocol and rotationally grazed on organically managed pasture with hay in winter. Pork and chicken pasture-raised (pork in woods) on certified organic feed. Farm store Thursdays 3 to 6 PM and Saturdays 10 AM to 2 PM; half sides by hanging weight with deposit; wholesale to restaurants, butcher shops and markets. Some bulk forms still link to former name Normanton Farms. No phone published; Barn2Door store not read.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

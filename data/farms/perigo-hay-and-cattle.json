@@ -1,0 +1,61 @@
+{
+  "id": "perigo-hay-and-cattle",
+  "slug": "perigo-hay-and-cattle",
+  "farm_name": "Perigo Hay & Cattle",
+  "city": "Lund",
+  "state": "NV",
+  "zip": "89317",
+  "address_public": false,
+  "website": "https://perigohaycattle.com/",
+  "phone": "(775) 238-0085",
+  "social_urls": [
+    "https://www.facebook.com/perigohaycattle",
+    "https://www.instagram.com/perigohaycattle"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "ground beef subscription",
+    "beef gift bundles",
+    "organ meats",
+    "tallow goods"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "we prepare them for butcher by feeding them a blend of our homegrown alfalfa and steam flaked corn.",
+    "source_url": "https://perigohaycattle.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "White Pine County",
+      "Ely, McGill, Lund and Ruth city limits"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Economy Drug retail freezer, Ely"
+    ],
+    "source_url": "https://perigohaycattle.com/ranch-raised-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://perigohaycattle.com/ranch-raised-beef",
+  "data_source": "web-search",
+  "source_url": "https://perigohaycattle.com/",
+  "notes": "Verified 2026-12-06 against homepage, ranch-raised beef shop, product pages and Find Us. Quote confirmed; shop heading says pasture raised, corn finished, and all beef is born, raised and finished on the ranch. No quarter or half shares currently listed, so bulk_shares false. Home delivery in Ely, McGill, Lund and Ruth; ships by UPS 2nd Day Air but names no area, so shipping left empty. Sold at Economy Drug, Ely and Border Inn, Baker; served at its own JT's Steakhouse, Ely, All in One Truck Stop, Lund and Border Inn. Several cuts sold out or limited.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

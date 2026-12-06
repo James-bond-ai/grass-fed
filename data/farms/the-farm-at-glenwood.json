@@ -1,0 +1,68 @@
+{
+  "id": "the-farm-at-glenwood",
+  "slug": "the-farm-at-glenwood",
+  "farm_name": "The Farm at Glenwood",
+  "city": "Sussex",
+  "state": "NJ",
+  "zip": "07461",
+  "address_public": true,
+  "address": "1801 County Road 565, Sussex, NJ 07461",
+  "website": "https://www.thenjfarm.com/",
+  "phone": "(973) 446-0020",
+  "social_urls": [
+    "https://www.instagram.com/glenwoodfarmsnj/",
+    "https://www.facebook.com/Thefarmatglenwoodmountain/",
+    "https://www.pinterest.com/theNJfarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "Scottish Highland beef",
+    "heritage pork",
+    "chicken",
+    "duck",
+    "turkey",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our Scottish Highland cattle are 100% grass-fed and never given any antibiotics.",
+    "source_url": "https://www.thenjfarm.com/our-products"
+  },
+  "certifications": [
+    {
+      "body": "Baystate Organic Certifiers",
+      "program": "usda-organic-pasture",
+      "cert_id": "2201702500",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"the farm at Glenwood Mountain LLC\" (Sussex, NJ), pasture or hay certified; livestock not certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.thenjfarm.com/our-products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://the-farm-at-glenwood-mountain.square.site/",
+  "data_source": "web-search",
+  "source_url": "https://www.thenjfarm.com/",
+  "notes": "Verified 2026-12-06 against home, Our Farm, Our Products and Farm Market pages (Square shop unreadable). Highland cattle 100% grass-fed on a forage-based diet; finishing not stated. Pigs and poultry on pasture with farm-made non-GMO supplemental feed. Beef whole, half and quarter shares; pork whole or half. On-site market Fri 9 to 2, Sat and Sun 11 to 4, or by appointment. No delivery or shipping stated. Also a wedding venue and farm stay.",
+  "resold_note": "Farm market also sells organic produce grown on the farm plus local honey, prepared foods and artisan goods whose sources are not named.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

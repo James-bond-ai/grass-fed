@@ -1,0 +1,62 @@
+{
+  "id": "vernon-family-farm",
+  "slug": "vernon-family-farm",
+  "farm_name": "Vernon Family Farm",
+  "city": "Newfields",
+  "state": "NH",
+  "zip": "03856",
+  "address_public": true,
+  "address": "301 Piscassic Road, Newfields, NH 03856",
+  "website": "https://www.vernonfamilyfarm.com/",
+  "phone": "603.340.4321",
+  "social_urls": [
+    "https://www.instagram.com/vernonfamilyfarm/",
+    "https://www.facebook.com/vernonfamilyfarm"
+  ],
+  "species": [
+    "poultry",
+    "pork",
+    "lamb"
+  ],
+  "products": [
+    "pasture-raised chicken",
+    "pork",
+    "sausages",
+    "lamb",
+    "whole pigs",
+    "whole lambs",
+    "monthly meat box"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our chickens are raised on pasture and fed non-GMO grain.",
+    "source_url": "https://www.vernonfamilyfarm.com/pasture-raised-chicken"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "csa"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Garrison City Provisions, Dover, NH (monthly meat box, 4th Thursday to Sunday)"
+    ],
+    "source_url": "https://www.vernonfamilyfarm.com/nh-pastured-meat-box-subscription"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.vernonfamilyfarm.com/store",
+  "resold_note": "Beef is raised partly on the farm and partly at Normanton Farm in Litchfield, NH; bison comes from Hackmatack Farm, turkey from Hurd Farm, seafood through The Daily Haul, and dairy and some meat from other local farms.",
+  "data_source": "web-search",
+  "source_url": "https://www.vernonfamilyfarm.com/",
+  "notes": "Verified 2026-12-06 against homepage, Livestock, Pasture-Raised Chicken, Farm Store and Meat Box pages. Chicken, pigs and lambs pastured on the farm and fed non-GMO grain. Beef left out of species because the livestock page says the cows are raised at Normanton Farm (farm store page says either on the farm or there). Meat box site says it does not deliver or ship. Whole pig, half cow and whole lamb in limited availability.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sadler-ranch-meat-co",
+  "slug": "sadler-ranch-meat-co",
+  "farm_name": "Sadler Ranch Meat Co.",
+  "city": "Eureka",
+  "state": "NV",
+  "zip": "89316",
+  "address_public": false,
+  "website": "https://sadlerranchmeatco.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61590343506047",
+    "https://www.instagram.com/sadlerranchmeatco/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "bulk beef",
+    "beef bundles",
+    "individual cuts"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "We offer grass-fed, grass-finished beef along with grass-fed, non-GMO grain-finished beef.",
+    "source_url": "https://sadlerranchmeatco.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Carson Valley",
+      "Carson City",
+      "Reno",
+      "Elko",
+      "Spring Creek"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Minden",
+      "Reno",
+      "Elko"
+    ],
+    "source_url": "https://sadlerranchmeatco.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/sadlerranchmeatco/all",
+  "data_source": "web-search",
+  "source_url": "https://sadlerranchmeatco.com/",
+  "notes": "Verified 2026-12-06 against home, About, Practices, Products, Highlanders and Contact pages. Black Angus raised in Eureka; buyer can choose grass-finished or non-GMO grain-finished. Delivery and pickup towns are on the Contact page; no shipping stated. Barn2Door store unreadable, so bulk share sizes unknown and bulk_shares left false. Supplies Cooks Steakhouse in Elko. Highland cattle are not sold.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

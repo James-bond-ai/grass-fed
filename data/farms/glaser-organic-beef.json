@@ -1,0 +1,62 @@
+{
+  "id": "glaser-organic-beef",
+  "slug": "glaser-organic-beef",
+  "farm_name": "Glaser Organic Beef",
+  "city": "Spalding",
+  "state": "NE",
+  "zip": "",
+  "address_public": false,
+  "website": "https://glaserorganicbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef",
+    "half beef",
+    "quarter beef",
+    "eighth beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are completely grass-fed and grass-finished on our regenerative, certified organic pastures in Central Nebraska.",
+    "source_url": "https://glaserorganicbeef.com/"
+  },
+  "certifications": [
+    {
+      "body": "Ecocert SAS (formerly Ecocert SA)",
+      "program": "usda-organic",
+      "cert_id": "7881842830",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"JERRY GLASER Inc.\" (Spalding, NE), livestock certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://glaserorganicbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://glaserorganicbeef.com/collections/beef-shares",
+  "data_source": "web-search",
+  "source_url": "https://glaserorganicbeef.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "All four beef shares (whole, half, quarter, eighth) show sold out in the online store.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Verified 2026-12-06 against homepage (with FAQ), About Us, beef shares and bundles collections and Shipping Policy. Quote taken from homepage. Fourth-generation farm in Spalding, NE; winter feed is wrapped hay from its pastures. Ships frozen by FedEx Ground; homepage says to families across the United States, recorded as nationwide (Shipping Policy names no area). All shares sold out. Organic left to the matcher.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -50,8 +50,8 @@
   "ordering_url": "https://shop.kunoacattle.com/",
   "data_source": "web-search",
   "source_url": "https://kunoacattle-com.pages.dev/the-movement",
-  "notes": "Unpublished 2026-11-15: the real domain kunoacattle.com blocks fetching (robots), and the feeding sentence and where-to-buy facts come from a kunoacattle-com.pages.dev copy of the site, which gives no direct grass-fed statement on the pages read; recheck kunoacattle.com (or ask whether the pages.dev host is the farm's own) for a clear feeding sentence and a direct beef sales channel. The farm's own shop.kunoacattle.com, checked today, sells only beef bars online (ships by date), mentions ground beef without prices and gives no feeding claim beyond Hawaii-raised beef with no added hormones or antibiotics. The pages.dev Meet Kunoa page says Kunoa ranches 2,000 head on 4,000 acres of Kauai and Oahu pasture, so it does raise cattle. Most beef is sold through Hawaii supermarkets and restaurants. Animal Welfare Approved is kept from A Greener World's own Hawaii producer listing.",
-  "last_verified_at": "2026-11-15",
+  "notes": "Unpublished 2026-11-15: kunoacattle.com blocks fetching (robots), and the feeding sentence and where-to-buy facts come from a kunoacattle-com.pages.dev copy with no direct grass-fed statement; recheck kunoacattle.com for a clear feeding sentence and a direct beef sales channel. The pages.dev Meet Kunoa page says Kunoa ranches 2,000 head on 4,000 acres of Kauai and Oahu pasture. Most beef is sold through Hawaii supermarkets and restaurants. Animal Welfare Approved kept from A Greener World's Hawaii listing. 2026-12-06: unresolved. kunoacattle.com still blocked (robots unreachable); shop.kunoacattle.com sells only beef bars (shipping date shown was Oct 28), says 100% Hawaii-raised lean beef with no added hormones or antibiotics, and points to unnamed retail locations for ground beef; no grass or pasture sentence found.",
+  "last_verified_at": "2026-12-06",
   "verification_method": "auto",
   "listing_status": "unpublished"
 }

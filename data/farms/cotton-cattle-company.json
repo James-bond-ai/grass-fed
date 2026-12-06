@@ -1,0 +1,72 @@
+{
+  "id": "cotton-cattle-company",
+  "slug": "cotton-cattle-company",
+  "farm_name": "Cotton Cattle Company",
+  "city": "Hunterdon County",
+  "state": "NJ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://cottoncattlecompany.com/",
+  "phone": "1-800-310-6080",
+  "social_urls": [
+    "https://instagram.com/cottoncattleco/",
+    "https://www.facebook.com/cottoncattlecompany/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "jerky",
+    "bones and organs",
+    "tallow",
+    "beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We are 100% grassfed AND finished.",
+    "source_url": "https://cottoncattlecompany.com/pages/faqs"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-regional",
+    "farmers-market",
+    "farm-pickup"
+  ],
+  "farmers_markets": [
+    "Uptown Hoboken Farmers Market (Saturdays)",
+    "Summit Farmers Market (Sundays)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "NJ",
+      "NY",
+      "PA",
+      "CT",
+      "MA",
+      "RI",
+      "MD",
+      "DE",
+      "VT",
+      "DC"
+    ],
+    "pickup_locations": [
+      "Kash Valley Farm Store, 10 Asbury Bloomsbury Road, NJ 08802 (pickup orders Monday to Thursday after 4 pm)"
+    ],
+    "source_url": "https://cottoncattlecompany.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://cottoncattlecompany.com/collections",
+  "data_source": "web-search",
+  "source_url": "https://cottoncattlecompany.com/",
+  "notes": "Verified 2026-12-06 against homepage, FAQs, Our Story, Contact Us, grassfed beef collection and The 50 beef share page. FAQ says 100% grassfed and finished, never supplemented with grain, hay and haylage in winter. Farm at River Valley Farm, Hunterdon County (no town named). Ships by UPS to the 10 areas on the homepage (FAQ list omits RI). Beef shares 50 to 400 lb (The 50 sold out). Also sells heritage pork, pasture-raised chicken and turkey; site does not say they are raised on the farm, so left out. 800 number is the customer service line.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

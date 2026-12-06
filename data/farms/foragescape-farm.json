@@ -1,0 +1,63 @@
+{
+  "id": "foragescape-farm",
+  "slug": "foragescape-farm",
+  "farm_name": "ForageScape Farm",
+  "city": "Onamia",
+  "state": "MN",
+  "zip": "56359",
+  "address": "30605 100th Ave, Onamia, MN 56359",
+  "address_public": true,
+  "website": "https://foragescape.com/",
+  "phone": "(320) 733-0649",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "grass-fed beef cuts",
+    "lamb cuts",
+    "organs and bones",
+    "bratwurst and sausage",
+    "pork",
+    "chicken",
+    "turkey",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cows and sheep are 100% grass-fed, eating only our Certified Organic pasture grasses, legumes and forbs",
+    "source_url": "https://foragescape.com/production-methods/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Twin Cities metro area (free home delivery, $60 minimum)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Hopkins Activity Center, 33 14th Ave, Hopkins, MN",
+      "Settergren Hardware, 2813 43rd Ave, Minneapolis (Linden Hills)",
+      "Canine Crossing, 1574 154th Ave NW, Andover, MN"
+    ],
+    "source_url": "https://www.foragescape.com/online-store-faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://foragescape.com/shop/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/foragescape-farm-llc/",
+  "notes": "Verified 2026-12-06 against homepage, About Us, Production Methods, How to Buy, Online Store FAQs and shop. Quote confirmed; cattle and sheep eat only pasture and organic hay, so grass-finished. All meat and eggs from animals raised on the farm. Pork and poultry get local transitional organic and non-GMO grain. Twin Cities home delivery and three metro pickup sites; no shipping or bulk shares; farmers markets not yet posted. Organic left to the matcher.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

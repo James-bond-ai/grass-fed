@@ -1,0 +1,54 @@
+{
+  "id": "shalom-farms",
+  "slug": "shalom-farms",
+  "farm_name": "Shalom Farms",
+  "city": "Lincoln",
+  "state": "NE",
+  "zip": "",
+  "address_public": false,
+  "website": "https://shalomfarms.co/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "eggs"
+  ],
+  "products": [
+    "whole and half grass-fed beef",
+    "whole lamb",
+    "eggs",
+    "occasional beef cuts and bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Pineywoods are a historic tri-purpose breed that thrives being Grass Fed & Grass Finished.",
+    "source_url": "https://shalomfarms.co/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://shalomfarms.co/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://shalomfarms.co/grass-fed-beef",
+  "data_source": "state-program",
+  "source_url": "https://cms-wip.unl.edu/ianr/extension/food/buy-fresh/shalom-farms",
+  "availability": {
+    "status": "waitlist",
+    "note": "Beef (one harvest a year), lamb and eggs are sold through waitlists.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Verified 2026-12-06 against home, For Sale, grass-fed beef, grass-fed lamb, raw goat milk, herdshare and Farm Feed pages. For Sale page also says no grain, just grass and pasture. Raw goat milk and herdshare closed permanently after the 2026 season, so dairy removed; goat milk soap still sold. Farm is in Lincoln (south of W Denton Rd); no address, ZIP or phone on site. Beef whole or half by hanging weight; processor not named. Lamb page still says Spring 2025 harvest.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

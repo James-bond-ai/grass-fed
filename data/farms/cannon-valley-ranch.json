@@ -1,0 +1,57 @@
+{
+  "id": "cannon-valley-ranch",
+  "slug": "cannon-valley-ranch",
+  "farm_name": "Cannon Valley Ranch",
+  "city": "Goodhue",
+  "state": "MN",
+  "zip": "55027",
+  "address": "14495 390th St, Goodhue, MN 55027",
+  "address_public": true,
+  "website": "https://www.cannonvalleyranch.com/",
+  "phone": "507-298-0820",
+  "social_urls": [
+    "https://www.facebook.com/cannonvalleyranch/",
+    "https://www.instagram.com/cannon_valley_ranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Angus beef",
+    "Akaushi (Wagyu) beef",
+    "whole Angus beef (deposit)",
+    "steaks",
+    "ground beef",
+    "patties",
+    "stew meat",
+    "beef hot dogs",
+    "beef sticks",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Raised on grass pastures and finished with hay and grains such as corn, protein, & oats.",
+    "source_url": "https://app.barn2door.com/cannonvalleyranch/all/yJYdY"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.cannonvalleyranch.com/our-beef.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/cannonvalleyranch/",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/cannon-valley-ranch-premium-beef",
+  "notes": "Verified 2026-12-06 against homepage, Shop Meats page and Barn2Door product pages (whole Angus deposit, beef heart). Quote from the whole beef listing in the farm's Barn2Door store; Shop Meats page mentions rotational grazing pastures. Sells retail cuts and whole beef online; site says it serves SE Minnesota or the Minneapolis/St Paul area without saying delivery or pickup, so delivery left empty. Ranch is mainly a seedstock operation. Several family phone numbers; 507-298-0820 is LeeAnn's.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

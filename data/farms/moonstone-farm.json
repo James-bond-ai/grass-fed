@@ -1,0 +1,46 @@
+{
+  "id": "moonstone-farm",
+  "slug": "moonstone-farm",
+  "farm_name": "Moonstone Farm",
+  "city": "Montevideo",
+  "state": "MN",
+  "zip": "56265",
+  "address_public": true,
+  "website": "https://moonstonefarm.net/",
+  "phone": "320-226-2873",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Moonstone grass-fed beef is raised for you on 100% grass and hay",
+    "source_url": "https://moonstonefarm.net/beef.html"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://moonstonefarm.net/beef.html"
+  },
+  "dairy_products": [],
+  "resold_note": "The on-farm shop also sells pork, cheese, honey, preserves, wild rice and other goods from other producers.",
+  "ordering_url": "https://moonstonefarm.net/beef.html",
+  "data_source": "web-search",
+  "source_url": "https://moonstonefarm.net/beef.html",
+  "notes": "Unpublished 2026-12-06: confirm the farm still sells beef. Beef page footer is 2020, its linked price list is Summer 2015 (quarters $3.80/lb hanging weight, waiting list deposit) and the homepage shows only farmstay, camping and artisan foods (footer 2024); no current sales evidence found. Otherwise checked homepage, About, Grass-Fed Beef, Contact and price list PDF: beef raised on 100% grass and hay, price list says grass finished; address from Contact page (Sparta Township, Chippewa County); Carriage House shop resells others' goods.",
+  "address": "9060 40th Street SW, Montevideo, MN 56265",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

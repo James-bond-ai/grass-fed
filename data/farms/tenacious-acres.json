@@ -1,0 +1,62 @@
+{
+  "id": "tenacious-acres",
+  "slug": "tenacious-acres",
+  "farm_name": "Tenacious Acres",
+  "city": "Elmwood",
+  "state": "NE",
+  "zip": "68349",
+  "address": "25815 O St, Elmwood, NE 68349",
+  "address_public": true,
+  "website": "https://tenaciousacres.net/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/people/Tenacious-Acres/61561850172428/",
+    "https://www.instagram.com/tenaciousacres/",
+    "https://www.youtube.com/channel/UC9rK5CxM6ksm1U1211UFBow"
+  ],
+  "species": [
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "Idaho Pasture Pig pork",
+    "pork sampler boxes",
+    "whole and half hogs",
+    "pasture-raised chicken and duck",
+    "chicken and duck eggs",
+    "feeder pigs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "All of our animals either free-range or are rotationally moved to allow fresh pasture grass.",
+    "source_url": "https://tenaciousacres.net/practices/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Lincoln",
+      "Elmwood",
+      "Murdock",
+      "Eagle"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://tenaciousacres.net/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/tenaciousacres.net/all",
+  "data_source": "state-program",
+  "source_url": "https://cms-wip.unl.edu/ianr/extension/food/buy-fresh/tenacious-acres/",
+  "notes": "Verified 2026-12-06 against home, Products, Practices, Livestock, Contact and FAQ pages. Pigs and poultry on pasture with locally raised supplemental feed. Delivers to Lincoln, Elmwood, Murdock and Eagle. Whole and half hogs implied by the products page (Barn2Door store unreadable). Also sells feeder pigs and registered IPP breeding stock. FAQ page is template text; no phone on site.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -45,10 +45,10 @@
   "availability": {
     "status": "available",
     "note": "Freezer lamb currently unavailable; beef sold at the barn year round while supplies last.",
-    "checked_on": "2026-11-05"
+    "checked_on": "2026-12-06"
   },
-  "notes": "Unpublished 2026-11-08: Cattle page (modified 2026-01-13) says the farm decided not to keep cattle going forward, while the meat page still says meat is available at the barn year round. Sheep page says all 2025 lambs are sold and the meat page shows freezer lamb unavailable. Check with the farm whether any beef remains for sale (remove beef if not), whether lamb will be offered for 2026, and whether eggs and poultry sold at the barn are its own. Sold at the on-farm store, The Rooster's Egg. No shipping stated. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still unresolved.",
+  "notes": "Unpublished 2026-11-08: Cattle page (modified 2026-01-13) says the farm decided not to keep cattle going forward, while the meat page still says meat is available at the barn year round. Sheep page says all 2025 lambs are sold and the meat page shows freezer lamb unavailable. Check with the farm whether any beef remains for sale (remove beef if not), whether lamb will be offered for 2026, and whether eggs and poultry sold at the barn are its own. Sold at the on-farm store, The Rooster's Egg. No shipping stated. 2026-11-15: site unreachable. 2026-12-06: Cattle page (modified 2026-01-13) still says the farm will not keep cattle; meat page still says meat at the barn year round and announces a June 27th grand re-opening with grass-fed ground beef (no year); Farm Offerings page (modified 2025-07-31) says eggs are from its own hens and pastured poultry is raised only occasionally. Still check whether beef remains and whether lamb is offered for 2026.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-06",
   "verification_method": "auto"
 }

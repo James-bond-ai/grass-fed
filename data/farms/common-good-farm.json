@@ -1,0 +1,71 @@
+{
+  "id": "common-good-farm",
+  "slug": "common-good-farm",
+  "farm_name": "Common Good Farm",
+  "city": "Raymond",
+  "state": "NE",
+  "zip": "68428",
+  "address": "17201 NW 40th St., Raymond, NE 68428",
+  "address_public": true,
+  "website": "https://www.commongoodfarm.com/",
+  "phone": "402.783.9005",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "beef by pre-order",
+    "pork halves, quarters and eighths",
+    "pork cuts",
+    "eggs",
+    "beef tallow",
+    "pork fat"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "our cattle are certified organic, grazed on pasture (grass & hay -- all organic; pasture is certified Biodynamic).",
+    "source_url": "https://www.commongoodfarm.com/certified-organic-eggs--pastured-meats-beef--pork.html"
+  },
+  "certifications": [
+    {
+      "body": "OneCert, Inc.",
+      "program": "usda-organic",
+      "cert_id": "2580002695",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Common Good Farm LLC\" (Raymond, NE), livestock certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "farm-pickup",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Open Harvest, Lincoln (eggs, meat)",
+      "Natural Grocers, Lincoln (eggs)",
+      "The Mercato, Lincoln"
+    ],
+    "source_url": "https://www.commongoodfarm.com/related-links--where-to-buy.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.commongoodfarm.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "Beef order cycle for October 2026 sold out; next pork order cycle December 2026. Eggs by pre-order year round.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Verified 2026-12-06 against the eggs and pastured meats page, Farm Goods, Location and Contact, and Where to Buy pages. Quote confirmed (double hyphen as on page). Beef 100% grass-fed and grazed, finishing not stated; pork pastured on organic grain mixed on farm; hens on organic ration plus forage. Meat by order form during order cycles; eggs on farm by arrangement and at Lincoln stores. Page certified-organic-meat--eggs-organic-eggs-grass-based-pork--beef.html could not be fetched.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

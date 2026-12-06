@@ -1,0 +1,58 @@
+{
+  "id": "finney-ranch-beef",
+  "slug": "finney-ranch-beef",
+  "farm_name": "Finney Ranch Beef",
+  "city": "Mullen",
+  "state": "NE",
+  "zip": "69152",
+  "address_public": true,
+  "website": "https://www.finneyranchbeef.com/",
+  "phone": "(308) 520-2726",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "beef bundles",
+    "dry-aged steaks",
+    "ground beef",
+    "jerky",
+    "beef sticks"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed and grain-finished.",
+    "source_url": "https://www.finneyranchbeef.com/faq/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within 100 miles of Firth, NE ($100 delivery fee)",
+      "within 300 miles of Firth, NE ($250 delivery fee)"
+    ],
+    "local_radius_miles": 300,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "McLean Beef Inc., 3208 S. Lincoln Ave, York, NE (bulk beef pickup)"
+    ],
+    "source_url": "https://www.finneyranchbeef.com/faq/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.finneyranchbeef.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://www.finneyranchbeef.com/",
+  "notes": "Verified 2026-12-06 against homepage, About, FAQ, Shipping Policy, Bulk Beef and Quarter Beef pages. Quote confirmed; cattle raised on the ranch near Mullen and grain-finished. Ships bundles and quarters by UPS Ground within the continental US; sales team based in Firth, NE. Quarter page says bulk orders open for 2026 dates, but the Bulk Beef page still shows sample dates (design preview).",
+  "address": "83872 Windmill Dr., Mullen, NE 69152",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

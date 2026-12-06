@@ -1,0 +1,55 @@
+{
+  "id": "snowball-ranch-organics",
+  "slug": "snowball-ranch-organics",
+  "farm_name": "Snowball Ranch Organics",
+  "city": "Eureka",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://snowballranch.com/",
+  "phone": "775-530-5748",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole American Wagyu beef",
+    "jerky"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass fed and grass finished.",
+    "source_url": "https://snowballranch.com/about-our-beef"
+  },
+  "certifications": [
+    {
+      "body": "CCOF Certification Services, LLC",
+      "program": "usda-organic-pasture",
+      "cert_id": "5561006140",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Snowball Ranch dba Snowball Ranch Organics\" (Eureka, NV), pasture or hay certified; livestock not certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://snowballranch.com/place-your-order"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://snowballranch.com/place-your-order",
+  "data_source": "web-search",
+  "source_url": "https://snowballranch.com/",
+  "notes": "Verified 2026-12-06 against home, About Our Beef, Place Your Order and Contact pages (About Us page errored). Ranch in Eureka, central Nevada; cattle eat range forage or organically grown grass and alfalfa hay from the ranch. Orders by deposit via the Shop Made in Nevada vendor page, phone or email, for Winter 26/27 delivery; no delivery area named. Smaller amounts sold at Great Basin Community Food Coop, Reno. Jerky made by Jerky Junction, Carson City. Site says CCOF certified; organic left to the matcher.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

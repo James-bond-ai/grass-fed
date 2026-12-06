@@ -27,7 +27,7 @@
   ],
   "feeding_claim": {
     "category": "grain-finished",
-    "verbatim": "All Capital Farms beef is grain finished for 240 days at Red Rock Feeding CO in Red Rock, Arizona.",
+    "verbatim": "Capital Farms beef is a product of the USA and our beef is pasture raised, grain finished and harvested in the USA.",
     "source_url": "https://capitalfarms.com/pages/faqs"
   },
   "certifications": [],
@@ -72,11 +72,11 @@
     "source_url": "https://capitalfarms.com/pages/faqs"
   },
   "dairy_products": [],
-  "ordering_url": "https://capitalfarms.com/collections/all",
+  "ordering_url": "https://capitalfarms.com/collections/all-items",
   "data_source": "web-search",
   "source_url": "https://capitalfarms.com/",
-  "notes": "Unpublished 2026-11-15: check whether Capital Farms raises its own cattle. The about page says it sources Corriente cattle from ranching families in the Sierra Madre of Mexico before they come to Arizona, and the FAQ says all beef is grain finished for 240 days at Red Rock Feeding CO, an outside feedlot. Publish only if the site shows the cattle are born or raised on its own Wickenburg area ranch land. Checked the homepage, about, FAQ and fresh delivery pages. The FAQ says the beef is pasture raised and grain finished; the homepage says 200 day grain-finished. Free shipping over $250 to the 13 states listed; shares of 1/8, 1/4, 1/2 and whole beef by pre-order. Butcher shop and headquarters at 410 W Wickenburg Way with posted hours. The homepage lists local delivery to PHX Valley, Prescott, Flagstaff, Tucson, Lake Havasu, Kingman, Laughlin and Bullhead City; the fresh delivery page describes UPS shipping tiers rather than local routes.",
-  "last_verified_at": "2026-11-15",
+  "notes": "Verified 2026-12-06 against the homepage, Our Cattle and FAQ pages. FAQ says it is a working ranch with parcels around Wickenburg, Forepaugh and Cave Creek and owns the steers start to finish; Our Cattle says young Corriente calves are bought from partner ranches such as Los Tunas Cattle Company (Chihuahua, Mexico), graze the Wickenburg rangelands for two years, then are grain finished for 240 days at Red Rock Feeding (homepage says 200 days). Free shipping over $300 to the 13 states listed; local delivery areas from the homepage; 1/8 to whole beef shares; butcher shop at 410 W Wickenburg Way.",
+  "last_verified_at": "2026-12-06",
   "verification_method": "auto",
-  "listing_status": "unpublished"
+  "listing_status": "published"
 }

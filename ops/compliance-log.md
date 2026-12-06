@@ -162,3 +162,6 @@ All 80 reviewed against each farm's own website and the USDA Organic Integrity s
 
 ## 2026-11-29
 - Organic review: 2 rows from new farms, neither the same operation and both records with livestock not certified, so no usda-organic label added; both recorded as reviewed (no). Golden Acres (MN) does not match Windy Acres Farm LLC / Rodney Martin (Sauk Centre), a different name that only shares the town. Wailua Meat Co. (HI) does not match Saiva Siddhanta Church dba Wailua River Noni (Kapaa), a noni grower that only shares the town.
+
+## 2026-12-06
+- Organic review: 1 row. Twogood Farm (NE) possibly matches USDA record Ryan Twogood (Stromsburg, Organic Certifiers, Inc.). Same town and surname, and the farm's site mentions organic hay, but the farm's own site does not name Ryan Twogood, and the record certifies crops only (livestock not certified), so no usda-organic label added; recorded as reviewed (no) without a usda_record link. Matcher also gave The Farm at Glenwood (NJ) usda-organic-pasture automatically.

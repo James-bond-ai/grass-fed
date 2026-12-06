@@ -13,34 +13,53 @@
     "lamb"
   ],
   "products": [
-    "lamb cuts",
+    "leg of lamb",
+    "rack of lamb",
+    "shoulder roast",
+    "ground lamb",
+    "shanks",
+    "stew meat",
+    "kebab",
+    "loin chops",
+    "leg steak",
+    "rib chops",
+    "neck",
+    "lamb organs",
+    "merguez sausage",
+    "bones",
     "lamb boxes"
   ],
   "feeding_claim": {
     "category": "pastured",
-    "verbatim": "Our lambs are raised on pasture from birth to butcher for local restaurants and direct to your kitchen.",
+    "verbatim": "We raise our flock on diverse pastures across Whatcom County",
     "source_url": "https://www.linklandlivestock.com/"
   },
   "certifications": [],
   "sales_channels": [
     "online-order",
-    "restaurants"
+    "farm-pickup",
+    "local-delivery",
+    "farmers-market"
   ],
-  "farmers_markets": [],
+  "farmers_markets": [
+    "Skagit Valley Farmer's Market (seasonal)"
+  ],
   "bulk_shares": false,
   "delivery": {
-    "local_areas": [],
+    "local_areas": [
+      "Whatcom County"
+    ],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [],
     "source_url": "https://www.linklandlivestock.com/"
   },
   "dairy_products": [],
-  "ordering_url": "https://www.linklandlivestock.com/shop",
+  "ordering_url": "https://www.linklandlivestock.com/meat",
   "data_source": "web-search",
   "source_url": "https://eatlocalfirst.org/listing/ferndale/link-land-livestock/",
-  "notes": "Unpublished 2026-11-08: the shop page lists only sheepskins, with no lamb products, prices or availability, although the homepage says lamb is sold by the cut or box. Check that lamb is on sale direct to the public and how buyers receive it (pickup, delivery or shipping). Grazes leased pasture across Whatcom County. Site does not say grass-only, so category is pastured. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still unresolved.",
-  "listing_status": "unpublished",
-  "last_verified_at": "2026-11-08",
+  "notes": "Verified 2026-12-06 against homepage, About and Meat shop page. Lamb cuts, organs and holiday boxes sold online (some cuts sold out), with pickup or delivery throughout Whatcom County and seasonally at the Skagit Valley Farmer's Market; no meat shipping stated (sheepskins ship). Mobile operation grazing about 80 leased acres across Whatcom County, no fixed town. Site does not say grass-only, so category is pastured; restaurants channel dropped as no longer mentioned.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
   "verification_method": "auto"
 }

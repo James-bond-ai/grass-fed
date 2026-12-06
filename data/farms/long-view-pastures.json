@@ -1,0 +1,60 @@
+{
+  "id": "long-view-pastures",
+  "slug": "long-view-pastures",
+  "farm_name": "Long View Pastures",
+  "city": "Arnold",
+  "state": "NE",
+  "zip": "69120",
+  "address": "28985 E Garfield Table Road, Arnold, NE 69120",
+  "address_public": true,
+  "website": "https://www.longviewpastures.com/",
+  "phone": "308-636-8531",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61556944892896"
+  ],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "beef shares",
+    "whole pastured chickens",
+    "chicken parts",
+    "chicken organs and bones",
+    "organic-fed pastured chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cows are never given hormones, vaccines, or antibiotics, and are grass-fed, grass-finished.",
+    "source_url": "https://www.longviewpastures.com/grass-finished-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Arnold/North Platte area",
+      "throughout Nebraska (local and regional delivery dates)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.longviewpastures.com/pastured-chicken"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://cms-wip.unl.edu/ianr/extension/food/buy-fresh/long-view-pastures",
+  "notes": "Verified 2026-12-06 against homepage, Our Story, Grass-Finished Beef (stored copy), Pastured Chicken, Eggs, Shop, FAQ and Contact. Quote confirmed. Cattle get mineral and salt supplements, otherwise forage only; chickens pastured with conventional or organic, corn and soy free feed. September 2026 beef shares sold out (share sizes not stated), cuts listed. On-farm pickup and Nebraska delivery only, no shipping. Markets announced by sign-up, none named.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

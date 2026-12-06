@@ -1,0 +1,59 @@
+{
+  "id": "kingspring-farm",
+  "slug": "kingspring-farm",
+  "farm_name": "Kingspring Farm",
+  "city": "Stockton",
+  "state": "NJ",
+  "zip": "08559",
+  "address_public": true,
+  "address": "21 Hewitt Rd., Stockton, NJ 08559",
+  "website": "https://www.kingspringfarm.com/",
+  "phone": "908-528-3174",
+  "social_urls": [
+    "https://www.facebook.com/kingspringfarm",
+    "https://www.instagram.com/kingspringfarm"
+  ],
+  "species": [
+    "poultry",
+    "eggs",
+    "pork",
+    "beef",
+    "goat"
+  ],
+  "products": [
+    "frozen pasture-raised chicken",
+    "turkeys (Thanksgiving)",
+    "whole ducks",
+    "chicken eggs",
+    "duck eggs",
+    "pork half and whole shares",
+    "beef quarter and half shares",
+    "Boer goats"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "My birds are moved to a fresh patch of grass daily to give them forage as well as keeping them clean.",
+    "source_url": "https://www.kingspringfarm.com/chickens"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.kingspringfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.kingspringfarm.com/",
+  "notes": "Verified 2026-12-06 against homepage, chickens, pork, beef, turkeys and duck pages. Quote confirmed; no feed statement beyond non-medicated, non-organic feed. Pigs raised in a wooded pasture lot; beef described only as Pasture Raised and Finished, 1 to 2 times a year as quarter or half shares; ducks free-range and pastured. Pickup at the farm by call or text only (a home, not a store). Pork page still names a December 2025 processing date; turkeys next for Thanksgiving 2027. Pork contact 908-528-9994.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "d-and-d-beef",
+  "slug": "d-and-d-beef",
+  "farm_name": "D&D Beef",
+  "city": "Herman",
+  "state": "NE",
+  "zip": "",
+  "address_public": false,
+  "website": "https://danddbeef.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/danddbeef/",
+    "https://www.instagram.com/danddbeef/",
+    "https://www.youtube.com/@danddbeef"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "dry-aged steaks",
+    "ground beef",
+    "roasts",
+    "sampler and club boxes",
+    "beef snacks",
+    "quarter, half and whole beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are pasture raised (grass fed) and grain finished.",
+    "source_url": "https://danddbeef.com/pages/how-we-ranch"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Elkhorn",
+      "Blair"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Runza, Elkhorn",
+      "Upgrade PI, Elkhorn",
+      "Omaha Barbell, Omaha",
+      "Scooters, Blair",
+      "Walmart, Fremont",
+      "Butcher pickup for quarter, half and whole shares"
+    ],
+    "source_url": "https://danddbeef.com/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://danddbeef.com/collections/add-ons",
+  "data_source": "state-program",
+  "source_url": "https://cms-wip.unl.edu/ianr/extension/food/buy-fresh/news/member-spotlight-dd-beef",
+  "notes": "Verified 2026-12-06 against How we Ranch, About Us, Beef Shares, Locations and Local Delivery, and Shipping Policy pages. Quote confirmed; grain fed twice a day at finishing with free access to hay. Cattle born and raised on the family ranch in Washington County; town Herman from the UNL Buy Fresh Buy Local spotlight. Ships within the continental US every Tuesday. Quarter, half and whole shares mostly ready July to October, waitlist when sold out; share delivery to Elkhorn and Blair.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

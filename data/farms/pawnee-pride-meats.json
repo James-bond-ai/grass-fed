@@ -1,0 +1,63 @@
+{
+  "id": "pawnee-pride-meats",
+  "slug": "pawnee-pride-meats",
+  "farm_name": "Pawnee Pride Meats",
+  "city": "Steinauer",
+  "state": "NE",
+  "zip": "68441",
+  "address": "71718 617th Ave., Steinauer, NE 68441",
+  "address_public": true,
+  "website": "https://www.pawneepride.com/",
+  "phone": "402-869-2396",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "steakburger",
+    "roasts",
+    "beef brats and summer sausage",
+    "jerky",
+    "beef sticks",
+    "tallow",
+    "organ meats",
+    "whole pastured chickens",
+    "whole pastured turkeys",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are 100% pasture-raised, grass-fed, and grass-finished.",
+    "source_url": "https://www.pawneepride.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Lincoln",
+      "Omaha",
+      "surrounding communities in eastern Nebraska"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.pawneepride.com/retailers.php"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.pawneepride.com/",
+  "resold_note": "Also sells pork from neighboring partner farms (cooperating farmers page names Grain Place Foods), lamb from the Thiltge family's Bluff Creek Farm of Rulo, NE, and bison from Tegtmeier Buffalo.",
+  "notes": "Verified 2026-12-06 against homepage, grass-fed beef page, how to order, more meats and cooperating farmers pages. Quote confirmed; beef never finished on grain. Chickens and turkeys free-range on grassland with non-GMO feed. Order by email or phone, pay at pickup; delivers to group pickup points (not named) in Lincoln, Omaha and surrounding eastern Nebraska about twice a month in summer and monthly in winter; ranch pickup or home delivery by arrangement. Half beef only on request. Farmers market sales described as past. No shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "harding-hill-farm",
+  "slug": "harding-hill-farm",
+  "farm_name": "Harding Hill Farm",
+  "city": "Sunapee",
+  "state": "NH",
+  "zip": "03782",
+  "address_public": true,
+  "address": "524 Stagecoach Road, Sunapee, NH 03782",
+  "website": "https://www.hardinghillfarm.com/",
+  "phone": "(603) 863-6493",
+  "social_urls": [
+    "https://www.facebook.com/hardinghillfarmnh/",
+    "https://www.instagram.com/hardinghillfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "beef sausage",
+    "organs and bones",
+    "half and whole beef",
+    "maple syrup"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "our farm is best suited for them to rotationally graze our pastures throughout the spring, summer, and fall.",
+    "source_url": "https://www.hardinghillfarm.com/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Sunapee Farmers Market, Sunapee Harbor, Saturdays late May to early September"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Sunapee Farmers Market, Ben Mere Park, Sunapee Harbor (seasonal)"
+    ],
+    "source_url": "https://www.hardinghillfarm.com/beefprices-availability"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.hardinghillfarm.com/beefprices-availability",
+  "availability": {
+    "status": "waitlist",
+    "note": "Half and whole beef sold out for 2026 with a waitlist; retail cuts available with several sold out.",
+    "checked_on": "2026-12-06"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.hardinghillfarm.com/",
+  "notes": "Verified 2026-12-06 against Grass Fed Beef, Beef Prices and Availability, Farm Products, About and Events pages. Quote confirmed (part of a sentence). Herd grazes the farm's pastures; hay and baleage in winter; finishing not stated, so grass-fed. Orders by email with pickup at the farm by appointment or at the Sunapee Farmers Market (2026 season). Online shop sells maple syrup, so ordering link points to the beef availability page.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

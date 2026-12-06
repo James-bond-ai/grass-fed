@@ -1,0 +1,65 @@
+{
+  "id": "oak-barn-beef",
+  "slug": "oak-barn-beef",
+  "farm_name": "Oak Barn Beef",
+  "city": "West Point",
+  "state": "NE",
+  "zip": "68788",
+  "address": "706 S. Lincoln St., West Point, NE 68788",
+  "address_public": true,
+  "website": "https://oakbarnbeef.com/",
+  "phone": "402-512-3643",
+  "social_urls": [
+    "https://www.facebook.com/oakbarnbeef",
+    "https://www.instagram.com/oakbarnbeef",
+    "https://x.com/OakBarnBeef",
+    "https://www.youtube.com/channel/UCbXbrQ2Ztkz7XtKaLmPrxFg"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "dry-aged steaks",
+    "ground beef",
+    "beef bundles",
+    "subscription boxes",
+    "jerky and sticks",
+    "tallow",
+    "quarter, half and whole beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "This means the cattle are grass-fed and corn-finished.",
+    "source_url": "https://oakbarnbeef.com/pages/welcome-to-the-family"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within a 60 mile radius of West Point (beef shares, $100 fee)"
+    ],
+    "local_radius_miles": 60,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Oak Barn Beef storefront, 706 S. Lincoln St., West Point (Thu to Sat)",
+      "ASC Locker, West Point (beef shares)"
+    ],
+    "source_url": "https://oakbarnbeef.com/pages/beef-shares"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://oakbarnbeef.com/collections",
+  "data_source": "state-program",
+  "source_url": "https://cms.unl.edu/ianr/extension/food/buy-fresh/oak-barn-beef",
+  "notes": "Verified 2026-12-06 against homepage, Welcome to the Family, Our Promise, FAQs, Beef Shares, Shipping and two blog posts. Quote confirmed; grass-fed then grain-finished on a nutritionist ration with co-op grain. Ships UPS Ground in the continental US and air to Alaska and Hawaii; shares not shipped, delivered within 60 miles for $100 or picked up at the storefront or locker. Herd started on the Unadilla family farm; some calves bought from partner ranches.",
+  "resold_note": "Buys some calves at weaning from partner Nebraska ranches and raises them on its family farm in West Point.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

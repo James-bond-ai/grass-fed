@@ -1,0 +1,63 @@
+{
+  "id": "prairie-creek-farms",
+  "slug": "prairie-creek-farms",
+  "farm_name": "Prairie Creek Farms",
+  "city": "Kellyville",
+  "state": "OK",
+  "zip": "74039",
+  "address_public": true,
+  "website": "https://prairiecreek.farm/",
+  "phone": "(408) 373-5130",
+  "social_urls": [
+    "https://www.facebook.com/share/1D6sHXBZEf/",
+    "https://www.instagram.com/prairiecreekfarms"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "grass-finished beef cuts",
+    "half and whole beef (Cattle Club)",
+    "Berkshire pork",
+    "sausage and bratwurst",
+    "bacon",
+    "whole chicken",
+    "ground chicken",
+    "holiday turkey",
+    "chicken bone broth",
+    "eggs",
+    "tallow and lard"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Prairie Creek Farms 100% Grass Fed and Grass Finished Oklahoma Beef.",
+    "source_url": "https://prairiecreek.farm/store/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://prairiecreek.farm/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://prairiecreek.farm/store",
+  "resold_note": "Also sells milk and cream from Red Ridge Creamery, Roark Acres honey and goods from other Oklahoma vendor partners.",
+  "data_source": "web-search",
+  "source_url": "https://prairiecreek.farm/",
+  "notes": "Verified 2026-12-06 against homepage, About Our Farm, Cattle Club, Cattle Club store, grass-fed beef store, All Products, Vendor Partners and Contact. Quote confirmed. Pork and chicken pastured, labeled corn and soy free. Free home delivery over a minimum to areas shown at sign-up (none named); no 100 mile radius or farm pickup found, so removed. Spring 2027 half and whole beef by deposit. Farmers market page names no markets.",
+  "address": "24962 W 141st Street S, Kellyville, OK 74039",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

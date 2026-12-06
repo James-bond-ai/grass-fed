@@ -1,0 +1,51 @@
+{
+  "id": "naterra-farms",
+  "slug": "naterra-farms",
+  "farm_name": "NaTerra Farms",
+  "city": "David City",
+  "state": "NE",
+  "zip": "68632",
+  "address": "1450 35 1/2 Rd, David City, NE 68632",
+  "address_public": true,
+  "website": "https://www.naterrafarms.com/",
+  "phone": "+1 402 747 0067",
+  "social_urls": [
+    "https://x.com/naterrafarm",
+    "https://www.facebook.com/profile.php?id=61560075339485"
+  ],
+  "species": [
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "free-range chickens",
+    "eggs",
+    "seasonal vegetables and herbs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "free-range eggs from pasture-raised hens",
+    "source_url": "https://www.naterrafarms.com/get-involved-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.naterrafarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://cms-wip.unl.edu/ianr/extension/food/buy-fresh/naterra-farms",
+  "notes": "Unpublished 2026-12-06: confirm the farm currently sells eggs and chickens to the public and how (hours, ordering, pickup). Own site (homepage, Our Products, Get Involved, Our System, Our Identity) only says to buy products directly from the farm, with per-product contact buttons; no prices, hours, order method, markets or delivery, and the site is mostly about education, tours and gardens. Quote confirmed on Our Products (stored copy). BFBL profile lists more species, markets and delivery, not on own site. Uses organic without a stated certification.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

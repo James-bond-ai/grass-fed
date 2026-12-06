@@ -1,0 +1,61 @@
+{
+  "id": "graise-farm",
+  "slug": "graise-farm",
+  "farm_name": "Graise Farm",
+  "city": "Faribault",
+  "state": "MN",
+  "zip": "55021",
+  "address": "16914 Dixon Trail, Faribault, MN 55021",
+  "address_public": true,
+  "website": "https://www.graisefarm.com/",
+  "phone": "507-491-8188",
+  "social_urls": [],
+  "species": [
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "half and whole hog pork shares",
+    "pastured broiler chickens (reservation)",
+    "stew chickens",
+    "stew ducks",
+    "chicken eggs",
+    "duck eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "In the summer and fall months, the pigs are raised on pasture where they graze on a variety of forages and woodlands.",
+    "source_url": "https://www.graisefarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Processor (unnamed) for pork shares"
+    ],
+    "source_url": "https://www.graisefarm.com/new-pork-order-form.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.graisefarm.com/order-today.html",
+  "data_source": "web-search",
+  "source_url": "https://www.graisefarm.com/",
+  "notes": "Verified 2026-12-06 against homepage, Order Today, Eggs page and pork order form. Quote confirmed; pigs on pasture and woodland with certified organic locally milled feed; ducks pasture-raised; laying hens free-range on conventional local feed, flock is the farm's own. Pork shares $4.50/lb hanging weight, picked up at the processor; eggs at the farm by order and at Just Food Co-op, Hy-Vee and Fareway. Farm visits by appointment. No delivery or shipping.",
+  "availability": {
+    "status": "waitlist",
+    "note": "2026 fall pork shares sold out; taking names for a spring 2027 waitlist. Eggs and stew birds still offered.",
+    "checked_on": "2026-12-06"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

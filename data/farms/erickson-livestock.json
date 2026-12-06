@@ -1,0 +1,65 @@
+{
+  "id": "erickson-livestock",
+  "slug": "erickson-livestock",
+  "farm_name": "Erickson Livestock",
+  "city": "Hayes Center",
+  "state": "NE",
+  "zip": "69032",
+  "address_public": true,
+  "website": "https://ericksonlivestock.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "half and whole hogs",
+    "bacon",
+    "pork belly",
+    "sausage",
+    "ham",
+    "ribs",
+    "pork steaks",
+    "roasts",
+    "ham hocks",
+    "pig fat",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "They're pasture-raised, getting to roam and root in the sunshine, supplemented with a well balanced corn and soybean meal.",
+    "source_url": "https://ericksonlivestock.com/practices/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farmers-market",
+    "local-delivery",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [
+    "North Platte Farmers Market, 1501 S Dewey Street, North Platte (Saturdays, June to October)",
+    "Palisade Farmers Market, 114 Main Street, Palisade (Fridays, June to September)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "along I-80 in Nebraska to the Denver, CO area",
+      "into Kansas along I-70"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://ericksonlivestock.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/ericksonlivestock/all",
+  "data_source": "web-search",
+  "source_url": "https://ericksonlivestock.com/",
+  "notes": "Verified 2026-12-06 against homepage, About, Practices, Products and Contact pages. Quote confirmed; pigs pasture-raised with corn and soybean meal. Half and whole hogs offered, so bulk_shares true. Contact page offers shipping within the US and deliveries along I-80 to the Denver area and into Kansas along I-70. Also sells produce and breeding or show animals. Barn2Door store could not be fetched. No phone published.",
+  "address": "36050 road 741A, Hayes Center, NE 69032",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

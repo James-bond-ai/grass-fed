@@ -1,0 +1,63 @@
+{
+  "id": "brough-ranch-beef",
+  "slug": "brough-ranch-beef",
+  "farm_name": "Brough Ranch Beef",
+  "city": "Wells",
+  "state": "NV",
+  "zip": "89835",
+  "address_public": false,
+  "website": "https://www.broughranch.com/",
+  "phone": "775-407-0039",
+  "social_urls": [
+    "https://www.facebook.com/broughranch",
+    "http://instagram.com/broughranchbeef",
+    "https://www.youtube.com/channel/UCPCeSEmQHulOtVwTpXJXPpQ"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Wagyu and Angus quarter, half and whole beef",
+    "hot dogs",
+    "jerky",
+    "tallow",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Both types of cattle graze on grasses beneath the East Humboldt Mountains and are grain finished.",
+    "source_url": "https://www.broughranch.com/blogs/around-the-ranch/face-your-food"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Elko County",
+      "Box Elder County, UT",
+      "Cache County, UT"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.broughranch.com/products/deposit"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.broughranch.com/collections/deposits",
+  "data_source": "web-search",
+  "source_url": "https://www.broughranch.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "Taking custom beef orders for 2027; all cuts and deposits show sold out.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Verified 2026-12-06 against homepage, Beef Deposit, Angus Beef collection, Custom Orders, About, shipping policy and Face your Food post. Quote from the farm's own blog; Angus collection also says finished with a free choice of grain and grass. Ranch in Clover Valley; homepage address is Wells, NV 89835. Quarter, half and whole Angus or Wagyu by $200 deposit; delivery and drop-offs (starting fee $100 outside Elko, Box Elder and Cache counties); pickup at the ranch by appointment. Shipping states not named. Farmers market sales only mentioned historically, removed. Pork deposit offered but origin not stated.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ruby-mountain-nourishing-foods",
+  "slug": "ruby-mountain-nourishing-foods",
+  "farm_name": "Ruby Mountain Nourishing Foods",
+  "city": "Ruby Valley",
+  "state": "NV",
+  "zip": "89833",
+  "address_public": false,
+  "website": "https://rubymountainfoods.com/",
+  "phone": "(775) 934-3222",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "ground beef in 25 lb boxes",
+    "half and whole pastured pigs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grass-fed all the way to finished ensures clean and healthy meats",
+    "source_url": "https://rubymountainfoods.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "refrigerated truck delivery to preset locations (none named), depending on location"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://rubymountainfoods.com/product/1-4-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://rubymountainfoods.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://rubymountainfoods.com/",
+  "notes": "Verified 2026-12-06 against homepage, Our Ranch, About Us, Shop, Contact, 1/4 beef, ground beef and whole pig pages. Quote confirmed. Beef grass-fed to finish on ranch pastures with non-GMO hay; pigs pasture-raised with non-GMO barley. Free 2-day shipping to the contiguous 48 states, or refrigerated truck delivery to preset locations. Beef share deposits still titled 2025; Scout saw affiliate ranches named on the Process page (not reread).",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

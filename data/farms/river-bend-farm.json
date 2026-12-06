@@ -1,0 +1,66 @@
+{
+  "id": "river-bend-farm",
+  "slug": "river-bend-farm",
+  "farm_name": "River Bend Farm",
+  "city": "Far Hills",
+  "state": "NJ",
+  "zip": "",
+  "address_public": true,
+  "address": "25 Branch Road, Far Hills, NJ",
+  "website": "https://rbfangus.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=100080744831896",
+    "https://www.instagram.com/riverbendfarm_angus/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "lamb",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "Angus beef cuts",
+    "Berkshire pork",
+    "lamb",
+    "cow shares",
+    "pork shares",
+    "lamb shares",
+    "pastured chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "they receive small amounts of wholesome grains to achieve the desired amount of marbling and tenderness",
+    "source_url": "https://rbfangus.com/meats/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farmers-market",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Bedminster Farmers Market, River Road Park (Saturdays 9am to 1pm, June to December)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Bedminster Farmers Market, River Road Park (Saturdays 9am to 1pm, June to December)"
+    ],
+    "source_url": "https://rbfangus.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/rbfangus/all",
+  "data_source": "web-search",
+  "source_url": "https://rbfangus.com/",
+  "notes": "Verified 2026-12-06 against homepage, Meats, Contact, Chefs and Gladstone Valley Poultry pages. Quote confirmed. Cattle graze grass and clover but get small amounts of grain for marbling, so grain-finished; lamb pasture-raised; pigs on grain plus scraps and apples. Poultry and eggs raised on the farm by the owners' children (Gladstone Valley) with non-GMO grain. Online orders picked up at the farm store (Fri and Sat) or market. About page did not load; no phone or zip published.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

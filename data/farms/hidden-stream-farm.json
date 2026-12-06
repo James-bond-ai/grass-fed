@@ -1,0 +1,76 @@
+{
+  "id": "hidden-stream-farm",
+  "slug": "hidden-stream-farm",
+  "farm_name": "Hidden Stream Farm",
+  "city": "Elgin",
+  "state": "MN",
+  "zip": "55932",
+  "address": "27079 County Road 25, Elgin MN 55932",
+  "address_public": true,
+  "website": "https://hiddenstreamfarm.com/",
+  "phone": "(507) 876-2304",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "grass-fed beef",
+    "pork",
+    "sausages",
+    "summer sausage",
+    "chicken",
+    "eggs",
+    "meat bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They eat a natural diet of 100% grass, never receiving any grain in their entire life.",
+    "source_url": "https://hiddenstreamfarm.com/our-farming-practices"
+  },
+  "certifications": [
+    {
+      "body": "Midwest Organic Services Association, Inc.",
+      "program": "usda-organic-pasture",
+      "cert_id": "9950009560",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Eric Klein DBA Klein Family Farms\" (Elgin, MN), pasture or hay certified; livestock not certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide",
+    "farmers-market",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Rochester Downtown Farmer's Market, 35 Fairgrounds Ave SE, Rochester (Saturdays; outdoors May to October, inside the Fairgrounds building November to April)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Rochester (farm van)",
+      "Twin Cities (farm van)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Rochester Downtown Farmer's Market (Saturdays)"
+    ],
+    "source_url": "https://hiddenstreamfarm.com/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hiddenstreamfarm.com/store-1",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/hidden-stream-farm/",
+  "resold_note": "Runs a local food hub: also sells lamb (Lambalot Acres), turkey (Ferndale Market), milk and cheese curds (Little Red Dairy) and produce from partner farms.",
+  "notes": "Verified 2026-12-06 against Our Farming Practices, Our Story, Our Partners, Home Delivery, Shop in Person and the Rochester market page. Quote confirmed; beef 100% grass with no grain ever. Pigs (hoop houses), broilers and hens (pastured in warm months) get non-GMO grain and soybean meal feed. Ships to the lower 48; van delivery Rochester and Twin Cities plus an unnamed Speed Dee regional zone. Katy's Eggs are local delivery only. No bulk shares named.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

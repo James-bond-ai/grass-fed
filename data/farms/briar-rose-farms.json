@@ -1,0 +1,74 @@
+{
+  "id": "briar-rose-farms",
+  "slug": "briar-rose-farms",
+  "farm_name": "Briar Rose Farms",
+  "city": "Humboldt",
+  "state": "NE",
+  "zip": "68376",
+  "address": "63034 716 Rd, Humboldt, NE 68376",
+  "address_public": true,
+  "website": "https://briarrosefarms.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "ground beef",
+    "beef patties",
+    "meat sticks",
+    "pork cuts and sausage",
+    "whole and cut-up chicken",
+    "eggs",
+    "raw whole milk",
+    "weekly meat, eggs and bread box"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "All our animals are raised in the open air- grazing on a variety of cool and warm season grasses.",
+    "source_url": "https://briarrosefarms.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farm-pickup",
+    "local-delivery",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Haymarket Farmers Market, Lincoln",
+    "Sunday Farmers Market at College View, Lincoln"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Lincoln",
+      "Omaha",
+      "Nebraska City",
+      "Humboldt",
+      "Table Rock",
+      "Pawnee",
+      "Auburn",
+      "Tecumseh",
+      "Beatrice"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://briarrosefarms.com/contact/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://app.barn2door.com/briarrosefarms/all",
+  "data_source": "state-program",
+  "source_url": "https://cms.unl.edu/ianr/extension/food/buy-fresh/news/member-spotlight-briar-rose-farm",
+  "notes": "Verified 2026-12-06 against homepage, Products, Practices, Contact and Barn2Door product pages. Quote confirmed (Products page). Beef is called grass-fed and grazes cover crops and cornstalks in fall; finishing not stated. Pigs and chickens get non-GMO grain with clabbered milk; hens get grain in winter. Delivers to the listed towns; farm pickup; Haymarket and College View markets in Lincoln. Raw milk is legal only in some states. Beef page still says steaks available spring 2023.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

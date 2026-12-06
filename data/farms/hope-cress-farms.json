@@ -1,0 +1,66 @@
+{
+  "id": "hope-cress-farms",
+  "slug": "hope-cress-farms",
+  "farm_name": "Hope Cress Farms",
+  "city": "Hope",
+  "state": "NJ",
+  "zip": "07844",
+  "address_public": true,
+  "address": "440 Hope Blairstown Rd, Hope, NJ 07844",
+  "website": "https://hopecressfarms.com/",
+  "phone": "201-697-7451",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "beef quarter, half and whole shares",
+    "pork cuts",
+    "sausage",
+    "bacon",
+    "whole chickens",
+    "chicken parts",
+    "chicken eggs",
+    "microgreens",
+    "produce"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "All of our beef is pastured, non gmo, and never given any antibiotics, hormones or steroids.",
+    "source_url": "https://hopecressfarms.com/store/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "online-order",
+    "farm-pickup"
+  ],
+  "farmers_markets": [
+    "Wayne Farmers Market, 475 Valley Rd, Wayne (Saturdays 10 AM to 1 PM, preorder pickup)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Hope Cress Farms farm stand, 440 Hope Blairstown Rd, Hope (Friday preorder pickup 11 AM to 5 PM)",
+      "Wayne Farmers Market, 475 Valley Rd, Wayne (Saturdays 10 AM to 1 PM)"
+    ],
+    "source_url": "https://hopecressfarms.com/locations/hope-cress-farms"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hopecressfarms.com/store",
+  "data_source": "web-search",
+  "source_url": "https://hopecressfarms.com/",
+  "notes": "Verified 2026-12-06 against homepage, About Us, store, beef, shares, chicken and pork pages, farm stand and both pickup location pages. Quote confirmed; beef only described as pastured. Chickens and pork pasture raised and supplemented with non-GMO feed. Weekly preorder pickup at the Hope farm stand (Fridays) and Wayne market (Saturdays) through February 2027. Business address 312 Union Brick Rd, Blairstown 07825. Cream line milk and Thanksgiving turkeys sold but source not stated, left out. Many single cuts sold out.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

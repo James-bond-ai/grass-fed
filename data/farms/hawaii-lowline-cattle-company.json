@@ -20,9 +20,9 @@
     "beef"
   ],
   "feeding_claim": {
-    "category": "unknown",
-    "verbatim": "well-suited to beef production on grass",
-    "source_url": "https://hawaiilowline.com/about-us/"
+    "category": "grass-fed",
+    "verbatim": "The bulls and cows are out on the farm's grass pastures all year-round, eating a natural diet of grass and forage",
+    "source_url": "https://hawaiilowline.com/certified-humane/"
   },
   "certifications": [
     {
@@ -56,8 +56,8 @@
   "ordering_url": "",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/hawaii/ahualoa/beef-1/hawaii-lowline-cattle-company/",
-  "notes": "Unpublished 2026-11-15: check what the mobile store sells and at what prices; the shop page shows no products and the contact page names the mobile store (The Hamakua Harvest, Sundays 9am to 2pm; Mamane Street, Honokaa, Mondays and Wednesdays) without saying it sells beef. Also look for a grass-fed or grass-finished statement on the homepage, which could not be fetched. Checked the about, shop and contact pages: the about page says the family has raised Lowline cattle since 2008 (first calf born 2008) and that the breed suits beef production on grass, with no grain or finishing statement, so the category is unknown. AGW Certified Grassfed and Animal Welfare Approved are kept from the AGW listing page found by the Scout. AGW lists phone 808-896-2140; the farm site shows (808) 896-0883, used here.",
-  "last_verified_at": "2026-11-15",
+  "notes": "Unpublished 2026-11-15: check what the mobile store sells and at what prices; the shop page shows no products and the contact page names the mobile store (The Hamakua Harvest, Sundays 9am to 2pm; Mamane Street, Honokaa, Mondays and Wednesdays) without saying it sells beef. AGW Certified Grassfed and Animal Welfare Approved kept from the AGW listing page. AGW lists phone 808-896-2140; the farm site shows (808) 896-0883, used here. 2026-12-06: feeding resolved from the farm's Certified Humane page (grass pastures year round, grass and forage diet, never on feedlots; no finishing statement, so category grass-fed). Still unresolved: the contact page names the mobile store but no page says it sells beef or gives products or prices (the site says only that its beef is sold only in Hawaii); homepage and AGW listing could not be fetched.",
+  "last_verified_at": "2026-12-06",
   "verification_method": "auto",
   "listing_status": "unpublished"
 }

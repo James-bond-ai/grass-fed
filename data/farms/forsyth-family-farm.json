@@ -1,0 +1,62 @@
+{
+  "id": "forsyth-family-farm",
+  "slug": "forsyth-family-farm",
+  "farm_name": "Forsyth Family Farm",
+  "city": "Gilford",
+  "state": "NH",
+  "zip": "03249",
+  "address_public": true,
+  "address": "300 Gunstock Hill Rd, Gilford, NH 03249",
+  "website": "https://forsythfamilyfarm.grazecart.com/",
+  "phone": "603-750-3975",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61565256480057",
+    "https://www.instagram.com/forsythfamilyfarm/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef cuts",
+    "lamb",
+    "pork",
+    "chicken",
+    "eggs",
+    "vegetables"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cows and sheep are 100% grass-fed, grass finished, meaning their diet is strictly fresh grasses in the summer",
+    "source_url": "https://forsythfamilyfarm.grazecart.com/farming-practices"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "local-delivery",
+    "csa"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://forsythfamilyfarm.grazecart.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://forsythfamilyfarm.grazecart.com/store",
+  "resold_note": "Online store also sells raw milk dairy, cheese, seafood, mushrooms, cider, baked goods and other goods from other local farms and businesses.",
+  "data_source": "web-search",
+  "source_url": "https://forsythfamilyfarm.grazecart.com/",
+  "notes": "Verified 2026-12-06 against homepage, Farming Practices, CSA, About Us and store. Quote confirmed (sentence continues with home-grown hay in winter). Pigs forest raised and chickens pastured, both with non-GMO grain. Farm store Fri 2 to 5 and Sat 10 to 2; online store with farm pickup, unnamed pickup locations and Friday home delivery (area not stated). Store lists Thanksgiving turkeys but the site does not say they are raised on the farm, so turkey left out.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

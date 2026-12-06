@@ -1,0 +1,67 @@
+{
+  "id": "paradise-farm-nh",
+  "slug": "paradise-farm-nh",
+  "farm_name": "Paradise Farm",
+  "city": "Lyndeborough",
+  "state": "NH",
+  "zip": "",
+  "address_public": true,
+  "address": "468 Center Road, Lyndeborough, NH",
+  "website": "https://paradisefarmnh.com/",
+  "phone": "603-345-0860",
+  "social_urls": [
+    "https://www.facebook.com/paradisefarmnh"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "goat",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-goat"
+  ],
+  "products": [
+    "Scottish Highland beef cuts",
+    "lamb",
+    "goat meat",
+    "pork",
+    "chicken",
+    "turkey",
+    "chicken, duck and turkey eggs",
+    "goat milk",
+    "raw honey",
+    "apples",
+    "goat milk soap",
+    "yarn"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "They are raised without antibiotics or growth hormones and live on grass (hay), water,and sunshine alone.",
+    "source_url": "https://paradisefarmnh.com/grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://paradisefarmnh.com/winter-farmers-markets-schedule-20142015/"
+  },
+  "dairy_products": [
+    "milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.nhmagazine.com/the-best-places-to-find-grass-fed-beef-in-nh/",
+  "notes": "Verified 2026-12-06 against homepage, grass-fed beef, pasture-raised pork, chicken/turkey/duck, lamb and goat, other products, outdoor markets and Holidays 2025 pages. Quote confirmed. Highland cattle grazed and fed grass and hay only, butchered at 3 years or older; pigs fed non-GMO grain, the farm's fruit and organic dairy. Farm store at 468 Center Road open year round by arrangement with Wayne; no longer attends outdoor markets. Product pages dated 2014 and 2015 (prices may be old), but homepage mentions 2026. Goat milk not stated raw. No ZIP published.",
+  "resold_note": "Also sells maple syrup, jams and jellies, beeswax candles and seasonal fruit whose origin the site does not state.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

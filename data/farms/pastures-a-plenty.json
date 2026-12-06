@@ -1,0 +1,62 @@
+{
+  "id": "pastures-a-plenty",
+  "slug": "pastures-a-plenty",
+  "farm_name": "Pastures A Plenty",
+  "city": "Kerkhoven",
+  "state": "MN",
+  "zip": "56252",
+  "address_public": true,
+  "website": "https://pasturesaplenty.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "pork",
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "heritage pork",
+    "grass-fed beef",
+    "chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "100% grassfed beef, raised on our organic pastureland by our family",
+    "source_url": "https://pasturesaplenty.com/products/"
+  },
+  "certifications": [
+    {
+      "body": "Midwest Organic Services Association, Inc.",
+      "program": "usda-organic-pasture",
+      "cert_id": "9950004355",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Pastures A Plenty Farm LLP\" (Kerkhoven, MN), pasture or hay certified; livestock not certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "online-order",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://pasturesaplenty.com/find-us/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/32EV9/all",
+  "data_source": "web-search",
+  "source_url": "https://pasturesaplenty.com/",
+  "notes": "Verified 2026-12-06 against homepage, About, Products, Find Us and Contact Us. Quote confirmed. Family farm with hogs (sows graze pasture with reduced grain; hogs get farm-grown corn and grain), grass-fed beef, free range chickens and eggs. Sold online via Barn2Door (shop not readable by fetch, so bulk, pickup and delivery unchecked) and at about 20 Minnesota co-ops and markets (Mississippi Market, Linden Hills Co-op, Lakewinds, Duluth Whole Foods Co-op, Kadejan Market and others) and local restaurants. No phone published. Mentions organic pastureland; run the organic match script.",
+  "address": "4077 110th Ave NE, Kerkhoven, MN 56252",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

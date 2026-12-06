@@ -1,0 +1,60 @@
+{
+  "id": "park-ranch-meats",
+  "slug": "park-ranch-meats",
+  "farm_name": "Park Ranch Meats",
+  "city": "Minden",
+  "state": "NV",
+  "zip": "89423",
+  "address": "1569 US Highway 395 N, Minden, NV 89423",
+  "address_public": true,
+  "website": "https://parkranchmeats.com/",
+  "phone": "(775) 781-9719",
+  "social_urls": [
+    "https://www.instagram.com/parkranchmeats/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter and half beef",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "weekend beef boxes",
+    "tallow goods"
+  ],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "Produce feed for our cattle",
+    "source_url": "https://parkranchmeats.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "restaurants",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://parkranchmeats.com/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://parkranchmeats.com/storefront",
+  "data_source": "web-search",
+  "source_url": "https://parkranchmeats.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "Bulk quarter and half beef by waitlist; online shop returning soon.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Unpublished 2026-12-06: the Scout's quote (Grass Fed & Grain Finished) no longer appears on the homepage, about, storefront, FAQ, what-we-do or harvesting pages; the only wording is the slogans pasture to plate and Pasture, Process, Plate. A Fall 2025 Edible Reno-Tahoe article says the cattle are grass-fed and finished on spent brewery grain, but the farm's own site gives no feeding statement. Check the site for grass or pasture feeding wording (category likely grain-finished) and whether pork is its own. Retail store Tue to Sat 11am to 6pm; standard cut quarter and half beef by waitlist; local pickup only, delivery and shipping planned. /shop and /our-partners failed to load.",
+  "resold_note": "Also sells pork, chicken, honey and seasonings whose source the site does not state.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

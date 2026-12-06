@@ -1,0 +1,63 @@
+{
+  "id": "huntoon-farm",
+  "slug": "huntoon-farm",
+  "farm_name": "Huntoon Farm",
+  "city": "Danbury",
+  "state": "NH",
+  "zip": "03230",
+  "address_public": true,
+  "address": "46 Huntoon Road, Danbury, NH 03230",
+  "website": "https://huntoonfarm.com/",
+  "phone": "603-768-5579",
+  "social_urls": [
+    "https://www.facebook.com/huntoonfarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "pork",
+    "chicken",
+    "turkey",
+    "eggs",
+    "baked goods",
+    "pot pies",
+    "frozen meals"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Beef grass finished",
+    "source_url": "https://huntoonfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Danbury Winter Farmers Market (1st Saturday, Nov to May)",
+    "Wilmot Farmers Market (Saturdays, late June to September)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Local Foods Plymouth online market, Thursday pickup in Plymouth"
+    ],
+    "source_url": "https://huntoonfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://huntoonfarm.com/",
+  "notes": "Unpublished 2026-12-06: farm content looks real (Hereford Angus beef grass finished and rotationally grazed, Idaho Pasture Pig crosses, cage-free layers; winter Saturday hours; Danbury Winter and Wilmot markets; Local Foods Plymouth pickup), quote \"Beef grass finished\" confirmed on homepage. Held because the site nav carries an injected link to a darknet market site and template placeholder pages; recheck that the site is cleaned up and maintained, and that market and hours info is current (no year given). Phone 603-768-5579 from own site; Visit NH lists 603-738-5579.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

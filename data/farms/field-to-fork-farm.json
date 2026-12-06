@@ -1,0 +1,58 @@
+{
+  "id": "field-to-fork-farm",
+  "slug": "field-to-fork-farm",
+  "farm_name": "Field To Fork Farm",
+  "city": "Chester",
+  "state": "NH",
+  "zip": "03036",
+  "address_public": true,
+  "address": "522 Haverhill Road, Chester, NH 03036",
+  "website": "https://www.fieldtoforkfarm.com/",
+  "phone": "603 548 4331",
+  "social_urls": [
+    "https://www.instagram.com/field2forkfarm/",
+    "https://www.facebook.com/field2forkfarm/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "ground beef",
+    "beef shanks",
+    "marrow bones",
+    "bacon",
+    "ground pork",
+    "sausage",
+    "pork chops",
+    "pork roasts",
+    "honey",
+    "maple syrup"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our animals are free range and fed organic grains (chickens and pigs - beef are all grass fed).",
+    "source_url": "https://www.fieldtoforkfarm.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.fieldtoforkfarm.com/visit"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://newhampshirefarms.net/farm-profiles/field-to-fork-farm-chester-nh/",
+  "notes": "Verified 2026-12-06 against FAQ, About, Farm Products and Visit pages. Quote confirmed; beef exclusively grass fed (Devon herd, own hay), pork pastured and fed organic grains. Sold from the Little Farm Shop at the farm; call ahead. Farm shop page failed to load. Eggs and chickens mentioned but not offered for sale. Self-described organic, no certifier named.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

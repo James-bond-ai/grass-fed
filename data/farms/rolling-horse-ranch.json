@@ -1,0 +1,48 @@
+{
+  "id": "rolling-horse-ranch",
+  "slug": "rolling-horse-ranch",
+  "farm_name": "Rolling Horse Ranch",
+  "city": "Fallon",
+  "state": "NV",
+  "zip": "89406",
+  "address": "4405 Schurz Hwy, Fallon, NV 89406",
+  "address_public": true,
+  "website": "https://www.rollinghorseranch.com/",
+  "phone": "775-294-5560",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We specialize in raising grass fed / grass finished beef, hay, chicken eggs and children.",
+    "source_url": "https://www.rollinghorseranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": [],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.rollinghorseranch.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.rollinghorseranch.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Sold out of beef until Fall 2027; deposits taken for half and whole beef.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Unpublished 2026-12-06: check how buyers collect half and whole beef (farm pickup, processor or delivery); single-page site gives none, so no sales channel can be set. Quote confirmed; cattle not grain finished, eat ranch-grown grass and alfalfa; beef sold by hanging weight with deposits, butchered locally, sold out until Fall 2027. Eggs named but no egg sales details.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "hd-beef-works",
+  "slug": "hd-beef-works",
+  "farm_name": "HD Beef Works",
+  "city": "Northfield",
+  "state": "MN",
+  "zip": "55057",
+  "address": "6320 Chester Avenue, Northfield, MN 55057",
+  "address_public": true,
+  "website": "https://hdbeefworks.ipage.com/",
+  "phone": "952-461-3991",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "quarter and half beef",
+    "beef packages",
+    "ground beef",
+    "beef patties",
+    "steaks",
+    "roasts",
+    "brats",
+    "beef sticks",
+    "summer sausage",
+    "organ meats",
+    "bones",
+    "half and whole hogs",
+    "pork cuts",
+    "chicken"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We feed and finish all of our beef on fresh grown perennial natural grasses.",
+    "source_url": "https://hdbeefworks.ipage.com/about-us.html"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Odenthal Meats, New Prague, MN (quarters and halves)"
+    ],
+    "source_url": "https://hdbeefworks.ipage.com/faq.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hdbeefworks.ipage.com/meat-store.html",
+  "data_source": "web-search",
+  "source_url": "https://hdbeefworks.ipage.com/about-us.html",
+  "notes": "Verified 2026-12-06 against homepage, About Us, FAQ, Meat Pricing and Meat Store. Quote confirmed; homepage says 100% grass fed from start to finish. Pickup only (by appointment at the farm; quarters and halves at Odenthal Meats in New Prague); no delivery or shipping. Pricing dated September 1, 2026; pork and chicken by deposit, feeding not described. Site claims AGA certification; an AGA directory entry exists (web.americangrassfed.org/Beef/HD-Beef-Works-729) but could not be fetched, so no certification added.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

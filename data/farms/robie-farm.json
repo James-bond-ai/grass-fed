@@ -1,0 +1,68 @@
+{
+  "id": "robie-farm",
+  "slug": "robie-farm",
+  "farm_name": "Robie Farm",
+  "city": "Piermont",
+  "state": "NH",
+  "zip": "03779",
+  "address_public": true,
+  "address": "25 Route 10, Piermont, NH 03779",
+  "website": "https://robiefarmnh.com/",
+  "phone": "603-272-4872",
+  "social_urls": [
+    "https://www.instagram.com/robiefarm/",
+    "https://www.youtube.com/@RobieFarm"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef cuts",
+    "whole, half and quarter beef",
+    "pork cuts",
+    "whole, half and quarter pork",
+    "chicken",
+    "raw milk",
+    "raw cream",
+    "farmstead raw milk cheese"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "The herd grazes on lush pasture through spring and fall, then enjoys high-quality hay and protein-rich grains through winter",
+    "source_url": "https://robiefarmnh.com/our-products"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "throughout the Northeast United States (online orders of eligible farm products)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://robiefarmnh.com/shop"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cream",
+    "cheese"
+  ],
+  "ordering_url": "https://robiefarmstorenh.myshopify.com",
+  "resold_note": "Also sells rabbit, lamb, duck and veal from a cooperative of local farmers, plus honey, coffee, maple syrup and other goods from local producers.",
+  "data_source": "web-search",
+  "source_url": "https://newhampshirefarms.net/farm-profiles/robie-farm-piermont-nh/",
+  "notes": "Verified 2026-12-06 against homepage, Our Products, Shop, Farm Store and About Us. Quote confirmed. Beef grazes spring to fall with hay and grain in winter; site calls meats grass-fed, grain-finished. Pigs on grain ration; pastured chickens with grain. Raw milk and cream (not pasteurized) sold at the farm store; raw milk sales are legal only in some states. Eggs not confirmed as own, so removed. Online orders for pickup or delivery in the Northeast; no states named.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

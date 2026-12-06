@@ -1,0 +1,60 @@
+{
+  "id": "twogood-farm",
+  "slug": "twogood-farm",
+  "farm_name": "Twogood Farm",
+  "city": "Stromsburg",
+  "state": "NE",
+  "zip": "68666",
+  "address_public": true,
+  "website": "https://twogoodfarm.com/",
+  "phone": "(402) 764-0099",
+  "social_urls": [
+    "https://www.facebook.com/TwogoodGrassFedBeef/",
+    "https://www.instagram.com/twogoodgrassfedbeef/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef shares",
+    "bundle boxes",
+    "beef tallow",
+    "tallow balm"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass-fed and grass-finished.",
+    "source_url": "https://twogoodfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Wahoo Locker, Wahoo",
+      "The Meat Hook, Polk"
+    ],
+    "source_url": "https://twogoodfarm.com/beef-shares/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/twogoodfarm/all",
+  "data_source": "web-search",
+  "source_url": "https://twogoodfarm.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Sold out for 2026; taking names for 2027 beef shares.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Verified 2026-12-06 against homepage, About, Beef Shares, Our Tallow and Contact. Quote confirmed; cattle born and grazed on the farm, never given grain, organic hay in winter. Shares picked up at Wahoo Locker or The Meat Hook (Polk). Site says it ships on Mondays but names no area, so shipping left empty. Barn2Door shop not readable. Visits by appointment only.",
+  "address": "12436 M Road, Stromsburg, NE 68666",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

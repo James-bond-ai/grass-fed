@@ -1,0 +1,56 @@
+{
+  "id": "402-beef-company",
+  "slug": "402-beef-company",
+  "farm_name": "402 Beef Company",
+  "city": "Spencer",
+  "state": "NE",
+  "zip": "68777",
+  "address_public": true,
+  "website": "https://402beefco.com/",
+  "phone": "(402) 340-4171",
+  "social_urls": [
+    "https://www.facebook.com/402beef"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "steaks",
+    "roasts",
+    "ground beef and patties",
+    "brisket",
+    "hot dogs",
+    "jerky",
+    "oxtail",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "All of our beef is Black Angus, Nebraska raised and finished, under 15 months of age, pasture-raised and grain finished.",
+    "source_url": "https://402beefco.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://402beefco.com/about/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/402beefco/all",
+  "data_source": "web-search",
+  "source_url": "https://402beefco.com/",
+  "address": "49104 894th Road, Spencer, NE 68777",
+  "notes": "Verified 2026-12-06 against homepage, About, Products and Contact pages; Barn2Door shop refused. Quote confirmed. Grass-fed May to October, then farm-grown hay and grain; grain finished, under 15 months. Ships to your door in 50 states. Contact page offers pickup and delivery but gives no places, so left empty. Bacon sold, source not stated, left out. Address and phones (Cody and Kristi) from the Contact page.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

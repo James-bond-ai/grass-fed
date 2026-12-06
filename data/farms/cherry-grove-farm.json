@@ -1,0 +1,72 @@
+{
+  "id": "cherry-grove-farm",
+  "slug": "cherry-grove-farm",
+  "farm_name": "Cherry Grove Farm",
+  "city": "Lawrenceville",
+  "state": "NJ",
+  "zip": "08648",
+  "address_public": true,
+  "address": "3200 Lawrenceville Rd., Lawrenceville, NJ 08648",
+  "website": "https://www.cherrygrovefarm.com/",
+  "phone": "(609) 219-0053",
+  "social_urls": [
+    "https://www.instagram.com/cherrygrovefarm",
+    "https://www.facebook.com/cherrygrovefarm/"
+  ],
+  "species": [
+    "dairy-cow",
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "farmstead cheeses",
+    "raw milk cheeses",
+    "grass-fed beef",
+    "whey-fed pork",
+    "sausage",
+    "bacon",
+    "eggs",
+    "prepared foods",
+    "CSA boxes"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our cows are as close to 100% grass-fed as we can manage in a four-season environment",
+    "source_url": "https://www.cherrygrovefarm.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "csa",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [
+    "Schuylkill River Park Farmers Market, Philadelphia, PA",
+    "Rittenhouse Market, Philadelphia, PA (Tuesdays, year round)",
+    "Princeton Farmers Market, Princeton, NJ (Thursdays)",
+    "West Windsor Community Farmers Market, West Windsor, NJ (1st and 3rd Saturdays, December to April)",
+    "Highland Park Market, Highland Park, NJ (Fridays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.cherrygrovefarm.com/shipping-order-services"
+  },
+  "dairy_products": [
+    "cheese"
+  ],
+  "ordering_url": "https://www.cherrygrovefarm.com/shop",
+  "resold_note": "Farm store also sells eggs from local farmers and goods from other local producers.",
+  "data_source": "web-search",
+  "source_url": "https://www.cherrygrovefarm.com/",
+  "notes": "Verified 2026-12-06 against FAQ, homepage, Our Products, About the Farm, Shop, CSA and Shipping Services pages. Quote confirmed; FAQ adds farm-grown winter hay and a little non-GMO supplemental feed, kept as grass-fed. Beef given fresh grass daily; pigs fed cheesemaking whey. Eggs from own pasture-raised hens. Only cheese is shipped (UPS Ground, area not stated, so ships_to left empty); meat sold in farm store and CSA. No fluid milk sold.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

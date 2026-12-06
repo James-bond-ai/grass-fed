@@ -1,0 +1,68 @@
+{
+  "id": "archway-farm",
+  "slug": "archway-farm",
+  "farm_name": "Archway Farm",
+  "city": "Keene",
+  "state": "NH",
+  "zip": "03431",
+  "address_public": true,
+  "address": "183 Arch St, Keene, NH 03431",
+  "website": "https://www.archway.farm/",
+  "phone": "(603) 352-3198",
+  "social_urls": [
+    "https://facebook.com/archwayfarm",
+    "http://instagram.com/archwayfarm"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "pork cuts",
+    "bacon",
+    "ham",
+    "sausages",
+    "whole and half hogs",
+    "beef cuts",
+    "half cow and quarter or eighth cow shares",
+    "chicken",
+    "monthly meat share"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Your LOCAL source for pasture raised pork, chicken, beef, and lamb products.",
+    "source_url": "https://www.archway.farm/farm-store/"
+  },
+  "certifications": [
+    {
+      "program": "awa",
+      "evidence_url": "https://agreenerworld.org/agw-listings/united-states/new-hampshire/keene/pork-1/archway-farm/",
+      "verified_on": "2026-12-06"
+    }
+  ],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farm-pickup",
+    "csa"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.archway.farm/whole-animals/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.archway.farm/shop/",
+  "resold_note": "Also sells lamb from Five Sigma Farm and Morse Brook Farm, eggs from Five Sigma Farm, and other local foods at its store; store posts have listed beef from other farms too.",
+  "data_source": "web-search",
+  "source_url": "https://www.archway.farm/",
+  "notes": "Verified 2026-12-06 against Farm Store, homepage, About Us, Ordering Custom Cut Meat, Cow Shares and Custom Beef pages. Quote confirmed. Farrow-to-finish AWA pigs, summer pasture chickens, and own beef finished on fields around West Keene, so beef added. Lamb is from partner farms. Self-serve store open daily 9 to 7; whole and half animals picked up at the farm. AGW listing confirms Animal Welfare Approved for pork.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

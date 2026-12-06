@@ -1,0 +1,50 @@
+{
+  "id": "heusel-acres",
+  "slug": "heusel-acres",
+  "farm_name": "Heusel Acres",
+  "city": "Lake City",
+  "state": "MN",
+  "zip": "55041",
+  "address": "67255 386th Ave, Lake City, MN 55041",
+  "address_public": true,
+  "website": "https://heuselacres.com/",
+  "phone": "(763) 268-9722",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "whole, half and quarter beef",
+    "whole and half hogs",
+    "beef tallow balm"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "our cattle enjoy lush pastures in the summer months, hay in the winter and supplemental corn throughout the year",
+    "source_url": "https://heuselacres.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Meat picked up directly from the processor"
+    ],
+    "source_url": "https://heuselacres.com/meat-orders"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://heuselacres.com/meat-orders",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/heusel-acres",
+  "notes": "Unpublished 2026-12-06: homepage and Products page returned server errors on every try, so the feeding quote (pasture in summer, hay in winter, supplemental corn year round; pigs mainly grain) and the percentage vs grain-finished category could not be confirmed. Meat Orders page read: beef whole, half or quarter and pork whole or half, 2026 beef dates January 8 and June, pork September 2026, meat picked up from the processor 10 to 14 days after processing. Contact page confirms address and phone. Recheck homepage quote and current processing dates.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

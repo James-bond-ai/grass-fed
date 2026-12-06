@@ -1,0 +1,51 @@
+{
+  "id": "vernon-valley-farm",
+  "slug": "vernon-valley-farm",
+  "farm_name": "Vernon Valley Farm",
+  "city": "Vernon",
+  "state": "NJ",
+  "zip": "07461",
+  "address_public": true,
+  "address": "99 Sand Hill Road, Vernon, NJ 07461",
+  "website": "https://www.vernonvalleyfarm.com/",
+  "phone": "973-209-4829",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef quarters, halves and wholes",
+    "beef cuts",
+    "pork sides and wholes",
+    "pork cuts",
+    "vegetables"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "In the winter, we feed grass hay to our cows",
+    "source_url": "http://www.vernonvalleyfarm.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "http://www.vernonvalleyfarm.com/grass-fed-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.vernonvalleyfarm.com/",
+  "notes": "Unpublished 2026-12-06: confirm the farm still sells meat. Site shows grass-fed beef (quarter, half, whole and cuts, pickup at the farm, no shipping) and pastured pork, but footer is 2022, news posts are undated, share prices appear unchanged, and no 2025 or 2026 activity was found. Cattle grazed on daily moved pasture and fed grass hay in winter; finishing not stated. Pages say both Vernon and Sussex, NJ 07461.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

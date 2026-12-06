@@ -1,0 +1,46 @@
+{
+  "id": "buckledown-farm",
+  "slug": "buckledown-farm",
+  "farm_name": "BuckleDown Farm",
+  "city": "Francestown",
+  "state": "NH",
+  "zip": "03043",
+  "address_public": true,
+  "address": "85 Palmer Rd, Francestown, NH 03043",
+  "website": "https://buckledownfarm.com/",
+  "phone": "603-546-5835",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef shares",
+    "Galloway beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "The cows are grass fed their entire lives.",
+    "source_url": "https://buckledownfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://buckledownfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.nhfarmbureau.org/agriculture/meat_listing/",
+  "notes": "Verified 2026-12-06 against homepage (cattle, purchase, contact sections); beef cuts page found by search. Quote confirmed; homepage also says grain fillers are never used. Galloway beef sold only as whole, half and quarter shares at $8.50 per pound hanging weight with a $300 deposit; ordered by phone, email or form and picked up at the farm. No delivery or shipping stated.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

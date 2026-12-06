@@ -1,0 +1,59 @@
+{
+  "id": "hometown-hills-farm",
+  "slug": "hometown-hills-farm",
+  "farm_name": "Hometown Hills Farm",
+  "city": "Wantage",
+  "state": "NJ",
+  "zip": "",
+  "address_public": true,
+  "address": "295 Rt 284, Wantage, NJ",
+  "website": "https://hometownhillsfarm.com/",
+  "phone": "(973) 721-7772",
+  "social_urls": [
+    "https://www.facebook.com/hometownhillsfarm",
+    "https://www.instagram.com/hometownhillsfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef starter pack",
+    "quarter cow",
+    "half cow",
+    "whole cow"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grass-Fed & Grass-Finished cattle raised on lush, pesticide-free pastures",
+    "source_url": "https://hometownhillsfarm.com/grass-fed-beef-shares-for-morris-county-nj/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Edgewater, NJ pickup spot"
+    ],
+    "source_url": "https://hometownhillsfarm.com/grass-fed-beef-shares-for-morris-county-nj/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hometownhillsfarm.com/orders/",
+  "data_source": "web-search",
+  "source_url": "https://hometownhillsfarm.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Orders page says the farm is currently sold out and not accepting new orders.",
+    "checked_on": "2026-12-06"
+  },
+  "notes": "Verified 2026-12-06 against homepage, About Us, Packages, Morris County shares page, Orders, FAQ and Contact. Quote from the Morris County page; About Us says cattle eat only grass, not grain. Beef only: starter pack, quarter, half, whole cow with deposit. Pickup at the farm in Wantage or in Edgewater; FAQ says delivery is not generally offered. Currently sold out. Phone from the Contact page; no zip printed on body text.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

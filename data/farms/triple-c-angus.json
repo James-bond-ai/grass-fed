@@ -1,0 +1,66 @@
+{
+  "id": "triple-c-angus",
+  "slug": "triple-c-angus",
+  "farm_name": "Triple C Angus",
+  "city": "Pilesgrove",
+  "state": "NJ",
+  "zip": "08098",
+  "address_public": true,
+  "address": "110 Old Salem Rd, Pilesgrove, NJ 08098",
+  "website": "https://triplecangus.com/",
+  "phone": "856-437-0515",
+  "social_urls": [
+    "https://www.facebook.com/TripleCFarmAngusLLC/",
+    "https://www.instagram.com/triplecangusllc/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "Black Angus beef cuts",
+    "beef shares",
+    "Berkshire pork",
+    "pork shares",
+    "sausage",
+    "bacon",
+    "scrapple",
+    "chicken cuts",
+    "holiday roasts"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "transitioned to a grain based diet for the 3-4 month finishing phase.",
+    "source_url": "https://triplecangus.com/pages/our-story"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Margate, NJ (Thursdays, 2026 schedule)",
+    "Brigantine, NJ (Saturdays, 2026 schedule)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Cherry Lane (note at checkout)"
+    ],
+    "source_url": "https://triplecangus.com/pages/cherry-lane-vendor"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://triplecangus.com/collections/all",
+  "resold_note": "Store also sells bread and baked goods from Swedesboro Breads, Blackbird Local and other bakeries, plus eggs, cheese and provisions of unstated origin.",
+  "data_source": "web-search",
+  "source_url": "https://triplecangus.com/",
+  "notes": "Verified 2026-12-06 against home, Our Story, All Products, Beef Shares, Chicken Cuts, Farmers Market and Cherry Lane pages. Cattle on a pasture and forage based diet, then grain for a 3 to 4 month finish; homepage calls the chicken pasture-raised. Farm store open daily; online orders are pickup only, no shipping. Beef share 1/8 to whole currently out of stock; pork share listed. Cherry Lane pickup location not explained.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "rust-hill-ranch",
+  "slug": "rust-hill-ranch",
+  "farm_name": "Rust Hill Ranch",
+  "city": "Franconia",
+  "state": "MN",
+  "zip": "55074",
+  "address_public": false,
+  "website": "https://rusthill.com/",
+  "phone": "(651) 237-2195",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "quarter beef",
+    "whole lamb",
+    "whole, half and quarter hogs",
+    "pork bundles",
+    "pre-order pastured chicken",
+    "chicken soup bones",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grassfed and grass-finished beef are rotated onto fresh pasture every 2-3 days",
+    "source_url": "https://rusthill.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://rusthill.com/store",
+  "data_source": "state-program",
+  "source_url": "https://minnesotagrown.com/member/rust-hill-ranch/",
+  "notes": "Verified 2026-12-06 against homepage, About, Store, quarter beef, hog and chicken store pages and Contact. Quote confirmed. Beef grassfed and grass-finished on rotated pasture; lamb grassfed; pigs forest-raised; chickens pastured in mobile coops. Quarter beef (Fall 2026) sold out; hogs for Spring 2027, lamb, chicken pre-order and eggs listed. No pickup, delivery or shipping details on any page, so only online-order.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}

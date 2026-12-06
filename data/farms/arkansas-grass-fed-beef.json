@@ -56,10 +56,10 @@
   "availability": {
     "status": "waitlist",
     "note": "Limited supply; the farm says nothing is available until January or later.",
-    "checked_on": "2026-11-08"
+    "checked_on": "2026-12-06"
   },
-  "notes": "Unpublished 2026-11-08: Farm page says cattle are selected from a few partner ranchers and arrive at the farm, while other text says born and raised on the farm; check what share of the cattle is bought in. Homepage also says cattle are now getting grains, while other pages say only grass fed and grass finished and list wheat, rye and oats as winter pasture; check whether grain is fed before setting the category. Category kept cautious at grass-fed. Delivery charged at an hourly drive-time rate. Homepage says it can ship anywhere, delivery page says it will not ship by carrier, so no shipping recorded. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still unresolved.",
+  "notes": "Unpublished 2026-11-08: Farm page says cattle are selected from a few partner ranchers and arrive at the farm, while other text says born and raised on the farm; check what share of the cattle is bought in. Homepage also says cattle are now getting grains, while other pages say only grass fed and grass finished and list wheat, rye and oats as winter pasture; check whether grain is fed before setting the category. Category kept cautious at grass-fed. Delivery charged at an hourly drive-time rate. Homepage says it can ship anywhere, delivery page says it will not ship by carrier, so no shipping recorded. 2026-11-15: site unreachable. 2026-12-06: homepage still says the cattle are now getting grains and also says the cows are fed only grass; Farm page still says cattle are selected from a few partners and also born and raised on the farm, so neither concern resolved. Homepage now says it ships to Arkansas, Louisiana and Texas, but the Delivery page still says it will not ship through a carrier, so no shipping recorded. Still nothing available until January or later.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-06",
   "verification_method": "auto"
 }

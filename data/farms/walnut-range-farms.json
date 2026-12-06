@@ -1,0 +1,61 @@
+{
+  "id": "walnut-range-farms",
+  "slug": "walnut-range-farms",
+  "farm_name": "Walnut Range Farms",
+  "city": "Alma",
+  "state": "NE",
+  "zip": "68920",
+  "address": "11305 US Highway 136, Alma, NE 68920",
+  "address_public": true,
+  "website": "https://walnutrangefarms.com/",
+  "phone": "(308) 920-1275",
+  "social_urls": [
+    "https://www.facebook.com/WalnutRangeFarms/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "dry-aged beef cuts",
+    "ground beef",
+    "jerky",
+    "suet (tallow)",
+    "beef bundles",
+    "quarter beef",
+    "pork cuts",
+    "bacon",
+    "lard"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Dry aged, vacuum sealed, grass fed and finished beef",
+    "source_url": "https://walnutrangefarms.com/shopping-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "South Central NE",
+      "Central NE",
+      "Lincoln area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://walnutrangefarms.com/shopping-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://walnutrangefarms.com/shopping-beef/",
+  "data_source": "state-program",
+  "source_url": "https://cms.unl.edu/ianr/extension/food/buy-fresh/walnut-range-farms",
+  "notes": "Verified 2026-12-06 against homepage, Shop Beef, Our Story, Why Grass Finished Beef, Shipping and Handling, Contact and pork category. Cattle raised on native range then finished on warm season forages at 26 to 33 months. Free delivery to South Central NE, Central NE and the Lincoln area. Ships UPS 2 day air but names no area, so ships_to left empty. All pork and many beef cuts out of stock; pork feeding not stated. Second phone 308-920-0274.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-06",
+  "verification_method": "auto"
+}
