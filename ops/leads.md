@@ -314,9 +314,6 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Dash H Farms, town unknown (sites.google.com/view/dashhfarms/beef): beef cuts and shares, no grass language on the beef page; read more pages, then reject if still none 2026-11-21
 - Unused 2026-11-21: shopkansasfarms.com member pages (Griffith Family Farm LLC, Eagle Ridge Ranch, Pasture Raised Products list); Taste of the Land (tasteofthe.land)
 
-## OK
-- Prairie Creek Farms, Kellyville (prairiecreek.farm): read 2026-12-04 from an NH search; 100% grass-fed and grass-finished beef, pastured pork, chicken and eggs, home delivery and whole or half beef Cattle Club; ready to write as an OK candidate
-
 ## MI
 - Guindon Farms, Cornell (guindonfarms.com, (906) 384-6517): homepage says 100% grass fed and finished Limousin cattle; ordering page guindonfarms.com/order loops on an https to http redirect, so how to buy is unconfirmed 2026-11-27; order page still loops between http and https 2026-11-28
 - Yooper Beef, Bruce Crossing: third-party directory only, own site not found 2026-11-27
@@ -436,3 +433,10 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - 3J Farms, Danbury (grazethreej.com): 100% grass-fed beef per a 2014 NH Magazine article, sold through Graze restaurant in New London; site refused 2026-12-05
 - Prospect Farm, Lisbon (prospectfarmvtnh.com per a 2015 profile): pork, poultry, Highland beef; not fetched 2026-12-05
 - Not checked, no own website found 2026-12-05: Pitcher Mountain Farm, Stoddard (Highland beef, Visit NH); Gus's Farm, Mason (grass-fed beef, pastured pork, orders by email or social media); Coppal House Farm, Lee (pasture-raised lamb and pork, farm stand); River Run Farm, Deering (pasture-raised beef, pork, poultry, raw milk, Visit NH); Back 40 Acre Farm, Chester (Facebook only); Green Ledge Farm, Francestown (Belted Galloway, 2010 article); Huckins Farm (raw milk, sold via Forsyth Family Farm); Beaver Pond Farm, Newport (Google site needs sign-in)
+
+## NJ
+- Fresh Grass Beef (freshgrassbeef.com): grass-fed beef site for New Jersey, not opened; may be a brand or reseller rather than a farm 2026-12-06
+- Skillman Farm Market & Butcher Shop, Skillman (skillmanfarmmarket.com): came up for grass-finished beef, not opened; may be a market or butcher rather than a farm 2026-12-06
+- Bobolink Dairy (grass-fed cheese and bread), Jersey Girl Cheese (jerseygirlcheese-llc.com), Schaefer Farms (schaeferfarms.com, Hunterdon County): seen in search, not opened 2026-12-06
+- Beaver Brook Ranch, Hope: written as a candidate from the homepage only; shop, share and why-buy pages refused (client_error) 2026-12-06
+- Skip aggregator and directory look-alikes in NJ results: redhenapp.com, organised.co, greenpeople.org, localmeatmilkeggs.org, dairydirect2you.com, getrawmilk.com 2026-12-06

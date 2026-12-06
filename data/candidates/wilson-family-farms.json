@@ -1,0 +1,58 @@
+{
+  "id": "wilson-family-farms",
+  "slug": "wilson-family-farms",
+  "farm_name": "Wilson Family Farms",
+  "city": "Blairstown",
+  "state": "NJ",
+  "zip": "07825",
+  "address_public": true,
+  "address": "52A Cobblewood Road, Blairstown, NJ 07825",
+  "website": "https://wilsonfamilyfarmsnj.com/",
+  "phone": "(973) 710-6325",
+  "social_urls": [
+    "https://www.facebook.com/105611668298480",
+    "https://www.instagram.com/wilson.family.farms"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef cuts",
+    "brisket",
+    "ground beef",
+    "smoked meats",
+    "beef shares",
+    "pork"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "In the final months we add grain, still out on pasture, because it improves marbling and taste.",
+    "source_url": "https://wilsonfamilyfarmsnj.com/beef-shares/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Warren, Essex and Morris Counties"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Montclair area pickup (arranged)"
+    ],
+    "source_url": "https://wilsonfamilyfarmsnj.com/contact-us-faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wilsonfamilyfarmsnj.com/order-request/",
+  "resold_note": "Eggs come from a neighboring organic farm.",
+  "data_source": "web-search",
+  "source_url": "https://wilsonfamilyfarmsnj.com/",
+  "notes": "Scout 2026-12-06: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Own British White herd. Self-serve farm stand Tuesday to Sunday. No online ordering; orders by email, phone or request form. Delivery fee and $150 minimum. Quarter, half and whole shares sold continuously, typical wait 3 to 6 months. Chicken is listed but not clearly raised on the farm, left out. Second phone on site: (304) 398-5538."
+}

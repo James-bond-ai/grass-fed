@@ -1,0 +1,55 @@
+{
+  "id": "blue-jingler-farm",
+  "slug": "blue-jingler-farm",
+  "farm_name": "Blue Jingler Farm",
+  "city": "Flemington",
+  "state": "NJ",
+  "zip": "08822",
+  "address_public": true,
+  "address": "865 County Road 579, Flemington, NJ 08822",
+  "website": "https://www.bluejinglerfarmnj.com/",
+  "phone": "908-284-9567",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "grass-fed beef",
+    "pork",
+    "eggs",
+    "frozen prepared meals"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We offer 100 percent grass-fed and finished beef, all-natural pasture-raised pork, and free-range brown eggs.",
+    "source_url": "https://www.bluejinglerfarmnj.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Sergeantsville Farmers Market (Saturdays, May to October)",
+    "Clinton Community Farmers Market (Sundays)",
+    "Stangl Market, Flemington (Saturdays, year round)",
+    "Shops at the Farm Farmers Market (Saturdays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.bluejinglerfarmnj.com/shipping-and-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.bluejinglerfarmnj.com/shop-products",
+  "resold_note": "Sells chicken from Mountain Meadow Farm, lamb from Mount Salem and Mariposa farms, cheese, honey and produce from other farms.",
+  "data_source": "web-search",
+  "source_url": "https://www.bluejinglerfarmnj.com/",
+  "notes": "Scout 2026-12-06: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Store hours conflict between pages (FAQ: Thu and Fri 12 to 6, Sat 9 to 4, or by appointment). Homepage lists chicken and lamb as its own but FAQ and About name partner farms, so left out. Wix site with template leftovers, including an unedited organic heading and shipping policy; no shipping or delivery recorded. Online shop shows only chickens and eggs."
+}

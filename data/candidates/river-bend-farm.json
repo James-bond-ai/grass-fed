@@ -1,0 +1,61 @@
+{
+  "id": "river-bend-farm",
+  "slug": "river-bend-farm",
+  "farm_name": "River Bend Farm",
+  "city": "Far Hills",
+  "state": "NJ",
+  "zip": "",
+  "address_public": true,
+  "address": "25 Branch Road, Far Hills, NJ",
+  "website": "https://rbfangus.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=100080744831896",
+    "https://www.instagram.com/riverbendfarm_angus/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "lamb",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "Angus beef",
+    "Berkshire pork",
+    "lamb",
+    "cow shares",
+    "pork shares",
+    "chicken",
+    "turkeys",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "they receive small amounts of wholesome grains to achieve the desired amount of marbling and tenderness",
+    "source_url": "https://rbfangus.com/meats/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farmers-market",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Bedminster Farmers Market, River Road Park (Saturdays, June to December)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://rbfangus.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/rbfangus/all",
+  "data_source": "web-search",
+  "source_url": "https://rbfangus.com/",
+  "notes": "Scout 2026-12-06: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Homepage says steers spend their lifetime rotationally grazing grass and clover pastures, but meats page adds small amounts of grain for marbling. Lamb pasture-raised; pork on grains plus garden scraps and apples. Chicken, turkey and eggs from Gladstone Valley, run by the owners' children at River Bend Farm. Farm store Fri 9 to 5, Sat 9 to 2; online orders picked up at the store or market. Cow and pork shares, sizes not stated. Sells to local restaurants. About page failed; no phone or zip printed."
+}

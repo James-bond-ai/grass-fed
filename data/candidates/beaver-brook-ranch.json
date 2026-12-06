@@ -1,0 +1,43 @@
+{
+  "id": "beaver-brook-ranch",
+  "slug": "beaver-brook-ranch",
+  "farm_name": "Beaver Brook Ranch",
+  "city": "Hope",
+  "state": "NJ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://beaverbrookranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "dry-aged beef steaks",
+    "ground beef",
+    "quarter beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "All of our cows are raised exclusively on a specially formulated pasture mix made up of Timothy, Orchard, Clover and Rye Grass.",
+    "source_url": "https://beaverbrookranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://beaverbrookranch.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://beaverbrookranch.com/shop-now/",
+  "data_source": "web-search",
+  "source_url": "https://beaverbrookranch.com/",
+  "notes": "Scout 2026-12-06: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Only the homepage loaded; shop, share and why-buy pages refused (client_error), so how buyers collect orders is unknown. Online order from the shop and product pages seen in search (quarter, half and full beef share pages exist). Says 100% grass fed and cows born and raised on the farm; finishing not stated beyond the exclusive pasture mix, kept cautious. No address or phone on the homepage."
+}

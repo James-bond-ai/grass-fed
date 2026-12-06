@@ -1,0 +1,51 @@
+{
+  "id": "hometown-hills-farm",
+  "slug": "hometown-hills-farm",
+  "farm_name": "Hometown Hills Farm",
+  "city": "Wantage",
+  "state": "NJ",
+  "zip": "",
+  "address_public": true,
+  "address": "295 Rt 284, Wantage, NJ",
+  "website": "https://hometownhillsfarm.com/",
+  "phone": "(973) 721-7772",
+  "social_urls": [
+    "https://www.facebook.com/hometownhillsfarm",
+    "https://www.instagram.com/hometownhillsfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef starter pack",
+    "quarter cow",
+    "half cow",
+    "whole cow"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle graze freely on nutrient-rich pastures, eating only grass as nature intended.",
+    "source_url": "https://hometownhillsfarm.com/grass-fed-beef-farm-in-new-jersey/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Edgewater, NJ pickup spot"
+    ],
+    "source_url": "https://hometownhillsfarm.com/grass-fed-beef-shares"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hometownhillsfarm.com/orders/",
+  "data_source": "web-search",
+  "source_url": "https://hometownhillsfarm.com/",
+  "notes": "Scout 2026-12-06: facts from WebFetch reports by helper agents (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Morris County page also says 100% Grass-Fed & Grass-Finished. Pickup at the farm in Wantage or in Edgewater; one meta description says delivered to your door but body text names pickup only, so no delivery recorded. Shares page subtitle mentions pastured pork but no pork product seen, so left out. Limited packages each month, first come first served. Homepage refused (PROVENANCE_REQUIRED). No zip printed."
+}
