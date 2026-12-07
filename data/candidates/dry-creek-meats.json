@@ -1,0 +1,59 @@
+{
+  "id": "dry-creek-meats",
+  "slug": "dry-creek-meats",
+  "farm_name": "Dry Creek Meats",
+  "city": "Leedey",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://drycreekmeats.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/drycreekmeatsgrassfed",
+    "https://www.instagram.com/drycreekmeats_ok/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "patties",
+    "fajita meat",
+    "beef sticks",
+    "half beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Cattle thrive in lush pastures, ensuring that the grass-finished beef on your table is both delicious",
+    "source_url": "https://drycreekmeats.com/pages/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Oklahoma City metro area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Western Oklahoma ranch"
+    ],
+    "source_url": "https://drycreekmeats.com/pages/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://drycreekmeats.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Listed in NM Beef Council directory at Caprock NM. Per its FAQ, cattle start on a 23,000-acre eastern New Mexico ranch and are finished on the family ranch in western Oklahoma, so listed in OK. Town Leedey taken from its own product page title seen in search; Verifier should confirm. Quote is part of a longer sentence; no explicit no-grain statement. Farmers markets, retailers and restaurants mentioned but not named. Store and product pages refused (client_error)."
+}

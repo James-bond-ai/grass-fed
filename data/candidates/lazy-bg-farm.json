@@ -1,0 +1,48 @@
+{
+  "id": "lazy-bg-farm",
+  "slug": "lazy-bg-farm",
+  "farm_name": "Lazy BG Farm",
+  "city": "Dilia",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://lazybgfarm.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/lazybgfarm",
+    "http://www.instagram.com/lazybgfarm"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our animals eat grass and hay. Never grain.",
+    "source_url": "https://lazybgfarm.com/our-farm"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Santa Fe Farmers Market, Santa Fe (Saturdays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://lazybgfarm.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council directory listed under Tesuque; own site says Dilia on the Pecos River (mailing address P.O. Box in Anton Chico). Site says grass-fed and finished. Two phone numbers on the site (505-491-1207 and 505-490-1207), so phone left blank. No shares, shipping or delivery mentioned."
+}

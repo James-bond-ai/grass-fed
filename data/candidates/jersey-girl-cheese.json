@@ -1,0 +1,51 @@
+{
+  "id": "jersey-girl-cheese",
+  "slug": "jersey-girl-cheese",
+  "farm_name": "Jersey Girl Cheese",
+  "city": "Branchville",
+  "state": "NJ",
+  "zip": "07826",
+  "address": "2 Davis Road, Branchville, NJ 07826",
+  "address_public": true,
+  "website": "https://www.jerseygirlcheese-llc.com/",
+  "phone": "973-703-5148",
+  "social_urls": [
+    "https://www.instagram.com/jersey_girl_cheese/"
+  ],
+  "species": [
+    "dairy-cow"
+  ],
+  "products": [
+    "fresh mozzarella",
+    "aged cheeses"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Yes, our beautiful \"Jersey girls\" are grass fed.",
+    "source_url": "https://www.jerseygirlcheese-llc.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Shop, 179 East Main Street, Rockaway"
+    ],
+    "source_url": "https://www.jerseygirlcheese-llc.com/faq"
+  },
+  "dairy_products": [
+    "cheese"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.jerseygirlcheese-llc.com/",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. NJ lead from 2026-12-06 resolved. Cheese made at Hillcrest Orchard and Dairy from its own Jersey herd. About page says cows graze in warmer months and are fed silage and hay grown on the farm, so this may be closer to percentage; Verifier should judge. FAQ lists beef, pork, milk and eggs among items sold without saying they are the farm's own, so left out. Aged cheese page mentions goat milk with no goat herd named. Does not ship. Markets in NJ and NY not named. Latest date on site is 2023."
+}

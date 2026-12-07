@@ -1,0 +1,66 @@
+{
+  "id": "sol-ranch",
+  "slug": "sol-ranch",
+  "farm_name": "Sol Ranch",
+  "city": "Wagon Mound",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.solranchnm.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/sol_ranch/",
+    "https://www.facebook.com/solranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef packs",
+    "steak bundles",
+    "slow-cooking bundles",
+    "organ meats and bones",
+    "whole, half, quarter, eighth and sixteenth beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle live their lives out eating grass.",
+    "source_url": "https://www.solranchnm.com/grassfed-beef-newmexico"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Albuquerque",
+      "Santa Fe",
+      "Cedar Crest",
+      "Taos",
+      "Las Vegas",
+      "Watrous",
+      "Springer",
+      "Raton",
+      "Trinidad, CO (about monthly)",
+      "Wagon Mound"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Watrous Coffee House, Watrous",
+      "Polk's Folly Butcher Shop, Cedar Crest",
+      "Scheduled I-25 drop points north (Springer, Raton, Trinidad, Taos) and south (Watrous, Las Vegas, Santa Fe, Albuquerque, Cedar Crest)"
+    ],
+    "source_url": "https://www.solranchnm.com/grassfed-beef-newmexico"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.solranchnm.com/grassfed-beef-newmexico",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "resold_note": "Also sells lamb from Carlyle Stewart (Llano Seco Land and Livestock) and goat from Tucker Ranch, Watrous.",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council local beef directory. Homepage and store say grassfed and finished and pasture finished; inputs are a little protein supplement, salt and mineral; grain only mentioned as unnecessary. Not certified grassfed (FAQ). No shipping. Retail: Polk's Folly Farm, Tiny Grocer (Albuquerque), Squash Blossom CSA (Santa Fe), Semilla Natural Foods (Las Vegas), Watrous Coffee House, The Depot (Springer), The Heirloom Shop (Raton), Simpson's Local (Trinidad CO). Share prices conflict across pages. No address or phone."
+}

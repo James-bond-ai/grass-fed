@@ -1,0 +1,48 @@
+{
+  "id": "mesteno-draw-cattle-co",
+  "slug": "mesteno-draw-cattle-co",
+  "farm_name": "Mesteño Draw Cattle Co",
+  "city": "Mountainair",
+  "state": "NM",
+  "zip": "87036",
+  "address_public": false,
+  "website": "https://newmexicograssfedbeef.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/NewMexicoGrassFedBeef"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter and half beef shares",
+    "assorted cuts packs (20 to 22 lb)"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle graze on the native grasses of New Mexico and are fed no hormones, antibiotics or grain.",
+    "source_url": "https://newmexicograssfedbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Albuquerque",
+      "Mountainair",
+      "Santa Fe (by arrangement)"
+    ],
+    "source_url": "https://newmexicograssfedbeef.com/order/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://newmexicograssfedbeef.com/order/",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council local beef directory. Site also says the cattle are grassfed and grass finished. Mailing address is HC 66 Box 118 (a rural box, not published as a street address). Order page last modified 2025-08-09, other pages 2020, so prices may be stale. No online checkout; orders by contact form. farm-pickup used for the Mountainair pickup point."
+}

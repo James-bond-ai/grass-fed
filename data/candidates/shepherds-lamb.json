@@ -1,0 +1,53 @@
+{
+  "id": "shepherds-lamb",
+  "slug": "shepherds-lamb",
+  "farm_name": "Shepherd's Lamb",
+  "city": "Chama",
+  "state": "NM",
+  "zip": "87520",
+  "address": "2540 US Hwy 64, Chama, NM 87520",
+  "address_public": true,
+  "website": "https://www.organiclamb.com/",
+  "phone": "505-795-3671",
+  "social_urls": [
+    "https://www.instagram.com/shepherds_lamb/",
+    "https://www.facebook.com/ShepherdsLambNM/"
+  ],
+  "species": [
+    "lamb"
+  ],
+  "products": [
+    "lamb cuts",
+    "whole lambs",
+    "organ meats and bones",
+    "lamb pelts"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Unlike many factory-farmed animals, our lambs are never finished in a feedlot.",
+    "source_url": "https://www.organiclamb.com/organic-lamb-meat"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "ships-nationwide",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Santa Fe Farmers Market, Santa Fe"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://www.organiclamb.com/organic-lamb-meat"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://santafefarmersmarket.com/profile/shepherds-lamb/",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Ranch historically in the Tierra Amarilla area; contact address is Chama. Site says pasture-fed and that lambs spend their entire lives browsing on the open range, but never says grass-fed or no grain, so kept pastured. Ships to domestic and international locations (no states named). Retail at La Montanita Coop Santa Fe; restaurants listed include Los Poblanos (Albuquerque) and Love Apple (Taos). Whole lambs ordered by phone or email. Organic claim left to the matcher. Site content looks dated (2011 to 2017)."
+}

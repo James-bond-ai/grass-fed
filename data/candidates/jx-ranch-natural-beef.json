@@ -1,0 +1,59 @@
+{
+  "id": "jx-ranch-natural-beef",
+  "slug": "jx-ranch-natural-beef",
+  "farm_name": "JX Ranch Natural Beef",
+  "city": "Tucumcari",
+  "state": "NM",
+  "zip": "88401",
+  "address": "6237 State Highway 209, Tucumcari, NM 88401",
+  "address_public": true,
+  "website": "https://leannaturalbeef.com/",
+  "phone": "575-403-6904",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "custom-cut whole, half and quarter beef",
+    "beef packs (10 to 25 lb)"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are raised free-range on our native pastures on our ranch from birth to harvest and have never been confined in a feed-lot, and never fed any grain products.",
+    "source_url": "https://leannaturalbeef.com/cattle/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "ships-regional",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Tucumcari (weekly)",
+      "Clovis",
+      "Portales",
+      "Las Vegas NM",
+      "Albuquerque (meet in Edgewood)",
+      "Santa Fe",
+      "Alamogordo",
+      "Roswell"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "NM"
+    ],
+    "pickup_locations": [
+      "Custom-cut beef picked up at the butcher: A & M Meat Processing, Alamogordo; Fort Sumner Processing, Fort Sumner; Muleshoe Meat Processing, Muleshoe TX; Mathews Custom Meat Processing, Belen; Jaramillo's Meat Processing, Los Lunas"
+    ],
+    "source_url": "https://leannaturalbeef.com/beef-packs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://leannaturalbeef.com/custom-cut-beef/",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council local beef directory. Winter protein cube (sunflower or cottonseed) per FAQ, which the site says has no grain. Beef packs ship UPS Ground within New Mexico and to states with about 3-day transit; no states named, so ships_to holds NM only. Homepage says retail cut sales were handed to No Bull Prime Meats in Albuquerque, while the beef-packs page still describes shipping; Verifier should confirm. Custom-cut beef for spring and fall 2027 butcher dates; usually sells out early. Second phone 575-403-6903 also on the contact page."
+}

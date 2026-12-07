@@ -437,6 +437,13 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 ## NJ
 - Fresh Grass Beef (freshgrassbeef.com): grass-fed beef site for New Jersey, not opened; may be a brand or reseller rather than a farm 2026-12-06
 - Skillman Farm Market & Butcher Shop, Skillman (skillmanfarmmarket.com): came up for grass-finished beef, not opened; may be a market or butcher rather than a farm 2026-12-06
-- Bobolink Dairy (grass-fed cheese and bread), Jersey Girl Cheese (jerseygirlcheese-llc.com), Schaefer Farms (schaeferfarms.com, Hunterdon County): seen in search, not opened 2026-12-06
 - Beaver Brook Ranch, Hope: written as a candidate from the homepage only; shop, share and why-buy pages refused (client_error) 2026-12-06
 - Skip aggregator and directory look-alikes in NJ results: redhenapp.com, organised.co, greenpeople.org, localmeatmilkeggs.org, dairydirect2you.com, getrawmilk.com 2026-12-06
+- Bobolink Dairy, Milford (grass-fed cheese and bread): own site not found by domain search (old Google Sites page only) 2026-12-07
+
+## NM
+- Red Barn Ranch, north of Las Vegas (redbarnranchbeef.com): about page says no grain fed, beef and pork; homepage refused (PROVENANCE_REQUIRED) and contact page error, so no buying details 2026-12-07
+- A&G Family Meats, McAlister (agfamilymeats.com): NM Beef Council says grass and grain finished options, beef and lamb; homepage refused, product pages give no feeding or location 2026-12-07
+- From the NM Beef Council local beef directory (nmbeef.com/local-beef-directory), with own sites, not checked 2026-12-07: Heartstone Angus, Silver City (heartstoneangusllc.com); Susieville Cattle Company, Silver City (susieville.com); Wilson Beef, Carrizozo (wilsonbeefnm.com); Triangle P Cattle Co, Ruidoso (trianglep.com); Haynes Cattle Company, Tome (haynescattlecompany.com); Wells Cattle Co, Moriarty (wellscattleco.org); Major Land & Cattle Co, Magdalena (majorlandandcattle.com); Carruth Cattle, Nageezi (carruthcattle.com); Nacimiento Natural Products, Cuba (nacimientonaturals.com); Sombrio Ranch, Jemez Springs (sombrioranch.com); Cornerstone Beef Company, Fort Sumner (cornerstonebeefcompany.com); Null Ridge Premium Beef, Clovis (nullridgepremiumbeef.com); Lazy JS Cattle Co, Bloomfield (Barn2Door, tagged grass fed); V's Organic Farm, Wagon Mound (Barn2Door); New Mexico Beef, Guadalupe (ueniweb site)
+- Directory entries tagged grass fed with no website: Intrepid Faith, Mesilla Park; Troutman Ranch, Tucumcari; Martinez Beef, Medanales; Roman's Premium Beef, Las Vegas; R Double Bar Livestock and Rivera Farms, Sile; J&A Cattle Co., Santa Fe; Edgars Farm, Aztec (grass or grain finished); Lonnie Greene Ranch and Rafter C Farm (Southwest Grassfed Livestock Alliance pages only) 2026-12-07
+- Talus Wind Ranch, Galisteo (lamb and pork, New Mexico Magazine) and Trilogy Beef (trilogybeef.grazecart.com, local food network): not opened 2026-12-07

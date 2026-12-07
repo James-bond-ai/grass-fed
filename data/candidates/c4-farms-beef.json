@@ -1,0 +1,57 @@
+{
+  "id": "c4-farms-beef",
+  "slug": "c4-farms-beef",
+  "farm_name": "C4 Farms Beef",
+  "city": "Tierra Amarilla",
+  "state": "NM",
+  "zip": "87575",
+  "address": "427 NM-573, Tierra Amarilla, NM 87575",
+  "address_public": true,
+  "website": "https://c4farmsbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef packages",
+    "ground beef",
+    "patties"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our cattle are grazed on a diverse range of pastures, from high mountain pastures above 9,000 feet",
+    "source_url": "https://c4farmsbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": 170,
+    "ships_to": [],
+    "pickup_locations": [
+      "Smart freezer kiosk, The Block, Plaza at Enchanted Hills, Rio Rancho",
+      "Smart freezer kiosk, Cottonwood Mall",
+      "Elite Physique Gym, Rio Rancho",
+      "The Open Gym, Albuquerque"
+    ],
+    "source_url": "https://c4farmsbeef.com/store/p/whole-beef-package"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://c4farmsbeef.com/store",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "availability": {
+    "status": "sold-out",
+    "note": "Bulk store shows quarter, half and whole packages sold out, though the bulk page says deposits are open for September processing.",
+    "checked_on": "2026-12-07"
+  },
+  "resold_note": "Some beef comes from cattle raised by family members, neighbors and friends rather than C4 itself.",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council local beef directory (no feeding tag). Site says it pasture-raises all its cattle and describes a grass-fed beef operation in its history; finishing not stated, so kept pastured. Quote is the first part of a longer sentence. Delivers within 170 miles of Tierra Amarilla. On-farm USDA-inspected plant. No phone or social links."
+}

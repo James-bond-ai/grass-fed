@@ -1,0 +1,82 @@
+{
+  "id": "sweet-mercy-farms",
+  "slug": "sweet-mercy-farms",
+  "farm_name": "Sweet Mercy Farms",
+  "city": "Albuquerque",
+  "state": "NM",
+  "zip": "87105",
+  "address": "6991 Jensen Dr. SW, Albuquerque, NM 87105",
+  "address_public": true,
+  "website": "https://www.sweetmercyfarms.com/",
+  "phone": "505-507-8851",
+  "social_urls": [
+    "https://www.facebook.com/SweetMercyFarms/",
+    "https://www.instagram.com/sweetmercyfarms/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "grass-fed beef cuts",
+    "ground beef",
+    "quarter, half and whole beef",
+    "heritage pork cuts",
+    "half and whole pork",
+    "eggs",
+    "monthly meat CSA boxes"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We finish them with protein-rich grasses, clovers and legumes, for a flavor, tenderness and marbling that is second to none.",
+    "source_url": "https://www.sweetmercyfarms.com/grassfed-beef-cuts"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "csa",
+    "farmers-market",
+    "local-delivery",
+    "ships-regional",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Downtown Growers Market, Robinson Park, Albuquerque"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Albuquerque metro area",
+      "Corrales",
+      "Rio Rancho",
+      "Los Lunas",
+      "4 Hills"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "NM",
+      "AZ",
+      "UT",
+      "CO",
+      "OK",
+      "TX",
+      "AR"
+    ],
+    "pickup_locations": [
+      "Downtown Growers Market, Robinson Park, Albuquerque (April to October or November, Saturdays)"
+    ],
+    "source_url": "https://www.sweetmercyfarms.com/how-to-order"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.sweetmercyfarms.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "availability": {
+    "status": "waitlist",
+    "note": "Taking bulk beef deposits for a June 15, 2027 ready date; many retail cuts marked sold out.",
+    "checked_on": "2026-12-07"
+  },
+  "resold_note": "Also sells raw and pasteurized milk, yogurt and cheese from Sunrise Creamery, Rasband Dairy and Camino de Paz, plus Alaskan sockeye salmon.",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council local beef directory. Beef stated as 100% grass-fed and grass-finished; pork is grain-fed (barley, wheat, oats, alfalfa). Pastured lamb (seasonal) and pastured chicken are sold, but the pages read did not say they are raised on this farm, so left out of species (chicken farmers page unread). How-to-order heading says nationwide shipping by 2-Day Air outside the ground states, while the contact page says it ships within New Mexico; recorded the named ground-shipping states only. Two phone numbers on the site (505.507.8851 and 505-730-7663)."
+}

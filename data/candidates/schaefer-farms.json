@@ -1,0 +1,55 @@
+{
+  "id": "schaefer-farms",
+  "slug": "schaefer-farms",
+  "farm_name": "Schaefer Farms",
+  "city": "Flemington",
+  "state": "NJ",
+  "zip": "08822",
+  "address": "1051 County Route 523, Flemington, NJ 08822",
+  "address_public": true,
+  "website": "https://www.schaeferfarms.com/",
+  "phone": "908-782-2705",
+  "social_urls": [
+    "https://www.facebook.com/pages/Schaefer-Farms/140036769376696",
+    "https://www.youtube.com/user/TheSchaeferFarm"
+  ],
+  "species": [
+    "eggs",
+    "poultry",
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "pasture-raised eggs",
+    "pastured turkeys",
+    "chicken",
+    "duck",
+    "quail",
+    "beef",
+    "pork"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Pasture-raised eggs from happy hens, plus honey, jams, local treats, and ice cream!",
+    "source_url": "https://www.schaeferfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.schaeferfarms.com/curbside-pickup.php"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.schaeferfarms.com/",
+  "resold_note": "The farm stand also sells milk, butter, cheese and other foods the site does not say come from the farm.",
+  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. NJ lead from 2026-12-06 resolved. Farm stand freezer has its own beef, pork, chicken, duck and quail; pasture wording covers eggs and turkeys only, and beef and pork feeding is not described. Turkeys described as pastured raised. Stand closed Mondays and Tuesdays from Nov 30, 2026 to Mar 1, 2027. Also an agritourism and feed store business."
+}
