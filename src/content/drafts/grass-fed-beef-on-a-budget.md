@@ -22,9 +22,9 @@ sources:
   - title: "Food Processing: New USDA rules in effect Jan. 1 for 'Made in USA' labeling, December 29, 2025"
     url: "https://www.foodprocessing.com/food-safety/regulatory-compliance/news/55340747/new-usda-rules-in-effect-jan-1-for-made-in-usa-labeling"
   - title: "USDA Food and Nutrition Service: What can SNAP buy?, updated November 4, 2026"
-    url: "https://www.fna.usda.gov/snap/eligible-food-items"
+    url: "https://www.fns.usda.gov/snap/eligible-food-items"
   - title: "USDA Food and Nutrition Service: SNAP farmer/producer, updated November 12, 2026"
-    url: "https://www.fna.usda.gov/snap/farmer-producer"
+    url: "https://www.fns.usda.gov/snap/farmer-producer"
 ---
 
 The biggest savings on grass-fed beef come from three habits: buying the less popular cuts, buying a share of an animal (and splitting it if it is too much), and making sure nothing you pay for ends up thrown away. None of these needs special skill. They mostly need a plan, a slow cooker or heavy pot, and some freezer space.

@@ -63,12 +63,12 @@
   "availability": {
     "status": "waitlist",
     "note": "Beef packages are taken by deposit for animals going to the processor around Summer 2027; whole hogs listed as in stock.",
-    "checked_on": "2026-11-29"
+    "checked_on": "2026-12-07"
   },
   "data_source": "web-search",
   "source_url": "https://heavensentbeef.com/",
   "notes": "Verified 2026-11-29 against About Us, all-products collection, quarter beef and whole hog pages. Quote confirmed; quarter page also says no grains. Sells whole, half and quarter beef and whole hogs by deposit, processed at Jones Farm Meats in Saranac, delivered free to Michigan customers. Pork feed not described.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

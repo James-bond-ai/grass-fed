@@ -38,7 +38,7 @@
     "online-order"
   ],
   "farmers_markets": [],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [
       "Twin Cities metro area (free home delivery, $60 minimum)"
@@ -56,8 +56,8 @@
   "ordering_url": "https://foragescape.com/shop/",
   "data_source": "state-program",
   "source_url": "https://minnesotagrown.com/member/foragescape-farm-llc/",
-  "notes": "Verified 2026-12-06 against homepage, About Us, Production Methods, How to Buy, Online Store FAQs and shop. Quote confirmed; cattle and sheep eat only pasture and organic hay, so grass-finished. All meat and eggs from animals raised on the farm. Pork and poultry get local transitional organic and non-GMO grain. Twin Cities home delivery and three metro pickup sites; no shipping or bulk shares; farmers markets not yet posted. Organic left to the matcher.",
+  "notes": "Verified 2026-12-06 against homepage, About Us, Production Methods, How to Buy, Online Store FAQs and shop. Quote confirmed; cattle and sheep eat only pasture and organic hay, so grass-finished. All meat and eggs from animals raised on the farm. Pork and poultry get local transitional organic and non-GMO grain. Twin Cities home delivery and three metro pickup sites; no shipping; whole lamb sold by down-payment (bulk share, recheck 2026-12-07); farmers markets not yet posted. Organic left to the matcher.",
   "listing_status": "published",
-  "last_verified_at": "2026-12-06",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

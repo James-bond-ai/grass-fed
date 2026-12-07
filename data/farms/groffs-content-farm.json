@@ -38,7 +38,7 @@
     "farmers-market",
     "farm-pickup",
     "online-order",
-    "ships-regional"
+    "ships-nationwide"
   ],
   "farmers_markets": [
     "Palisades Farmers Market, Washington DC (Sundays)",
@@ -54,7 +54,7 @@
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
-    "ships_to": [],
+    "ships_to": "nationwide",
     "pickup_locations": [
       "Farmers market pickup at the DC and Maryland markets listed",
       "Farm pickup, 14930 Bollinger Road, Rocky Ridge MD"
@@ -67,6 +67,6 @@
   "source_url": "https://groffscontentfarm.com/",
   "notes": "Verified 2026-11-29 against homepage, Markets, Bulk Beef, store home and store beef pages. Beef is 100% grass fed and grass finished; calves born on the farm and finished at a neighbor's custom grazing; winter supplement of local hay and sprouted seed fodder grown on the farm. Chicken and pork non-GMO soy-free, lamb pasture raised. Bulk beef by 50% deposit a few times a year. Site says it ships frozen to the door with free shipping but names no shipping area. Goat not found on site, removed.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

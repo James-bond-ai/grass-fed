@@ -55,12 +55,12 @@
   "data_source": "web-search",
   "source_url": "https://abundantmontana.com/amt-lister/montana-better-beef/",
   "availability": {
-    "status": "sold-out",
-    "note": "Ground beef and half beef share showed sold out; steaks and the full product list could not be read.",
-    "checked_on": "2026-11-08"
+    "status": "available",
+    "note": "Ground beef, roasts and quarter and half beef share deposits are for sale; some steaks show sold out.",
+    "checked_on": "2026-12-07"
   },
   "notes": "Home delivery is offered but no area is stated. Half beef fulfilled October to December, first come first served. Town of Kila not stated on pages read.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

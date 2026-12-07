@@ -2,8 +2,8 @@
 title: "Grass-fed beef sticks and jerky: what to check on the label"
 description: "How to read a grass-fed beef stick or jerky label: product names, grass-fed and origin claims, curing, casings, sugar and price per ounce."
 kind: best
-published: 2026-11-30
-updated: 2026-11-30
+published: 2026-12-07
+updated: 2026-12-07
 sources:
   - title: "FSIS: Jerky and food safety"
     url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/jerky"
@@ -15,6 +15,8 @@ sources:
     url: "https://www.fsis.usda.gov/policy/fsis-notice/28-24"
   - title: "FSIS: Voluntary labeling of FSIS-regulated products with U.S.-origin claims (final rule, 2024)"
     url: "https://www.fsis.usda.gov/policy/federal-register-rulemaking/federal-register-rules/voluntary-labeling-fsis-regulated"
+  - title: "Federal Register: FSIS guideline for label approval of U.S.-origin claims, notice (December 10, 2025)"
+    url: "https://www.govinfo.gov/content/pkg/FR-2025-12-10/html/2025-22378.htm"
   - title: "FSIS: Response to CSPI petition 19-03 on nitrate and nitrite labeling (December 10, 2020)"
     url: "https://www.fsis.usda.gov/sites/default/files/media_file/2021-04/19-03-fsis-final-response.pdf"
   - title: "FoodNavigator: USDA pushes forward label updates for cultured meat, uncured claims, Nutrition Facts (June 12, 2024)"
@@ -24,7 +26,7 @@ sources:
   - title: "Chomps: FAQ"
     url: "https://chomps.com/pages/faqs"
   - title: "Chomps: Original beef sticks"
-    url: "https://chomps.com/products/gluten-free-snack-beef-jerky-stick-original"
+    url: "https://chomps.com/products/original-beef-sticks"
   - title: "Paleovalley: 100% grass fed beef sticks"
     url: "https://paleovalley.com/store/beef-sticks"
 ---
@@ -38,13 +40,13 @@ Jerky and meat sticks sit side by side on the shelf, but the USDA's Food Safety 
 - **"Beef Jerky"** is made from a single piece of beef.
 - **"Beef Jerky Chunked and Formed"** is made from chunks of meat molded together and cut into strips.
 - **"Beef Jerky Ground and Formed"** or **"Chopped and Formed"** is made from ground or chopped meat, molded and cut into strips.
-- **"Beef Jerky Sausage"** is chopped meat stuffed into casings. Meat sticks and snack sticks made from chopped meat in a casing fall into this group.
+- **"Beef Jerky Sausage"** is chopped meat stuffed into casings. Most meat sticks and snack sticks are chopped meat in a casing, so they match this description (our reading; the FSIS page does not mention sticks by name).
 
 If a binder or extender such as soy protein is added, the name has to say so, for example "Beef and Soy Protein Concentrate Jerky, Ground and Formed."
 
 These names are worth reading because a "jerky" made from one whole piece of meat and a stick made from chopped meat and fat are different products, even when both say "grass-fed beef" in large type. The small words under the brand name tell you which one you are buying.
 
-Two more points help explain the market. First, FSIS says a pound of raw meat dries down to about four ounces of jerky, so expect to pay several times the per-pound price of fresh beef. Second, there is no formal federal standard of identity for jerky. In September 2025, after a petition from the Meat Institute, FSIS deleted an old moisture-to-protein ratio reference from the jerky entry in its labeling Policy Book, agreeing it was outdated and not needed for food safety, according to Food Safety Magazine. The naming rules above come from FSIS guidance, not from a detailed recipe standard.
+Two more points help explain the market. First, FSIS says a pound of raw meat dries down to about four ounces of jerky, so expect to pay several times the per-pound price of fresh beef. Second, jerky has no detailed recipe standard: the Meat Institute noted in its petition that FSIS has never set a regulatory standard of identity for jerky. In September 2025, after that petition, FSIS deleted an old moisture-to-protein ratio reference from the jerky entry in its labeling Policy Book, agreeing it was outdated and not needed for food safety, according to Food Safety Magazine. The naming rules above come from FSIS guidance, not from a detailed recipe standard.
 
 ## "Grass-fed" vs "grass-fed and finished" on a snack label
 
@@ -60,19 +62,19 @@ Some grass-fed beef sticks use imported beef. That is not hidden, but you may ha
 
 The "Product of USA" and "Made in the USA" claims changed recently. Under an FSIS final rule from 2024, a single-ingredient meat product can carry these voluntary claims only if the animals were born, raised, slaughtered and processed in the United States. For a multi-ingredient product like a seasoned meat stick, all other ingredients except spices and flavorings must also be of US origin, and the preparation and processing must happen in the US. Companies using these claims had to comply by January 1, 2026. The claims are voluntary, so a pack with no origin claim is not breaking any rule.
 
-A line such as "produced in the U.S." can describe where the sticks were made, not where the cattle grazed. The two brands we checked below show the difference.
+On a brand's website, a line such as "produced in the U.S." can describe where the sticks were made, not where the cattle grazed. (On the label itself, FSIS guidance from December 2025 says it does not approve broad standalone claims like "Produced in the United States.") The two brands we checked below show the difference.
 
 ## Curing, "uncured" and celery powder
 
-Both brands we checked below cure their sticks with celery powder or celery juice powder, a plant source of naturally occurring nitrate, and Chomps labels its sticks as having no added nitrates or nitrites.
+Both brands we checked below use celery powder or celery juice powder, a plant source of naturally occurring nitrate. Chomps says it adds no nitrates or nitrites beyond those that occur naturally in ingredients like celery powder and sea salt.
 
-FSIS has said it plans to change this. In a December 2020 response to a consumer group's petition, FSIS said it intended to propose a rule prohibiting "Uncured" and "No Nitrate or Nitrite Added" on products processed with any source of nitrates or nitrites, and to set new definitions for "cured" and "uncured." The proposal was first expected in 2021. In June 2024 an FSIS labeling official told FoodNavigator the proposed rule could come that year or early the next. None of the sources we read show a final rule, so for now the old wording is still common.
+FSIS has said it plans to change this. In a December 2020 response to a consumer group's petition, FSIS said it intended to propose a rule prohibiting "Uncured" and "No Nitrate or Nitrite Added" on products processed with any source of nitrates or nitrites, and to set new definitions for "cured" and "uncured." The proposal was first expected in 2021. In June 2024 an FSIS labeling official told FoodNavigator the proposed rule could come that year or early the next. In our searches through December 2026 we found no proposed or final rule published, so for now the old wording is still common.
 
 What this means for you: if you see "uncured" next to celery powder in the ingredient list, the product was still cured, with a plant-based source. That is a labeling question, not a judgment about the product.
 
 ## Casings, sugar and the rest of the ingredient list
 
-**Casing.** A meat stick needs a casing, and the label may not say what it is made of. Paleovalley states its sticks use a beef collagen casing. Chomps says its meat is stuffed into a casing but does not name the material on its FAQ. If you avoid pork or other species, check the ingredient list and ask the brand.
+**Casing.** A meat stick needs a casing, and the label may not say what it is made of. Paleovalley states its sticks use a beef collagen casing. Chomps does not name a casing material on the product, sourcing or FAQ pages we read. If you avoid pork or other species, check the ingredient list and ask the brand.
 
 **Sugar.** Fermented sticks may use dextrose (a simple sugar) as food for the starter culture. Paleovalley says its dextrose is used for fermentation, not as a sweetener, and lists 0 grams of sugar for most flavors and 2 grams from honey in its teriyaki flavor. Chomps lists 0 grams of sugar for every stick. For any other brand or flavor, read the Nutrition Facts panel rather than the flavor name.
 
@@ -80,18 +82,18 @@ What this means for you: if you see "uncured" next to celery powder in the ingre
 
 ## Two widely sold grass-fed beef sticks, compared
 
-We compared what two brands publish on their own websites, checked on November 30, 2026. We have not tasted or bought these products. Prices change often and the Chomps page showed a holiday sale banner on the day we checked, so confirm with the brand.
+We compared what two brands publish on their own websites, checked December 7, 2026. We have not tasted or bought these products. Prices and promotions change often, so confirm with the brand.
 
 | | Chomps Original beef stick | Paleovalley 100% grass fed beef stick |
 |---|---|---|
 | Feeding claim (brand's wording) | "100% grass-fed and grass-finished" | Grass fed and finished, never fed grain |
 | Where the beef comes from | International sources, countries not named; sticks produced in the US | Raised in the USA by family farmers |
-| Cure | Celery powder and sea salt; labeled no added nitrates or nitrites | Celery juice powder; naturally fermented |
-| Casing | Not named on the FAQ | Beef collagen casing |
+| Cure | Celery powder and sea salt; brand says no added nitrates or nitrites | Celery juice powder; naturally fermented |
+| Casing | Not named on the pages we read | Beef collagen casing |
 | Sugar per stick | 0 g | 0 g (2 g in teriyaki) |
 | Stick size | 1.15 oz | 1 oz |
-| Listed price | $25.60 for 10 ($2.56 a stick, about $2.23 an ounce); $54.99 for 24 (about $1.99 an ounce) | Pack prices could not be read reliably; check the site |
-| Other labels the brand lists | Non-GMO Project Verified (beef), Whole30 Approved, gluten-free, paleo and keto; no grass-fed certifier named | No grass-fed certifier named on the page we read |
+| Listed price | $25.60 for 10 ($2.56 a stick, about $2.23 an ounce); $54.99 for 24 (about $1.99 an ounce) | $24.99 shown for a pack of ten 1 oz sticks (about $2.50 an ounce, our reading of the page); 10% off for 4 or more packs, 20% off by subscription; shipping extra on small orders |
+| Other labels the brand lists | Non-GMO Project Verified (beef), Whole30 Approved, certified gluten-free, paleo and keto; no grass-fed certifier named | Non-GMO; no grass-fed certifier named on the page we read |
 
 Neither brand names a grass-fed certification such as those on our [certifications page](/certifications/) on the pages we read. That does not mean the claims are untrue; it means the claim rests on the brand's own documentation as approved by FSIS. If certification matters to you, ask the brand which program, if any, audits its beef suppliers.
 

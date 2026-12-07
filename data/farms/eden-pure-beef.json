@@ -33,7 +33,6 @@
   "sales_channels": [
     "online-order",
     "farmers-market",
-    "local-delivery",
     "ships-nationwide"
   ],
   "farmers_markets": [
@@ -42,9 +41,7 @@
   ],
   "bulk_shares": false,
   "delivery": {
-    "local_areas": [
-      "Local courier delivery (area not named)"
-    ],
+    "local_areas": [],
     "local_radius_miles": null,
     "ships_to": "nationwide",
     "pickup_locations": [
@@ -57,8 +54,8 @@
   "ordering_url": "https://app.barn2door.com/9bPwk/all",
   "data_source": "web-search",
   "source_url": "https://marketspread.com/vendor/32792/eden-pure-beef/",
-  "notes": "Checked homepage, about, practices and FAQ pages. 100% grass-fed and grass-finished, never grain. Ships 15 to 20 lb bundles and custom orders nationwide by UPS on Tuesdays; local courier delivery mentioned with no area. Markets per FAQ: Marietta Square year-round Saturdays and Brookhaven April to November. No bulk shares or phone found.",
+  "notes": "Checked homepage, about, practices and FAQ pages. 100% grass-fed and grass-finished, never grain. Ships 15 to 20 lb bundles and custom orders nationwide by UPS on Tuesdays; local courier delivery mentioned with no area. Markets per FAQ: Marietta Square year-round Saturdays and Brookhaven April to November. No bulk shares or phone found. Compliance recheck 2026-12-07: FAQ pages no longer mention courier or local delivery, so local-delivery removed. Shipping page names only Georgia and the west coast as cost examples, not the word nationwide.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-22",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

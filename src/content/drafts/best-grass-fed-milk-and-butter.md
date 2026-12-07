@@ -61,7 +61,7 @@ For a full comparison of every grass-fed label, including the beef ones, see [gr
 | Seal | Grain allowed? | Pasture rule | Must also be organic? | Who checks |
 |---|---|---|---|---|
 | OPT Certified Grass-Fed Organic | No | At least 60% of dry matter intake from pasture over a grazing season of at least 150 days (2019 launch figures) | Yes | Accredited organic certifiers, every year |
-| American Grassfed Association (AGA) | No, forage only | Animals graze pasture for most, if not all, of their nutrition | No | Independent third parties, at least every 15 months |
+| American Grassfed Association (AGA) | No, forage only | Raised on open pasture, no confinement except emergencies and handling | No | Independent third parties, at least every 15 months |
 | Certified Grassfed by AGW | No (limited sprouted-grain fodder in drought, with approval) | Grass and forage diet for life | No, but must also hold Animal Welfare Approved | A Greener World auditors |
 
 **OPT (Organic Plus Trust).** Organic Valley and Maple Hill launched this program in February 2019. A farm has to be certified organic first. Then the cows get a zero-grain diet, and the 2019 announcement set the pasture minimum at 60 percent of dry matter intake over at least 150 days, double the organic share and 30 days longer. Farms are certified for grass-fed every year by an independent third party, and the whole supply chain, from farm to processor, has to be certified too. See [OPT on our certifications page](/certifications/#opt).
@@ -94,7 +94,7 @@ Maple Hill sells milk, yogurt and other dairy and says all of it is made with 10
 
 ### Kalona SuperNatural
 
-Kalona SuperNatural is an organic dairy brand. In August 2017, AGA announced that two Kalona products, plain and vanilla organic whole milk kefir, would carry the AGA grass-fed seal from January 2018. The announcement describes the standard as pasture grazing and 100 percent forage with no grain, plus bans on confinement, growth hormones and antibiotics, verified by a yearly on-farm audit. That announcement covered the kefir only. It doesn't tell you whether Kalona's milk or butter is certified grass-fed, so check for the AGA seal on each product.
+Kalona SuperNatural is an organic dairy brand. In August 2017, AGA announced that two Kalona products, plain and vanilla organic whole milk kefir, would carry the AGA grass-fed seal from January 2018. The announcement describes the standard as pasture grazing and 100 percent forage with no grain, plus bans on confinement, growth hormones and antibiotics, verified by a yearly on-farm audit (AGA's current standards page says inspections happen at least every 15 months). That announcement covered the kefir only. It doesn't tell you whether Kalona's milk or butter is certified grass-fed, so check for the AGA seal on each product.
 
 ### Kerrygold
 

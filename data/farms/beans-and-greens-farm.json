@@ -52,12 +52,12 @@
   "availability": {
     "status": "paused",
     "note": "Farmstand closed for the season, reopening in May.",
-    "checked_on": "2026-12-06"
+    "checked_on": "2026-12-07"
   },
   "data_source": "web-search",
   "source_url": "https://www.beansandgreensfarm.com/",
   "notes": "Verified 2026-12-06 against Meats, homepage, Our Farm, Farmstand CSA and Online Store pages. Quote is from the Meats page meta description; visible text says beef, pork, chicken and eggs are all raised on the farm, hormone free, fed whole foods, in open-air pasture. Meats sold almost only at the farmstand; online store shows only kitchen and catering categories, so no ordering URL. Farmstand CSA is a prepaid store credit. Closed until May.",
   "listing_status": "published",
-  "last_verified_at": "2026-12-06",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

@@ -27,7 +27,8 @@
   "certifications": [],
   "sales_channels": [
     "online-order",
-    "on-farm-store"
+    "on-farm-store",
+    "local-delivery"
   ],
   "farmers_markets": [],
   "bulk_shares": false,
@@ -44,6 +45,6 @@
   "source_url": "https://fillyourplate.org/find-farm-product/vera-earl-premium-beef",
   "notes": "Checked the homepage, premium beef, cattle and certifications pages; the separate online shop could not be fetched. Black Angus and Black Angus cross cattle are born on the ranch, graze native grass in a pasture rotation until weaning, then are fed a corn and hay ration made from local ingredients until finished, so the category is grain-finished. Beef sells through the online shop and the storefront at 3282 Hwy 82 in Sonoita. The shop has a Shares and Bulk section but no share sizes were readable, and no delivery or shipping was stated. The ranch lists GAP Step 4, IMI Global and BQA programs, none of which are listing certifications.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

@@ -116,7 +116,7 @@ A few notes on each:
 
 **Force of Nature Meats** sells an 85/15 grind in 16 ounce packs. Its product page names no certifier for the ground beef. The $14.99 price came from the page's product data rather than visible text, so check it at checkout.
 
-**Alderspring Ranch** (Idaho) is in our directory as a USDA Organic livestock operation that ships nationwide. Its listing on the Reach marketplace showed a 20 pound certified organic ground beef bundle for $310, about $15.50 a pound, the only certified organic option in this comparison. A separate non-certified bundle was listed at $117, but the listing gave the size as 10 to 20 pounds, so we could not work out a reliable price per pound. See [Alderspring Ranch](/farm/alderspring-ranch/).
+**Alderspring Ranch** (Idaho) is in our directory as a USDA Organic livestock operation that ships to the 48 continental states. Its listing on the Reach marketplace showed a 20 pound certified organic ground beef bundle for $310, about $15.50 a pound, the only certified organic option in this comparison. A separate non-certified bundle was listed at $117, but the listing gave the size as 10 to 20 pounds, so we could not work out a reliable price per pound. See [Alderspring Ranch](/farm/alderspring-ranch/).
 
 For a broader comparison including ButcherBox and Crowd Cow, which sell more than ground beef, see our guide to [grass-fed beef delivery services](/guides/best-grass-fed-beef-delivery/).
 
@@ -141,7 +141,6 @@ Several grass-finished farms in our directory list ground beef and say they ship
 - [Salmon Creek Ranch](/farm/salmon-creek-ranch/), California
 - [Oreganic Beef Co.](/farm/oreganic-beef-co/), Oregon
 - [Ramstead Ranch](/farm/ramstead-ranch/), Washington
-- [Solstice Beef Company](/farm/solstice-beef-company/), Virginia (lists bulk ground beef)
 - [Heritage Hills Farmstead](/farm/heritage-hills-farmstead/), Alabama
 
 You can also [browse all farms](/farms/) by state to find one close enough to pick up from, which avoids shipping costs entirely. For what the labels on these farms mean, see [our certifications page](/certifications/).

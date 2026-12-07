@@ -46,7 +46,10 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": "nationwide",
-    "pickup_locations": [],
+    "pickup_locations": [
+      "Red Bridge Farm Feed Store, 145 W 3rd Ave., Kettle Falls, WA",
+      "Kootenai County Fairgrounds, Gate C, Coeur d'Alene, ID (Wednesdays 12:30 PM)"
+    ],
     "source_url": "https://ramsteadranch.com/grassfed-meat-delivery-los-angeles-ca"
   },
   "dairy_products": [],
@@ -56,6 +59,6 @@
   "address": "990 Dennis Rd., Ione, WA 99139",
   "notes": "Ships everywhere in the continental US and to select towns in Alaska; on-farm pickup Tuesdays at the ranch, and the site also lists a local pickup option. Prices require a site account. Store also lists bison, but the site does not say the ranch raises bison, so it is left out.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

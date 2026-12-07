@@ -83,19 +83,21 @@ What this means for you: grass-finished steaks are leaner and can turn tough if 
 
 ## Nutrition: real differences, small amounts
 
-Grass-finished beef tends to be leaner, and studies have measured more omega-3 fat in it than in grain-finished beef. But beef holds little omega-3 either way, and the amounts are small compared with fish such as salmon. Results also vary a lot from farm to farm, and some grain-finished samples match grass-finished ones.
+OSU Extension notes that pasture-finished cattle carry less fat, so grass-finished beef is usually leaner. You will also see claims that grass-fed beef has more omega-3 fat. We do not repeat those figures on this page, because they only make sense next to the absolute amounts and next to fish.
 
-We cover the measured numbers, with absolute amounts per serving and a salmon comparison, in our guide on [whether grass-fed beef is worth the price](/guides/is-grass-fed-beef-worth-it/). If nutrition is your main reason for paying more, read that first.
+We give the measured numbers, with absolute amounts per serving, a comparison with salmon and the studies they come from, in our guide on [whether grass-fed beef is worth the price](/guides/is-grass-fed-beef-worth-it/). If nutrition is your main reason for paying more, read that first.
 
 ## Price: why grass-finished costs more
 
-Grass-finished cattle grow more slowly, are older at harvest and carry less fat, so each animal takes longer to raise and yields less beef. Many grass-finished producers are also smaller farms that pay for small-scale processing and delivery. Together, those explain much of the price gap you see between farm-direct grass-finished beef and grocery beef.
+Grass-finished cattle gain weight more slowly and have a lower dressing percentage (OSU Extension), so each animal takes longer to raise and yields less carcass for its live weight. In our reading, that slower growth explains much of the price gap between farm-direct grass-finished beef and grocery beef. Smaller farms may also pay more per animal for processing and delivery, though costs differ from farm to farm.
 
 Our [worth-it guide](/guides/is-grass-fed-beef-worth-it/) compares 2026 USDA farm-direct grass-fed prices with national grocery averages. The cheapest way to buy grass-finished beef is usually a share of an animal: see [how to buy a quarter cow](/guides/how-to-buy-a-quarter-cow/), [which share size fits your household](/guides/quarter-vs-half-vs-whole-cow/) and our [bulk beef pages by state](/bulk-beef/). Prices vary by region and year, so always confirm with the farm.
 
-## Land and climate: no simple winner
+## Land and climate: check the claims
 
-You will see strong claims in both directions. Grain finishing produces more beef per animal in less time, while grass finishing keeps cattle on pasture and uses forage people cannot eat. Published studies weigh these trade-offs differently and do not agree on which system comes out ahead overall. If land and grazing practices matter to you, ask the farm what it actually does, for example how often it moves cattle between paddocks (sections of pasture), rather than relying on the label. Our [worth-it guide](/guides/is-grass-fed-beef-worth-it/) summarizes the research we have reviewed.
+You will see strong claims in both directions, so be wary of any label or ad that calls one system simply better for the climate. The trade-off starts with the facts above: grass-finished cattle live longer and give less beef each, while they eat pasture and forage rather than grain. How studies count those factors, and whether they count carbon taken up by pasture, changes the answer. Our [worth-it guide](/guides/is-grass-fed-beef-worth-it/) summarizes the published estimates with their sources, including several that put grain-finished beef's carbon footprint per unit of beef lower.
+
+If land and grazing practices matter to you, ask the farm what it actually does, for example how often it moves cattle between paddocks (sections of pasture), rather than relying on the label.
 
 ## Questions to ask a farm
 

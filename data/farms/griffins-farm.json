@@ -24,6 +24,10 @@
     "smoked link sausage",
     "ham steaks",
     "spare ribs",
+    "baby back ribs",
+    "pork butt",
+    "pork tenderloin",
+    "smoked ham",
     "whole chickens",
     "chicken breasts",
     "wings",
@@ -59,11 +63,12 @@
   "source_url": "https://griffinsfarm.grazecart.com/",
   "notes": "Verified 2026-11-29 against homepage, About Us, Store, Pork, Poultry and Pastured Eggs pages. Says every animal is raised on pasture; pork sold as woodland raised, chickens as pastured and non-GMO, chicken and duck eggs as pastured. A whole and half hog link exists but no bulk product is listed, so bulk_shares false. Farm pickup in Lucedale and Saturday home delivery; no shipping.",
   "availability": {
-    "status": "sold-out",
-    "note": "Nearly all pork, poultry and eggs were marked sold out; only spare ribs were in stock.",
-    "checked_on": "2026-11-29"
+    "status": "available",
+    "note": "All nine pork cuts showed Add to Cart; duck eggs were marked sold out.",
+    "checked_on": "2026-12-07",
+    "source_url": "https://griffinsfarm.grazecart.com/store/pork"
   },
   "listing_status": "published",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

@@ -51,7 +51,7 @@ sources:
     url: "https://discover.grasslandbeef.com/blog/best-cheeses-raw-aged-grass-fed-a2-a2/"
 ---
 
-US Wellness Meats is a Missouri company that ships frozen beef, lamb, bison, cheese and other foods to all 50 states. It says its beef is "100% grass-fed and grass-finished," mostly from farms in northeast Missouri and west central Illinois. On November 11, 2026, its 25 pound ground beef bundles worked out to about $10 to $12 a pound on sale, and single steaks ran about $35 to $38 a pound. No outside grass-fed certifier is named for its beef, so you are relying on the company's own description.
+US Wellness Meats is a Missouri company that ships frozen beef, lamb, bison, cheese and other foods to all 50 states. It says its beef is "100% grass-fed and grass-finished," mostly from farms in northeast Missouri and west central Illinois. On November 11, 2026, its 25 pound ground beef bundles worked out to about $10 to $12 a pound on sale, and single steaks ran about $35 to $37 a pound. No outside grass-fed certifier is named for its beef, so you are relying on the company's own description.
 
 ## How we put this review together
 

@@ -2,32 +2,28 @@
 title: "How much freezer space a quarter or half cow needs"
 description: "How many cubic feet a quarter, half or whole beef share takes, whether it fits your current freezer, chest vs upright, and how to get ready for pickup day."
 kind: guide
-published: 2026-11-23
-updated: 2026-11-23
+published: 2026-12-07
+updated: 2026-12-07
 sources:
   - title: "Oklahoma State University Extension: Buying Beef for Home Freezers (AFS-3401)"
     url: "https://extension.okstate.edu/fact-sheets/buying-beef-for-home-freezers"
   - title: "University of Minnesota Extension: Buying animals for meat processing, reviewed 2026"
-    url: "https://extension.umn.edu/save-money-food/buying-animals-meat-processing"
+    url: "https://extension.umn.edu/supply-chains/buying-animals-meat-processing"
   - title: "NC State Extension, Henderson County Center: Interested in buying meat in bulk?, July 2024"
-    url: "https://henderson.ces.ncsu.edu/2024/07/interested-in-buying-meat-in-bulk"
+    url: "https://henderson.ces.ncsu.edu/news/interested-in-buying-meat-in-bulk/"
   - title: "Clemson Cooperative Extension Home and Garden Information Center: Freezing Basics"
     url: "https://hgic.clemson.edu/factsheet/freezing-basics/"
-  - title: "ENERGY STAR: Freezers"
-    url: "https://www.energystar.gov/products/freezers"
-  - title: "U.S. Department of Energy, FEMP: Purchasing Energy-Efficient Residential Freezers, updated December 2023"
-    url: "https://www.energy.gov/node/725246"
+  - title: "U.S. Department of Energy, FEMP: Purchasing Energy-Efficient Residential Freezers, updated September 2026"
+    url: "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-freezers"
   - title: "Virginia Cooperative Extension: Energy Series: What about Refrigerators and Freezers?, February 2020"
-    url: "https://pubs.ext.vt.edu/2908/2908-9022.html"
+    url: "https://www.pubs.ext.vt.edu/2908/2908-9022/2908-9022.html"
   - title: "Consumer Reports: How to Choose the Best Freezer for Your Home"
-    url: "https://www.consumerreports.org/appliances/freezers/buying-guide"
+    url: "https://www.consumerreports.org/appliances/freezers/buying-guide/"
   - title: "FoodSafety.gov: Food Safety During Power Outage, reviewed August 8, 2024"
     url: "https://www.foodsafety.gov/food-safety-charts/food-safety-during-power-outage"
-  - title: "USDA FSIS: Keeping Food Safe During an Emergency"
-    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/keeping-food-safe-during"
 ---
 
-A quarter cow usually needs about 3 to 5 cubic feet of freezer space, and a half needs about 6 to 11, once you allow for odd-shaped packages and the room shelves take up. The freezer on top of your refrigerator is not enough: it holds roughly an eighth of a beef. If you are buying a freezer for your share, a small chest freezer (about 5 cubic feet) fits most quarters, and a chest freezer of about 7 to 9 cubic feet fits most halves.
+By our estimate, a quarter cow usually needs about 3 to 5 cubic feet of freezer space, and a half needs about 6 to 11, once you allow for odd-shaped packages and the room shelves take up. The freezer on top of your refrigerator is not enough: it holds roughly an eighth of a beef. If you are buying a freezer for your share, a small chest freezer (about 5 cubic feet) fits most quarters, and a chest freezer of about 7 to 9 cubic feet fits most halves.
 
 ## The basic math: pounds per cubic foot
 
@@ -41,7 +37,7 @@ The spread is wide, from about 22 to 40 pounds per cubic foot, because tidy flat
 
 ## How much space each share needs
 
-Take-home weight (the cut, wrapped meat you actually store) depends on the animal and your cut sheet. NC State Extension estimates 100 to 140 pounds for a quarter. Oklahoma State says a side (a half) of an average 600 pound carcass yields about 225 pounds of usable beef, and a whole carcass about 450. Our guide on [how to buy a quarter cow](/guides/how-to-buy-a-quarter-cow/) explains how hanging weight turns into take-home weight, and [quarter vs half vs whole cow](/guides/quarter-vs-half-vs-whole-cow/) covers splitting a share.
+Take-home weight (the cut, wrapped meat you actually store) depends on the animal and your cut sheet. NC State Extension estimates 100 to 140 pounds for a quarter. Oklahoma State says an average carcass weighs about 600 pounds hanging, and a typical one (yield grade 3, a USDA fat score) gives about 450 pounds of usable cuts, or 225 from a side (a half). Our guide on [how to buy a quarter cow](/guides/how-to-buy-a-quarter-cow/) explains how hanging weight turns into take-home weight, and [quarter vs half vs whole cow](/guides/quarter-vs-half-vs-whole-cow/) covers splitting a share.
 
 | Share | Take-home beef (estimate) | Tight packing, 35 to 40 lb per cu ft | Chest freezer, about 32 lb per cu ft | Upright freezer, about 26 lb per cu ft |
 |---|---|---|---|---|
@@ -64,7 +60,7 @@ The capacity printed on a freezer is its total interior volume. Some of it is ha
 
 ## Will it fit in the freezer you already have?
 
-Probably not, if your only freezer sits above or beside your refrigerator. NC State Extension says the freezer in an average home refrigerator usually holds about one eighth of a beef, roughly 50 to 60 pounds, and only when it is otherwise empty. Anything bigger needs a stand-alone freezer or a second refrigerator-freezer.
+Probably not, if your only freezer sits above or beside your refrigerator. NC State Extension says the freezer in an average home refrigerator usually holds about one eighth of a beef, roughly 50 to 60 pounds. That leaves little room for anything else. Anything bigger needs a stand-alone freezer or a second refrigerator-freezer.
 
 Check what kind of freezer you have, too. Clemson Extension separates a true freezer, which holds 0°F or colder, from a freezing compartment (the small box inside some refrigerators), and says food in a freezing compartment keeps for only one to two weeks. A small compartment like that is not a place to store a share.
 
@@ -76,33 +72,32 @@ Consumer Reports says neither type is a clear winner. Here is how they compare, 
 |---|---|---|
 | Usable space | Wide open interior | Shelves and bins can use up to 20% (Consumer Reports) |
 | Floor space | Larger footprint: a 22 cu ft chest is about 2 by 6 feet (Consumer Reports) | About 2.5 by 2.5 feet for the same size (Consumer Reports) |
-| Energy use | About 215 kWh and $30 a year for an ENERGY STAR model (ENERGY STAR) | About 395 kWh and $60 a year for an ENERGY STAR model (ENERGY STAR) |
-| Defrosting | Most need manual defrosting (Consumer Reports) | Manual and self-defrost models both sold |
-| Finding things | Digging through layers; baskets help | Shelves make it easier to organize (ENERGY STAR) |
-| Power outages | Kept food frozen longer in Consumer Reports tests | Some let temperatures rise significantly after about 9 hours (Consumer Reports) |
-| Price range | About $170 to $1,200 (Consumer Reports, undated) | About $450 to $2,100 (Consumer Reports, undated) |
+| Energy use | Generally 10 to 25% less than an upright (Virginia Extension) | Uses more; self-defrost models may cost more to run (Consumer Reports) |
+| Defrosting | Most need manual defrosting (Consumer Reports) | Manual and self-defrost models both sold (Consumer Reports) |
+| Finding things | Digging through layers; baskets help | Shelves and bins sort packages for you |
+| Power outages | Tends to keep food frozen longer (Consumer Reports) | All uprights in its test warmed noticeably after 9 hours (Consumer Reports) |
+| Price range | About $170 to $1,200 (Consumer Reports, checked December 2026) | About $450 to $2,100 (Consumer Reports, checked December 2026) |
 
-Virginia Cooperative Extension says a chest freezer generally uses 10 to 25 percent less energy than an upright, partly because cold air doesn't spill out when you open the lid. The U.S. Department of Energy says chest models are more efficient because they typically have more insulation.
+Virginia Cooperative Extension says a chest freezer generally uses 10 to 25 percent less energy than an upright, partly because cold air doesn't spill out when you open the lid. The U.S. Department of Energy also credits the extra insulation chest models typically have.
 
-Defrost type matters for energy too. ENERGY STAR says manual-defrost models use half the energy of automatic-defrost ones; Virginia Extension puts the saving at 35 to 40 percent. Consumer Reports notes that self-defrost uprights tend to be noisier and may cost more to run.
+Defrost type matters for energy too. Virginia Extension says manual-defrost models use 35 to 40 percent less energy than comparable automatic-defrost ones. Consumer Reports notes that self-defrost uprights tend to be noisier and may cost more to run.
 
 Check the EnergyGuide label and current prices before you buy.
 
 ### Don't buy more freezer than you need
 
-Bigger freezers use more electricity. ENERGY STAR says to buy an appropriately sized freezer, and the Department of Energy says oversized freezers cost more, take more space and waste energy. If you will buy a quarter once a year, a small chest freezer is likely enough. If you plan on a half, or on a quarter plus a hog, size up.
+The Department of Energy says oversized freezers cost more to buy, take more space and waste energy on capacity you don't use. If you will buy a quarter once a year, a small chest freezer is likely enough. If you plan on a half, or on a quarter plus a hog, size up.
 
-Count the running cost when you compare bulk beef with store prices, as Oklahoma State Extension advises. As a rough example (our math): an ENERGY STAR chest freezer at about $30 a year, holding 120 pounds of beef, adds about 25 cents a pound per year of storage.
+Count the running cost when you compare bulk beef with store prices, as Oklahoma State Extension advises. The yellow EnergyGuide label on a new freezer gives its estimated yearly energy cost, so you can divide that by the pounds of beef you will store.
 
 ## Where to put it
 
-- **Indoors if you can.** ENERGY STAR advises keeping a freezer indoors, such as in a basement, unless you live in a mild climate, because extreme temperatures are hard on the compressor.
-- **Check the garage rating.** Consumer Reports says most manufacturers allow operation up to 110°F, and advises avoiding spots above 110°F or below 0°F. If it will go in a garage, read the product specifications first.
-- **Leave breathing room.** ENERGY STAR says to leave a few inches of clearance behind it. Virginia Extension adds: keep the coils clean and check that the door seals close tightly.
+- **Check the garage rating.** Consumer Reports says most manufacturers claim their freezers can run in a room that reaches 110°F, and warns that temperatures above 110°F or below 0°F may damage a unit. For a garage or other space without heating or cooling, read the product specifications first.
+- **Keep it running well.** Virginia Extension says to keep the coils clean and make sure the door seals are airtight.
 
 ## Get ready before pickup day
 
-**Set the temperature.** ENERGY STAR and USDA FSIS (the Food Safety and Inspection Service) both say to keep frozen food at 0°F. The Department of Energy gives a range of -5°F to 0°F and suggests an inexpensive appliance thermometer to check it. Turn a new freezer on a day or two ahead so it is cold when the beef arrives.
+**Set the temperature.** The Department of Energy says to set a freezer between -5°F and 0°F and to check it with an inexpensive appliance thermometer. Clemson Extension notes that a true freezer holds 0°F or colder. Turn a new freezer on a day or two ahead so it is cold when the beef arrives.
 
 **Ask the butcher to freeze it hard.** Home freezers are slow at freezing a large load. Clemson Extension says to add only as much unfrozen food as will freeze within 24 hours, usually 2 to 3 pounds per cubic foot of storage space. For a 5 cubic foot freezer, that is only 10 to 15 pounds a day. Oklahoma State says meat should be frozen at -10°F or lower as quickly as possible, and recommends commercial quick-freezing for large purchases. So ask your processor whether your beef will be frozen solid at pickup.
 
@@ -114,13 +109,13 @@ Count the running cost when you compare bulk beef with store prices, as Oklahoma
 - **Label and list.** Clemson recommends labeling each package with the product and date and keeping a dated inventory near the freezer. A list taped to the lid saves digging.
 - **Put ground beef on top.** Ground beef keeps the shortest time. Oklahoma State gives 3 to 4 months for ground beef and 9 to 12 months for other beef. Clemson's chart gives 3 months for ground or stew meat and 12 months for steaks and roasts, and says to use the shorter times for best quality. A quarter often includes 35 to 60 pounds of ground beef (Minnesota Extension), so plan to cook through it first.
 - **Keep it full.** Clemson notes that a full freezer is the most energy-efficient.
-- **Defrost on schedule.** ENERGY STAR and Virginia Extension say not to let frost build up past a quarter inch. The easiest time to defrost a manual model is when your share is running low, before the next one arrives.
+- **Defrost on schedule.** Virginia Extension says not to let ice build up past a quarter inch, because it cuts efficiency. The easiest time to defrost a manual model is when your share is running low, before the next one arrives.
 
 ## If the power goes out
 
-Keep the door closed. FoodSafety.gov says a full freezer holds a safe temperature for about 48 hours, and a half-full one about 24 hours, if the door stays shut. Clemson Extension says a fully loaded freezer can keep food frozen for two to four days, so sources differ, but both agree a full freezer lasts longer. Consumer Reports found that some uprights warmed significantly after about 9 hours, so don't count on the longest figure.
+Keep the door closed. FoodSafety.gov says a full freezer holds a safe temperature for about 48 hours, and a half-full one about 24 hours, if the door stays shut. Clemson Extension says a fully loaded freezer can keep food frozen for two to four days, so sources differ, but both agree a full freezer lasts longer. In Consumer Reports' outage test, every upright warmed noticeably after only 9 hours, so don't count on the longest figure.
 
-When power returns, FoodSafety.gov says frozen meat that still has ice crystals, or is at 40°F or below, can be refrozen, though quality may suffer. Meat held above 40°F for more than 2 hours should be thrown out. An appliance thermometer, which FSIS recommends keeping in the freezer, tells you which case you are in. Never taste food to decide whether it is safe.
+When power returns, FoodSafety.gov says frozen meat that still has ice crystals, or is at 40°F or below, can be refrozen, though quality may suffer. Meat held at 40°F or above for more than 2 hours should be thrown out. The appliance thermometer from your setup tells you which case you are in. Never taste food to decide whether it is safe.
 
 ## Quick checklist
 

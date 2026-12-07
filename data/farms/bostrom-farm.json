@@ -32,9 +32,9 @@
     "monthly meat CSA share"
   ],
   "feeding_claim": {
-    "category": "grass-fed",
-    "verbatim": "We are a Massachusetts farm, producing grass-fed beef and pork.",
-    "source_url": "https://bostromfarm.com/"
+    "category": "grass-finished",
+    "verbatim": "Our beef is grass-fed from start to finish.",
+    "source_url": "https://bostromfarm.com/p/23/Grass-fed-Beef"
   },
   "certifications": [],
   "sales_channels": [
@@ -60,6 +60,6 @@
   "source_url": "https://buylocalfood.org/directory/listing/bostrom-farm",
   "notes": "Verified 2026-11-29 against homepage, Meats, About and Farmers Market pages. Quote confirmed. Store open Mon to Fri 10 to 6, Sat 9 to 4; monthly meat CSA (next starts February 2027). Attends Greenfield Farmers Market on Saturdays May to October and a winter market. Farm also keeps a certified organic Jersey herd, but the site does not say its milk is sold, so no dairy listed. No delivery or shipping.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

@@ -2,27 +2,31 @@
 title: "Buying grass-fed beef in bulk in Texas: farms, processors and what to expect"
 description: "How Texas bulk beef sales work under state rules, what a custom harvest agreement should cover, and which Texas grass-fed farms sell quarters and halves."
 kind: guide
-published: 2026-12-04
-updated: 2026-12-04
+published: 2026-12-07
+updated: 2026-12-07
 sources:
   - title: "Texas DSHS Meat Safety Assurance: Frequently Asked Questions about Processing and Sale"
     url: "https://www.dshs.texas.gov/meat-safety/frequently-asked-questions-about-processing-sale-meat-safety"
   - title: "Texas DSHS: Information About an Application for Grant of Custom Exemption"
-    url: "https://www.dshs.texas.gov/meat/grants/custom-exemption.aspx"
+    url: "https://www.dshs.texas.gov/meat-safety/inspections-exemptions-meat-safety/information-about-an-application"
   - title: "Texas DSHS: Inspections and Exemptions, Meat Safety"
-    url: "https://dshs.texas.gov/meat/grants/default.aspx"
+    url: "https://www.dshs.texas.gov/meat-safety/inspections-exemptions-meat-safety"
   - title: "Texas DSHS: Consumer Guide, Obtaining a Grant of Inspection or Custom Exemption"
     url: "https://www.dshs.texas.gov/sites/default/files/meat/PDF/ConsumerGuide090925(English).pdf"
   - title: "25 Tex. Admin. Code § 221.12, Meat and Poultry Inspection (amended effective February 25, 2025)"
-    url: "https://law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-221-12"
+    url: "https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-221-12"
+  - title: "25 Tex. Admin. Code § 221.14, Custom Exempt Slaughter and Processing; Animal Share (amended effective February 25, 2025)"
+    url: "https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-221-14"
   - title: "Texas A&M AgriLife Extension, Texas Agriculture Law: Custom Harvest Agreement Checklist, January 16, 2023"
     url: "https://agrilife.org/texasaglaw/2023/01/16/custom-harvest-agreement-checklist/"
   - title: "Texas A&M AgriLife Extension: Custom Harvest Agreement Checklist (AGEC-PU-191), August 2023"
     url: "https://agecoext.tamu.edu/wp-content/uploads/sites/5/2023/10/Custom-Harvest-Agreement-Checklist.pdf"
   - title: "Texas Agriculture Law: Can I Sell State Inspected Meat Across State Lines?, April 3, 2023"
     url: "https://agrilife.org/texasaglaw/2023/04/03/question-from-tiffanys-desk-can-i-sell-state-inspected-meat-across-state-lines/"
-  - title: "AgriLife Today: Direct beef sales workshop attracts beef producers from across the state, June 24, 2022"
-    url: "https://agrilifetoday.tamu.edu/2022/06/24/direct-beef-sales-workshop-attracts-beef-producers-from-across-the-state/"
+  - title: "Skip Rock Ranch: Meat Market"
+    url: "https://skiprockranch.com/meat-market"
+  - title: "Lazy A Ranch: American Grassfed Certified Beef, Pasture Raised"
+    url: "https://lazyatexas.com/local/american-grassfed-certified-beef-pasture-raised-sonterra-tx/"
 ---
 
 In Texas, buying a quarter or half of a grass-fed steer usually means you buy a share of a live animal from a ranch, and a state-licensed custom processor turns it into packaged beef for your household. That beef is stamped "not for sale," so you can eat it and serve it to guests, but you cannot resell it. Find a ranch on our [Texas bulk beef page](/bulk-beef/texas/), agree in writing on price, fees and timing, and have freezer space ready before pickup day.
@@ -31,19 +35,19 @@ This guide covers what is specific to Texas. For the general mechanics (hanging 
 
 ## How bulk beef sales work under Texas rules
 
-Texas runs its own meat inspection program through the Texas Department of State Health Services (DSHS), Meat Safety Assurance unit. DSHS says the state program must be "at least equal to" federal requirements, and a plant can choose state or federal inspection. For you as a buyer, two kinds of plant matter.
+Texas runs its own meat inspection program through the Texas Department of State Health Services (DSHS), Meat Safety Assurance unit. A DSHS consumer guide says the state program must be "at least equal to" federal requirements, and that a business can apply for either state or federal inspection. For you as a buyer, two kinds of plant matter.
 
 **Inspected plants.** A plant with a Grant of Inspection slaughters and processes under a state or federal inspector. Beef from these plants carries a mark of inspection (the Texas mark is an outline of the state) and can be sold by the package. DSHS says meat sold at retail must come from an approved source, shown by that state or federal mark.
 
-**Custom exempt plants.** A plant with a Grant of Custom Exemption slaughters and processes animals for the person who owns them, for a fee. DSHS describes custom work as an animal or meat that belongs to the customer, not the plant. The meat goes back to the owner and must be marked "NOT FOR SALE" with the owner's name.
+**Custom exempt plants.** A plant with a Grant of Custom Exemption slaughters and processes animals for the person who owns them. DSHS describes custom work as an animal or meat that belongs to the customer, not the plant. The meat goes back to the owner and must be marked "NOT FOR SALE" with the owner's name.
 
-Most quarter and half sales use the custom exempt route. The ranch sells you a live animal, or a share of one, before slaughter. You become the owner, and the processor cuts and wraps the beef for you. A Texas A&M AgriLife Extension checklist by agricultural law specialist Tiffany Lashmet puts it this way: the buyer must be both the owner of the animal and the person eating the beef. If a ranch instead sells beef by the pound in labeled packages, it needs an inspected plant, plus the licenses and labeling that go with it.
+Most quarter and half sales use the custom exempt route. The ranch sells you a live animal, or a share of one, before slaughter. You become the owner, and the processor cuts and wraps the beef for you. A Texas A&M AgriLife Extension checklist by agricultural law specialist Tiffany Dowell Lashmet puts it this way: the buyer must be both the owner of the animal and the person eating the beef. If a ranch instead sells beef by the pound in labeled packages, it needs an inspected plant, plus the licenses and labeling that go with it.
 
 ## Who can eat custom exempt beef
 
-The state rule (25 Texas Administrative Code § 221.12, last amended in 2025) limits custom exempt beef to the owner, members of the owner's household, and nonpaying guests or employees of the owner. The DSHS consumer guide lists the owner, immediate household and nonpaying guests, without mentioning employees, so the two sources differ slightly. Both agree on the main point: custom exempt beef may not be sold or donated. If you split a half with friends, each of you should own your own share before slaughter, rather than one person buying the beef and selling packages to the others.
+The state rules (25 Texas Administrative Code §§ 221.12 and 221.14, both last amended effective February 25, 2025) limit custom exempt beef to the exclusive use of the owner, members of the owner's household, and nonpaying guests or employees of the owner. The DSHS consumer guide lists the owner, immediate household and nonpaying guests, without mentioning employees, so the two sources differ. If you plan to share beef with employees, ask your processor or DSHS first. Both agree on the main point: custom exempt beef may not be sold or donated. If you split a half with friends, each of you should own your own share before slaughter, rather than one person buying the beef and selling packages to the others.
 
-The same rule defines an animal share. It must be an ownership interest in a specific, identified animal (not a herd), documented before slaughter, and held by an individual rather than a business or group. Ask the ranch how it documents your share. A bill of sale or written agreement that names the animal, often by ear tag, is the usual way.
+The rules also define an animal share. It must be an ownership interest in a specific, identified animal (not a herd), documented before slaughter, and held by an individual rather than a business or group. All of the animal must be assigned to owners before slaughter, and § 221.14 says the producer must give each co-owner a bill of sale and a written agreement. Ask the ranch for both, ideally naming the animal by ear tag.
 
 ## Shipping and buying from out of state
 
@@ -67,8 +71,8 @@ These ranches are in our directory, sell beef by the share and describe their be
 | [Bandera Grassland](/farm/bandera-grassland/) | Tarpley | Grass-finished | Local delivery |
 | [Bastrop Cattle Co.](/farm/bastrop-cattle-co/) | Bastrop | Grass-finished | Online order, ranch pickup, local delivery, ships in region |
 | [Buck Creek Meats](/farm/buck-creek-meats/) | Paducah | Grass-finished | Online order, pickup, local delivery, ships in region |
-| [Canyon Valley Provisions](/farm/canyon-valley-provisions/) | Canyon Valley | Grass-finished | Pickup, local delivery, ships in region, retail |
-| [Hickory Lake Beef](/farm/hickory-lake-beef/) | Marion | Grass-finished | Ranch pickup, local delivery |
+| [Canyon Valley Provisions](/farm/canyon-valley-provisions/) | Canyon Valley | Grass-finished | Online order, pickup, local delivery, ships in region, retail |
+| [Hickory Lake Beef](/farm/hickory-lake-beef/) | Marion | Grass-finished | Pickup, local delivery |
 | [Holy Cow Beef](/farm/holy-cow-beef/) | Lubbock | Grass-finished | Pickup, local delivery, ships in region |
 | [J.J. O'Brien Ranch](/farm/jj-obrien-ranch/) | Beeville | Grass-finished | Online order, local delivery |
 | [Lazy A Ranch](/farm/lazy-a-ranch/) | Bellville | Grass-finished | Online order, ranch pickup |
@@ -76,14 +80,14 @@ These ranches are in our directory, sell beef by the share and describe their be
 | [Patterson Ranch](/farm/patterson-ranch/) | Whiteface | Grass-finished or grain-finished, buyer's choice | Online order, farmers market |
 | [Richardson Farms](/farm/richardson-farms/) | Rockdale | Grass-fed | Online order, pickup, farmers market |
 | [Sedley's Grassfed Beef](/farm/sedleys-grassfed-beef/) | Leesville | Grass-finished | Online order, pickup, local delivery |
-| [Skip Rock Ranch](/farm/skip-rock-ranch/) | Burnet | Grass-fed | Online order, ranch pickup |
+| [Skip Rock Ranch](/farm/skip-rock-ranch/) | Burnet | Grass-fed | Online order, pickup at the processor in Castroville |
 | [Texas Beef Raised Wild](/farm/texas-beef-raised-wild/) | Italy | Grass-finished | Online order, pickup, local delivery, ships in region, retail |
 
 A few things to notice:
 
 - **"Grass-fed" alone is not the same as grass-finished.** Richardson Farms and Skip Rock Ranch say their cattle are raised on pasture or exclusively grass fed; ask whether they get any grain or other feed before harvest.
 - **Patterson Ranch offers both.** Say clearly that you want the grass-finished option when you order.
-- **None of these ranches shows a third-party grass-fed certification in our listings.** Bandera Grassland, for example, says it follows American Grassfed Association standards, which is a statement about its practices, not a certification. That is common for small ranches selling direct. See [grass-fed certifications compared](/guides/grass-fed-certifications-compared/) to learn what each label requires, and use [how to vet a grass-fed farm](/guides/how-to-vet-a-grass-fed-farm/) to ask the right questions.
+- **Our listings record no third-party grass-fed certification for these ranches.** Bandera Grassland, for example, says it follows American Grassfed Association standards, which is a statement about its practices, not a certification. Lazy A Ranch's website calls its beef certified grass-finished but, on the page we checked, does not name the certifier, so ask which program certifies it and check that program's own producer list. Selling direct without a certification is common for small ranches selling direct. See [grass-fed certifications compared](/guides/grass-fed-certifications-compared/) to learn what each label requires, and use [how to vet a grass-fed farm](/guides/how-to-vet-a-grass-fed-farm/) to ask the right questions.
 
 Some Texas ranches in our directory sell bulk beef that is finished on grain. We leave those out of this table; they appear on the state page with their feeding claim marked.
 
@@ -96,7 +100,7 @@ The AgriLife custom harvest agreement checklist (2023) is written for ranchers, 
 3. **What the processing fee covers and who pays it.** Some ranches include it; others have you pay the processor directly.
 4. **Deposit and final payment.** How much, when it is due, how you can pay, and what happens if you pay late.
 5. **Who does what.** Who takes the animal to the processor, who fills in the cut sheet, who pays the processor and who picks up the beef.
-6. **When the animal becomes yours.** The checklist suggests at least by delivery to the processor, and possibly at the deposit or at loading. This matters if the animal is injured or dies before then, so ask what happens to your deposit.
+6. **When the animal becomes yours.** The checklist says this should happen no later than delivery to the processor, and it could be at the deposit or at loading. This matters if the animal is injured or dies before then, so ask what happens to your deposit.
 7. **A reminder that you cannot resell.** The agreement should say the beef is not for resale or donation.
 
 The checklist also says buyers should be told that live weight is not the same as boxed beef weight, that weights are estimates, and how much freezer space each share size needs. Our guides on [choosing a share size](/guides/quarter-vs-half-vs-whole-cow/) and [how to buy a quarter cow](/guides/how-to-buy-a-quarter-cow/) cover those numbers.

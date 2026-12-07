@@ -29,7 +29,9 @@
     "farm-pickup",
     "farmers-market"
   ],
-  "farmers_markets": [],
+  "farmers_markets": [
+    "Athens Farmers Market (Saturdays 8 to 12)"
+  ],
   "bulk_shares": false,
   "delivery": {
     "local_areas": [],
@@ -43,8 +45,8 @@
   "data_source": "web-search",
   "source_url": "https://www.hamnersfarm.com/",
   "address": "1800 Pleasant Hill Circle, Martin, GA 30557",
-  "notes": "Farm store open Saturdays 2 to 5 pm, pickup other times by phone appointment. Does not sell online or ship and does not offer whole, half or quarter animals. Site says it sells at farmers markets but does not name them. Site also places the farm near Lavonia. Pigs forage on the forest floor.",
+  "notes": "Farm store open Saturdays 2 to 5 pm, pickup other times by phone appointment. Does not sell online or ship and does not offer whole, half or quarter animals. Sells regularly at the Athens Farmers Market; other markets are posted on its social media. Site also places the farm near Lavonia. Pigs forage on the forest floor.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }

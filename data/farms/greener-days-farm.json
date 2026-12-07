@@ -60,6 +60,12 @@
   "source_url": "https://www.greenerdaysfarm.com/grass-fed-lamb-in-maine.html",
   "notes": "Verified 2026-11-29 against home, Products, 100% Grass Fed Lamb, Pork Cuts, Pig Feed, Shipping Pickup & Delivery and Contact pages. Lamb is 100% grass fed with no grain (marked Sold Out for 2026); heritage pigs get pasture plus a daily organic grain ration; chicken pasture-raised. No shipping; farm pickup by appointment, free delivery within 20 miles, two summer delivery routes.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-29",
-  "verification_method": "auto"
+  "last_verified_at": "2026-12-07",
+  "verification_method": "auto",
+  "availability": {
+    "status": "available",
+    "note": "Lamb is sold out for 2026; pork cuts and chicken are still offered.",
+    "checked_on": "2026-12-07",
+    "source_url": "https://www.greenerdaysfarm.com/grass-fed-lamb-in-maine.html"
+  }
 }

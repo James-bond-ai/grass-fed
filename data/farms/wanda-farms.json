@@ -24,12 +24,15 @@
     "whole chickens",
     "eggs",
     "sausage",
-    "tallow skincare"
+    "tallow skincare",
+    "turkey",
+    "beef shares",
+    "hog shares"
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "100% grass-fed AND grass-finished beef year round.",
-    "source_url": "https://josephwanda.grazecart.com/first-order-discount"
+    "verbatim": "Grass-fed & FINISHED beef, no grains ever",
+    "source_url": "https://wandafarms.com/bulk-beef-shares"
   },
   "certifications": [],
   "sales_channels": [
@@ -42,11 +45,15 @@
   "farmers_markets": [],
   "bulk_shares": true,
   "delivery": {
-    "local_areas": [],
+    "local_areas": [
+      "Chicago",
+      "Milwaukee",
+      "Rockford & surrounding areas"
+    ],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [],
-    "source_url": "https://josephwanda.grazecart.com/first-order-discount"
+    "source_url": "https://wandafarms.com/"
   },
   "dairy_products": [],
   "ordering_url": "https://wandafarms.com/",
@@ -54,6 +61,6 @@
   "source_url": "https://josephwanda.grazecart.com/first-order-discount",
   "notes": "Checked the farm's online store pages (first order page and about page); wandafarms.com itself was not fetched. Cattle are 100% grass-fed and grass-finished on daily rotated pasture, stockpiled grass and the farm's own hay, never grain; pigs and chickens get non-GMO grain and broilers are moved daily on grass. Sells online with Tuesday and Wednesday home delivery, farm pickup and a farm store at 17419 Hebron Rd, and links a farmers markets page with no markets named. Offers quarter, half and whole beef and half and whole hogs. Says it ships across the Midwest with no states named, so ships_to is empty. The store links a Farm Partners page that was not read, so some items may come from other farms.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-07",
   "verification_method": "auto"
 }
