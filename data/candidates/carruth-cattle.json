@@ -1,0 +1,41 @@
+{
+  "id": "carruth-cattle",
+  "slug": "carruth-cattle",
+  "farm_name": "Carruth Cattle",
+  "city": "Bloomfield",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.carruthcattle.com/",
+  "phone": "505-860-9150",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "We offer custom feeding options like grass fed and finished on our native New Mexico grasses or grain finished.",
+    "source_url": "https://www.carruthcattle.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.carruthcattle.com/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.carruthcattle.com/custom-beef",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. NM Beef Council directory gave Nageezi; site photo caption says the farm is in Bloomfield, San Juan basin. FAQ says it generally offers grain finished beef with grass finishing as an option; all cattle start on grass. Local delivery on request, areas not named. Second phone 505-860-4956. Images date from about 2019 to 2020 and no dated notices, so Verifier should check the site is current."
+}

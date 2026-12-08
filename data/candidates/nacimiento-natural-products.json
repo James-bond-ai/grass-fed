@@ -1,0 +1,43 @@
+{
+  "id": "nacimiento-natural-products",
+  "slug": "nacimiento-natural-products",
+  "farm_name": "Nacimiento Natural Products",
+  "city": "Cuba",
+  "state": "NM",
+  "zip": "87013",
+  "address_public": false,
+  "website": "https://nacimientonaturals.com/",
+  "phone": "505-401-6614",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "bulk beef orders (20 to 200 lb)",
+    "whole, half and quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We are committed to offering beef that is 100% grass-fed and GRASS-FINISHED",
+    "source_url": "https://nacimientonaturals.com/faqs"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://nacimientonaturals.com/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://nacimientonaturals.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "resold_note": "When its own Spearhead Cane Ranch cannot supply, it sources from other Cuba ranchers with the same practices.",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Beef from Spearhead Cane Ranch, the owner family ranch in Cuba. FAQ sentence continues that cattle are never fed or supplemented with grain. Mailing address PO Box 925, Cuba (no street address). Second phone 425-345-0666. Shop lists a $300 bulk beef order item but also showed \"No results found\". No pickup, delivery or shipping details stated; Verifier should confirm a buying channel."
+}

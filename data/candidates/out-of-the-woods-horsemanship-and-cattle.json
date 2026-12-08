@@ -1,0 +1,43 @@
+{
+  "id": "out-of-the-woods-horsemanship-and-cattle",
+  "slug": "out-of-the-woods-horsemanship-and-cattle",
+  "farm_name": "Out of the Woods Horsemanship & Cattle",
+  "city": "Estancia",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.outofthewoodshorsemanship.com/cattle",
+  "phone": "505-306-1511",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole and half beef, custom cut"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed and grain finished.",
+    "source_url": "https://www.outofthewoodshorsemanship.com/cattle"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Within 100 miles of Albuquerque"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.outofthewoodshorsemanship.com/cattle"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.outofthewoodshorsemanship.com/cattle",
+  "data_source": "web-search",
+  "source_url": "https://www.outofthewoodshorsemanship.com/cattle",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Found by web search. Registered Hereford cow-calf operation. Grain from about 700 lb for 6 months; processed at Edes Custom Meats, Amarillo TX; price includes door delivery. Reserve by phone with deposit. Site footer 2023, no dated notices. Mainly a horsemanship clinic site."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "nm-smart-meats",
+  "slug": "nm-smart-meats",
+  "farm_name": "NM Smart Meats",
+  "city": "Edgewood",
+  "state": "NM",
+  "zip": "87015",
+  "address_public": false,
+  "website": "https://www.nmsmartmeats.com/",
+  "phone": "505-553-2366",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole and half beef (halves can be split as quarters)"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "bought by us to finish on grass pasture in NM",
+    "source_url": "https://www.nmsmartmeats.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Processed at Jaramillo Custom Meats, Los Lunas"
+    ],
+    "source_url": "https://www.nmsmartmeats.com/pricing"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.nmsmartmeats.com/contact",
+  "data_source": "web-search",
+  "source_url": "https://www.nmsmartmeats.com/",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Found by web search. Steers are born and raised on a ranch in Claunch, NM and bought as yearlings to finish on grass in the Estancia Valley (Edgewood and Moriarty), so it does not raise calves from birth; same policy question as All Grass Farms. Quote is a fragment; site also says the beef never spent time in a grain fed feedlot; kept at grass-fed (cautious). Pickup place not stated; farm-pickup assumed from processor pickup, Verifier should confirm. Newest blog post 2019 and pricing cites December 2022 data, so the site may be stale. Street address 2 Spring Court, Edgewood published on the site."
+}

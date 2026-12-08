@@ -1,0 +1,57 @@
+{
+  "id": "trilogy-beef-community",
+  "slug": "trilogy-beef-community",
+  "farm_name": "Trilogy Beef Community",
+  "city": "Moriarty",
+  "state": "NM",
+  "zip": "87035",
+  "address": "141 Feather Trail, Moriarty, NM 87035",
+  "address_public": true,
+  "website": "https://trilogybeef.grazecart.com/",
+  "phone": "505-927-7935",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "raised in a comfortable, pasture-based environment, and selectively finished on grass or locally produced grain sources",
+    "source_url": "https://trilogybeef.grazecart.com/about-our-farm"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "on-farm-store",
+    "local-delivery",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Santa Fe Farmers Market (Saturday pickup)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "East Mountains",
+      "Albuquerque",
+      "Corrales",
+      "Santa Fe"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Trilogy Beef Community Market, Moriarty (Wednesday to Friday)",
+      "Santa Fe Farmers Market (Saturday)",
+      "Eldorado (dates TBA)"
+    ],
+    "source_url": "https://trilogybeef.grazecart.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://trilogybeef.grazecart.com/",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "resold_note": "Its market also sells pork, lamb, eggs, produce, pinto beans and chile powder whose source is not stated.",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Describes itself as a small integrated community of New Mexico beef producers and a local food network (contact Manny Encinias); member ranches not named, so Verifier should decide whether it qualifies as a farm raising its own animals. Free delivery to pickup locations. USDA-inspected harvest in Moriarty. Feeding sentence says finished on grass or grain, so category both. Site also links Local Food Markets and Restaurants pages not read."
+}

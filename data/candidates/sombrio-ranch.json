@@ -1,0 +1,49 @@
+{
+  "id": "sombrio-ranch",
+  "slug": "sombrio-ranch",
+  "farm_name": "Sombrio Ranch",
+  "city": "Cuba",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://sombrioranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef",
+    "half beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They never eat grain or other non-forage feed during the finishing phase.",
+    "source_url": "https://sombrioranch.com/our-cattle/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Albuquerque",
+      "Santa Fe",
+      "Los Alamos",
+      "Farmington"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Beef picked up at the processor: Mathews Custom Meat Processing, Belen; San Juan Meats, Kirtland; Jaramillo Meat Processing, Los Lunas"
+    ],
+    "source_url": "https://sombrioranch.com/how-to-buy/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sombrioranch.com/contact-us/",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. NM Beef Council directory gave Jemez Springs; site meta says Cuba, NM, ranch in the Jemez Mountains at 8,400 feet. Sells live steers as whole or half (buyer pays the processor and picks up beef there); the ranch delivers the animal to the plant, so local-delivery reflects that hand-off and the service area named on the how-to-buy page. Winter feed is grass hay. Reservation by contact form; no phone or address published. Calves harvested in the fall."
+}

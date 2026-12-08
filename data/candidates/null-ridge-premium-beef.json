@@ -1,0 +1,52 @@
+{
+  "id": "null-ridge-premium-beef",
+  "slug": "null-ridge-premium-beef",
+  "farm_name": "Null Ridge Premium Beef",
+  "city": "Clovis",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://nullridgepremiumbeef.com/",
+  "phone": "575-799-5107",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "beef packages",
+    "half Angus beef",
+    "half American Wagyu beef",
+    "half grass-finished Belted Galloway beef",
+    "beef tallow"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "raised and finished on native prairie grasses out at the ranch",
+    "source_url": "https://nullridgepremiumbeef.com/products/half-beef-grass-finished"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Amarillo",
+      "Canyon"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://nullridgepremiumbeef.com/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://nullridgepremiumbeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Town Clovis is from the NM Beef Council directory only; the site names no ranch location, ships FedEx Ground from Amarillo TX to the continental US (not AK or HI) and offers free next-day delivery in Amarillo and Canyon. Verifier should confirm the ranch is in New Mexico. Grass-finished Belted Galloway line (no grain); Angus line says grain finished; Wagyu finishing not stated. Grass-finished half ready April 2027."
+}

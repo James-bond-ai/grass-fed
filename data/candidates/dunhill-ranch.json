@@ -1,0 +1,66 @@
+{
+  "id": "dunhill-ranch",
+  "slug": "dunhill-ranch",
+  "farm_name": "Dunhill Ranch",
+  "city": "Magdalena",
+  "state": "NM",
+  "zip": "87825",
+  "address_public": false,
+  "website": "https://www.dunhillranch.com/",
+  "phone": "575-854-2847",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb"
+  ],
+  "products": [
+    "beef cuts",
+    "lamb cuts",
+    "organ meats",
+    "whole and half lamb packages",
+    "half and whole steers",
+    "live lambs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our Black Angus steers are born, raised, and finished on grass with no grains, hormones, or antibiotics.",
+    "source_url": "https://www.dunhillranch.com/packaged-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery"
+  ],
+  "farmers_markets": [
+    "Albuquerque Downtown Growers Market",
+    "Socorro Farmers Market"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Datil to Magdalena",
+      "Socorro area",
+      "San Antonio NM to Santa Fe",
+      "Albuquerque area",
+      "Santa Fe area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Albuquerque Downtown Growers Market (some market days)",
+      "Socorro Farmers Market (some market days)"
+    ],
+    "source_url": "https://www.dunhillranch.com/ordering/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.dunhillranch.com/ordering/",
+  "data_source": "web-search",
+  "source_url": "https://www.dunhillranch.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Fall 2026 beef, lamb, shares and live lambs sold out except some organ meats; reservations taken year round.",
+    "checked_on": "2026-12-08"
+  },
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Found by web search. Lamb page says Katahdin lambs are born, raised and finished on grass. Hay (alfalfa and grass) in snow. No shipping. Order by email; ranch pickup free. Mailing address PO Box 1155, Magdalena."
+}

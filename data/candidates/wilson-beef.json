@@ -1,0 +1,52 @@
+{
+  "id": "wilson-beef",
+  "slug": "wilson-beef",
+  "farm_name": "Wilson Beef",
+  "city": "Carrizozo",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.wilsonbeefnm.com/",
+  "phone": "575-430-8141",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "short ribs",
+    "stew meat",
+    "organ meats and bones",
+    "whole, half and quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cows spend the majority of their lives happily grazing in wide open pastures and are finished on a grain diet",
+    "source_url": "https://www.wilsonbeefnm.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.wilsonbeefnm.com/package-deals"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.wilsonbeefnm.com/beef-portions",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "availability": {
+    "status": "waitlist",
+    "note": "Few cuts left for 2026; whole, half and quarter orders taken for spring 2027.",
+    "checked_on": "2026-12-08"
+  },
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Grain finish is 120 days per the about page. Orders by email only; payment by PayPal, Venmo or cash or check at pickup (pickup place not stated). Site says shipping costs extra by weight but names no states, so no shipping channel set. Visits unnamed local markets (Facebook updates). No address published."
+}
