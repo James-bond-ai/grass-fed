@@ -28,6 +28,25 @@ const isUrl = (u) => typeof u === 'string' && /^https?:\/\/[^\s]+\.[^\s]+/.test(
 const today = new Date().toISOString().slice(0, 10);
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return null; } };
 
+// Site identity for the duplicate-website check. Most farms own their hostname, but some
+// builders host many unrelated sites under one hostname and tell them apart by path
+// (sites.google.com/view/<site>, <user>.wixsite.com/<site>, facebook.com/<page>).
+// On those hosts compare host plus the path segments that name the site.
+const SHARED_HOSTS = ['sites.google.com', 'facebook.com', 'instagram.com', 'linktr.ee', 'square.site', 'weebly.com',
+  'godaddysites.com', 'business.site', 'squarespace.com', 'myshopify.com', 'wordpress.com', 'blogspot.com', 'carrd.co'];
+const PATH_NAMED_SUFFIXES = ['.wixsite.com', '.wixstudio.io'];
+const siteKeyOf = (u) => {
+  let url;
+  try { url = new URL(u); } catch { return null; }
+  const host = url.hostname.toLowerCase().replace(/^(www|m)\./, '');
+  const pathNamed = SHARED_HOSTS.includes(host) || PATH_NAMED_SUFFIXES.some((s) => host.endsWith(s));
+  if (!pathNamed) return host;
+  const segs = url.pathname.split('/').filter(Boolean).map((s) => s.toLowerCase());
+  let n = 1;
+  if (host === 'sites.google.com') n = segs[0] === 'a' ? 3 : ['site', 'view'].includes(segs[0]) ? 2 : 1;
+  return segs.length ? `${host}/${segs.slice(0, n).join('/')}` : host;
+};
+
 // ---------- Farms ----------
 const STATUS = ['published', 'stale', 'unpublished'];
 const METHODS = ['auto', 'manual', 'owner-claimed'];
@@ -240,7 +259,7 @@ if (explicit.length || explicitJson.length) {
   readJsonDir('data/candidates', { candidate: true });
   const seen = new Map();
   for (const { file, f } of farms) {
-    const h = hostOf(f.website);
+    const h = siteKeyOf(f.website);
     if (h && seen.has(h)) err(file, `same website as ${path.relative(ROOT, seen.get(h))}; possible duplicate farm`);
     else if (h) seen.set(h, file);
   }
