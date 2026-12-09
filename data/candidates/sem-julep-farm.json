@@ -1,0 +1,65 @@
+{
+  "id": "sem-julep-farm",
+  "slug": "sem-julep-farm",
+  "farm_name": "Sem Julep Farm",
+  "city": "Palermo",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.semjulep.com/",
+  "phone": "",
+  "social_urls": [
+    "http://instagram.com/semjulepfarm/",
+    "https://www.facebook.com/profile.php?id=100068744004019"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "half beef",
+    "half pork share",
+    "whole pork share",
+    "whole chickens",
+    "eggs",
+    "raw milk",
+    "tallow balm",
+    "soap"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Pasture raised, supplemented with non-gmo grains and non-vaccinated, nutrient-dense beef",
+    "source_url": "https://www.semjulep.com/home-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Williston",
+      "Stanley",
+      "Berthold",
+      "Minot",
+      "Tioga",
+      "Ray"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.semjulep.com/dairyherdshare"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.semjulep.com/",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Jersey dairy herd rotationally grazed with grain as needed; pigs and broilers forage with barley and oat ration; hens on pasture most of the year. Raw milk picked up on the farm Tuesdays and Thursdays or at drop points ($5) in Williston, Stanley, Berthold/Minot, Tioga and Ray (the two pages list slightly different stops). Half beef by hanging weight with $500 deposit; pork shares picked up at the butcher. Orders by email; no phone, address or online cart. Site dated 2025: herd shares marked sold out for 2025, milk membership limited."
+}

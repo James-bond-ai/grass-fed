@@ -1,0 +1,61 @@
+{
+  "id": "black-leg-ranch",
+  "slug": "black-leg-ranch",
+  "farm_name": "Black Leg Ranch",
+  "city": "Sterling",
+  "state": "ND",
+  "zip": "58572",
+  "address_public": true,
+  "address": "24750 62nd Ave SE, Sterling, ND 58572",
+  "website": "https://meats.blacklegranch.com/",
+  "phone": "701-400-2263",
+  "social_urls": [
+    "https://www.facebook.com/BlackLegRanch/"
+  ],
+  "species": [
+    "beef",
+    "bison"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef",
+    "quarter bison",
+    "half bison",
+    "whole bison",
+    "jerky"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our animals are grazed 100% on grasses and forages making them truly grass-fed/grass-finished.",
+    "source_url": "https://meats.blacklegranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Bismarck/Mandan area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://meats.blacklegranch.com/pages/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://meats.blacklegranch.com/collections/bulk-order",
+  "data_source": "state-program",
+  "source_url": "https://www.prideofdakota.nd.gov/companies/profile/blacklegranchmeats/",
+  "availability": {
+    "status": "sold-out",
+    "note": "All beef and bison quarter, half and whole deposits listed as sold out.",
+    "checked_on": "2026-12-09"
+  },
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Meats site banner says under new ownership, call 701-400-2263 to order (ranch line 701-800-5231). FAQ says local delivery to the Bismarck/Mandan area and ranch pickup by arrangement; homepage meta says it ships throughout the United States (3-day shipping, Mondays only; shipping map is an image). Homepage meta also mentions free delivery to North Dakota residents, which conflicts with the FAQ. Jerky collection not read."
+}

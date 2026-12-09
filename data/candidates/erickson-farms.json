@@ -1,0 +1,59 @@
+{
+  "id": "erickson-farms",
+  "slug": "erickson-farms",
+  "farm_name": "Erickson Farms",
+  "city": "Clifford",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://ericksonfarmsnd.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/ericksonfarmsnd",
+    "https://www.instagram.com/ericksonfarmsnd/",
+    "https://www.youtube.com/@ericksonfarmsnd"
+  ],
+  "species": [
+    "dairy-cow"
+  ],
+  "products": [
+    "A2A2 raw milk",
+    "herd memberships"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Our livestock are fed with high-quality alfalfa, grass, and a small amount of soy-free grain.",
+    "source_url": "https://ericksonfarmsnd.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Fargo",
+      "Grand Forks",
+      "Mayville"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Fargo, Mondays 5:00 to 5:30 pm",
+      "Mayville, Thursdays 3:30 to 4:00 pm",
+      "Grand Forks, Thursdays 5:00 to 5:30 pm"
+    ],
+    "source_url": "https://ericksonfarmsnd.com/faqs/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://app.barn2door.com/ericksonfarmsnd/all",
+  "data_source": "web-search",
+  "source_url": "https://ericksonfarmsnd.com/",
+  "resold_note": "Also sells eggs from another local producer, plus microgreens and kombucha.",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Jersey herd rotationally grazed spring to fall; FAQ says diet is mainly grass hay and alfalfa with a daily soy-free grain ration for cows in milk. Raw milk never pasteurized, sold as one-time orders or 12-week herd memberships; sells out at times with a waitlist form. Pigs are raised but no pork is for sale, so left out. Contact page: delivery to Fargo, Grand Forks and Mayville, on-farm pickup also available; FAQ says no doorstep delivery. No phone or address on the site."
+}

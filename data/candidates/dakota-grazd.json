@@ -1,0 +1,51 @@
+{
+  "id": "dakota-grazd",
+  "slug": "dakota-grazd",
+  "farm_name": "Dakota Graz'd",
+  "city": "Alexander",
+  "state": "ND",
+  "zip": "58831",
+  "address_public": false,
+  "website": "https://www.dakotagrazd.com/",
+  "phone": "701-770-4139",
+  "social_urls": [
+    "https://www.facebook.com/dakotagrazd",
+    "https://www.instagram.com/dakotagrazd/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "half beef",
+    "whole beef",
+    "quarter beef bundle",
+    "eighth beef bundle",
+    "ground beef bundles",
+    "retail cuts"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "our cattle are born on grass . raised on grass . finished on grass",
+    "source_url": "https://www.dakotagrazd.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.dakotagrazd.com/new-page-1"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.dakotagrazd.com/new-products",
+  "data_source": "state-program",
+  "source_url": "https://www.prideofdakota.nd.gov/companies/profile/dakotagrazd",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Rider Ranch (Jed and Melissa Rider), northwest North Dakota. Homepage also says 100% Grass fed Beef. Buy Beef page says local delivery is available and ranch pickup can be scheduled, with orders by phone or email; no delivery area or shipping named. Half or whole beef reserved with a $100 deposit. Street number differs between footer (13975) and contact page (13972) 45th St NW, so address left out."
+}

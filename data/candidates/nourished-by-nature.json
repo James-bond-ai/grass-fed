@@ -1,0 +1,63 @@
+{
+  "id": "nourished-by-nature",
+  "slug": "nourished-by-nature",
+  "farm_name": "Nourished By Nature",
+  "city": "Bismarck",
+  "state": "ND",
+  "zip": "58503",
+  "address_public": true,
+  "address": "3752 106th Street NE, Bismarck, ND 58503",
+  "website": "https://nourishedbynature.us/",
+  "phone": "701-805-8870",
+  "social_urls": [
+    "https://www.facebook.com/nourishedbynaturend",
+    "https://www.instagram.com/brownsranch/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "beef bundles",
+    "quarter beef",
+    "half beef",
+    "whole beef",
+    "lamb cuts",
+    "lamb sausage",
+    "pork bundles",
+    "chicken",
+    "turkey",
+    "eggs",
+    "snack sticks",
+    "tallow"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "No grain ever!",
+    "source_url": "https://nourishedbynature.us/store/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://nourishedbynature.us/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://nourishedbynature.us/store",
+  "data_source": "web-search",
+  "source_url": "https://grassfedsource.com/state/north-dakota/grass-fed-beef/",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Next generation of Brown's Ranch. Beef page says all beef is born and raised on the ranch and sold as 100% Grass Fed & Finished; lamb page says pasture with no grain. Eggs page says hens get non-GMO grain grown on the farm; pork feeding page not read. Home delivery to the lower 48 states (SpeeDee in the upper Midwest, UPS elsewhere). Site also links North Dakota pickup locations, farmers markets, retail and restaurant pages, which were not read or showed no list, so those channels are left out. Honey and maple syrup origin not stated."
+}

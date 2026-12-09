@@ -1,0 +1,67 @@
+{
+  "id": "bartlett-farms",
+  "slug": "bartlett-farms",
+  "farm_name": "Bartlett Farms",
+  "city": "Bottineau",
+  "state": "ND",
+  "zip": "58318",
+  "address_public": true,
+  "address": "1854 107th St. NE, Bottineau, ND 58318",
+  "website": "https://bartlettfarms.us/",
+  "phone": "701-263-4574",
+  "social_urls": [
+    "https://www.facebook.com/ndbartlettfarms",
+    "https://www.instagram.com/ndbartlettfarms/",
+    "https://www.youtube.com/channel/UC7arSW5H1sb7aE4Qda_b3Uw"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef cuts",
+    "beef bundles",
+    "pork",
+    "chicken",
+    "turkey",
+    "eggs",
+    "raw milk cow shares",
+    "meat subscriptions"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "These cows are 100% grass-fed and 100% grass-finished.",
+    "source_url": "https://bartlettfarms.us/pastured-meats/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Bismarck",
+      "Minot",
+      "Williston",
+      "Fargo",
+      "Grand Forks",
+      "other cities in North Dakota"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bartlettfarms.us/raw-dairy/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://app.barn2door.com/e/QAEEk/all",
+  "data_source": "web-search",
+  "source_url": "https://pastureraisedbeef.com/where-to-buy-pasture-raised-beef-in-north-dakota",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Beef sold as Grass-Only Beef; pork and poultry described as pastured with no finishing wording; eggs from hens fed non-GMO, soy-free feed. Raw Jersey milk by cow share, delivered bi-weekly. Homepage offers free home delivery or group pickup; pickup sites not listed. Beef page says Bulk, Bundle or Cut options but quarter, half or whole not named, so bulk_shares left false; Barn2Door store not read. Round Barn Dairy market in Dunseith not open until June 2027. No shipping wording."
+}

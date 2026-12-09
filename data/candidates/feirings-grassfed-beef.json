@@ -1,0 +1,49 @@
+{
+  "id": "feirings-grassfed-beef",
+  "slug": "feirings-grassfed-beef",
+  "farm_name": "Feiring's Grassfed Beef",
+  "city": "Beach",
+  "state": "ND",
+  "zip": "58621",
+  "address_public": true,
+  "address": "16851 21st St SW, Beach, ND 58621",
+  "website": "https://www.feiringsgrassfedbeef.com/",
+  "phone": "701-872-5888",
+  "social_urls": [
+    "https://www.facebook.com/groups/233874126953350"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "beef sticks",
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We raise 100% grassfed and grass finished beef with no hormones, no antibiotics, and no chemicals on the land or livestock.",
+    "source_url": "https://www.feiringsgrassfedbeef.com/blog/7fw9hs30ytoaxquozpz6np9v57oiw0"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.feiringsgrassfedbeef.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/north-dakota",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Feiring Cattle Company, ranch 12 miles north of Beach on Hwy 16. Our Story page says cattle graze native prairie in summer, hay in winter, no grain or grain by-products. Blog says beef is sold right off the ranch under a ND retail meat license and invites visitors to stop in. Shop takes deposits on quarter ($100), half ($250) and whole ($500) beef; contact for current price. Blog also mentions pastured broilers and laying hens, not offered in the shop, so left out. No delivery or shipping wording."
+}

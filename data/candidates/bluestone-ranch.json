@@ -1,0 +1,67 @@
+{
+  "id": "bluestone-ranch",
+  "slug": "bluestone-ranch",
+  "farm_name": "Bluestone Ranch",
+  "city": "Sawyer",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.bluestoneranch.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/bluestoneranch/",
+    "https://www.instagram.com/bluestoneranch/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "beef box",
+    "ground beef",
+    "steaks",
+    "organ meats",
+    "soup bones",
+    "quarter beef bundle",
+    "half beef",
+    "pork bundle",
+    "whole pig",
+    "Mangalitsa pork",
+    "bacon",
+    "ground pork",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is 100% grass-fed.",
+    "source_url": "https://www.bluestoneranch.com/animals/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "SD",
+      "MN",
+      "NE",
+      "IL",
+      "IA",
+      "MO"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://www.bluestoneranch.com/products-store/pork/shipping/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.bluestoneranch.com/products-store/",
+  "data_source": "web-search",
+  "source_url": "https://www.bluestoneranch.com/",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Highland cattle. Beef Box page says grass-finished beef, but about and animals pages say cattle get a treat of organic barley, oats, wheat, flaxseed and molasses, so the cautious grass-fed category is used. Pigs (Mangalitsa, Gloucestershire Old Spot) pastured with a corn and soy free grower ration; hens free-range on organic feed. Shipping by Speedee to SD, MN, NE, IL, IA and MO only, Mondays and Tuesdays; store mentions local pickup (place not named). Town from an About page photo caption only. Also sells Highland breeding stock and genetics."
+}

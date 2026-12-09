@@ -1,0 +1,51 @@
+{
+  "id": "prairie-soul-meats",
+  "slug": "prairie-soul-meats",
+  "farm_name": "Prairie Soul Meats by Sand Ranch",
+  "city": "Ashley",
+  "state": "ND",
+  "zip": "58413",
+  "address_public": true,
+  "address": "10064 66th Ave SE, Ashley, ND 58413",
+  "website": "https://sandranch-prairiesoulmeats.com/",
+  "phone": "701-535-1052",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "ground beef bundles",
+    "eighth beef bundle",
+    "quarter beef bundle",
+    "half beef bundle",
+    "beef hot dogs",
+    "summer sausage",
+    "beef sticks",
+    "beef jerky"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-fed and Grass-finished.",
+    "source_url": "https://sandranch-prairiesoulmeats.com/about-our-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sandranch-prairiesoulmeats.com/store",
+  "data_source": "state-program",
+  "source_url": "https://www.prideofdakota.nd.gov/companies/profile/prairiesoul",
+  "notes": "Scout 2026-12-09: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Cody and Deanna Sand. GrazeCart store needs an account to order. On 2026-12-09 the eighth, quarter and half beef bundles showed Sold Out; cuts and ground beef bundles were listed. Store also has a $50 deposit on a whole grass-fed lamb, but the site does not say the ranch raises the lamb (Pride of Dakota calls it seasonal grass-fed lamb), so lamb left out. Farmers market and retail location pages loaded no entries; homepage fetch refused; no pickup, delivery or shipping wording found. A third-party directory places it in Ellendale; site footer says Ashley."
+}

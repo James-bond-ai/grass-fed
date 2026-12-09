@@ -219,6 +219,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - C&F Farms, Roanoke (cffarms.org): surfaced in a CT search, appears to be a Roanoke VA farm; unchecked 2026-11-12
 
 ## VT
+- Nordic Roots Farm, East Charleston (nordicrootsfarm.com): found in a North Dakota search; organic-fed pasture-raised eggs, broilers and pork, farm stand; only homepage read 2026-12-09
 - Keith Farm Meats, Elmore (100% grass-fed beef, farm store): Facebook only, no own website 2026-11-04
 - North Hardwick Farm, Hardwick: beef per NOFA-VT, no own website found 2026-11-04
 - Consider Bardwell, Twig Farm, Sweet Rowen Farmstead (blocked fetching); Woodcock Farm (timed out)
@@ -457,4 +458,11 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Talus Wind Ranch, Galisteo (lamb and pork): only magazine articles found, no own website 2026-12-08
 
 ## ND
-- No leads yet. North Dakota is the next state with no farms and no leads in the alphabetical order after NM (OK has 1 published plus 1 pending). After ND come RI, SC, SD, UT, WV and WY, also with no farms or leads. (Monitor 2026-12-07)
+- Ruso Ranch (rusoranch.com, "North Dakota Grass Fed Beef"): robots.txt unreachable, no page read, town unknown 2026-12-09
+- Wholemade Farm, Lidgerwood (stegmanfamilyfarm.wixsite.com/wholemadefarm): directory says grass-finished beef; fetch refused (PROVENANCE_REQUIRED) 2026-12-09
+- Prairie Hills Ranch Meats, Moffit (prairiehillsranchnd.com): Pride of Dakota says ranch-direct quarter, half and whole beef with some peas and corn; fetch refused and domain search found no pages 2026-12-09
+- Esther's Acres, Glenburn or near Minot (esthersacresnd.com): Pride of Dakota says pastured eggs, chicken, grass-fed lamb, CSA, Minot Farmer's Market; site meta says raw milk, cheese, yogurt, farm store; Square site returned no body text 2026-12-09
+- No own website found: Morning Joy Farm, Mercer (pastured, quarter beef); County Line Meats, Adrian (may be a processor); Wolds Farm, Alexander (raw milk, no grass wording); 7S Beef, Des Lacs (no grass wording) 2026-12-09
+- Not a fit: Forest River Eggs, Fordville (grain-fed, grocery stores only) 2026-12-09
+- Other sources not read: Jamestown Sun "North Dakota cattle ranch takes its beef directly to consumers" (robots blocked); farmflavor.com ND local beef guide (client error); Pride of Dakota food list (prideofdakota.nd.gov/foodandbeverage/) not yet worked through 2026-12-09
+- After ND come RI, SC, SD, UT, WV and WY, with no farms or leads. (Monitor 2026-12-07)
