@@ -1,0 +1,61 @@
+{
+  "id": "413-farm",
+  "slug": "413-farm",
+  "farm_name": "413 Farm",
+  "city": "Adair",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.413farm.com/",
+  "phone": "(817) 500-7010",
+  "social_urls": [
+    "https://www.facebook.com/413Farm/",
+    "https://instagram.com/413farmer"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "lamb",
+    "goat"
+  ],
+  "products": [
+    "ground beef",
+    "hamburger patties",
+    "Mangalitsa pork bacon, chops, sausage and bratwurst",
+    "whole chicken",
+    "chicken cuts",
+    "eggs",
+    "lamb bratwurst",
+    "goat bratwurst",
+    "pullets"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our chickens are moved to fresh grass every single day.",
+    "source_url": "https://www.413farm.com/farm-fresh-products-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Tulsa",
+      "Dallas"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.413farm.com/farm-fresh-products-1"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.413farm.com/farm-fresh-products-1",
+  "data_source": "web-search",
+  "source_url": "https://www.413farm.com/",
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Homepage refused (PROVENANCE_REQUIRED); story, shop, find-us and pullets pages read. Find-us says Adair, Mayes County. Story page says pastured chicken, eggs, corn-free pork, turkey and duck, and grass fed beef, goat and lamb; shop says pigs get locally sourced grain and pastured birds get grain, so pastured chosen. Tulsa and Dallas delivery is from the shop page meta description only. Organic pasture claim left to the matcher. Turkey and duck not in the shop, so left out."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "bachman-family-farms",
+  "slug": "bachman-family-farms",
+  "farm_name": "Bachman Family Farms",
+  "city": "Deer Creek",
+  "state": "OK",
+  "zip": "74636",
+  "address_public": true,
+  "address": "1218 Main Street, Deer Creek, OK 74636",
+  "website": "https://bachmanfamilyfarms.com/",
+  "phone": "580-440-0270",
+  "social_urls": [
+    "https://www.facebook.com/bachmanfarmsbeef/",
+    "https://www.instagram.com/bachmanfamilyfarms/"
+  ],
+  "species": [
+    "beef",
+    "poultry",
+    "lamb"
+  ],
+  "products": [
+    "Wagyu beef cuts",
+    "ground beef",
+    "sausages",
+    "jerky",
+    "snack sticks",
+    "organ meats",
+    "bones",
+    "pasture raised chicken",
+    "lamb",
+    "quarter, half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are never fed GMO corn or any other grains.",
+    "source_url": "https://bachmanfamilyfarms.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "ships-nationwide",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Bachman Farm Store, Deer Creek",
+      "Farm pickup by appointment"
+    ],
+    "source_url": "https://bachmanfamilyfarms.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bachmanfamilyfarms.com/store",
+  "data_source": "web-search",
+  "source_url": "https://bachmanfamilyfarms.com/",
+  "resold_note": "The farm store also sells local goods such as flour, pecans, jellies and honey from other Oklahoma producers.",
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Store page says 100% grass-fed, grass-finished; blog says diet is supplemented in winter or slow pasture growth. Ships weekly across the lower 48. Retail partners: Flora Bodega (Oklahoma City), Okie Family Market (Broken Arrow), Sunny Creek Trading Post (Ponca City). Site claims AGW Certified Grassfed and Animal Welfare Approved; not added because the AGW listing was not checked. Pork appears in the store nav but was not read and the homepage names only beef, chicken and lamb, so pork left out."
+}

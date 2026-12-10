@@ -1,0 +1,60 @@
+{
+  "id": "m4-ranch-and-premium-meats",
+  "slug": "m4-ranch-and-premium-meats",
+  "farm_name": "M4 Ranch & Premium Meats",
+  "city": "Adair",
+  "state": "OK",
+  "zip": "74330",
+  "address_public": true,
+  "address": "437644 E. 380 Rd, Adair, OK 74330",
+  "website": "https://m4ranchok.com/",
+  "phone": "918-408-0472",
+  "social_urls": [
+    "https://www.facebook.com/m4premiummeats/",
+    "https://www.instagram.com/m4ranchandmeats/",
+    "https://x.com/M4PremiumMeats",
+    "https://www.youtube.com/@M4PremiumMeats"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "individual cuts",
+    "bundles",
+    "quarter, half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "we ensure that they receive the best diet possible.",
+    "source_url": "https://m4ranchok.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Tulsa",
+      "Grand Lake and the surrounding area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "On-ranch store, Adair"
+    ],
+    "source_url": "https://m4ranchok.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/m4ranchok/all",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quote is a fragment; the sentence before it says cattle get the highest quality grass through rotational grazing. Site calls itself a grass-fed beef ranch and says no finishing method; Oklahoma Beef Council directory says grass-fed, grain-supplemented, so category may need to be percentage. Contact page says shipping within the continental US. Store open Thursday to Saturday. Barn2Door shop refused, so share prices and stock unread."
+}

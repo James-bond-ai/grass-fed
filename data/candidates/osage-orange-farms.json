@@ -1,0 +1,54 @@
+{
+  "id": "osage-orange-farms",
+  "slug": "osage-orange-farms",
+  "farm_name": "Osage Orange Farms Grassfed Beef",
+  "city": "Arapaho",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.osageorangefarmsok.com/",
+  "phone": "(405) 623-7202",
+  "social_urls": [
+    "https://www.instagram.com/osageorangefarms/",
+    "https://www.facebook.com/OsageOrangeFarms"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "meat sticks",
+    "beef boxes",
+    "quarter, half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Osage Orange Farms Grassfed Beef is a family-run ranch committed to raising 100% grassfed, grass-finished Hereford cattle in Western Oklahoma.",
+    "source_url": "https://www.osageorangefarmsok.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.osageorangefarmsok.com/order-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.hotplate.com/osageorangefarmsok",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "availability": {
+    "status": "paused",
+    "note": "Order page says beef will be available soon and to join the email list for when orders open.",
+    "checked_on": "2026-12-10"
+  },
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Order page says orders are reserved through Hotplate with pickup or delivery when available; Hotplate page refused, so no pickup place, delivery area or prices. Homepage still says order directly today, which conflicts with the order page. Site says no grain ever. Also offers farm stays and tours."
+}

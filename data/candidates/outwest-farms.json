@@ -1,0 +1,67 @@
+{
+  "id": "outwest-farms",
+  "slug": "outwest-farms",
+  "farm_name": "Outwest Farms",
+  "city": "Cleveland",
+  "state": "OK",
+  "zip": "74020",
+  "address_public": true,
+  "address": "50634 South 36300 Road, Cleveland, OK 74020",
+  "website": "https://outwestfarmsok.com/",
+  "phone": "918-358-1023",
+  "social_urls": [
+    "https://www.facebook.com/Outwestfarms",
+    "https://www.instagram.com/outwestfarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "organ meats",
+    "beef sticks",
+    "bacon",
+    "sausage",
+    "brats",
+    "ham",
+    "ribs",
+    "whole chickens",
+    "chicken cuts",
+    "bone broth",
+    "turkey",
+    "quarter, half and whole beef",
+    "half and whole hog"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass Fed and Grass Finished Beef",
+    "source_url": "https://outwestfarmsok.com/store/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Oklahoma City area",
+      "Tulsa area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://outwestfarmsok.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://outwestfarmsok.com/store",
+  "data_source": "web-search",
+  "source_url": "https://outwestfarmsok.com/",
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quote is the beef store heading; about page says cattle graze grass or hay depending on season. Pigs raised in open pastures with a minimal supplement; chickens on pasture with non-GMO feed. Homepage says free delivery on most orders in Oklahoma (OKC area Thursdays, Tulsa area Fridays) and that all others can be shipped (\"we ship to everywhere else\"), read as nationwide; Verifier should confirm. No pickup locations. Lamb appears only in meta descriptions, so left out. Pawnee County farm."
+}

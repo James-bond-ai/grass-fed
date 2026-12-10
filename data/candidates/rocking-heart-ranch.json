@@ -1,0 +1,46 @@
+{
+  "id": "rocking-heart-ranch",
+  "slug": "rocking-heart-ranch",
+  "farm_name": "Rocking Heart Ranch",
+  "city": "Beaver",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.rockingheartranch.com/",
+  "phone": "(775) 762-5714",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=100089658480798",
+    "https://www.instagram.com/_rockingheartranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "They have been grass-fed, then finished on plant based proteins with no steroids, hormones or antibiotics given at any time in their lives.",
+    "source_url": "https://www.rockingheartranch.com/faqs"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Oklahoma City metro area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.rockingheartranch.com/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Ranch is 13 miles west of Beaver in Beaver County; site footer gives Edmond, OK 73034 as its mailing location. Our story page says steers are never off grass and are supplemented with alfalfa and 20% all natural cattle cubes, so percentage chosen. Orders by $50 deposit through the contact form; beef delivered only in the OKC metro. Cut sheet PDF refused."
+}
