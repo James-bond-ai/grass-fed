@@ -1,0 +1,45 @@
+{
+  "id": "osage-county-beef",
+  "slug": "osage-county-beef",
+  "farm_name": "Osage County Beef",
+  "city": "Pawhuska",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://osagebeef.com/",
+  "phone": "918-440-7676",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "half and whole beef shares, custom cut"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Each morning they get a balanced grain supplement on top of the grass they graze.",
+    "source_url": "https://osagebeef.com/raised.html"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Within 50 miles of the ranch"
+    ],
+    "local_radius_miles": 50,
+    "ships_to": [],
+    "pickup_locations": [
+      "Butcher House Meats, Hominy (processor pickup)"
+    ],
+    "source_url": "https://osagebeef.com/faq.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Liberty Ranch, about 15 minutes from Pawhuska. Cattle on native Osage County pasture year-round with a daily grain supplement; the older beef-quality page says grain-fed. Every page footer says \"Website preview, not yet live\" and pages are noindex, so Verifier should confirm the site is live before publishing. Half and whole shares only, ordered through the contact form with a deposit. Older costs page says 30-mile delivery; current FAQ says 50 miles."
+}

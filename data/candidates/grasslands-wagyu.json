@@ -1,0 +1,50 @@
+{
+  "id": "grasslands-wagyu",
+  "slug": "grasslands-wagyu",
+  "farm_name": "Grasslands Wagyu",
+  "city": "Blanchard",
+  "state": "OK",
+  "zip": "73010",
+  "address_public": true,
+  "address": "2096 CR 1305, Blanchard, OK 73010",
+  "website": "https://grasslandswagyu.com/",
+  "phone": "405-274-9089",
+  "social_urls": [
+    "https://www.facebook.com/GrasslandsWagyu",
+    "https://www.instagram.com/grasslands_wagyu_/",
+    "https://www.youtube.com/@grasslandswagyu"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole and half Wagyu beef",
+    "snack sticks",
+    "beef jerky",
+    "link sausage",
+    "hot dogs"
+  ],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "From pasture to plate, Grasslands Wagyu is the definition of premium quality.",
+    "source_url": "https://grasslandswagyu.com/contact-us/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://grasslandswagyu.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. No feeding description anywhere on the site; only pasture wording is the contact page line quoted. Whole and half beef ordered by contact form (\"Contact Us To Order\"); pickup or delivery not stated, so farm-pickup is assumed and Verifier should confirm. Also sells Wagyu genetics. Contact page was a stored copy from 2026-10-13."
+}

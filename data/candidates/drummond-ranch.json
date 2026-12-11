@@ -1,0 +1,62 @@
+{
+  "id": "drummond-ranch",
+  "slug": "drummond-ranch",
+  "farm_name": "Drummond Ranch",
+  "city": "Hominy",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://thedrummondranch.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=100029110405204",
+    "http://instagram.com/thedrummondranch",
+    "https://www.tiktok.com/@thedrummondranch"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "grass-fed and finished ground beef",
+    "grain-finished steaks",
+    "steak boxes",
+    "sampler boxes",
+    "ground beef",
+    "brisket",
+    "bundles"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "This 10lb box of grass-fed and finished ground beef",
+    "source_url": "https://thedrummondranch.com/products/10lbs-grassfed-ground-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "farm-pickup",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Wild Country Meats, 801 E First St, Hominy (free pickup)"
+    ],
+    "source_url": "https://thedrummondranch.com/pages/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://thedrummondranch.com/",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "availability": {
+    "status": "sold-out",
+    "note": "All beef products showed sold out online in December 2026.",
+    "checked_on": "2026-12-11"
+  },
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Store brand Drummond Beef. Main line is \"pasture raised, grain finished Angus\" with a custom finishing ration in the last months (About and FAQ); a separate Grass Finished collection sells grass-fed and finished ground beef, though that product page meta says grain-finished. Ships to the continental US once a week (FAQ). Retail and restaurant partners in Collinsville, Pawhuska, Tulsa and Jenks. FAQ mentions freezer space for whole to eighth beef, but no share product was readable, so bulk_shares left false. Ranch 6 miles east of Hominy."
+}

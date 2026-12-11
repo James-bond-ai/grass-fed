@@ -1,0 +1,52 @@
+{
+  "id": "ez-angus-beef",
+  "slug": "ez-angus-beef",
+  "farm_name": "EZ Angus Beef",
+  "city": "Morris",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://ezangus.com/",
+  "phone": "918-759-7170",
+  "social_urls": [
+    "https://www.instagram.com/ezangusbeef/",
+    "https://www.facebook.com/EZangus"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "boxed beef",
+    "sampler box",
+    "primal retail cuts"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "We’re excited to offer you our grass developed and grain finished beef from farm to table.",
+    "source_url": "https://ezangus.com/about-ez-angus-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Okmulgee",
+      "Muskogee",
+      "Tulsa"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://ezangus.com/about-ez-angus-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://ezangus.com/buy-beef/",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Directory lists Boynton; the site says based in Morris, serving Okmulgee, Muskogee and Tulsa. FAQ: grass for the whole feeding period with grain added near the end. Orders by phone (ask for Eva) or callback form. Homepage says smaller quantities at \"area farmers markets\"; the only named one is Muskogee Farmers Market in 2024, so no market listed. Delivery stated only for custom orders. Also sells registered Angus breeding cattle."
+}

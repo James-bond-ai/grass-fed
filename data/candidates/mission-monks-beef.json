@@ -1,0 +1,58 @@
+{
+  "id": "mission-monks-beef",
+  "slug": "mission-monks-beef",
+  "farm_name": "Mission Monks Beef",
+  "city": "Shawnee",
+  "state": "OK",
+  "zip": "74804",
+  "address_public": true,
+  "address": "1900 W. MacArthur St., Shawnee, OK 74804",
+  "website": "https://monksok.org/monks-enterprises-labora/the-monks-farm",
+  "phone": "405-878-5427",
+  "social_urls": [
+    "https://www.facebook.com/MissionMonks",
+    "https://www.facebook.com/MonksOK/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "tenderloins",
+    "rib-eyes",
+    "t-bones",
+    "sirloins",
+    "short ribs",
+    "roasts",
+    "brisket",
+    "flank steak",
+    "ground beef",
+    "quarter, half and whole beef",
+    "honey"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Mission Monks sells high-quality, grass-raised, grain finished, pasture-raised cattle right here in Oklahoma.",
+    "source_url": "https://monksok.org/news/429-purchase-your-mission-monks-beef-today"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "The Monks' Marketplace at St. Gregory's Abbey, Shawnee"
+    ],
+    "source_url": "https://monksok.org/monks-enterprises-labora/monks-marketplace"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "resold_note": "The Monks' Marketplace also sells goods from other monasteries and religious communities.",
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Beef from St. Gregory's Abbey herd (Mission Monks, LLC); the Labora page also calls the ranch Sacred Heart Cattle Company. The farm page says grass-fed, pasture-raised; the 2021 beef sales post says grain finished, so the cautious category was used. Bulk beef pricing through Fr. Simeon at 405-878-5427; main Abbey line 405-878-5491. Marketplace hours Tuesday to Saturday. No delivery or shipping for beef found."
+}

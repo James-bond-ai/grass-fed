@@ -1,0 +1,54 @@
+{
+  "id": "zabel-cattle-company",
+  "slug": "zabel-cattle-company",
+  "farm_name": "Zabel Cattle Company",
+  "city": "Hydro",
+  "state": "OK",
+  "zip": "73048",
+  "address_public": true,
+  "address": "249115 E 1000 Rd, Hydro, OK 73048",
+  "website": "https://www.zabel.co/",
+  "phone": "405-641-0883",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=100091080392986",
+    "https://www.instagram.com/zabel_cattle/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "grass-finished whole and half beef",
+    "grain-finished whole, half and quarter beef",
+    "ground beef",
+    "beef boxes",
+    "brisket and ribs bundle"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "A deposit to secure the purchase of a whole grass finished beef.",
+    "source_url": "https://www.zabel.co/shop/p/whole-beef-deposit-grass"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Within the state of Oklahoma"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "At the processor"
+    ],
+    "source_url": "https://www.zabel.co/about"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.zabel.co/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Sells separate GRASS FINISHED and GRAIN FINISHED bulk beef lines. The About page says cows graze wheatgrass and bermuda and \"are finished on barley, hay, and corn for 120 days\", which describes the grain line; Verifier should confirm the grass-finished line is grass only. Directory lists Oklahoma City; the contact page gives Hydro. Delivery within Oklahoma for an added cost. Contact page deposit notice mentions July and fall without a year. No shipping found."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "callison-ranch-beef",
+  "slug": "callison-ranch-beef",
+  "farm_name": "Callison Ranch Beef",
+  "city": "Stonewall",
+  "state": "OK",
+  "zip": "74871",
+  "address_public": true,
+  "address": "22450 State Highway 99S, Stonewall, OK 74871",
+  "website": "https://callisonranchbeef.com/",
+  "phone": "580-421-7277",
+  "social_urls": [
+    "https://www.facebook.com/Callison-Ranch-Beef-289700434925773",
+    "https://www.instagram.com/callison_ranch_beef",
+    "https://www.youtube.com/channel/UCX6xENYRpHcuAHVQHlnCurQ"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "dry-aged steaks",
+    "dry-aged ground beef",
+    "brisket",
+    "roasts",
+    "sausage",
+    "organ meats",
+    "beef sticks",
+    "broth bones",
+    "beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle our grass-fed, grain-finished and ranch-raised from start to finish.",
+    "source_url": "https://callisonranchbeef.com/pages/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Whole beef picked up at the ranch"
+    ],
+    "source_url": "https://callisonranchbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://callisonranchbeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "resold_note": "Also sells Callison-branded coffee, apparel and ranch goods.",
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Quote keeps the site's typo (\"our\" for \"are\"). Ships nationwide every Tuesday from the ranch. Homepage names a Callison Ranch Market with no address or hours (on-farm-store assumed; Verifier should confirm). FAQ offers 1/16, 1/8, 1/4 and 1/2 beef shares. Homepage says \"RESTOCKING ALL CUTS SOON\" and several steaks are sold out."
+}
