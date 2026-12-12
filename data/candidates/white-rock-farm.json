@@ -1,0 +1,55 @@
+{
+  "id": "white-rock-farm",
+  "slug": "white-rock-farm",
+  "farm_name": "White Rock Farm",
+  "city": "Little Compton",
+  "state": "RI",
+  "zip": "02837",
+  "address_public": false,
+  "website": "https://whiterockfarmsri.com/",
+  "phone": "401-592-4665",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "burger patties",
+    "beef sausages",
+    "organs and bones",
+    "25, 50 and 100 lb bulk boxes",
+    "monthly subscription box"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They are 100% pasture raised, grass-fed, and grass-finished.",
+    "source_url": "https://whiterockfarmsri.com/index.php/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Little Compton",
+      "Tiverton",
+      "Westport"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://whiterock.eatfromfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://whiterock.eatfromfarms.com/shop.php",
+  "data_source": "web-search",
+  "source_url": "https://whiterockfarmsri.com/",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Homepage redirects to whiterockri.com. Phone and zip from the farm online store (Eat From Farms) footer, 199 West Main Road. Delivery locations taken from store navigation; terms not read. Farm stand named for gift cards. Bulk boxes are mixed cuts, not quarter or half shares. Many cuts out of stock at check. Former dairy until the late 1990s; grows its own hay."
+}

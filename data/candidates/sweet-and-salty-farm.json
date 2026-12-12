@@ -1,0 +1,58 @@
+{
+  "id": "sweet-and-salty-farm",
+  "slug": "sweet-and-salty-farm",
+  "farm_name": "Sweet & Salty Farm",
+  "city": "Little Compton",
+  "state": "RI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://sweetandsaltyfarm.com/",
+  "phone": "(917) 941-5898",
+  "social_urls": [],
+  "species": [
+    "dairy-cow",
+    "beef"
+  ],
+  "products": [
+    "cheese",
+    "yogurt",
+    "grass-fed veal",
+    "grass-fed beef (seasonal)"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We milk a small herd of grass-fed Jersey cows",
+    "source_url": "https://sweetandsaltyfarm.com/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "retail",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Hope Street Farmers Market, Providence",
+    "Farm Fresh Market, Providence",
+    "Westport Indoor Farmers Market, Westport, MA"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Hope Street Farmers Market, Lippitt Park, Providence (May to October)",
+      "Farm Fresh Market, 10 Sims Avenue, Providence (November to April)"
+    ],
+    "source_url": "https://sweetandsaltyfarm.com/online-store/"
+  },
+  "dairy_products": [
+    "cheese",
+    "yogurt"
+  ],
+  "ordering_url": "https://sweet-salty-farm.localline.ca/cheeseandyogurt",
+  "data_source": "web-search",
+  "source_url": "https://sweetandsaltyfarm.com/",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Cheese and yogurt made in the on-farm creamery from its own Jersey milk; raw or pasteurized not stated. Weekly online orders picked up at the farm Friday and Saturday or at the Providence markets; does not ship. Summer farmstand some Saturdays. Yogurt sold at local stores in Little Compton, Tiverton and Westport and Dartmouth MA; cheese not wholesaled. Veal page headline says 100% grass-fed veal from its Jersey bull calves but no veal for sale now; beef depends on season."
+}

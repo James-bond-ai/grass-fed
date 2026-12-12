@@ -1,0 +1,50 @@
+{
+  "id": "carpenters-farm-stand",
+  "slug": "carpenters-farm-stand",
+  "farm_name": "Carpenter's Farm Stand",
+  "city": "Wakefield",
+  "state": "RI",
+  "zip": "02879",
+  "address_public": false,
+  "website": "https://carpentersfarmstand.com/",
+  "phone": "401-783-8958",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "stew beef",
+    "sausages",
+    "pork chops",
+    "bacon",
+    "ribs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "They grow eating local grasses, and when time, slaughtered in a humane way, with small-batch processing and packaging.",
+    "source_url": "https://carpentersfarmstand.com/beef-and-pork/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://carpentersfarmstand.com/beef-and-pork/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://carpentersfarmstand.com/beef-and-pork/",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm stand at 520 Matunuck Beach Road; animals raised in Perryville. Beef and pork sold by the pound at the stand (call for availability) and wholesale to grocers. Stand open 7 days April 1 to Thanksgiving, so likely closed for winter now. Grain feeding not addressed; the quote may cover beef only. Turkeys and free range chicken mentioned in menu and meta, not checked, left out. Homepage refused."
+}

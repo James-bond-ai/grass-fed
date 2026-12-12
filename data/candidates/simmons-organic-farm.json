@@ -1,0 +1,60 @@
+{
+  "id": "simmons-organic-farm",
+  "slug": "simmons-organic-farm",
+  "farm_name": "Simmons Organic Farm",
+  "city": "Middletown",
+  "state": "RI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://simmonsorganicfarmri.com/",
+  "phone": "(401) 848-9910",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-goat",
+    "dairy-cow"
+  ],
+  "products": [
+    "grass-fed Belted Galloway beef",
+    "pastured Tamworth pork",
+    "chicken",
+    "turkeys",
+    "eggs",
+    "goat and cow cheese"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our Belties are 100% grass fed from start to finish and bred on our farm.",
+    "source_url": "http://simmonsorganicfarmri.com/livestock/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "csa",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Aquidneck Growers Market, Newport Vineyards",
+    "Coastal Growers Market, Casey Farm",
+    "Hope Street Farmers Market, Providence"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://simmonsorganicfarmri.com/csa/index.html"
+  },
+  "dairy_products": [
+    "cheese"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://motifri.com/ricows/",
+  "resold_note": "The debit-style CSA also offers products bought in from other local farms and businesses.",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm stand at 1942 West Main Rd, fall and winter Saturday and Sunday hours. Cheese made from 100% of its own goat and cow milk; raw or pasteurized not stated. Pork and poultry diets not described. Debit-style CSA with farm or market pickup. Contact and CSA pages dated 2019 and homepage 2020; Verifier should confirm current sales. Organic not added; left to the USDA match script."
+}

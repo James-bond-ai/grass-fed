@@ -1,0 +1,58 @@
+{
+  "id": "windmist-farm",
+  "slug": "windmist-farm",
+  "farm_name": "Windmist Farm",
+  "city": "Jamestown",
+  "state": "RI",
+  "zip": "02835",
+  "address_public": false,
+  "website": "https://www.windmistfarm.com/",
+  "phone": "(401) 423-9767",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "lamb",
+    "eggs"
+  ],
+  "products": [
+    "grass-fed Belted Galloway beef",
+    "pasture-raised pork",
+    "chicken",
+    "lamb",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "naturally-raised grass-fed beef, pasture-raised pork, chicken, and lamb",
+    "source_url": "https://www.windmistfarm.com/products"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Coastal Growers Winter Farmers Market, Lafayette Mill, North Kingstown",
+    "Mt. Hope Farm Farmers Market, Bristol"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.windmistfarm.com/visit-hours"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.windmistfarm.com/about-us",
+  "availability": {
+    "status": "paused",
+    "note": "Farm store closed for the season on November 1, 2026.",
+    "checked_on": "2026-12-12"
+  },
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Products page says meats are raised on rotated pasture and fed the farm own hay in late fall and winter; no grain mentioned. Farmers markets come from an older stored page and may be out of date; the same page lists delivery across Newport, Washington, Bristol, Kent and Providence Counties, left out until confirmed. Store hours Friday to Sunday in season; order by phone or email. Homepage refused."
+}

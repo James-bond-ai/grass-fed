@@ -1,0 +1,50 @@
+{
+  "id": "wild-harmony-farm",
+  "slug": "wild-harmony-farm",
+  "farm_name": "Wild Harmony Farm",
+  "city": "Exeter",
+  "state": "RI",
+  "zip": "02822",
+  "address_public": false,
+  "website": "https://wildharmonyfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "meat CSA",
+    "monthly subscription",
+    "favorite cuts",
+    "bones and organs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are renowned for high-quality meat that finishes with excellent flavor and tenderness without any grain.",
+    "source_url": "https://wildharmonyfarm.com/collections/100-grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "csa",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "47 zip codes (CSA and subscription delivery)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://wildharmonyfarm.com/collections/100-grass-fed-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wildharmonyfarm.com/collections/100-grass-fed-beef",
+  "data_source": "web-search",
+  "source_url": "https://www.risheep.org/local-meat.htm",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Only the 100% grass-fed beef collection page loaded; homepage refused, so phone unknown. Page says cattle graze certified organic pasture and eat organic hay in winter, beef is 100% grass-fed, 100% of the time. Bulk beef and the limited cut selection are picked up at the farm (366 C Victory Highway, Exeter); CSA and subscription delivered to 47 zip codes not listed. Page mentions a half hog and upcoming pork and chicken reservations, left out until confirmed. Listed by the RI Sheep Cooperative for lamb, not seen on the farm page."
+}

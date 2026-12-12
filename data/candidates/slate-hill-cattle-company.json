@@ -1,0 +1,47 @@
+{
+  "id": "slate-hill-cattle-company",
+  "slug": "slate-hill-cattle-company",
+  "farm_name": "Slate Hill Cattle Company",
+  "city": "Portsmouth",
+  "state": "RI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.slatehillcattlecompany.com/",
+  "phone": "401-603-9741",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Pinzgauer beef cuts",
+    "beef sausages",
+    "quarter, half and whole beef",
+    "tallow",
+    "dog treats"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our grass-fed tallow, rendered from suet",
+    "source_url": "https://www.slatehillcattlecompany.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.slatehillcattlecompany.com/shop-v5anJ/p/1/2cow"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.slatehillcattlecompany.com/shop-v5anJ",
+  "data_source": "web-search",
+  "source_url": "https://pastureraisedbeef.com/where-to-buy-pasture-raised-beef-in-rhode-island",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Only grass wording found is the grass-fed tallow; homepage also says natural diet and rotational grazing, so category cautious; Verifier should check about pages. Pickup at the ranch (497 Jepson Lane) or delivery charged per mile ($1 and $1.25 both stated), no area named; does not ship. Quarter beef sold out, half and whole available; many cuts sold out."
+}

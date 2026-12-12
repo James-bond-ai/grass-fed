@@ -1,0 +1,51 @@
+{
+  "id": "aquidneck-farms",
+  "slug": "aquidneck-farms",
+  "farm_name": "Aquidneck Farms",
+  "city": "Portsmouth",
+  "state": "RI",
+  "zip": "02871",
+  "address_public": false,
+  "website": "https://aquidneckfarms.com/",
+  "phone": "(401) 849-0337",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "Black Angus beef cuts",
+    "chicken broilers",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We do not use hormones or add prophylactic antibiotics to our feed, nor do we ever finish our cattle with grain.",
+    "source_url": "https://aquidneckfarms.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "local-delivery",
+    "farmers-market",
+    "online-order",
+    "restaurants",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://aquidneckfarms.com/the-farm-store"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/e/3XAAb",
+  "data_source": "web-search",
+  "source_url": "https://pastureraisedbeef.com/where-to-buy-pasture-raised-beef-in-rhode-island",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm store at 333 Wapping Road; hours differ between pages. Local delivery Thursdays and Fridays through the online store, fee by location, no area named. A limited selection at an unnamed farmers market. Poultry diet supplemented with grain. Wholesale to local restaurants and grocers. No bulk shares seen."
+}

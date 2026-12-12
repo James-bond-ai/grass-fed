@@ -1,0 +1,62 @@
+{
+  "id": "north-foster-farm",
+  "slug": "north-foster-farm",
+  "farm_name": "North Foster Farm",
+  "city": "Foster",
+  "state": "RI",
+  "zip": "02825",
+  "address_public": false,
+  "website": "https://www.northfosterfarm.com/",
+  "phone": "(401) 578-3713",
+  "social_urls": [],
+  "species": [
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "whole chickens",
+    "chicken parts",
+    "chicken sausage",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We raise chickens on grass, move them to fresh pasture regularly, and feed them grain that’s free of GMOs.",
+    "source_url": "https://www.northfosterfarm.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "farmers-market",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Scituate Rotary Farmers Market, North Scituate",
+    "Foster Farmers’ Market, Foster",
+    "Summer Market at Tilted Barn, Exeter",
+    "Pawtucket Farmers Market, Pawtucket"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Most of central Rhode Island and parts of eastern Connecticut"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Scituate drop site, Village Green, North Scituate, Saturdays"
+    ],
+    "source_url": "https://www.northfosterfarm.com/delivery-policy/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.northfosterfarm.com/order/",
+  "data_source": "web-search",
+  "source_url": "https://www.northfosterfarm.com/",
+  "availability": {
+    "status": "paused",
+    "note": "Farm news from October 2026 says no more chickens are expected on the farm until next year.",
+    "checked_on": "2026-12-12"
+  },
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm pickup by appointment at 99 East Killingly Road. Thursday delivery to listed RI towns; only eggs go to the listed Connecticut towns. Homepage news post \"Three Quarters of the Way\" (2026-10-26) mentions a transition at the farm and was not fully read; Verifier should check whether sales continue. Uses Cornish Cross chicks; source of chicks not stated."
+}

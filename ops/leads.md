@@ -485,3 +485,12 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Directory entries with grass wording but no website: York Cattle Co., Hydro (grass fed and grain finished); Happy Trails Ranch, Rush Springs (Grassfed); Tipton Ranch Meat Co., Pocasset (grass raised, 120 day grain-finished); Imhoff Cattle Co., Sparks (grass raised and grain finished) 2026-12-11
 - Other directory entries not yet checked: Flying D Beef, Orlando (app.barn2door.com/flyingdbeefok/all, Facebook slug says GrassFedBeef); Wild Springs Ranch, Davis (wildspringsranch.net); R and D Meats, Jennings (randdmeats.com); Rocking TM Branded Beef, Allen; JMB Cattle Company, Purcell; Rounds Cattle Company, Leedey; GWT Beef, Vici; Archer Cattle Co., Elk City (Facebook only); directory page truncated after Rogers County 2026-12-11
 - Other names seen in searches, not opened: KMK Cattle Company, Bartlesville area; BF Farms grass-fed beef and lamb (Facebook only); Black Cat Barnyard; The Homestead at 'Possum Junction, Strang; Leafgren Farm (Facebook only); Payne County Beef Co. (marketspread listing); Real Milk directory Oklahoma pages for raw milk dairies 2026-12-10
+
+## RI
+- Pat's Pastured, East Greenwich (patspastured.com): pastured beef, pork, chicken, lamb, farm store and CSA per third-party listings; every own-site page refused or returned client errors 2026-12-12
+- Sanford Farm, Exeter (sanfordfarmri.com, also sanfordfarm.com): grass-fed beef per a directory; sanfordfarmri.com client error, sanfordfarm.com robots blocked 2026-12-12
+- Hopkins Southdowns, North Scituate (hopkinssouthdowns.com): lamb; https to http redirect loop 2026-12-12
+- Gray Rock Farm, Tiverton (grayrockfarm.com): beef per a directory; fetch refused and not surfaced by search 2026-12-12
+- Watson Farm, Jamestown: Red Devon beef and Romney lamb, third-party listing says grass finished, retail store and quarter pre-orders; no own website found 2026-12-12
+- RI Sheep Cooperative lamb list (risheep.org), no websites given: Highmeadows, Charlestown; Birchwood Farm, Clayville; Little Falls Farm, Greene; Bayberry Knoll Farm, Foster 2026-12-12
+- Named in a 2016 to 2022 Motif article, unchecked: Baffoni's Poultry Farm, Johnston (Facebook only); Mission Farm, Wakefield; Sunset Farm, Narragansett; Sakonnet Farm, Tiverton; New England Grass Fed LLC 2026-12-12

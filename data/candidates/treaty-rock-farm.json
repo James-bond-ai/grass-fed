@@ -1,0 +1,49 @@
+{
+  "id": "treaty-rock-farm",
+  "slug": "treaty-rock-farm",
+  "farm_name": "Treaty Rock Farm",
+  "city": "Little Compton",
+  "state": "RI",
+  "zip": "02837",
+  "address_public": false,
+  "website": "https://treatyrockbeef.com/",
+  "phone": "(401) 635-2329",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef and patties",
+    "short ribs",
+    "brisket",
+    "shanks",
+    "organ meats",
+    "monthly beef subscription"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "they are not given corn or grain or other feed supplements at any time ever.",
+    "source_url": "https://treatyrockbeef.com/services/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://treatyrockbeef.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://treatyrockbeef.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://treatyrockbeef.com/",
+  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quote is the end of a longer sentence on the services page. Hereford/Devon cattle on about 100 acres on the Sakonnet River. Contact page says delivery service and a monthly beef subscription are available (contact for details), no area named. Price list headed 2010 and restaurant list look old; Verifier should confirm the farm still sells to the public."
+}
