@@ -1,0 +1,54 @@
+{
+  "id": "watson-farms-sc",
+  "slug": "watson-farms-sc",
+  "farm_name": "Watson Farms",
+  "city": "Chester",
+  "state": "SC",
+  "zip": "29706",
+  "address_public": false,
+  "website": "https://watsonfarmsbeef.com/",
+  "phone": "803-581-8926",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "beef bundles",
+    "whole chickens",
+    "chicken cuts",
+    "sausage",
+    "bacon",
+    "pork chops",
+    "quarter pig bundle"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We commit to 100% grass-fed and grass-finished beef with zero grain, ever.",
+    "source_url": "https://watsonfarmsbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://watsonfarmsbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://watsonfarmsbeef.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://watsonfarmsbeef.com/",
+  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Only the homepage read; subpages refused. Legal name Watson Farms of Lowrys, LLC; address 713 Colony Road, Chester, with farm store in Lowrys. Homepage says shipped across the lower 48 (read as nationwide). Pork gets a non-GMO grain ration on paddocks. Bulk bundles and 1/8 beef bundle sold, no quarter, half or whole shares seen. Menu lists a Dairy category, not checked."
+}

@@ -88,6 +88,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Nature's Hand Cattle Co., Westville; Sunset Ranch of Escambia: no own website found 2026-11-04
 
 ## GA
+- Lowcountry Beef (lowcountrybeef.com), Effingham County (state not named, likely GA near Savannah): American Wagyu, grass-fed and grain-finished, pickup only; homepage refused, town unknown 2026-12-13
 - Goshen Family Farm; Burge Organic Farms, Mansfield; Stone Mountain Cattle (partner ranch named by H.E.R.O Farms, rejected): no own website found in search 2026-11-16
 - Mountain Valley Farm & Store, Ellijay (grassfedgeorgia.com): grass-fed dry-aged beef, farm store; search shows beef, pork and price PDF pages; http/https redirect loop again 2026-11-16
 - Dyer Livestock Beef, Trenton (Beef Shop): grass-fed and grain finished, ships; only a squarespace preview domain, home and shop pages blocked 2026-11-05
@@ -494,3 +495,8 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Watson Farm, Jamestown: Red Devon beef and Romney lamb, third-party listing says grass finished, retail store and quarter pre-orders; no own website found 2026-12-12
 - RI Sheep Cooperative lamb list (risheep.org), no websites given: Highmeadows, Charlestown; Birchwood Farm, Clayville; Little Falls Farm, Greene; Bayberry Knoll Farm, Foster 2026-12-12
 - Named in a 2016 to 2022 Motif article, unchecked: Baffoni's Poultry Farm, Johnston (Facebook only); Mission Farm, Wakefield; Sunset Farm, Narragansett; Sakonnet Farm, Tiverton; New England Grass Fed LLC 2026-12-12
+
+## SC
+- Greenbrier Farms, Easley: pasture-raised meat per a third-party directory; own site not found or checked 2026-12-13
+- Plain SC searches return mostly marketplaces and directories (Market Wagon, onehalfcow, grassfedsource, beefnear.me, fieldandcattle); farm names from them not yet checked 2026-12-13
+- AM-PM Farms, Lowcountry Family Farms, Watson Farms and Fili-West Farms: only some pages readable (others refused PROVENANCE_REQUIRED), candidates written from what loaded 2026-12-13

@@ -1,0 +1,54 @@
+{
+  "id": "fili-west-farms",
+  "slug": "fili-west-farms",
+  "farm_name": "Fili-West Farms",
+  "city": "Vance",
+  "state": "SC",
+  "zip": "29163",
+  "address_public": false,
+  "website": "https://www.filiwestfarms.com/",
+  "phone": "803-496-7557",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "beef chorizo",
+    "organ meats",
+    "chicken",
+    "turkey",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-Fed/Grass Finished Beef.",
+    "source_url": "https://www.filiwestfarms.com/solo-verdi-beef/p/ground-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [
+    "Bluffton Farmers Market",
+    "Sunday Brunch Farmers Market, James Island"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.filiwestfarms.com/where-to-find-us"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.filiwestfarms.com/cart",
+  "data_source": "web-search",
+  "source_url": "https://www.filiwestfarms.com/",
+  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Homepage refused (PROVENANCE_REQUIRED); product, where-to-find-us, story, contact and creamery pages read. Beef sold as Solo Verdi Beef. Lowcountry Creamery brand sells milk, yogurt, creme fraiche and buttermilk but the site does not say whose cows; dairy left out pending Verifier. Many retailers in Mount Pleasant, Charleston, Bluffton and nearby. No delivery or shipping info found."
+}

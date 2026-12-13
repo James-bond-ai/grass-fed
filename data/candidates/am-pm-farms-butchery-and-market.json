@@ -1,0 +1,50 @@
+{
+  "id": "am-pm-farms-butchery-and-market",
+  "slug": "am-pm-farms-butchery-and-market",
+  "farm_name": "AM-PM Farms Butchery & Market",
+  "city": "Fountain Inn",
+  "state": "SC",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.ampmfarmsbutcheryandmarket.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "custom-cut beef",
+    "pork",
+    "whole and half cows",
+    "holiday packages"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Local grass-fed beef Finished on Pasture with quality grains",
+    "source_url": "https://www.ampmfarmsbutcheryandmarket.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Fountain Inn store",
+      "Travelers Rest store"
+    ],
+    "source_url": "https://www.ampmfarmsbutcheryandmarket.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.ampmfarmsbutcheryandmarket.com/",
+  "resold_note": "The market also sells produce, pantry and artisan goods from 20 or more other local farms and businesses.",
+  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Only the homepage read; other pages refused. Quote is a section heading, not a sentence. Homepage also says 100% pasture-fed, but grain finishing wording chosen as the cautious category. Raises 700+ head on 1,000+ acres. Two butchery and market stores (Fountain Inn, Travelers Rest); homepage also mentions a third location and Greenville. Restaurants named: Farmhouse Tacos, The Farehouse, Augusta St Market. No zip or phone on homepage."
+}

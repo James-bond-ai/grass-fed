@@ -1,0 +1,54 @@
+{
+  "id": "live-oak-beef",
+  "slug": "live-oak-beef",
+  "farm_name": "Live Oak Beef",
+  "city": "Ravenel",
+  "state": "SC",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.liveoakgrassfedbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "sixth and half beef shares",
+    "ground beef",
+    "steaks",
+    "roasts",
+    "brisket",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Live Oak Beef is 100% grass-fed and grass-finished in the beautiful Lowcountry and ACE Basin regions of South Carolina.",
+    "source_url": "https://www.liveoakgrassfedbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Mt Pleasant, 1440 Ben Sawyer Blvd parking lot"
+    ],
+    "source_url": "https://www.liveoakgrassfedbeef.com/availability"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.liveoakgrassfedbeef.com/availability",
+  "data_source": "web-search",
+  "source_url": "https://www.liveoakgrassfedbeef.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Sold out for 2026; 2027 shares to be released with dates.",
+    "checked_on": "2026-12-13"
+  },
+  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Homepage also says no grain products are fed. Pickup at the farm (4195 Live Oak Ave, Ravenel) and Mt Pleasant. Orders by contact form with Venmo payment. Partner stores in the Lowcountry carry its products (Veggie Bin, Local Jo's). Shares are 1/6 and 1/2 animals. No phone or zip published."
+}
