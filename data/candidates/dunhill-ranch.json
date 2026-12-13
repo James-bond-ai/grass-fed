@@ -62,5 +62,5 @@
     "note": "Fall 2026 beef, lamb, shares and live lambs sold out except some organ meats; reservations taken year round.",
     "checked_on": "2026-12-08"
   },
-  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Found by web search. Lamb page says Katahdin lambs are born, raised and finished on grass. Hay (alfalfa and grass) in snow. No shipping. Order by email; ranch pickup free. Mailing address PO Box 1155, Magdalena."
+  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Found by web search. Lamb page says Katahdin lambs are born, raised and finished on grass. Hay (alfalfa and grass) in snow. No shipping. Order by email; ranch pickup free. Mailing address PO Box 1155, Magdalena. Verifier 2026-12-13: could not open https://www.dunhillranch.com/ (fetch refused, PROVENANCE_REQUIRED) and two web searches did not surface any page on the farm's own domain."
 }

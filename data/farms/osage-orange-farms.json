@@ -25,7 +25,7 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Osage Orange Farms Grassfed Beef is a family-run ranch committed to raising 100% grassfed, grass-finished Hereford cattle in Western Oklahoma.",
+    "verbatim": "100% grassfed, grass-finished Hereford beef from Western Oklahoma.",
     "source_url": "https://www.osageorangefarmsok.com/"
   },
   "certifications": [],
@@ -47,8 +47,11 @@
   "source_url": "https://www.oklabeef.org/ok-beef-directory",
   "availability": {
     "status": "paused",
-    "note": "Order page says beef will be available soon and to join the email list for when orders open.",
-    "checked_on": "2026-12-10"
+    "note": "Order page says the beef is coming soon and invites buyers to join the email list for when orders open.",
+    "checked_on": "2026-12-13"
   },
-  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Order page says orders are reserved through Hotplate with pickup or delivery when available; Hotplate page refused, so no pickup place, delivery area or prices. Homepage still says order directly today, which conflicts with the order page. Site says no grain ever. Also offers farm stays and tours."
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verified 2026-12-13 against homepage, Order Beef, Our Story and Get in Touch pages. Quote is from the homepage; the homepage also says never grain finished. Orders are reserved online through Hotplate with pickup or delivery chosen at checkout when available; no pickup place, delivery area, shipping or prices stated. Phone is from the Get in Touch page."
 }

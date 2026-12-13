@@ -18,28 +18,23 @@
   ],
   "products": [
     "grass-fed and finished ground beef",
-    "grain-finished steaks",
-    "steak boxes",
-    "sampler boxes",
+    "grain-finished beef",
     "ground beef",
     "brisket",
-    "bundles"
+    "beef shares"
   ],
   "feeding_claim": {
     "category": "both",
-    "verbatim": "This 10lb box of grass-fed and finished ground beef",
+    "verbatim": "grass-fed and finished",
     "source_url": "https://thedrummondranch.com/products/10lbs-grassfed-ground-beef"
   },
   "certifications": [],
   "sales_channels": [
     "online-order",
-    "ships-nationwide",
-    "farm-pickup",
-    "retail",
-    "restaurants"
+    "ships-nationwide"
   ],
   "farmers_markets": [],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
@@ -55,8 +50,11 @@
   "source_url": "https://www.oklabeef.org/ok-beef-directory",
   "availability": {
     "status": "sold-out",
-    "note": "All beef products showed sold out online in December 2026.",
-    "checked_on": "2026-12-11"
+    "note": "Beef shares and ground beef showed sold out online in December 2026.",
+    "checked_on": "2026-12-13"
   },
-  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Store brand Drummond Beef. Main line is \"pasture raised, grain finished Angus\" with a custom finishing ration in the last months (About and FAQ); a separate Grass Finished collection sells grass-fed and finished ground beef, though that product page meta says grain-finished. Ships to the continental US once a week (FAQ). Retail and restaurant partners in Collinsville, Pawhuska, Tulsa and Jenks. FAQ mentions freezer space for whole to eighth beef, but no share product was readable, so bulk_shares left false. Ranch 6 miles east of Hominy."
+  "notes": "Verified 2026-12-13 against the FAQ, About, 10 lb grass-fed ground beef and quarter beef pages. Quote is from the grass-fed ground beef product description; that page's meta description says grain-finished. Main line is pasture-raised with a custom finishing ration in the last few months (FAQ, About), plus a separate grass-finished line, so category is both. FAQ says it ships throughout the continental U.S. weekly. Quarter, eighth, half and whole beef share deposits are offered, with free pickup at the Hominy processor. Retail and restaurant partners were not confirmed (Partners page not read), so those channels were removed. Ranch 6 miles east of Hominy.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

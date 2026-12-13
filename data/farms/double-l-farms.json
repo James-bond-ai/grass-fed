@@ -41,8 +41,8 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://appalachiangrown.org/listing/show/3850-doublelfarms",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-13",
   "verification_method": "auto",
   "listing_status": "unpublished",
-  "notes": "Unpublished 2026-10-26: sources cattle through a local farmer network, so it may not raise all animals itself. Needs manual review. Rechecks 2026-10-27 to 2026-11-08: livestock, Local Farmer Network and Our Story pages describe its own cattle and helping local farmers but never say whether network farms supply the beef it sells. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still needs manual review."
+  "notes": "Unpublished 2026-10-26: sources cattle through a local farmer network, so it may not raise all animals itself. Needs manual review. Rechecks 2026-10-27 to 2026-11-15: livestock, Local Farmer Network and Our Story pages never say whether network farms supply the beef it sells (2026-11-15 fetch refused). 2026-12-13: Local Farmer Network and Our Livestock pages unchanged; they describe helping East Tennessee farmers and opening markets for them, and say beef is 100% grass-fed, grass-finished, but still do not say whose cattle are sold; still needs manual review."
 }

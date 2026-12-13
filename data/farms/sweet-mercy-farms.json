@@ -21,7 +21,7 @@
   "products": [
     "grass-fed beef cuts",
     "ground beef",
-    "quarter, half and whole beef",
+    "half and quarter beef",
     "heritage pork cuts",
     "half and whole pork",
     "eggs",
@@ -29,8 +29,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "We finish them with protein-rich grasses, clovers and legumes, for a flavor, tenderness and marbling that is second to none.",
-    "source_url": "https://www.sweetmercyfarms.com/grassfed-beef-cuts"
+    "verbatim": "We offer only 100% grass-fed and grass-finished beef.",
+    "source_url": "https://www.sweetmercyfarms.com/"
   },
   "certifications": [],
   "sales_channels": [
@@ -38,7 +38,7 @@
     "csa",
     "farmers-market",
     "local-delivery",
-    "ships-regional",
+    "ships-nationwide",
     "online-order"
   ],
   "farmers_markets": [
@@ -54,17 +54,9 @@
       "4 Hills"
     ],
     "local_radius_miles": null,
-    "ships_to": [
-      "NM",
-      "AZ",
-      "UT",
-      "CO",
-      "OK",
-      "TX",
-      "AR"
-    ],
+    "ships_to": "nationwide",
     "pickup_locations": [
-      "Downtown Growers Market, Robinson Park, Albuquerque (April to October or November, Saturdays)"
+      "Downtown Growers Market, Robinson Park, Albuquerque (pre-order pickup, April to October, 8am to noon)"
     ],
     "source_url": "https://www.sweetmercyfarms.com/how-to-order"
   },
@@ -78,5 +70,8 @@
     "checked_on": "2026-12-07"
   },
   "resold_note": "Also sells raw and pasteurized milk, yogurt and cheese from Sunrise Creamery, Rasband Dairy and Camino de Paz, plus Alaskan sockeye salmon.",
-  "notes": "Scout 2026-12-07: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Found in NM Beef Council local beef directory. Beef stated as 100% grass-fed and grass-finished; pork is grain-fed (barley, wheat, oats, alfalfa). Pastured lamb (seasonal) and pastured chicken are sold, but the pages read did not say they are raised on this farm, so left out of species (chicken farmers page unread). How-to-order heading says nationwide shipping by 2-Day Air outside the ground states, while the contact page says it ships within New Mexico; recorded the named ground-shipping states only. Two phone numbers on the site (505.507.8851 and 505-730-7663)."
+  "notes": "Verified 2026-12-13 against the homepage and how-to-order page (read via the site's Squarespace host, cached copies from Oct and Nov 2026). Quote is from the homepage. How-to-order says nationwide shipping: UPS ground to NM, AZ, UT, CO, OK, TX and AR and 2-Day Air to other states, so listed as nationwide; the Scout reported the contact page mentions shipping within New Mexico. Pork is grain-fed (barley, wheat, oats, alfalfa). Chicken and lamb are sold but not confirmed as raised here (site has an Our Chicken Farmers page), so left out of species. Bulk beef is half and quarter. Availability waitlist note is from the Scout's 2026-12-07 check and was not rechecked.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

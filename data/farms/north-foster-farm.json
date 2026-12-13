@@ -32,20 +32,18 @@
     "online-order"
   ],
   "farmers_markets": [
-    "Scituate Rotary Farmers Market, North Scituate",
-    "Foster Farmers’ Market, Foster",
-    "Summer Market at Tilted Barn, Exeter",
     "Pawtucket Farmers Market, Pawtucket"
   ],
   "bulk_shares": false,
   "delivery": {
     "local_areas": [
-      "Most of central Rhode Island and parts of eastern Connecticut"
+      "24 Rhode Island towns including Providence, Cranston, Warwick, Johnston, Smithfield, Coventry, Foster and Scituate",
+      "Eggs only to Killingly, Plainfield, Putnam, Sterling and nearby eastern Connecticut towns"
     ],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [
-      "Scituate drop site, Village Green, North Scituate, Saturdays"
+      "North Scituate drop site, 46 Institute Lane, Saturdays"
     ],
     "source_url": "https://www.northfosterfarm.com/delivery-policy/"
   },
@@ -53,10 +51,8 @@
   "ordering_url": "https://www.northfosterfarm.com/order/",
   "data_source": "web-search",
   "source_url": "https://www.northfosterfarm.com/",
-  "availability": {
-    "status": "paused",
-    "note": "Farm news from October 2026 says no more chickens are expected on the farm until next year.",
-    "checked_on": "2026-12-12"
-  },
-  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm pickup by appointment at 99 East Killingly Road. Thursday delivery to listed RI towns; only eggs go to the listed Connecticut towns. Homepage news post \"Three Quarters of the Way\" (2026-10-26) mentions a transition at the farm and was not fully read; Verifier should check whether sales continue. Uses Cornish Cross chicks; source of chicks not stated."
+  "notes": "Verified 2026-12-13 against homepage, about, news post of 2026-10-26, delivery policy and order pages. Quote on about page. The October post says no more chickens are expected on the farm until next year but the freezer is full and the order page stays open all year; larger chicken sizes in stock, smaller cuts back in spring, eggs returning soon, sausage on hiatus. Thursday delivery; only eggs go to Connecticut. Pawtucket market linked from homepage; other markets the Scout listed were not reconfirmed. Uses Cornish Cross chicks; source not stated.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

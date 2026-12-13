@@ -48,5 +48,5 @@
   "ordering_url": "https://t3meats.com/shop/",
   "data_source": "web-search",
   "source_url": "https://www.oklabeef.org/ok-beef-directory",
-  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Storefront of T3 Cattle Co. (t3cattleco.com redirects here). Quote keeps the site's spelling \"grass feed\". Farm between Blanchard, Washington and Dibble. Shop has Pork and Lamb categories but no products readable and no statement that T3 raises them, so only beef listed. Sides of beef offered (bulk_shares true). No delivery or shipping found. Page modified dates are 2024."
+  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Storefront of T3 Cattle Co. (t3cattleco.com redirects here). Quote keeps the site's spelling \"grass feed\". Farm between Blanchard, Washington and Dibble. Shop has Pork and Lamb categories but no products readable and no statement that T3 raises them, so only beef listed. Sides of beef offered (bulk_shares true). No delivery or shipping found. Page modified dates are 2024. Verifier 2026-12-13: t3meats.com homepage and products page both failed twice (robots.txt could not be read), so nothing confirmed."
 }

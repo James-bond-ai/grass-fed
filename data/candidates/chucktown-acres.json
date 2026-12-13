@@ -59,5 +59,5 @@
   "ordering_url": "https://app.barn2door.com/chucktownacres/all",
   "data_source": "web-search",
   "source_url": "https://chucktownacres.com/",
-  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm store at 10882 North Highway 17, Friday 12 to 5 and Saturday 9 to 2. Homepage mentions raw milk and bread on Fridays; source of milk unstated so no dairy listed. Poultry and eggs on organic soy-free feed. No phone published."
+  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm store at 10882 North Highway 17, Friday 12 to 5 and Saturday 9 to 2. Homepage mentions raw milk and bread on Fridays; source of milk unstated so no dairy listed. Poultry and eggs on organic soy-free feed. No phone published. Verifier 2026-12-13: site not checked; every WebFetch of the farm site (homepage and listed subpages) was refused PROVENANCE_REQUIRED and site-restricted and name searches did not surface the farm domain, so nothing could be confirmed."
 }

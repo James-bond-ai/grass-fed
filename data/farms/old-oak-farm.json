@@ -42,5 +42,8 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://sites.google.com/view/old-oak-farm/home",
-  "notes": "Held in candidates 2026-12-06: passed verification (verified against home, about, beef, pork and poultry pages. Beef is grass-fed Angus bought as weaned calves from a grass-based Vermont farm and rotationally grazed 18 to 24 months on its own and neighbors' land; finishing not stated so category grass-fed. Pigs (bought as piglets) and poultry pastured with non-GMO or organic grain. Whole and half beef and pork by hanging weight, spring deposit, fall pickup at the farm; chickens mid-summer, turkeys in October. No street address published.) but the validator flags its Google Sites address as a duplicate of brookstone-terrace-farm (same host sites.google.com). Publish once site-backlog #11 is done."
+  "notes": "Unpublished 2026-12-13: passed verification on 2026-12-06 (home, about, beef, pork and poultry pages): beef is grass-fed Angus bought as weaned calves from a grass-based Vermont farm and rotationally grazed 18 to 24 months on its own and neighbors' land; finishing not stated so category grass-fed; pigs bought as piglets; poultry pastured with non-GMO or organic grain; whole and half beef and pork by hanging weight, spring deposit, fall pickup at the farm; no street address published. Held because finishing bought-in weaned calves and piglets is the same owner policy question as All Grass Farms; publish if the owner accepts it. The duplicate-website block is fixed (site-backlog #11).",
+  "listing_status": "unpublished",
+  "verification_method": "auto",
+  "last_verified_at": "2026-12-06"
 }

@@ -21,8 +21,8 @@
   ],
   "feeding_claim": {
     "category": "grass-fed",
-    "verbatim": "Our grass-fed tallow, rendered from suet",
-    "source_url": "https://www.slatehillcattlecompany.com/"
+    "verbatim": "100% Grass/Forage Fed Diet",
+    "source_url": "https://www.slatehillcattlecompany.com/new-page"
   },
   "certifications": [],
   "sales_channels": [
@@ -37,11 +37,14 @@
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [],
-    "source_url": "https://www.slatehillcattlecompany.com/shop-v5anJ/p/1/2cow"
+    "source_url": "https://www.slatehillcattlecompany.com/shop-v5anJ/p/pasturepack"
   },
   "dairy_products": [],
   "ordering_url": "https://www.slatehillcattlecompany.com/shop-v5anJ",
   "data_source": "web-search",
   "source_url": "https://pastureraisedbeef.com/where-to-buy-pasture-raised-beef-in-rhode-island",
-  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Only grass wording found is the grass-fed tallow; homepage also says natural diet and rotational grazing, so category cautious; Verifier should check about pages. Pickup at the ranch (497 Jepson Lane) or delivery charged per mile ($1 and $1.25 both stated), no area named; does not ship. Quarter beef sold out, half and whole available; many cuts sold out."
+  "notes": "Verified 2026-12-13 against homepage, About Pinzgauers page and shop product pages. Quote is a heading on the About Pinzgauers page, which also says cattle graze Rhode Island grasses in spring and summer and eat baled hay in winter, with seasonal treats like pumpkins and fruits; kept at grass-fed since finishing is not stated in a full sentence. Cattle are born and raised on the farm. Does not yet ship; pickup at the ranch at 497 Jepson Lane or delivery at $1 per mile, no area named. Whole beef listed in stock. Site also sells live cattle.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

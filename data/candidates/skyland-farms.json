@@ -52,5 +52,5 @@
   "data_source": "web-search",
   "source_url": "https://www.skylandfarms.com/",
   "resold_note": "The farm store also carries goods from other local farms and businesses, including cheese, honey, maple syrup, flour and produce.",
-  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm store at 4124 N. Hwy 14, Greer, Tuesday to Friday 10 to 6, Saturday 9 to 1; second phone 864-616-0050. Pork and poultry raised on pasture with non-GMO feed (site statements about corn conflict). No online ordering, shipping or shares found. Visit page has template placeholder text."
+  "notes": "Scout 2026-12-13: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm store at 4124 N. Hwy 14, Greer, Tuesday to Friday 10 to 6, Saturday 9 to 1; second phone 864-616-0050. Pork and poultry raised on pasture with non-GMO feed (site statements about corn conflict). No online ordering, shipping or shares found. Visit page has template placeholder text. Verifier 2026-12-13: homepage fetch of skylandfarms.com refused by the fetch tool (PROVENANCE_REQUIRED) and two web searches did not surface any page on the farm domain, so nothing could be confirmed; retry next run."
 }

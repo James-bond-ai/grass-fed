@@ -38,5 +38,5 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://1501beef.com/",
-  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quote is the start of a longer sentence. Registered Wagyu, raised and finished on the ranch in Logan County. Orders by phone or email only; homepage says beef is delivered direct from the ranch with no area named, so listed as local delivery with no areas; Verifier should confirm. No shipping, pickup or prices stated."
+  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quote is the start of a longer sentence. Registered Wagyu, raised and finished on the ranch in Logan County. Orders by phone or email only; homepage says beef is delivered direct from the ranch with no area named, so listed as local delivery with no areas; Verifier should confirm. No shipping, pickup or prices stated. Verifier 2026-12-13: farm site fetches refused (PROVENANCE_REQUIRED) and site-restricted searches surfaced no farm URLs before the shared web search limit was reached; not checked."
 }

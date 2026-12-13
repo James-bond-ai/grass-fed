@@ -46,5 +46,13 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://carpentersfarmstand.com/beef-and-pork/",
-  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm stand at 520 Matunuck Beach Road; animals raised in Perryville. Beef and pork sold by the pound at the stand (call for availability) and wholesale to grocers. Stand open 7 days April 1 to Thanksgiving, so likely closed for winter now. Grain feeding not addressed; the quote may cover beef only. Turkeys and free range chicken mentioned in menu and meta, not checked, left out. Homepage refused."
+  "notes": "Verified 2026-12-13 against welcome, beef and pork, and contact pages. Quote on beef and pork page and covers the beef; pork is described as natural pork with no feeding details. Animals raised in Perryville; sold by the pound at the stand at 520 Matunuck Beach Road (call for availability) and wholesale to grocers. Thanksgiving turkeys are sold in season but were not checked, so left out.",
+  "availability": {
+    "status": "paused",
+    "note": "Farm stand is open April 1 to Thanksgiving, so it is closed for the season.",
+    "checked_on": "2026-12-13"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

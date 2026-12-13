@@ -53,5 +53,8 @@
   "data_source": "web-search",
   "source_url": "https://nmbeef.com/local-beef-directory",
   "resold_note": "Its market also sells pork, lamb, eggs, produce, pinto beans and chile powder whose source is not stated.",
-  "notes": "Scout 2026-12-08: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Describes itself as a small integrated community of New Mexico beef producers and a local food network (contact Manny Encinias); member ranches not named, so Verifier should decide whether it qualifies as a farm raising its own animals. Free delivery to pickup locations. USDA-inspected harvest in Moriarty. Feeding sentence says finished on grass or grain, so category both. Site also links Local Food Markets and Restaurants pages not read."
+  "notes": "Unpublished 2026-12-13: About page (cached copy, Oct 2026) describes Trilogy Beef Community as a small, integrated community of New Mexico beef producers and names no member ranches, so this is a producer network (policy question for the owner). Next Verifier must check: which ranches raise the cattle and whether Trilogy raises its own animals; the full verbatim feeding sentence on the about page (current quote is a partial phrase, says finished on grass or locally produced grain, so category both); and the store, pickup locations and farmers market pages, which were not read. Free delivery to pickup locations in the East Mountains, Albuquerque, Corrales and Santa Fe; USDA-inspected harvest in Moriarty.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

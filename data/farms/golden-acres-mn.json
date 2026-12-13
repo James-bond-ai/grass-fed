@@ -44,8 +44,8 @@
   "ordering_url": "https://www.goldenacresmn.com/grassfedbeef",
   "data_source": "web-search",
   "source_url": "https://marketspread.com/vendor/99268/golden-acres-mn",
-  "notes": "Unpublished 2026-11-29: homepage confirms 100% grass-fed and grass-finished beef, address and phone, but the Grass-Fed Beef page was blocked by a fetch refusal and the Order page failed to load, so how to buy (reservation form, deposit, pickup place) could not be confirmed. Next Verifier: open goldenacresmn.com/grassfedbeef and /order, confirm ordering method, pickup place and bulk options, and re-quote the feeding sentence from the beef page.",
+  "notes": "Unpublished 2026-11-29: homepage confirms 100% grass-fed and grass-finished beef, address and phone, but the Grass-Fed Beef page was blocked by a fetch refusal and the Order page failed to load, so how to buy (reservation form, deposit, pickup place) could not be confirmed. Next Verifier: open goldenacresmn.com/grassfedbeef and /order, confirm ordering method, pickup place and bulk options, and re-quote the feeding sentence from the beef page. 2026-12-13: homepage and /grassfedbeef fetches refused (provenance) and searches surfaced no farm pages; ordering method still unconfirmed.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-13",
   "verification_method": "auto"
 }

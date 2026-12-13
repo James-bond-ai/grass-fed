@@ -50,5 +50,8 @@
   "ordering_url": "https://www.zabel.co/shop",
   "data_source": "web-search",
   "source_url": "https://www.oklabeef.org/ok-beef-directory",
-  "notes": "Scout 2026-12-11: facts from web-fetch helper reports (quotes capped near 125 characters); Verifier should recheck the exact quote wording. Sells separate GRASS FINISHED and GRAIN FINISHED bulk beef lines. The About page says cows graze wheatgrass and bermuda and \"are finished on barley, hay, and corn for 120 days\", which describes the grain line; Verifier should confirm the grass-finished line is grass only. Directory lists Oklahoma City; the contact page gives Hydro. Delivery within Oklahoma for an added cost. Contact page deposit notice mentions July and fall without a year. No shipping found."
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-13: the shop sells separate GRASS FINISHED and GRAIN FINISHED whole beef deposits, but the grass-finished product is never described and the homepage and About page say \"our cows are finished on barley, hay, and corn for 120 days.\" Next Verifier must confirm on the site that the grass-finished line is finished on grass only (else set grain-finished). Also confirm current availability: the contact page deposit notice mentions July and this fall without a year. Otherwise verified 2026-12-13 against homepage, FAQ, contact and both whole beef deposit pages: delivery within Oklahoma for an added cost, pickup at the processor, phone and Hydro address from the contact page. No shipping found."
 }

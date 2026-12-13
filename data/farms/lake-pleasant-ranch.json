@@ -1,0 +1,48 @@
+{
+  "id": "lake-pleasant-ranch",
+  "slug": "lake-pleasant-ranch",
+  "farm_name": "Lake Pleasant Ranch",
+  "city": "Lake Pleasant Township",
+  "state": "MN",
+  "zip": "",
+  "address_public": false,
+  "website": "https://lakepleasantranchmn.squarespace.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "ground beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "This means that they are never fed corn, grain, beet pulp or any feed other than grass, forbs or alfalfa hay.",
+    "source_url": "https://lakepleasantranchmn.squarespace.com/about-our-beef"
+  },
+  "certifications": [],
+  "sales_channels": [],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://lakepleasantranchmn.squarespace.com/purchase"
+  },
+  "dairy_products": [],
+  "availability": {
+    "status": "waitlist",
+    "note": "Purchase page marks ground beef sold out and offers an interest list for quarters, halves and wholes expected August 2023; no newer dates on the site.",
+    "checked_on": "2026-12-13"
+  },
+  "ordering_url": "https://lakepleasantranchmn.squarespace.com/purchase",
+  "data_source": "web-search",
+  "source_url": "https://lakepleasantranchmn.squarespace.com/about-our-beef",
+  "notes": "Unpublished 2026-12-13: read About Our Beef, Purchase and Our Story pages; the feeding quote matches the About Our Beef page exactly. Next Verifier must check (1) that the farm still sells beef: the Purchase page prices are effective January 1, 2023 and halves were expected August 2023, with nothing newer; (2) how buyers get the beef: the site gives ordering by email only and names no pickup, delivery or shipping, so no sales channel is set (Scout's farm-pickup guess removed). Homepage fetch was blocked. Purchase page says the ranch is grass-fed certified without naming a certifier; no certification added.",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto",
+  "listing_status": "unpublished"
+}

@@ -33,8 +33,7 @@
     "chicken cuts",
     "bone broth",
     "turkey",
-    "quarter, half and whole beef",
-    "half and whole hog"
+    "quarter and half beef packages"
   ],
   "feeding_claim": {
     "category": "grass-finished",
@@ -44,18 +43,18 @@
   "certifications": [],
   "sales_channels": [
     "online-order",
-    "local-delivery",
-    "ships-nationwide"
+    "local-delivery"
   ],
   "farmers_markets": [],
   "bulk_shares": true,
   "delivery": {
     "local_areas": [
-      "Oklahoma City area",
-      "Tulsa area"
+      "OKC area",
+      "Tulsa area",
+      "Most of Oklahoma"
     ],
     "local_radius_miles": null,
-    "ships_to": "nationwide",
+    "ships_to": [],
     "pickup_locations": [],
     "source_url": "https://outwestfarmsok.com/"
   },
@@ -63,5 +62,8 @@
   "ordering_url": "https://outwestfarmsok.com/store",
   "data_source": "web-search",
   "source_url": "https://outwestfarmsok.com/",
-  "notes": "Scout 2026-12-10: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quote is the beef store heading; about page says cattle graze grass or hay depending on season. Pigs raised in open pastures with a minimal supplement; chickens on pasture with non-GMO feed. Homepage says free delivery on most orders in Oklahoma (OKC area Thursdays, Tulsa area Fridays) and that all others can be shipped (\"we ship to everywhere else\"), read as nationwide; Verifier should confirm. No pickup locations. Lamb appears only in meta descriptions, so left out. Pawnee County farm."
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verified 2026-12-13 against homepage, store, beef and pork store pages and About Our Farm. Quote is the beef store heading; the beef page also says 100% grass-fed, and the about page says cattle graze grass or hay depending on the season. Pork and poultry are pasture raised (pigs get a minimal supplement), so category applies to beef. Free delivery on most Oklahoma orders, OKC area Thursdays and Tulsa area Fridays. Site says all other orders can be shipped but names no shipping area (not stated as nationwide), so no shipping channel added. Store lists 1/4 and 1/2 beef packages; no half or whole hog product seen. Lamb appears only in meta text, so left out."
 }

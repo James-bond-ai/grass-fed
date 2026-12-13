@@ -63,9 +63,9 @@
   "ordering_url": "https://www.kriemhilddairy.com/online-store.html",
   "data_source": "web-search",
   "source_url": "https://www.kriemhilddairy.com/",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-13",
   "verification_method": "auto",
   "listing_status": "unpublished",
   "address": "1093 State Route 12B, Hamilton, NY 13346",
-  "notes": "Unpublished 2026-10-26: creamery may buy milk from more than one farm; confirm it milks its own herd. Rechecks 2026-11-01 and 2026-11-08: About page names Red Gate Farm as one of its grass fed milk suppliers and the Our Farm Partners page lists five partner dairies; no herd of its own is described. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still needs manual review."
+  "notes": "Unpublished 2026-10-26: creamery may buy milk from more than one farm; confirm it milks its own herd. Rechecks 2026-11-01 to 2026-11-15: About page names Red Gate Farm as one of its grass fed milk suppliers and the Our Farm Partners page lists five partner dairies; no herd of its own is described. 2026-12-13: Our Farm Partners page unchanged, listing Red Gate Farm (Hamilton) and Herschberger's, Mullett, Yoder and Miller family dairies (Norwich) as partner farms; no herd of its own described; likely a creamery buying milk, still needs manual review."
 }

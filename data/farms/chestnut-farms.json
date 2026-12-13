@@ -14,22 +14,21 @@
     "pork",
     "lamb",
     "goat",
-    "poultry",
-    "eggs"
+    "poultry"
   ],
   "products": [
-    "beef steaks",
+    "beef",
     "pork",
     "lamb",
     "goat",
-    "poultry",
-    "chicken eggs",
-    "monthly meat CSA"
+    "chicken",
+    "turkey",
+    "monthly meat CSA shares (10 to 50 lbs)"
   ],
   "feeding_claim": {
     "category": "grass-fed",
-    "verbatim": "Grassfed beef, pastured pork, lamb, goat and poultry from a family farm in Central Massachusetts, shared through a monthly meat CSA.",
-    "source_url": "https://www.chestnutfarm.org/our-practices"
+    "verbatim": "We raise grass-fed beef, pastured pork, lamb, goat and poultry as nature intended",
+    "source_url": "https://sites.google.com/chestnutfarm.org/chestnutfarms/our-story"
   },
   "certifications": [],
   "sales_channels": [
@@ -37,23 +36,21 @@
     "farmers-market",
     "online-order"
   ],
-  "farmers_markets": [
-    "Natick Farmers Market (Saturdays)"
-  ],
+  "farmers_markets": [],
   "bulk_shares": false,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [],
-    "source_url": "https://www.chestnutfarm.org/csa-faq"
+    "source_url": "https://sites.google.com/chestnutfarm.org/chestnutfarms/csa-faq"
   },
   "dairy_products": [],
   "ordering_url": "https://store.chestnutfarm.org/s/order",
   "data_source": "web-search",
   "source_url": "https://www.chestnutfarm.org/",
-  "notes": "Unpublished 2026-11-29: the site and Square store render with JavaScript, so WebFetch of homepage, Our Practices, Our Story, CSA FAQ, Turkey Pickup, ?page_id=2609, the order page and the eggs product returned only meta text (the quote is the site meta description); the Delmonico product page fetch was refused. Next Verifier: in a page that renders, read Our Practices for any finishing claim, confirm the eggs and poultry are raised on the farm, and record CSA pickup sites, delivery, bulk shares and phone.",
+  "notes": "Unpublished 2026-11-29: site and Square store rendered only meta text, so the quote and products could not be confirmed. 2026-12-13: the Google Sites pages (Our Story, Our Practices, CSA, CSA FAQ) now read; quote replaced with the Our Story sentence, poultry (chickens, turkeys) confirmed raised on the farm. Still held: the CSA FAQ says the farm works with several other partner farms that raise animals to its specifications, a partner-farm network that is a policy question for the owner. Eggs appear only as occasional pickup extras of unstated origin, so eggs were removed; Natick market could not be confirmed (site says a few farmers markets, none named), so it was removed. CSA has 13 pickup locations across the state (towns only on a map embed), no home delivery, no bulk shares or phone stated; town Hardwick is not stated on the site (it says Central MA).",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-13",
   "verification_method": "auto"
 }

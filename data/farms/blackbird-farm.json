@@ -46,6 +46,9 @@
   "ordering_url": "https://www.blackbirdfarmmeat.com/",
   "data_source": "web-search",
   "source_url": "https://www.blackbirdfarmmeat.com/",
-  "resold_note": "Sells chicken from two area farms.",
-  "notes": "Scout 2026-12-12: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Ships to the contiguous US only (no Alaska or Hawaii); free shipping tiers differ between the FAQ and shipping page. Pigs are fed a non-GMO corn and soybean mix and free-ranged in a wooded area. Farm stand at 660 Douglas Pike open year-round Thursday to Sunday. Eighth, quarter, half and whole beef and quarter, half and whole pigs on sides.html (stored copy 2026-09-20); half and whole are local pickup only. Homepage calls the cattle pasture-fed."
+  "resold_note": "Sells poultry from two area farms.",
+  "notes": "Verified 2026-12-13 against homepage, about our meats, FAQ and sides pages. Quote on about our meats page; homepage calls the cattle pasture-fed. Pigs are fed a non-GMO corn and soybean mix and free-ranged in a wooded area. Ships anywhere in the contiguous US (not Alaska or Hawaii). Farm stand at 660 Douglas Pike open year-round Thursday to Sunday. Half and whole beef and whole pigs are local pickup only.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-13",
+  "verification_method": "auto"
 }

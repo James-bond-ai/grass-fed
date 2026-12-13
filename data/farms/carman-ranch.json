@@ -46,8 +46,8 @@
   "ordering_url": "https://www.carmanranch.com/",
   "data_source": "web-search",
   "source_url": "https://www.carmanranch.com/",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-13",
   "verification_method": "auto",
   "listing_status": "unpublished",
-  "notes": "Unpublished 2026-10-27: about page says most beef sold on the website comes from a producer group of partner ranches in Montana, Washington and Oregon; only the Cow Share is from the family ranch in Wallowa. Needs manual review against the own-animals rule. Rechecks 2026-11-01 and 2026-11-08 found no change or could not load the pages. 2026-11-15: could not check; site fetch refused (permission prompt timed out) and searches did not surface its pages; still needs manual review."
+  "notes": "Unpublished 2026-10-27: about page says most beef sold on the website comes from a producer group of partner ranches in Montana, Washington and Oregon; only the Cow Share is from the family ranch in Wallowa. Needs manual review against the own-animals rule (policy question for the owner). Rechecks 2026-11-01 to 2026-11-15 found no change or could not load the pages. 2026-12-13: about page unchanged; Cow Share animals are raised on the Wallowa ranch, while Carman Ranch Direct (most website beef) comes from the producer group and wholesale from ranchers across the West; still needs owner decision."
 }
