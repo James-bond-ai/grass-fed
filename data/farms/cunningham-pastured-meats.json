@@ -25,8 +25,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "All our beef and lamb is 100% grass-fed and finished: no grains, no GMOs, no hormones, no antibiotics.",
-    "source_url": "https://cunninghampasturedmeats.next.grazecart.com/about"
+    "verbatim": "100% Grass-Fed & Grass-Finished",
+    "source_url": "https://cunninghampasturedmeats.next.grazecart.com/"
   },
   "certifications": [],
   "sales_channels": [
@@ -45,7 +45,7 @@
     "local_radius_miles": null,
     "ships_to": "nationwide",
     "pickup_locations": [
-      "Cliff's Country Market, 217 Blaine St, Caldwell, ID 83605, Tuesdays from 12:00 PM",
+      "Cliff's Country Market, 217 Blaine St, Caldwell, ID 83605 (homepage says pickup anytime)",
       "Wednesday meetup in Meridian, ID (time and place emailed with the order)"
     ],
     "source_url": "https://cunninghampasturedmeats.next.grazecart.com/pickup"
@@ -55,8 +55,8 @@
   "data_source": "web-search",
   "source_url": "https://cunninghampasturedmeats.next.grazecart.com/",
   "resold_note": "Also sells pork, chicken, bison, wild-caught seafood and other items; the site says it partners with other family producers and does not say which products are raised on its own ranch.",
-  "notes": "Checked the about page, FAQ, shipping page and grass-fed beef store page on 2026-11-15. The about page says all beef and lamb is 100% grass-fed and finished with no grains; the FAQ says the lamb comes from the family's own hair sheep flock and beef is sold under Cunningham Family Ranch. The about page says the ranch is just over the Idaho border in Eastern Oregon and that the farm partners with several other producers for beef, bison, lamb, pork, chicken and seafood, so only beef and lamb are listed as raised here. Free home delivery in the Boise Metro on orders over $199 (Wednesdays and Thursdays); pickup at Cliff's Country Market in Caldwell on Tuesdays and a Wednesday Meridian meetup. Ships frozen from Caldwell across the US except Alaska, Hawaii and Puerto Rico, $199 minimum. FAQ lists quarter, half and whole beef and half and whole lamb.",
-  "last_verified_at": "2026-11-15",
+  "notes": "Checked the about page, FAQ, shipping page and grass-fed beef store page on 2026-11-15. The about page says all beef and lamb is 100% grass-fed and finished with no grains; the FAQ says the lamb comes from the family's own hair sheep flock and beef is sold under Cunningham Family Ranch. The about page says the ranch is just over the Idaho border in Eastern Oregon and that the farm partners with several other producers for beef, bison, lamb, pork, chicken and seafood, so only beef and lamb are listed as raised here. Free home delivery in the Boise Metro on orders over $199 (Wednesdays and Thursdays); pickup at Cliff's Country Market in Caldwell on Tuesdays and a Wednesday Meridian meetup. Ships frozen from Caldwell across the US except Alaska, Hawaii and Puerto Rico, $199 minimum. FAQ lists quarter, half and whole beef and half and whole lamb. Rechecked homepage 2026-12-14 (about and pickup pages blocked): homepage says 100% Grass-Fed & Grass-Finished, family raises animals in Jordan Valley, Oregon, ships to the lower 48, Boise free delivery over $199, Meridian Wednesday meetup and Cliff's Country Market pickup anytime. Homepage also says the family raises every animal, which conflicts with the earlier partner-producer reading; resold_note kept.",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published"
 }

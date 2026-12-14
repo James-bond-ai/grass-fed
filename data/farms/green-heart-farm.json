@@ -32,7 +32,8 @@
   },
   "certifications": [],
   "sales_channels": [
-    "online-order"
+    "online-order",
+    "farm-pickup"
   ],
   "farmers_markets": [],
   "bulk_shares": true,
@@ -51,11 +52,11 @@
   "source_url": "https://greenheartfarm.com",
   "availability": {
     "status": "waitlist",
-    "note": "Beef and lamb orders open by mailing list notice; not open on the day checked.",
-    "checked_on": "2026-11-15"
+    "note": "Dexter beef reservations not open (mailing list notifies); 2026 chicken and turkey pre-orders sold out.",
+    "checked_on": "2026-12-14"
   },
-  "notes": "Checked the homepage, meat and poultry page, lamb page and Dexter beef page on 2026-11-15 (greenheartfarm.squarespace.com; the greenheartfarm.com homepage was not fetched). The beef page says Pastured, Grass Fed and Finished; the lamb page says 100% grass-fed lamb born and raised on the farm with no grain, supplemented only with organic herbs, minerals, kelp and salt. Lamb is sold whole and picked up from the butcher on the day it is ready; beef is sold by the half or whole. Both open by mailing list notice. Chicken and turkey are sold by pre-order for the season and eggs are listed. The homepage headline also names pork, but no pork product or feeding detail was found, so pork is not listed. No delivery or shipping stated.",
-  "last_verified_at": "2026-11-15",
+  "notes": "Checked the homepage, meat and poultry page, lamb page and Dexter beef page on 2026-11-15 (greenheartfarm.squarespace.com; the greenheartfarm.com homepage was not fetched). The beef page says Pastured, Grass Fed and Finished; the lamb page says 100% grass-fed lamb born and raised on the farm with no grain, supplemented only with organic herbs, minerals, kelp and salt. Lamb is sold whole and picked up from the butcher on the day it is ready; beef is sold by the half or whole. Both open by mailing list notice. Chicken and turkey are sold by pre-order for the season and eggs are listed. The homepage headline also names pork, but no pork product or feeding detail was found, so pork is not listed. No delivery or shipping stated. Rechecked 2026-12-14: beef page still says Pastured, Grass Fed and Finished, reservations closed; poultry page says 2026 chicken and turkey pre-orders are sold out and eggs and other orders are arranged for pickup by contacting the farm.",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published",
   "address": "316 Parker Hill Road, Springfield, VT"

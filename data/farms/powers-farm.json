@@ -14,7 +14,8 @@
     "beef",
     "pork",
     "poultry",
-    "eggs"
+    "eggs",
+    "lamb"
   ],
   "products": [
     "dry-aged beef cuts",
@@ -27,7 +28,9 @@
     "sausage",
     "scrapple",
     "brown eggs",
-    "bulk freezer beef"
+    "bulk freezer beef",
+    "chicken",
+    "lamb (occasional)"
   ],
   "feeding_claim": {
     "category": "percentage",
@@ -60,8 +63,8 @@
   "data_source": "web-search",
   "source_url": "https://www.nebpi.org/local-beef-directory/delaware",
   "resold_note": "Also sells cheese, yogurt, butter and ice cream from other local farms and creameries, plus honey, maple syrup, produce and seafood it does not raise.",
-  "notes": "Checked homepage, animals page and bulk beef shop page on 2026-11-15. Cattle graze pasture on mainly hay forage with a small supplement of farm-grown corn, soybean meal and minerals, so category is percentage. Pigs and chickens get farm-grown corn rations; the site does not describe pasture for them. Bulk freezer beef sold as 1/8, 1/4, 1/2 and whole bundles online. Farmers markets: Middletown (Saturdays, May to October) and Newark Co-op (Sundays, May to November 22). Home delivery only on specific days to unnamed local areas. No shipping mentioned. Occasional lamb is mentioned but not listed as a species.",
+  "notes": "Checked homepage, animals page and bulk beef shop page on 2026-11-15. Cattle graze pasture on mainly hay forage with a small supplement of farm-grown corn, soybean meal and minerals, so category is percentage. Pigs and chickens get farm-grown corn rations; the site does not describe pasture for them. Bulk freezer beef sold as 1/8, 1/4, 1/2 and whole bundles online. Farmers markets: Middletown (Saturdays, May to October) and Newark Co-op (Sundays, May to November 22). Home delivery only on specific days to unnamed local areas. No shipping mentioned. Occasional lamb is mentioned but not listed as a species. Rechecked 2026-12-14: feeding sentence confirmed; the supplemental feed is the farm's own corn, soybean meal and minerals, so percentage kept. Homepage lists chicken and occasional lamb raised on the farm; bulk page offers whole, 1/2, 1/4 and 1/8 beef bundles.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

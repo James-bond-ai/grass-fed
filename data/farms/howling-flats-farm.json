@@ -24,12 +24,13 @@
     "suet",
     "bacon",
     "pork chops",
-    "sausage"
+    "sausage",
+    "1/8 and 1/4 beef shares"
   ],
   "feeding_claim": {
     "category": "grass-fed",
     "verbatim": "sourced from Angus cattle that graze freely on rich, nutritious grasslands.",
-    "source_url": "https://www.howlingflatsfarm.com/products/beef-short-ribs-certified-humane-ground-angus-beef"
+    "source_url": "https://www.howlingflatsfarm.com/products/certified-humane-grass-fed-angus-beef"
   },
   "certifications": [
     {
@@ -44,7 +45,7 @@
     "ships-regional"
   ],
   "farmers_markets": [],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
@@ -68,8 +69,8 @@
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/category/beef-1/united-states/connecticut",
   "resold_note": "Also sells chicken, duck and seafood from a sourced freezer selection without naming the farms.",
-  "notes": "AGW lists it as Animal Welfare Approved for beef (town North Canaan); farm site says Canaan. Checked 2026-11-15: homepage, FAQ and pork bacon page (the Scout also read the short ribs product page and shipping policy). Beef is pasture-raised Angus described as grazing grasslands, with no finishing statement, so the category is grass-fed. The FAQ and homepage say the beef, rose veal and pasture pork come from the Canaan farm, and the bacon page says the pork is raised in Canaan. Chicken, duck and seafood are a sourced freezer selection, so they are left out. Pickup in Canaan or FedEx shipping; the shipping policy names CT, MA, NY, NJ, NH, VT, southern Maine and eastern Pennsylvania, while the homepage and FAQ also name Rhode Island. A Certified Humane badge on the site was not checked on that certifier's listing, so it is not added.",
-  "last_verified_at": "2026-11-15",
+  "notes": "AGW lists it as Animal Welfare Approved for beef (town North Canaan); farm site says Canaan. Checked 2026-11-15: homepage, FAQ and pork bacon page (the Scout also read the short ribs product page and shipping policy). Beef is pasture-raised Angus described as grazing grasslands, with no finishing statement, so the category is grass-fed. The FAQ and homepage say the beef, rose veal and pasture pork come from the Canaan farm, and the bacon page says the pork is raised in Canaan. Chicken, duck and seafood are a sourced freezer selection, so they are left out. Pickup in Canaan or FedEx shipping; the shipping policy names CT, MA, NY, NJ, NH, VT, southern Maine and eastern Pennsylvania, while the homepage and FAQ also name Rhode Island. A Certified Humane badge on the site was not checked on that certifier's listing, so it is not added. Rechecked 2026-12-14: the feeding sentence is on the ground beef product page (short ribs page blocked); shop lists a Beef 1/8 Share deposit and a Grass-Fed Angus Beef 1/4 Share, so bulk_shares is true; shipping policy still names CT, MA, NY, NJ, NH, VT, Southern ME and Eastern PA (homepage also mentions Rhode Island and nearby states, not added).",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published"
 }

@@ -25,7 +25,7 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "100% grassfed, grass-finished Hereford beef from Western Oklahoma.",
+    "verbatim": "100% grassfed & grass-finished beef",
     "source_url": "https://www.osageorangefarmsok.com/"
   },
   "certifications": [],
@@ -50,8 +50,8 @@
     "note": "Order page says the beef is coming soon and invites buyers to join the email list for when orders open.",
     "checked_on": "2026-12-13"
   },
-  "last_verified_at": "2026-12-13",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published",
-  "notes": "Verified 2026-12-13 against homepage, Order Beef, Our Story and Get in Touch pages. Quote is from the homepage; the homepage also says never grain finished. Orders are reserved online through Hotplate with pickup or delivery chosen at checkout when available; no pickup place, delivery area, shipping or prices stated. Phone is from the Get in Touch page."
+  "notes": "Verified 2026-12-13 against homepage, Order Beef, Our Story and Get in Touch pages. Quote is from the homepage; the homepage also says never grain finished. Orders are reserved online through Hotplate with pickup or delivery chosen at checkout when available; no pickup place, delivery area, shipping or prices stated. Phone is from the Get in Touch page. Rechecked 2026-12-14: the earlier quote appears only in the homepage meta description, so it was replaced with the visible homepage phrase; homepage also says \"Never grain finished.\""
 }

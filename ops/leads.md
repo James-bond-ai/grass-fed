@@ -56,6 +56,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Peaceful River Farm, Evening Shade (peacefulriverfarm.farm) and Sossamon Farms, Ozark (mtnbeef.com): sites not surfaced by search 2026-11-10
 - Arkansas Beef Directory names with grass or pasture wording but no website: Stonewall Creek Ranch, Searcy (grass-fed and finished); Uekman Farms, Quitman (grass-finished); White Farms, Harrison (pasture-raised and finished); Rock Creek Farm, Romance (grass-fed); Hall Farms, Mountain Home (grass-fed); Calhoun Land & Cattle, Little Rock (pasture-raised) 2026-11-10
 - The Riley Homestead, Conway (pastured chicken, duck, turkey, eggs; Conway Farmers Market): Facebook only, no website 2026-11-10
+- Little Red River Ranch, Searcy (littleredriverranch.com): listing unpublished, every page shows only a Barn2Door notice that the site is no longer hosted; recheck whether the farm has a new site with its 100% grass-fed beef, raw A2 milk, chicken and egg sales before republishing 2026-12-14
 
 ## CA
 - Hole-In-One Ranch, Janesville (holeinoneranch.com, 530-260-2378): checked 2026-12-03 from a Nevada search, 100% grass fed and finished beef and lamb, pastured pork, home delivery by zip around Reno, Tahoe, Sacramento and the Bay Area; ready to write as a CA candidate

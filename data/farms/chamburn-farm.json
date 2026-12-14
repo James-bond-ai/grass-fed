@@ -21,7 +21,6 @@
     "lamb",
     "pork",
     "chicken",
-    "rabbit",
     "turkey",
     "duck",
     "eggs",
@@ -72,6 +71,6 @@
   "resold_note": "Site says it works with a group of local farmers but does not say which products come from them.",
   "notes": "Beef described as grass-only diet and ruminants as grass/hay only, but not as grass-finished, so kept at grass-fed. Pork gets grass and non-GMO grain. Farm pickup by call or text. $10 delivery fee, $49 delivery minimum. No shipping.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

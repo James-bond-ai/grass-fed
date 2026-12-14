@@ -39,21 +39,23 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": [],
+    "pickup_locations": [
+      "New Roots produce stand, Chadds Ford, PA (beef cuts, late May to October)"
+    ],
     "source_url": "https://www.ramseysfarm.com/produce-stand-wagyu-beef"
   },
   "dairy_products": [],
   "availability": {
     "status": "paused",
     "note": "Online beef ordering closed August 1, 2025. Beef cuts are sold first come, first served at the Ramsey's Farm and New Roots produce stands (late May to October), or by calling 302-496-6426 while the stands are closed. 2026 chicken pickups are finished.",
-    "checked_on": "2026-11-15"
+    "checked_on": "2026-12-14"
   },
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://www.nebpi.org/local-beef-directory/delaware",
   "resold_note": "Also sells Woodside Farm ice cream and produce from neighboring Delaware farms.",
-  "notes": "Checked Wagyu beef and produce stand pages on 2026-11-15. Herd eats fresh grass plus grass hay and select grains grown on the farm, so category is percentage. Wagyu sold at the stand; Angus offered by the 1/4, 1/2 and whole cow on inquiry. The Wagyu page says the cattle are raised in Cochranville, PA. Chicken is described as raised on the farm with free-range access, pre-order only. Farm market reopens for Christmas trees on Nov 27.",
+  "notes": "Checked Wagyu beef and produce stand pages on 2026-11-15. Herd eats fresh grass plus grass hay and select grains grown on the farm, so category is percentage. Wagyu sold at the stand; Angus offered by the 1/4, 1/2 and whole cow on inquiry. The Wagyu page says the cattle are raised in Cochranville, PA. Chicken is described as raised on the farm with free-range access, pre-order only. Farm market reopens for Christmas trees on Nov 27. Rechecked 2026-12-14: grains sentence confirmed; produce stand closed for the season except holiday trees; beef cuts sold at the Delaware stand and New Roots in Chadds Ford, PA, late May to October; half, whole, quarter and eighth shares by waitlist or phone. The Wagyu page still points to online ordering at ramseysbeef.com, which conflicts with the stand page saying online ordering closed August 1, 2025.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

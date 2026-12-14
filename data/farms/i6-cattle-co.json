@@ -40,7 +40,8 @@
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [
-      "Farm store at the ranch on Westside Road, Bonners Ferry, by appointment"
+      "Farm store at the ranch on Westside Road, Bonners Ferry, by appointment",
+      "Wood's Meat Processing, 482169 US-95, Sandpoint, ID (half and whole beef shares, Mon-Fri 8am-5pm)"
     ],
     "source_url": "https://isixcattleco.com/shop"
   },
@@ -48,8 +49,8 @@
   "ordering_url": "https://isixcattleco.com/shop",
   "data_source": "web-search",
   "source_url": "https://isixcattleco.com/faqs",
-  "notes": "First-generation ranch at Bonners Ferry in the Idaho panhandle. Checked 2026-11-15: FAQ and shop pages (the home page returned a server error). The FAQ says the cattle are 100% grass fed and grass finished, never get grain or go to a feedlot, graze pasture in spring and summer and get grass and alfalfa hay in winter. Half and whole beef are offered (the Scout also saw quarters), plus individual steaks, roasts and ground beef sold at the ranch; the farm store is by appointment. The shop says fall and winter deposits are open with limited availability, beef does not ship and buyers choose farm pick-up; tallow products do ship but are not food. Two phone numbers are published, 208-610-5128 (Jadon Isaac) and 316-217-7182 (Kinsey Isaac); the Idaho number is recorded. No certifier listing was checked, so no certifications.",
-  "last_verified_at": "2026-11-15",
+  "notes": "First-generation ranch at Bonners Ferry in the Idaho panhandle. Checked 2026-11-15: FAQ and shop pages (the home page returned a server error). The FAQ says the cattle are 100% grass fed and grass finished, never get grain or go to a feedlot, graze pasture in spring and summer and get grass and alfalfa hay in winter. Half and whole beef are offered (the Scout also saw quarters), plus individual steaks, roasts and ground beef sold at the ranch; the farm store is by appointment. The shop says fall and winter deposits are open with limited availability, beef does not ship and buyers choose farm pick-up; tallow products do ship but are not food. Two phone numbers are published, 208-610-5128 (Jadon Isaac) and 316-217-7182 (Kinsey Isaac); the Idaho number is recorded. No certifier listing was checked, so no certifications. Rechecked 2026-12-14: FAQ sentence confirmed; beef page offers half and whole beef at $5.25/lb hanging, picked up at Wood's Meat Processing in Sandpoint.",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published"
 }

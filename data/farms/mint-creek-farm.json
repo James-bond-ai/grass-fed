@@ -27,12 +27,13 @@
     "boar",
     "heritage turkey",
     "eggs",
-    "meat CSA shares"
+    "meat CSA shares",
+    "half and whole lamb"
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Our cows are 100% grass-fed and grass-finished.",
-    "source_url": "https://www.mintcreekfarm.com/our-farm"
+    "verbatim": "Our herd of cattle are 100% grass-fed and finished",
+    "source_url": "https://www.mintcreekfarm.com/"
   },
   "certifications": [
     {
@@ -60,7 +61,7 @@
     "61st Street Market, Chicago (Saturday)",
     "Independence Park Market, Chicago (2nd and 4th Sundays)"
   ],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [
       "Chicago",
@@ -71,7 +72,7 @@
     "ships_to": "nationwide",
     "pickup_locations": [
       "CSA pickup at selected locations",
-      "Farm pickup in Stelle, Wednesday to Saturday by requested time"
+      "Farm pickup, 1693 E 3800 N Road, Stelle, Wednesday to Saturday by request"
     ],
     "source_url": "https://www.mintcreekfarm.com/order-fulfillment-policies"
   },
@@ -79,8 +80,8 @@
   "ordering_url": "https://www.mintcreekfarm.com/shop",
   "data_source": "web-search",
   "source_url": "https://www.mintcreekfarm.com/our-farm",
-  "notes": "Verifier 2026-11-15: read the homepage, about, our farm, holiday meats and order fulfillment policy pages. The cattle are described as 100% grass-fed and grass-finished with no grain; lambs and goats are grass-fed on rotated organic pasture; pigs, boar and turkeys get certified-organic non-GMO feed with rotational grazing, so only the beef is grass-finished. Sells online, at six Chicago-area farmers markets, through pickup and home-delivery meat CSAs, by Wednesday direct delivery in Chicago, Oak Park and Evanston, and by farm pickup at Stelle. The our farm page says it can ship anywhere within the United States (UPS or FedEx outside delivery zones). No phone number found. The site describes certified-organic pastures; organic labels are left to the USDA matching script.",
+  "notes": "Verifier 2026-11-15: read the homepage, about, our farm, holiday meats and order fulfillment policy pages. The cattle are described as 100% grass-fed and grass-finished with no grain; lambs and goats are grass-fed on rotated organic pasture; pigs, boar and turkeys get certified-organic non-GMO feed with rotational grazing, so only the beef is grass-finished. Sells online, at six Chicago-area farmers markets, through pickup and home-delivery meat CSAs, by Wednesday direct delivery in Chicago, Oak Park and Evanston, and by farm pickup at Stelle. The our farm page says it can ship anywhere within the United States (UPS or FedEx outside delivery zones). No phone number found. The site describes certified-organic pastures; organic labels are left to the USDA matching script. Rechecked 2026-12-14 (our-farm and fulfillment pages blocked): homepage says Our herd of cattle are 100% grass-fed and finished, no grain; bulk lamb page offers half and whole lamb with a 2-4 week wait, so bulk_shares is true; markets list unchanged. Nationwide shipping not re-confirmed this run.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

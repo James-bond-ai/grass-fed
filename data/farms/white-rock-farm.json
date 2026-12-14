@@ -7,11 +7,12 @@
   "zip": "02837",
   "address_public": true,
   "address": "199 West Main Road, Little Compton, RI 02837",
-  "website": "https://whiterockfarmsri.com/",
+  "website": "https://whiterockri.com/",
   "phone": "401-592-4665",
   "social_urls": [],
   "species": [
-    "beef"
+    "beef",
+    "eggs"
   ],
   "products": [
     "steaks",
@@ -21,7 +22,8 @@
     "beef sausages",
     "organs and bones",
     "25, 50 and 100 lb bulk boxes",
-    "monthly subscription box"
+    "monthly subscription box",
+    "pasture-raised eggs"
   ],
   "feeding_claim": {
     "category": "grass-finished",
@@ -30,6 +32,7 @@
   },
   "certifications": [],
   "sales_channels": [
+    "on-farm-store",
     "farm-pickup",
     "local-delivery",
     "online-order"
@@ -51,8 +54,8 @@
   "ordering_url": "https://whiterock.eatfromfarms.com/shop.php",
   "data_source": "web-search",
   "source_url": "https://whiterockfarmsri.com/",
-  "notes": "Verified 2026-12-13 against the farm's online store home page (whiterock.eatfromfarms.com); the whiterockri.com site could not be fetched. Quote is from the store home page, which also says the farm grows its own hay and raises its own animals from birth. Neighborhood delivery to Little Compton, Tiverton and Westport and farm pickup at 199 West Main Road; no shipping. Bulk boxes are mixed cuts, not quarter or half shares, so bulk_shares is false. Farm stand not confirmed, so on-farm-store removed.",
-  "last_verified_at": "2026-12-13",
+  "notes": "Verified 2026-12-13 against the farm's online store home page (whiterock.eatfromfarms.com); the whiterockri.com site could not be fetched. Quote is from the store home page, which also says the farm grows its own hay and raises its own animals from birth. Neighborhood delivery to Little Compton, Tiverton and Westport and farm pickup at 199 West Main Road; no shipping. Bulk boxes are mixed cuts, not quarter or half shares, so bulk_shares is false. Farm stand not confirmed, so on-farm-store removed. Rechecked 2026-12-14: whiterockfarmsri.com redirects to whiterockri.com. Our Story page says \"Our farm stand is stocked with pasture-raised eggs and cuts of 100% Grass Fed & Finished beef\" and \"Everything is grown or raised right here\", so eggs and the farm stand channel were added (hours not read).",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published"
 }

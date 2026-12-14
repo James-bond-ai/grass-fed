@@ -25,8 +25,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "We guarantee our beef is real 100% grass-fed and finished beef.",
-    "source_url": "https://www.cooperranchlife.com/why-grass-fed"
+    "verbatim": "Real 100% lifetime grass-fed beef - raised humanely on the open Arizona mountain range.",
+    "source_url": "https://www.cooperranchlife.com/"
   },
   "certifications": [],
   "sales_channels": [
@@ -58,6 +58,6 @@
   "source_url": "https://www.cooperranchlife.com/",
   "notes": "Site calls it Cooper Ranch Grass Fed Beef, domain cooperranchlife.com; ranch is in Kirkland near Prescott, no street address published. Free local delivery on orders over $200; product listings show a $25 delivery fee; ranch pickup on certain days. Site says beef is available locally only, no shipping. Sells quarter, half and whole beef plus Akaushi American Wagyu (several Akaushi packages labeled grass fed and out of stock on 2026-11-07). One whole Wagyu item is named Landon Harris; the site does not say whether those cattle are raised on the ranch. Second phone (928) 899-8647 also listed.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

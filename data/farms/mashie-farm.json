@@ -18,7 +18,9 @@
     "grass-finished beef",
     "lamb",
     "pork",
-    "seasonal pork CSA boxes"
+    "seasonal pork CSA boxes",
+    "quarter, half and whole beef shares",
+    "half and whole pork shares"
   ],
   "feeding_claim": {
     "category": "grass-finished",
@@ -31,7 +33,7 @@
     "online-order"
   ],
   "farmers_markets": [],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
@@ -45,6 +47,6 @@
   "source_url": "https://www.mashiefarm.com/about",
   "notes": "Site pages expose only meta descriptions for most content; quote is from the order page meta description. CSA pickup first week of each month at a location chosen at checkout; named locations not published on pages read. Pig feed not stated.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

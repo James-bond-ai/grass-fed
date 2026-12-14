@@ -58,8 +58,13 @@
   "ordering_url": "https://shop.parkerranch.com/",
   "data_source": "web-search",
   "source_url": "https://shop.parkerranch.com/pages/faqs",
-  "notes": "Verifier 2026-11-15: read the shop FAQ and shipping and returns pages; the bulk ground beef product page failed to load. The FAQ says the cattle are 100% pasture-raised, grass-fed and grass-finished and graze natural grasses their whole lives. Beef is sold online as boxes and monthly or bimonthly subscriptions, shipped frozen on Wednesdays by FedEx or UPS to Hawaii and 11 western states (AZ, CA, CO, ID, MT, NV, NM, OR, UT, WA, WY); no order pickup is offered. Also sold at the Waimea Butcher Shop, all KTA Superstores, Target stores in Hawaii and Tamura's Waianae. The Waimea ranch store sells merchandise only. No quarter, half or whole shares found.",
+  "notes": "Verifier 2026-11-15: read the shop FAQ and shipping and returns pages; the bulk ground beef product page failed to load. The FAQ says the cattle are 100% pasture-raised, grass-fed and grass-finished and graze natural grasses their whole lives. Beef is sold online as boxes and monthly or bimonthly subscriptions, shipped frozen on Wednesdays by FedEx or UPS to Hawaii and 11 western states (AZ, CA, CO, ID, MT, NV, NM, OR, UT, WA, WY); no order pickup is offered. Also sold at the Waimea Butcher Shop, all KTA Superstores, Target stores in Hawaii and Tamura's Waianae. The Waimea ranch store sells merchandise only. No quarter, half or whole shares found. Rechecked 2026-12-14: FAQ feeding sentence confirmed; every box in the online shop shows Sold out; shipping states not re-confirmed (shipping page not opened).",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
-  "verification_method": "auto"
+  "last_verified_at": "2026-12-14",
+  "verification_method": "auto",
+  "availability": {
+    "status": "sold-out",
+    "note": "All beef boxes and bulk ground beef in the online shop are marked sold out; beef still sold at Hawaii retailers (Waimea Butcher Shop, KTA, Target Hawaii, Tamura's Waianae).",
+    "checked_on": "2026-12-14"
+  }
 }

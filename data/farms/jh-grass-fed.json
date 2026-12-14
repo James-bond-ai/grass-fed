@@ -53,8 +53,8 @@
   "data_source": "web-search",
   "source_url": "https://jhgrassfed.com/faqs/",
   "resold_note": "Also sells lamb, chicken and turkey from partner Arizona ranchers and farmers, and fish from an Alaskan partner.",
-  "notes": "Beef brand of JH Cattle Co., based in Cave Creek. Delivers only within Arizona and does not ship; free delivery over $135 in Maricopa County and nearby areas. Also sold at select Phoenix-area retailers. Uptown market listed as running until 4/29. Quarter of Beef package listed with free home delivery.",
-  "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "notes": "Beef brand of JH Cattle Co., based in Cave Creek. Delivers only within Arizona and does not ship; free delivery over $135 in Maricopa County and nearby areas. Also sold at select Phoenix-area retailers. Uptown market listed as running until 4/29. Quarter of Beef package listed with free home delivery. On 2026-12-14 the site said \"Unfortunately, we are closing JH Grass Fed.\" and that orders would be accepted until 11/25/26, so the listing is unpublished.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

@@ -46,9 +46,9 @@
   "ordering_url": "https://honeysucklefarm.grazecart.com/store",
   "data_source": "web-search",
   "source_url": "https://honeysucklefarm.grazecart.com/about-honeysuckle-farm",
-  "notes": "Small family farm in Morris, Grundy County. Checked 2026-11-15: homepage, about page and online store. All production animals are raised on pasture: pigs born on the farm, Cornish Cross broilers and laying hens (hens also get a free-choice non-GMO grain ration), plus bees for honey. The site does not use grass-fed for these animals, so the category is pastured. The store now has a Grass-fed Beef category and pastured turkey, but the about page still says beef cattle are planned for the coming year, so beef is left out until the farm says it raises it. Orders are delivered on a scheduled date or picked up on the farm by appointment; delivery areas are not listed. No phone, shipping or farmers markets found. The family milk cow is not a dairy source for sale.",
+  "notes": "Small family farm in Morris, Grundy County. Checked 2026-11-15: homepage, about page and online store. All production animals are raised on pasture: pigs born on the farm, Cornish Cross broilers and laying hens (hens also get a free-choice non-GMO grain ration), plus bees for honey. The site does not use grass-fed for these animals, so the category is pastured. The store now has a Grass-fed Beef category and pastured turkey, but the about page still says beef cattle are planned for the coming year, so beef is left out until the farm says it raises it. Orders are delivered on a scheduled date or picked up on the farm by appointment; delivery areas are not listed. No phone, shipping or farmers markets found. The family milk cow is not a dairy source for sale. Rechecked 2026-12-14: pasture sentence still on the about page. The store now sells grass-fed beef (steaks, roasts, brisket) described as 100% grass-fed, but the about page says beef cattle are planned for the coming year and names no source, so beef is not listed until the farm confirms it raises it. Whole chickens marked Out.",
   "resold_note": "Also sells certified organic maple syrup from Big Timber Maple.",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published"
 }

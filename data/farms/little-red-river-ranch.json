@@ -52,8 +52,8 @@
   "ordering_url": "https://order.toasttab.com/online/little-red-river-ranch-2526-arkansas-157",
   "data_source": "web-search",
   "source_url": "https://littleredriverranch.com/products/",
-  "notes": "Site says near Searcy. 100% grass-fed stated for beef and milk; beef finishing unstated. Products page says \"fresh raw A2 milk\"; raw milk is legal only in some states. Hens get a non-GMO grain mix. Site says the ranch raises pigs but lists no pork for sale, so pork left out. Delivers to designated drop points; contact page names Searcy. Orders through Toast online ordering or a Barn2Door store.",
-  "listing_status": "published",
+  "notes": "Site says near Searcy. 100% grass-fed stated for beef and milk; beef finishing unstated. Products page says \"fresh raw A2 milk\"; raw milk is legal only in some states. Hens get a non-GMO grain mix. Site says the ranch raises pigs but lists no pork for sale, so pork left out. Delivers to designated drop points; contact page names Searcy. Orders through Toast online ordering or a Barn2Door store. On 2026-12-14 every page of littleredriverranch.com showed only a Barn2Door notice that the website is no longer hosted there; the feeding claim could not be found, so the listing is unpublished pending a recheck.",
+  "listing_status": "unpublished",
   "last_verified_at": "2026-11-08",
   "verification_method": "auto"
 }

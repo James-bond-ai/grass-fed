@@ -22,7 +22,8 @@
   },
   "certifications": [],
   "sales_channels": [
-    "on-farm-store"
+    "on-farm-store",
+    "retail"
   ],
   "farmers_markets": [],
   "bulk_shares": false,
@@ -37,8 +38,8 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://visitculpeperva.com/?p=47555",
-  "notes": "Sold at the farm store on the ranch; contact Jill Engh at 540-848-5298, hours not listed. Site invites wholesale inquiries but names no stores or restaurants. Retail Devon Beef page and separate farm store site could not be opened on 2026-11-08. Site also lists pastured pork, chicken, lamb and eggs at the store without saying who raises them, so left out. Category cautious grass-fed: the site says Devon calves finish on grass as a breed trait, not as a statement about the beef it sells.",
+  "notes": "Sold at the farm store on the ranch; contact Jill Engh at 540-848-5298, hours not listed. Site invites wholesale inquiries. Site also lists pastured pork, chicken, lamb and eggs at the store without saying who raises them, so left out. Category cautious grass-fed: the site says Devon calves finish on grass as a breed trait, not as a statement about the beef it sells. Retail Devon Beef page lists the Lakota Ranch Farm Store, 9272 Big Horn Rd, Remington, and The Natural Marketplace, 5 Diagonal St, Warrenton, as places to buy.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

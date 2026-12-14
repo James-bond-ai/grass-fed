@@ -2,29 +2,29 @@
 title: "Grass-fed beef on a budget: cheaper cuts, bulk buying and fewer wasted pounds"
 description: "Practical ways to pay less for grass-fed beef: budget cuts and how to cook them, stretching ground beef, splitting a share, freezer costs and SNAP."
 kind: guide
-published: 2026-11-25
-updated: 2026-11-25
+published: 2026-12-14
+updated: 2026-12-14
 sources:
   - title: "University of Arkansas System Division of Agriculture: Beefing up dinner without the big price tag, August 31, 2026"
     url: "https://www.uaex.uada.edu/media-resources/news/2026/august/08-31-2026-ark-beef-cuts.aspx"
   - title: "University of Minnesota Extension: Beef cuts on a budget (reviewed 2026)"
-    url: "https://extension.umn.edu/beef/thinner-cuts-beef"
+    url: "https://extension.umn.edu/agriculture/animals-and-livestock/beef/beef-cuts-on-a-budget"
   - title: "Montana State University Extension: Beef food fact sheet, November 2015"
     url: "https://www.montana.edu/extension/nutrition/nutrition-cooking-culture/food-fact-sheets/beef.html"
   - title: "ENERGY STAR: Freezers"
     url: "https://www.energystar.gov/products/freezers"
   - title: "U.S. Department of Energy, Federal Energy Management Program: Purchasing energy-efficient residential freezers, updated September 25, 2026"
-    url: "https://www.energy.gov/node/725246"
+    url: "https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-freezers"
   - title: "Farm Policy News (University of Illinois): 'Product of USA' label restricted to US-grown meat, poultry and eggs, March 12, 2024"
     url: "https://farmpolicynews.illinois.edu/2024/03/product-of-usa-label-restricted-to-us-grown-meat-poultry-and-eggs/"
   - title: "Agriculture Dive: Biden admin tightens requirements for use of 'Product of USA' meat label, March 13, 2024"
     url: "https://www.agriculturedive.com/news/biden-admin-tightens-requirements-for-use-of-product-of-usa-meat-label/710140/"
   - title: "Food Processing: New USDA rules in effect Jan. 1 for 'Made in USA' labeling, December 29, 2025"
     url: "https://www.foodprocessing.com/food-safety/regulatory-compliance/news/55340747/new-usda-rules-in-effect-jan-1-for-made-in-usa-labeling"
-  - title: "USDA Food and Nutrition Service: What can SNAP buy?, updated November 4, 2026"
-    url: "https://www.fns.usda.gov/snap/eligible-food-items"
-  - title: "USDA Food and Nutrition Service: SNAP farmer/producer, updated November 12, 2026"
-    url: "https://www.fns.usda.gov/snap/farmer-producer"
+  - title: "USDA Food and Nutrition Service: RPMD Policy Memorandum 2020-03, Food determinations: eligible foods, July 13, 2020"
+    url: "https://www.usda.gov/sites/default/files/guidance-documents/fns.Food-Determinations-Eligible-Food.pdf"
+  - title: "USDA Agricultural Marketing Service and Food and Nutrition Service: SNAP at farmers markets, a how-to handbook, June 2010"
+    url: "https://www.ams.usda.gov/sites/default/files/media/SNAPat%20Farmers%20Markets%20Handbook.pdf"
 ---
 
 The biggest savings on grass-fed beef come from three habits: buying the less popular cuts, buying a share of an animal (and splitting it if it is too much), and making sure nothing you pay for ends up thrown away. None of these needs special skill. They mostly need a plan, a slow cooker or heavy pot, and some freezer space.
@@ -33,24 +33,25 @@ This guide covers the practical side. If you want to know what grass-fed beef co
 
 ## Step 1: buy the cuts other shoppers skip
 
-Steaks from the rib and loin (ribeye, strip, tenderloin) cost the most because they are tender and quick to cook. Cuts from the muscles a cow uses more, such as the shoulder (chuck) and the back leg (round), cost less. A University of Arkansas extension specialist, writing in August 2026, said budget cuts usually come from the chuck, flank, sirloin and round.
+Steaks from the rib and loin (ribeye, strip, tenderloin) cost the most because they are tender and quick to cook. Cuts from the muscles a cow uses more, such as the shoulder (chuck) and the back leg (round), cost less. Quadarius Whitson, a University of Arkansas extension program associate, said in August 2026 that budget cuts usually come from the chuck, flank, sirloin and round.
 
-The price gap can be large even between neighboring cuts. In the same Arkansas article, extension instructor Janeal Yancey pointed out that the chuck eye steak sits right next to the ribeye, one rib apart. She put typical store prices at about $14 a pound for chuck eye and $20 a pound for ribeye. Those figures were for regular grocery beef in Arkansas in 2026, not grass-fed, but the same pattern holds on most farms' price lists: ask for the cut next door to the expensive one.
+The price gap can be large even between neighboring cuts. In the same Arkansas article, extension instructor Janeal Yancey pointed out that the chuck eye steak is cut just in front of the ribeye, about one rib away. She put typical store prices at about $14 a pound for chuck eye and $20 a pound for ribeye. Those figures were for regular grocery beef in Arkansas in 2026, not grass-fed, but the same pattern holds on most farms' price lists: ask for the cut next door to the expensive one.
 
 Here are budget cuts that extension services recommend, and how to cook them.
 
 | Cut | Where it comes from | How to cook it | Source |
 |---|---|---|---|
-| Chuck eye steak | Shoulder, next to the ribeye | Like a ribeye: grill or pan-sear | University of Arkansas |
+| Chuck eye steak | Shoulder, next to the ribeye | A steak; the source gives price and location only, so ask your butcher | University of Arkansas |
 | Top blade (flat iron) steak | Shoulder | Grill, roast or broil | University of Minnesota |
 | Chuck arm roast | Shoulder | Slow-cook, pressure cook or braise | University of Minnesota |
-| Sirloin cap (picanha, culotte) | Sirloin | Grill; eats much like a strip steak | University of Arkansas |
+| Sirloin cap (picanha, culotte) | Top sirloin | Takes a marinade well and cooks quickly; don't overcook it | University of Arkansas |
 | Sirloin flap (bavette) | Bottom sirloin | Grill, skillet, stir-fry or broil | University of Minnesota |
-| Sirloin tip | Round, near the sirloin | Kabobs, stew meat, cubed steak | University of Minnesota |
-| Eye of round, top and bottom round | Back leg | Roasts: slow oven, braise or sous vide. Steaks: braise or stir-fry | University of Minnesota |
-| Skirt steak (inside is cheaper than outside) | Plate, below the ribs | Trim the membrane; grill or sear hot and fast | University of Minnesota |
+| Sirloin tip | Round | Kabobs, stew meat, cubed steak; grill, braise or broil | University of Minnesota |
+| Eye of round | Back leg | Grill, skillet, stir-fry or broil | University of Minnesota |
+| Top and bottom round | Back leg | Roasts: slow oven, braise or sous vide. Steaks: grill, skillet, broil, braise or stir-fry; slice thin | University of Minnesota |
+| Skirt steak (inside is cheaper than outside) | Plate, below the ribs | Remove the membrane, marinate; grill, skillet, stir-fry or broil | University of Minnesota |
 
-Minnesota Extension calls eye of round a "tremendous value" and suggests asking the butcher to remove tough membranes and extra fat before you buy. With thin cuts like skirt and flap, let the meat rest and slice it against the grain (across the visible muscle fibers), which makes each bite easier to chew.
+Minnesota Extension calls eye of round a "tremendous value" and suggests asking the butcher to remove tough membranes and extra fat before you buy. It also advises resting meat and slicing it against the grain (across the visible muscle fibers), which matters most for thin, coarse cuts like skirt and makes each bite easier to chew.
 
 When you shop at a farm stand or online farm store, look for these names on the price list and compare them with the steak prices. Our [farm directory](/farms/) lists farms by state so you can compare price lists near you.
 
@@ -58,8 +59,8 @@ When you shop at a farm stand or online farm store, look for these names on the 
 
 A cheap cut cooked the wrong way can end up tough, and that feels like wasted money. The fix is usually low heat, liquid and time.
 
-- **Braise or stew.** Montana State University Extension describes browning the meat, adding half a cup to 2 cups of liquid, then simmering on low on the stove or in a 325°F oven for one to three hours. Arkansas Extension's culinary specialist explains that long, moist cooking breaks down collagen (the tough connective tissue) into gelatin. A slow cooker, Dutch oven or electric pressure cooker all work.
-- **Marinate thin steaks.** Minnesota Extension suggests 2 to 24 hours in the refrigerator, using a quarter to half a cup of marinade per pound of steak. Never reuse marinade that touched raw meat unless you boil it first.
+- **Braise or stew.** Montana State University Extension describes browning the meat, adding half a cup to 2 cups of liquid, then simmering on low on the stove or in a 325°F oven for one to three hours. Whitson, of Arkansas Extension, explains that slow, moist cooking breaks down collagen (the tough connective tissue) into gelatin. A slow cooker, Dutch oven or electric pressure cooker all work.
+- **Marinate thin steaks.** Minnesota Extension suggests 2 to 24 hours in the refrigerator, using a quarter to half a cup of marinade per pound of steak. Boil leftover marinade before serving it, or throw it out; never reuse it.
 - **Turn one roast into several meals.** Arkansas Extension suggests pot roast, shredded beef tacos and barbecue sandwiches from the same braised cut.
 
 Grass-fed beef cooks a little differently from grocery beef. Our [worth-it guide](/guides/is-grass-fed-beef-worth-it/) covers why, with cooking tips from a grass-fed certifier.
@@ -68,9 +69,9 @@ Grass-fed beef cooks a little differently from grocery beef. Our [worth-it guide
 
 Ground beef is the most flexible budget item, and a few tricks stretch it.
 
-- **Add fillers to meatloaf and meatballs.** Yancey suggests fiber, crackers or breadcrumbs, and she has added berries to beef to help hold moisture.
+- **Add fillers to meatloaf and meatballs.** Yancey suggests fiber, crackers or breadcrumbs, and she says she has used blueberries in beef.
 - **Mix it with other ingredients.** Beans, lentils, rice and chopped vegetables bulk up chili, tacos and pasta sauce, so a pound of grass-fed beef feeds more people.
-- **Watch portion size.** Arkansas Extension describes a serving of beef as about 3 to 4 ounces cooked. If you are used to half-pound portions, smaller servings alongside other foods can halve what you buy.
+- **Watch portion size.** Arkansas Extension describes a serving of beef as about 3 to 4 ounces cooked. If you are used to half-pound portions, smaller servings alongside other foods can cut how much beef you need to buy.
 
 ## Step 4: buy a share, and split it if you need to
 
@@ -107,7 +108,7 @@ When you buy straight from a farm, you can ask where the cattle were born and fi
 
 ## Step 7: ask whether the farm takes SNAP
 
-If you receive SNAP (food stamp) benefits, USDA's Food and Nutrition Service lists meat among the foods SNAP can buy. Farmers and farmers markets can apply to accept SNAP, so some farm stands and market booths take EBT cards. The same USDA page says SNAP cannot buy live animals, except animals slaughtered before pick-up. USDA's page does not address bulk shares directly, so ask the farm whether it is SNAP-authorized and which of its products you can buy with benefits.
+If you receive SNAP (food stamp) benefits, a 2020 USDA Food and Nutrition Service policy memo says SNAP can buy most foods meant for people to eat, and that includes meat. Live animals generally can't be bought with SNAP, but an animal that is slaughtered before it leaves the seller's premises can be. The same memo says benefits can't pay slaughter fees or a separate charge for processing meat, which matters for bulk shares, where processing is often billed on its own. A 2010 USDA handbook explains that farmers markets, and individual vendors, can apply to accept SNAP, so some farm stands and market booths take EBT cards. USDA's guidance does not address bulk shares directly, so ask the farm whether it is SNAP-authorized and which of its charges you can pay with benefits.
 
 ## A quick budget checklist
 

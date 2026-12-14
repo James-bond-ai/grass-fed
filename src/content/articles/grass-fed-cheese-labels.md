@@ -2,29 +2,31 @@
 title: "Grass-fed cheese: what the label means and which certifications cover it"
 description: "Why grass-fed on a cheese label has no federal definition, what the AGA, AGW, OPT, PCO and organic seals require, and how to check a cheese yourself."
 kind: guide
-published: 2026-12-09
-updated: 2026-12-09
+published: 2026-12-14
+updated: 2026-12-14
 sources:
   - title: "Labels Unwrapped (Vermont Law and Graduate School): How to read dairy food labels for milk, cheese, and more"
     url: "https://labelsunwrapped.org/explore-labels/dairy"
   - title: "National Agricultural Law Center: The legality of food labeling claims, eggs and dairy (Jana Caracciolo)"
     url: "https://nationalaglawcenter.org/the-legality-of-food-labeling-claims-eggs-and-dairy/"
-  - title: "Congressional Research Service: Meat, poultry, and egg product labeling (R48427, February 19, 2025, PDF)"
-    url: "https://www.congress.gov/crs_external_products/R/PDF/R48427/R48427.2.pdf"
   - title: "USDA AMS: United States standards for livestock and meat marketing claims, grass (forage) fed claim (72 FR, October 16, 2007, marked withdrawn, PDF)"
     url: "https://www.ams.usda.gov/sites/default/files/media/Grass%20Fed%20Standard%20%20%28WITHDRAWN%29.pdf"
   - title: "Penn State Extension: Dairy food standards"
     url: "https://extension.psu.edu/dairy-food-standards"
   - title: "American Grassfed Association: Grassfed dairy standards page"
     url: "https://www.americangrassfed.org/aga-grassfed-dairy-standards/"
-  - title: "American Grassfed Association: Grassfed Dairy Standards, V 13.0, May 2024 (PDF)"
+  - title: "American Grassfed Association: Grassfed Dairy Standards, 2024 (PDF)"
     url: "https://www.americangrassfed.org/wp-content/uploads/2024/11/aga_grassfed_dairy_standards-adopted_8-24.pdf"
+  - title: "American Grassfed Association: Grassfed Dairy Standards, V 13.2, March 2024 (PDF)"
+    url: "https://www.americangrassfed.org/wp-content/uploads/2022/05/AGA-Grassfed-Dairy-Standards-2022.pdf"
   - title: "American Grassfed Association: Our standards"
     url: "https://www.americangrassfed.org/about-us/our-standards"
   - title: "American Grassfed Association: Update from the dairy standards working group (August 8, 2016)"
     url: "https://www.americangrassfed.org/?p=1936"
   - title: "A Greener World: Certified Grassfed by AGW standards, 2024 v1 (PDF)"
     url: "https://agreenerworld.org/wp-content/uploads/2024/09/Certified-Grassfed-Standards-2024-v1.pdf"
+  - title: "A Greener World: Certified Grassfed by AGW standards (web page)"
+    url: "https://agreenerworld.org/certifications/certified-grass-fed/standards/"
   - title: "Organic Valley: An organic grass-fed certification seal you can trust"
     url: "https://www.organicvalley.coop/blog/organic-grass-fed-certification-seal-you-can-trust"
   - title: "FoodPrint: Certified Grass-Fed Organic Dairy by OPT (label guide)"
@@ -35,6 +37,8 @@ sources:
     url: "https://prnewswire.com/news-releases/maple-hill-creamery-delivers-on-100-grass-fed-promise-with-new-100-grass-fed-certification-275603971.html"
   - title: "Pennsylvania Certified Organic: Organic System Plan, ruminant and swine (V5, November 13, 2024)"
     url: "https://public.powerdms.com/PCOPA/documents/2658353"
+  - title: "eCFR: 7 CFR 205.237, Livestock feed (National Organic Program)"
+    url: "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-C/section-205.237"
 ---
 
 "Grass-fed" on a cheese label has no federal definition, and no government agency checks it before the cheese goes on sale. It can mean the cows ate only grass and hay, or it can mean they grazed for part of the year and ate grain the rest of the time. The way to know which is to look for an independent seal (AGA, Certified Grassfed by AGW, OPT or PCO 100% Grassfed) or to ask the cheesemaker how the animals are fed year-round.
@@ -43,7 +47,7 @@ This guide explains who oversees cheese labels, what each seal actually requires
 
 ## Who checks a grass-fed claim on cheese
 
-Meat and dairy are labeled under different agencies. The Congressional Research Service describes the split this way: USDA covers meat, poultry and egg products, and the Food and Drug Administration (FDA) covers most other food. The National Agricultural Law Center places dairy labeling under FDA.
+Meat and dairy labels answer to different agencies. The National Agricultural Law Center places dairy labeling under the Food and Drug Administration (FDA), not USDA.
 
 That matters because the grass-fed rules most shoppers have heard about belong to USDA's Food Safety and Inspection Service (FSIS), which reviews claims on meat labels. Dairy has no matching review. According to the National Agricultural Law Center, FDA does not approve dairy labels before they are used, and it does not verify animal-raising claims such as "grass-fed" in advance. It can act afterward if a claim is misleading.
 
@@ -53,7 +57,7 @@ USDA does have a role with cheese, but it isn't about feed. USDA runs a voluntar
 
 ## Why cheese is different from grass-fed beef
 
-USDA once had a federal grass-fed standard. The Agricultural Marketing Service (AMS) published a "grass (forage) fed" marketing claim standard in October 2007, effective November 15, 2007. It required that the animal's lifetime diet come only from grass and forage, apart from milk before weaning, and it banned grain and grain byproducts. The standard was written for ruminant livestock and the meat from them, not for milk or cheese, and the AMS copy is now stamped withdrawn.
+USDA once had a federal grass-fed standard. The Agricultural Marketing Service (AMS) published a "grass (forage) fed" marketing claim standard in October 2007, effective November 15, 2007. It required that the animal's lifetime diet come only from grass and forage, apart from milk before weaning, and it banned grain and grain byproducts. The standard covered ruminant livestock and their meat; AMS said milk and milk products were outside its scope. The AMS copy is now stamped withdrawn.
 
 So even when that standard was in force, it did not reach your cheese counter. Today the closest thing to a rulebook for grass-fed cheese is a private certification.
 
@@ -75,7 +79,7 @@ Four seals set grass-only feeding rules for dairy animals. A fifth, USDA Organic
 
 ### AGA grassfed dairy
 
-The American Grassfed Association began writing a dairy standard with a working group in 2016, and its current version is V 13.0, dated May 2024. Its key rules:
+The American Grassfed Association began writing a dairy standard with a working group in 2016 and updated it in 2024. Its key rules:
 
 - Animals eat grass and forage for life, apart from milk before weaning. Grain in any form is prohibited, including grain in silage and distillers grains.
 - Hay, haylage and silage made without grain are allowed when the animals aren't grazing.
@@ -103,7 +107,7 @@ Pennsylvania Certified Organic (PCO) introduced a 100% Grassfed certification in
 
 ### USDA Organic
 
-Organic is not a grass-fed program. Pennsylvania Certified Organic's organic system plan form restates the federal pasture rule for ruminants: at least 30 percent of dry matter from pasture over the grazing season, and a season of at least 120 days. That is a grazing minimum, not a grass-only diet, so organic cheese can come from animals whose diet is not grass-only. See [USDA Organic farms](/certifications/usda-organic/) for details.
+Organic is not a grass-fed program. The federal organic feed rule (7 CFR 205.237) requires ruminants to get at least 30 percent of dry matter intake from grazing over the grazing season, and a season of at least 120 days. It does not ban grain. That is a grazing minimum, not a grass-only diet, so organic cheese can come from animals whose diet is not grass-only. See [USDA Organic farms](/certifications/usda-organic/) for details.
 
 ## How to read a cheese label with no seal
 
@@ -119,7 +123,7 @@ Our guide on [how to vet a grass-fed farm](/guides/how-to-vet-a-grass-fed-farm/)
 
 ## Examples from farms in our directory
 
-Cheesemakers in our directory describe feeding in very different ways. These quotes come from each farm's own website, as recorded in its listing:
+Cheesemakers in our directory describe feeding in very different ways. These descriptions come from each farm's own website, as recorded in its listing:
 
 - [North Country Creamery](/farm/north-country-creamery/) (New York) holds both Animal Welfare Approved and Certified Grassfed by AGW, and says its animals eat only grass and forage after weaning.
 - [Traders Point Creamery](/farm/traders-point-creamery/) (Indiana) is USDA Organic and states that its animals never receive grain or corn.

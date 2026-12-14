@@ -19,7 +19,7 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "We are small family owned and operated business in north Georgia providing flavorful, all-natural grass fed & finished beef.",
+    "verbatim": "During our 50+ years in business, we have always strived to provide a flavorful, all-natural grass fed & finished beef product for our customers.",
     "source_url": "https://bigoakbeef.com/"
   },
   "certifications": [],
@@ -44,6 +44,6 @@
   "source_url": "https://bigoakbeef.com/",
   "notes": "Nix Family Farm. Cattle graze fescue, Bermuda and orchard grass and are fed hay in winter. Claims USDA Grass-Fed certification; no certifier listing checked, so no certification added. Chickens for eggs mentioned in the farm story but no eggs offered for sale.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

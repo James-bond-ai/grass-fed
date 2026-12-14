@@ -22,7 +22,7 @@
     "oxtail",
     "bones",
     "beef bundles",
-    "eighth, quarter, half and whole beef bundles"
+    "eighth, quarter and half beef bundles"
   ],
   "feeding_claim": {
     "category": "pastured",
@@ -49,8 +49,8 @@
   "ordering_url": "https://oahumeats.com/store/all-products",
   "data_source": "web-search",
   "source_url": "https://oahumeats.com/beef",
-  "notes": "Verifier 2026-11-15: the Scout's pages.dev address is a copy; the farm's real domain is oahumeats.com (support@oahumeats.com), and all facts were rechecked there: homepage, beef, store, Oahu Meats, Land and Livestock, beef boxes and FAQ pages. Oahu Meats is the beef brand of Griffith Livestock, raised by the Griffith family on Oahu's west side. The Land and Livestock page says the cattle are raised on Oahu pasture with rotational grazing; no page says grass only or mentions grain (the store is titled Shop All Grass-Fed Beef), so the cautious category is pastured. The store lists about 25 cuts plus eighth, quarter and half bundles (whole 440 lb bundle on the beef boxes page). Orders are placed online for collection at the ranch in Waianae, usually Fridays 4 to 6 PM; the FAQ says shipping is not offered. The ranch also runs sheep for targeted grazing.",
+  "notes": "Verifier 2026-11-15: the Scout's pages.dev address is a copy; the farm's real domain is oahumeats.com (support@oahumeats.com), and all facts were rechecked there: homepage, beef, store, Oahu Meats, Land and Livestock, beef boxes and FAQ pages. Oahu Meats is the beef brand of Griffith Livestock, raised by the Griffith family on Oahu's west side. The Land and Livestock page says the cattle are raised on Oahu pasture with rotational grazing; no page says grass only or mentions grain (the store is titled Shop All Grass-Fed Beef), so the cautious category is pastured. The store lists about 25 cuts plus eighth, quarter and half bundles (whole 440 lb bundle on the beef boxes page). Orders are placed online for collection at the ranch in Waianae, usually Fridays 4 to 6 PM; the FAQ says shipping is not offered. The ranch also runs sheep for targeted grazing. Rechecked 2026-12-14: pasture sentence confirmed; store lists Eighth (55 lb), Quarter (110 lb) and Half (220 lb) beef bundles, no whole; ribeye, picanha and sirloin tip sold out; Friday 4-6 PM pickup in Waianae. Store page title says grass-fed but no page states it, so pastured kept.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto"
 }

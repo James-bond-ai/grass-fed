@@ -7,14 +7,18 @@
   "zip": "83402",
   "address_public": false,
   "website": "https://buckaroobeef.eatfromfarms.com/",
-  "phone": "",
+  "phone": "208-450-5495",
   "social_urls": [],
   "species": [
     "beef"
   ],
   "products": [
     "beef cuts",
-    "whole beef"
+    "whole beef",
+    "bratwurst",
+    "jerky",
+    "snack sticks",
+    "salami"
   ],
   "feeding_claim": {
     "category": "grain-finished",
@@ -35,7 +39,10 @@
     "local_radius_miles": 15,
     "ships_to": [],
     "pickup_locations": [
-      "Meetups in Idaho Falls, across from Reeds Dairy on Broadway or in the Cabela's parking lot"
+      "Meetups in Idaho Falls, across from Reeds Dairy on Broadway or in the Cabela's parking lot",
+      "Velvet Moose",
+      "Driggs Farmers Market",
+      "Idaho Falls Farmers Market"
     ],
     "source_url": "https://buckaroobeef.eatfromfarms.com/farm_pickup.php"
   },
@@ -43,8 +50,8 @@
   "ordering_url": "https://buckaroobeef.eatfromfarms.com/",
   "data_source": "web-search",
   "source_url": "https://buckaroobeef.eatfromfarms.com/",
-  "notes": "Hereford and Angus beef ranch in southeastern Idaho. Rechecked the homepage, about page and the whole beef product page on 2026-11-15. The homepage says cattle are raised on grass and locally grown hay and finished on locally sourced corn and barley for 90 to 120 days, so the listing is grain-finished. Beef is ordered online and charged by final weight; a whole beef is offered at $7.50 per lb with a $1000 deposit, so bulk_shares is true. Payment can be made at delivery. Delivery fees and the Idaho Falls meetup spots come from the Scout's read of the pickup page, which could not be reopened this run. No phone or shipping listed.",
-  "last_verified_at": "2026-11-15",
+  "notes": "Hereford and Angus beef ranch in southeastern Idaho. Rechecked the homepage, about page and the whole beef product page on 2026-11-15. The homepage says cattle are raised on grass and locally grown hay and finished on locally sourced corn and barley for 90 to 120 days, so the listing is grain-finished. Beef is ordered online and charged by final weight; a whole beef is offered at $7.50 per lb with a $1000 deposit, so bulk_shares is true. Payment can be made at delivery. Delivery fees and the Idaho Falls meetup spots come from the Scout's read of the pickup page, which could not be reopened this run. No phone or shipping listed. Rechecked 2026-12-14: homepage and about page give phone (208) 450-5495 and list Velvet Moose, Driggs Farmers Market and Idaho Falls Farmers Market as delivery locations; also sells bratwurst, jerky, snack sticks and salami, plus woven goods and cutlery.",
+  "last_verified_at": "2026-12-14",
   "verification_method": "auto",
   "listing_status": "published"
 }
