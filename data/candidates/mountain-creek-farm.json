@@ -1,0 +1,49 @@
+{
+  "id": "mountain-creek-farm",
+  "slug": "mountain-creek-farm",
+  "farm_name": "Mountain Creek Farm",
+  "city": "Anderson",
+  "state": "SC",
+  "zip": "29626",
+  "address_public": false,
+  "website": "https://www.mountaincreekfarmsc.com/",
+  "phone": "478-731-7566",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "poultry"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "whole broiler chickens"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "our ruminant animals, including both beef and lamb, are 100% grass-fed and finished.",
+    "source_url": "https://www.mountaincreekfarmsc.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "anywhere within 1 hour distance of the farm (orders over 50 lbs)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.mountaincreekfarmsc.com/shipping-and-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.mountaincreekfarmsc.com/category/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.mountaincreekfarmsc.com/",
+  "notes": "Scout 2026-12-14: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Address 2540 Agnew Road, Anderson. Site says it does not ship yet. Chickens pasture-raised on non-GMO feed. Only product in the shop is whole broiler chicken, out of stock, so beef and lamb buying details are unclear. Footer copyright 2024."
+}

@@ -497,6 +497,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Named in a 2016 to 2022 Motif article, unchecked: Baffoni's Poultry Farm, Johnston (Facebook only); Mission Farm, Wakefield; Sunset Farm, Narragansett; Sakonnet Farm, Tiverton; New England Grass Fed LLC 2026-12-12
 
 ## SC
-- Greenbrier Farms, Easley: pasture-raised meat per a third-party directory; own site not found or checked 2026-12-13
+- Maypop Farm (freerangechicken.com): fetch returned a redirect loop to itself, town unknown 2026-12-14
+- Unchecked names from 2026-12-14 searches: Hill Creek Farms and The Farmstead at Sunset Grove (seen only on organised.co), West Ridge Farms, Little Mountain (seen only on grassfedjunction.com), Oak & Iris Farmstead (locallygrown.app page only); own sites not found yet
 - Plain SC searches return mostly marketplaces and directories (Market Wagon, onehalfcow, grassfedsource, beefnear.me, fieldandcattle); farm names from them not yet checked 2026-12-13
 - AM-PM Farms, Lowcountry Family Farms, Watson Farms and Fili-West Farms: only some pages readable (others refused PROVENANCE_REQUIRED), candidates written from what loaded 2026-12-13

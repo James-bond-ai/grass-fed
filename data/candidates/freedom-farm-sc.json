@@ -1,0 +1,57 @@
+{
+  "id": "freedom-farm-sc",
+  "slug": "freedom-farm-sc",
+  "farm_name": "Freedom Farm SC",
+  "city": "Easley",
+  "state": "SC",
+  "zip": "",
+  "address_public": false,
+  "website": "https://freedomfarmsc.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "Berkshire pork",
+    "whole chickens",
+    "eggs",
+    "subscription boxes"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is 100% grass-fed and pasture raised on open land, giving it rich flavor and natural tenderness.",
+    "source_url": "https://freedomfarmsc.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Travelers Rest Farmers Market"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Easley",
+      "Greenville",
+      "Travelers Rest"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://freedomfarmsc.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/freedomfarmsc/all",
+  "data_source": "web-search",
+  "source_url": "https://freedomfarmsc.com/",
+  "notes": "Scout 2026-12-14: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm is in Dacusville; mailing address 312 Cherokee Trail, Easley. Farm hours Monday and Saturday 2 to 7 pm by appointment. No grass-finished or no-grain wording, so grass-fed. Pork raised on pasture and forest and chickens moved daily in tractors; their feed not stated. Homepage mentions dairy goats but no dairy products are sold. Barn2Door store not read. Pages updated June 2026."
+}
