@@ -501,3 +501,6 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Unchecked names from 2026-12-14 searches: Hill Creek Farms and The Farmstead at Sunset Grove (seen only on organised.co), West Ridge Farms, Little Mountain (seen only on grassfedjunction.com), Oak & Iris Farmstead (locallygrown.app page only); own sites not found yet
 - Plain SC searches return mostly marketplaces and directories (Market Wagon, onehalfcow, grassfedsource, beefnear.me, fieldandcattle); farm names from them not yet checked 2026-12-13
 - AM-PM Farms, Lowcountry Family Farms, Watson Farms and Fili-West Farms: only some pages readable (others refused PROVENANCE_REQUIRED), candidates written from what loaded 2026-12-13
+
+## SD
+- No checked leads yet. South Dakota is the next state with no farms and no leads in the alphabetical order after SC (23 pending). After SD come UT, WV, WY and DC, also with no farms or leads. Starting points from one search, not opened: Svec Farm and Primal Plains (localharvest.org listings), Dakota Lakes (dakotalakes.com, beef for sale page) and the South Dakota page of localmeatmilkeggs.org (localmeatmilkeggs.org/SDne.php). (Monitor 2026-12-14)
