@@ -1,0 +1,50 @@
+{
+  "id": "prairie-coteau-farm",
+  "slug": "prairie-coteau-farm",
+  "farm_name": "Prairie Coteau Farm",
+  "city": "Astoria",
+  "state": "SD",
+  "zip": "57213",
+  "address_public": true,
+  "address": "19079 487th Ave",
+  "website": "https://prairiegarlic.com/",
+  "phone": "(605) 695-1305",
+  "social_urls": [
+    "https://www.facebook.com/prairiecoteaufarm/",
+    "https://www.instagram.com/prairiecoteaufarm/"
+  ],
+  "species": [
+    "lamb"
+  ],
+  "products": [
+    "lamb cuts",
+    "lamb bundles",
+    "whole lamb",
+    "half lamb",
+    "sheepskins",
+    "garlic"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our lambs are never fed grain, but graze a diverse mix of grasses and legumes throughout the growing season and eat hay in winter.",
+    "source_url": "https://prairiegarlic.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/prairiegarlic/all",
+  "data_source": "web-search",
+  "source_url": "https://dakotafresh.localfoodmarketplace.com/Producer/497a59f1-5d77-4100-b532-5e6cb2a23147",
+  "notes": "Scout 2026-12-15: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Clun Forest-cross sheep on certified organic pasture in Deuel County (organic left to matcher). Lamb \"available by the cut or bundle year-round\"; whole and half animals available. Orders through a Barn2Door store, which refused fetching (PROVENANCE_REQUIRED), so pickup, delivery and shipping terms are unread; a home page testimonial mentions shipping across the country but no policy is stated. Also sells to Sioux Falls restaurants per a 2024 Sioux Falls Business article (not on the farm site). Also lists on the Dakota Fresh Food Hub marketplace."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dakota-lakes-research-farm",
+  "slug": "dakota-lakes-research-farm",
+  "farm_name": "Dakota Lakes Research Farm",
+  "city": "Pierre",
+  "state": "SD",
+  "zip": "57501",
+  "address_public": true,
+  "address": "21310 308th Ave.",
+  "website": "https://dakotalakes.com/",
+  "phone": "(605) 224-6357",
+  "social_urls": [
+    "https://www.facebook.com/dakotalakesresearchfarm/",
+    "https://www.instagram.com/dakotalakesresearchfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "We also feed grains produced on our farm, such as peas, milo, and oilseed meal.",
+    "source_url": "https://dakotalakes.com/beef-for-sale/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Butcher pickup (Miller or Hayes, SD)"
+    ],
+    "source_url": "https://dakotalakes.com/beef-for-sale/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://dakotalakes.com/beef-for-sale/",
+  "notes": "Scout 2026-12-15: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Farm 17 miles east of Pierre on Highway 34; research run by South Dakota State University, production by a not-for-profit corporation that sells beef. Beef page describes field-finished cattle grazing pastures and crop fields, hay when forage is short, and farm-grown grain; no feedlot. Quarters, halves and wholes at $3.25/lb hanging weight; buyer pays the butcher and picks up there (butcher dates listed without a year). Beef page last modified 2024-05-23, latest news June 2025, so Verifier should confirm beef is still sold and whether a research farm fits the listing rules. Order by phone or the secretary email."
+}

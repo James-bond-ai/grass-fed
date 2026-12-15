@@ -1,0 +1,57 @@
+{
+  "id": "black-hills-beef",
+  "slug": "black-hills-beef",
+  "farm_name": "Black Hills Beef",
+  "city": "Spearfish",
+  "state": "SD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.blackhillsbeef.com/",
+  "phone": "(605) 645-4776",
+  "social_urls": [
+    "https://facebook.com/blackhillsbeef",
+    "https://twitter.com/blackhillsbeef",
+    "https://instagram.com/blackhillsbeef"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef bundles",
+    "quarter beef",
+    "whole beef",
+    "restaurant primals",
+    "pork bundles",
+    "whole hog"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our grass-fed beef comes from cattle that live on open range 24/7, from birth to market.",
+    "source_url": "https://www.blackhillsbeef.com/american-wagyu-grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": 300,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.blackhillsbeef.com/frequently-asked-questions/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/south-dakota/spearfish/black-hills-beef-51rg5",
+  "availability": {
+    "status": "sold-out",
+    "note": "Home page says sold out for 2026 and taking orders for 2027.",
+    "checked_on": "2026-12-15"
+  },
+  "notes": "Scout 2026-12-15: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. American Wagyu cross cattle; winter feed is the ranch's own hay. Category kept at grass-fed because the farm site does not say grass-finished (a directory does). Pork is pastured with corn or soybeans and brewery byproducts added seasonally. FAQ: \"can deliver within 300 miles at no charge\"; also free delivery to the processor of your choice within 300 miles. Order by phone or email, PayPal; no online store. Second phone 605-920-0840. Ordering pages still headed \"Taking orders for 2021 & 2022\". Sheep and chickens used for grazing are not sold."
+}

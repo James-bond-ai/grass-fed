@@ -1,0 +1,59 @@
+{
+  "id": "back-forty-beef",
+  "slug": "back-forty-beef",
+  "farm_name": "Back Forty Beef",
+  "city": "Pierpont",
+  "state": "SD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://backfortybeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "beef bacon",
+    "quarter beef",
+    "subscription box",
+    "tallow products"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our Sim/Angus herd grazes South Dakota pasture through summer and fall, then finishes on a high-quality corn silage and grain diet for rich marbling.",
+    "source_url": "https://backfortybeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "online-order",
+    "ships-nationwide",
+    "retail"
+  ],
+  "farmers_markets": [
+    "Malchow Plaza Farmers Market, Aberdeen"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "cups., Britton",
+      "Eddie's Northside Sinclair, Aberdeen",
+      "MEAT Up, Groton",
+      "MEAT Up, Webster",
+      "Malchow Plaza Farmers Market booth, Aberdeen"
+    ],
+    "source_url": "https://backfortybeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://backfortybeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://www.organised.co/farms/usa/south-dakota",
+  "notes": "Scout 2026-12-15: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Only the home page (with FAQ) was read; shipping-information page not read. Home page says it ships frozen to the lower 48 (Spee-Dee to the Dakotas and Upper Midwest, FedEx 2 Day elsewhere) and offers free farm pickup near Pierpont. Bulk and pre-packaged quarters are local pickup only. Frankies in the Aberdeen Uptown Mall carries select cuts. Market runs Saturdays May to September. Christmas pickup notice dated Dec 2026. Also runs an adventure farm and corn maze."
+}
