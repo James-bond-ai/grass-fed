@@ -505,16 +505,28 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - AM-PM Farms, Lowcountry Family Farms, Watson Farms and Fili-West Farms: only some pages readable (others refused PROVENANCE_REQUIRED), candidates written from what loaded 2026-12-13
 
 ## SD
-- Scout 2026-12-15 checked Svec Farm, Dakota Lakes, Wild Idea Buffalo, DX Beef, Dakota Bluffs, Prairie Coteau Farm, Langland Cattle Company, Black Hills Beef and Back Forty Beef (now candidates). Unchecked or blocked:
-- Triple T Beef, Akaska: grass-finished per a 2026 TSLN article; site tripletbrand.grazecart.com showed a maintenance page and its homepage fetch was refused (PROVENANCE_REQUIRED).
-- Countryside Mercantile (countrysidemercantile.grazecart.com): raw A2 Guernsey milk and eggs, corn-finished beef from VanDerVliet Cattle Co (Glory Garden lists the VanDerVliet family in Colton); site gives no farm town, only "SD" and a Brandon pickup, so not written.
+- Scout 2026-12-15 and 2026-12-16 checked Svec Farm, Dakota Lakes, Wild Idea Buffalo, DX Beef, Dakota Bluffs, Prairie Coteau Farm, Langland Cattle Company, Black Hills Beef, Back Forty Beef, Triple T Brand, Kremer Buffalo, Kitzan Family Farms, Countryside Mercantile, Knutson Farm, Dry Creek Farm & Ranch and Nadig Family Farm (now candidates). Unchecked or blocked:
+- Evergreen Ranching & Livestock (Cindy Tolle; evergreenspecialtyfoods.com, evergreenranching.com redirects there): grass-finished beef share picked up at Sturgis Meats, Audubon wording, Market Store in Rapid City; Square site returned only metadata, ranch town unclear (Custer per Monument Health, Hermosa and Hot Springs per SDSPA 2019), species it raises itself unclear. 2026-12-16
+- Käsemeister Creamery (Spink Colony), Frankfort (kasemeister.com): cheese from the colony's own herd, ships online orders; homepage has no grass or pasture wording and buy-online, about and contact pages failed, so not written or rejected. 2026-12-16
+- Sacred Storm Buffalo, Rapid City (sacredstormbuffalo.org): Native-led butcher shop at 1601 Haines Ave selling "grass-fed South Dakota bison"; site never says whether it raises its own herd (2025 press release said it bought 50 heifer calves for a ranch in development). Verifier policy question. 2026-12-16
+- Premium Dakota Beef (premiumdakotabeef.grazecart.com): maintenance page on every URL 2026-12-16; town unknown.
+- Triple T Brand's old grazecart site is gone; tripletbrand.com is the live site (written).
+- Rausch Meats (Rausch Ranching Service), Onaka: grass-finished beef and lamb per SD Fresh Connect; Facebook only.
+- L & S Cattle Company, Spearfish: "Pasture raised, Grass finished" per SD Fresh Connect; website "up coming".
+- Goosemobile Pastured Meats, Salem: pasture-raised chicken, turkey, pork, eggs, delivers to Sioux Falls, Watertown, Brookings and Rapid City per SD Fresh Connect; Facebook only.
+- R Bar Farms, Vermillion: pasture-raised eggs and heritage pork per SD Fresh Connect; no website.
+- Horak Homestead, Virgil: grass-fed, grain-finished beef, lamb, chicken tractor broilers, eggs, Huron and Brookings markets per SD Fresh Connect; Facebook only.
+- Elk Creek Foods, Owanka (21705 Wicksville Rd): Black Angus "eating the prairie grass", quarters to wholes, per Black Hills Farmers Market marketplace; no website.
+- Serendipity Farmstead, Hot Springs; Dakota Sisu Farm, Frederick: 100% grass finished tags on GrassFed Junction; no own websites (Facebook only).
+- GrassFed Junction SD list also names Our Family Farm (Elk Point) and Two Plus Three Acres (Highmore); state list page refused, own sites not found by search. 2026-12-16
+- Coyote Trail Buffalo Ranch, Onaka; Prairie Diamond Farm, Herreid: SD Fresh Connect listings with no grass wording and no websites.
+- Countryside Mercantile resolved: town is Humboldt (contact page).
 - Berrybrook Organics, Marion (berrybrookorganics.com): grass-finished beef, heritage pork, organic eggs per Dakota Fresh Food Hub; every site page loops on an http/https redirect.
 - 1898 Ranch (1898ranch.com): never fed grain, but the home page gives no town or way to buy and links no other pages.
-- Mayborn Acres, Parker: pasture-raised Freedom Ranger chickens (pasture plus corn mix) per Dakota Fresh; no website found.
+- Mayborn Acres, Parker (Jamie Boley): pasture-raised Freedom Ranger chickens per Dakota Fresh; no website found.
 - Lindy Land & Livestock, Alcester: Berkshire pork, rotational grazing per a 2023 Sioux Falls Business article; no website found.
-- Kasemeister Creamery (Spink Colony), Frankfort: cheese from the colony's own cows, kasemeister.com not opened; no grass or pasture wording in the listings read.
-- Nadig Family Farm, Nisland; Dry Creek Farm & Ranch, Caputa; Serendipity Farmstead, Hot Springs; Wildeboer Dairy, Lennox; Pasque Hills Ranch, Eureka: named on organised.co with pasture or grass wording; no own websites found by search.
+- Wildeboer Dairy, Lennox; Pasque Hills Ranch, Eureka: named on organised.co with pasture or grass wording; no own websites found by search.
 - Ufford Hills Agriculture, Vermillion: 100% grass-fed beef, goat, raw goat milk per localmeatmilkeggs.org (2015 listing); no website found.
 - Odessa Farms, Nisland: organic chickens free-ranging on grass per SD News Watch (Jan 2026); no website found.
-- Names from bestgroundbeef.com, not searched: Sunside Ranch (Rapid City), Sunrise Ranch (Edgemont), Gary Knutson Farm and Cliff's 100% Grassfed Beef (Watertown), Bijou Hills Grass Fed Meat (Chamberlain), Dakota Harvest Farm (Yankton), Jennings Angus Beef (Spearfish), Moschell Farms (Brookings, Highland cattle).
+- Names from bestgroundbeef.com, searched 2026-12-16 with no own site found: Sunside Ranch (Rapid City), Sunrise Ranch (Edgemont), Cliff's 100% Grassfed Beef (Watertown), Bijou Hills Grass Fed Meat (Chamberlain), Dakota Harvest Farm (Yankton), Jennings Angus Beef (Spearfish), Moschell Farms (Brookings, Highland cattle, tourism pages only).
 - Monitor's Primal Plains lead came from LocalHarvest and was not used.

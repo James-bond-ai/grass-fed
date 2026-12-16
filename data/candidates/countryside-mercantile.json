@@ -1,0 +1,49 @@
+{
+  "id": "countryside-mercantile",
+  "slug": "countryside-mercantile",
+  "farm_name": "Countryside Mercantile",
+  "city": "Humboldt",
+  "state": "SD",
+  "zip": "57035",
+  "address_public": true,
+  "address": "24942 459th Ave",
+  "website": "https://countrysidemercantile.grazecart.com/",
+  "phone": "605-941-8021",
+  "social_urls": [],
+  "species": [
+    "dairy-cow",
+    "eggs"
+  ],
+  "products": [
+    "raw milk",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Free to Roam on grass seasonally",
+    "source_url": "https://countrysidemercantile.grazecart.com/farming-practices"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://countrysidemercantile.grazecart.com/store"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://countrysidemercantile.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://countrysidemercantile.grazecart.com/",
+  "resold_note": "Also sells beef shares from a partner cattle family.",
+  "notes": "Scout 2026-12-16: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Raw A2 Guernsey milk; farming page says cows are milked at one of the two partner family farms and feed is sourced from their own farms or neighbors growing crops organically. Beef left out: an earlier Scout lead (2026-12-15) found corn-finished beef from VanDerVliet Cattle Co, and the only beef share (1/4, Howard Locker pickup) is sold out. Store says pickup at onsite farm locations and offers home delivery by zip code without naming areas. Town and address from the contact page (contact-us-2). Raw milk is legal to sell only in some states. Phone is Ryan's (text or call); Olivia 605-951-9441, Sarah 605-941-0138 also listed. Verifier should confirm which partner farm raises the hens."
+}

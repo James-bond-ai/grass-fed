@@ -1,0 +1,55 @@
+{
+  "id": "dry-creek-farm-and-ranch",
+  "slug": "dry-creek-farm-and-ranch",
+  "farm_name": "Dry Creek Farm & Ranch",
+  "city": "Caputa",
+  "state": "SD",
+  "zip": "57725",
+  "address_public": true,
+  "address": "23630 Wisehart Road",
+  "website": "https://atdrycreek.com/",
+  "phone": "(605) 391-8636",
+  "social_urls": [
+    "https://www.facebook.com/drycreekbeef/",
+    "https://www.instagram.com/_drycreek.farm/"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef shares",
+    "individual cuts",
+    "ground beef box",
+    "beef box sampler",
+    "custom beef box",
+    "whole and half hogs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our grass-finished cows are raised on pasture and rotated regularly to ensure we're taking care of them and the land.",
+    "source_url": "https://atdrycreek.com/products"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Rapid City",
+      "Box Elder"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://atdrycreek.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://atdrycreek.com/products",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/south-dakota/caputa/dry-creek-farm-ranch-5tbax",
+  "notes": "Scout 2026-12-16: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Shawn and Kristy Freeland; switched from corn finished to grass finished in 2015 (about page). Pork described as foraging and unconfined with no feed details. Monthly beef box subscription delivered to Rapid City and Box Elder; meat bought on the farm by appointment; online store under construction, orders by email or phone. Products page also lists lamb cuts and a limited dairy herdshare without details, left out. Honey from partner beekeepers left out. Site footer 2024, products page mentions Fall 2025 deposits, so Verifier should confirm current sales. Homepage phone (605) 545-3082 differs from the contact page."
+}

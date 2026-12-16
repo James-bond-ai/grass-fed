@@ -1,0 +1,59 @@
+{
+  "id": "nadig-family-farm",
+  "slug": "nadig-family-farm",
+  "farm_name": "Nadig Family Farm",
+  "city": "Nisland",
+  "state": "SD",
+  "zip": "57762",
+  "address_public": true,
+  "address": "19028 Vale Cut Off Rd",
+  "website": "https://www.nadigfamilyfarm.com/",
+  "phone": "(815) 748-3782",
+  "social_urls": [
+    "https://www.facebook.com/NadigFarm/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "dairy-cow"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef",
+    "individual beef cuts",
+    "lamb",
+    "pork",
+    "raw milk herdshares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Raised outdoors on pasture with winter feed of stockpiled forages (hay)",
+    "source_url": "https://www.nadigfamilyfarm.com/shop/grass-fed-beef-1-4th/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Processor pickup",
+      "Black Hills drop-off sites"
+    ],
+    "source_url": "https://www.nadigfamilyfarm.com/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://www.nadigfamilyfarm.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/south-dakota/nisland/nadig-family-farm-yojhk",
+  "notes": "Scout 2026-12-16: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Homepage says cattle eat only natural grass and the quarter page says 100% grass fed beef; no finishing wording beyond that, so Verifier may prefer grass-fed. Pork is 'organically fed' and lamb 'pasture-raised' (homepage only). Raw A2 milk from Guernseys by herdshare only; dairy cows get a small amount of organic grain at milking. Quarter page says local pickup or delivery in South Dakota only; processing dates in Northern Illinois and the Black Hills; farm started in DeKalb IL (Illinois phone). $6/lb hanging weight. About-us page loops; lamb and beef landing pages return the homepage. Raw milk is legal only in some states."
+}
