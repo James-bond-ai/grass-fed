@@ -530,3 +530,13 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Odessa Farms, Nisland: organic chickens free-ranging on grass per SD News Watch (Jan 2026); no website found.
 - Names from bestgroundbeef.com, searched 2026-12-16 with no own site found: Sunside Ranch (Rapid City), Sunrise Ranch (Edgemont), Cliff's 100% Grassfed Beef (Watertown), Bijou Hills Grass Fed Meat (Chamberlain), Dakota Harvest Farm (Yankton), Jennings Angus Beef (Spearfish), Moschell Farms (Brookings, Highland cattle, tourism pages only).
 - Monitor's Primal Plains lead came from LocalHarvest and was not used.
+
+## UT
+- Scout 2026-12-17 checked Grassy Flat Ranch, Wild West Cattle Ranch, Lewis Livestock, Bennion Beef, Argyle Acres, Utah Natural Meat, Gilgen Farm, 44 Magnum Farm & Ranch, Mineral Springs Beef and Clear Mountain Meat Co. (now candidates) and rejected Rosehill Dairy. Unchecked or blocked:
+- Hoggan Ranch (hogganranch.com): grass-finished or grain-finished Angus shares, pickup in Saratoga Springs and Smithfield UT; about page says the ranch is near Lava Hot Springs, Idaho, so state unclear. 2026-12-17
+- Larson Angus Beef (larsonangusbeef.com): grass-fed, grain-finished shares, Cedar City area butcher pickup, I-15 pickups, St George delivery; no ranch town published ("Southern Utah"). 2026-12-17
+- Eagle Mountain Ranch, Gunlock (bangerterranch.com): grass-fed, grain-finished cow shares, but the site is mainly a wedding venue and gives no way to buy (Contact button dead). 2026-12-17
+- 10 Acre Farms, Logan (10acrefarms.com): Katahdin lamb on pasture, but order buttons link nowhere and inner pages are template text. 2026-12-17
+- Red Acre Farm CSA, Cedar City (redacrefarmcsa.org): raw cow and goat milk and eggs from its own animals, meat bought in from partners; homepage refused (PROVENANCE_REQUIRED) and feeding of its own animals not found. 2026-12-17
+- Sage Mountain Beef / Sage Mountain Farm (sagemountainbeef.com, store on Barn2Door): every page refused or redirected; town unknown. 2026-12-17
+- Named by Red Acre as its meat partners: Sunnyside Up Pastures (supastures.net), Christiansen's Family Farm, Old Home Place (Vernal); unchecked. Also unchecked from searches: Morris Hill Farm (morrishillfarm.com), Sweet Mercy Farms (sweetmercyfarms.com), Lau Family Farm (CSA Utah listing), Crosbie Farm (locallygrown.app), Utah Beef Council local beef directory (utahbeef.org/ranchers/local-beef-ranchers). 2026-12-17

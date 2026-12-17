@@ -1,0 +1,47 @@
+{
+  "id": "mineral-springs-beef",
+  "slug": "mineral-springs-beef",
+  "farm_name": "Mineral Springs Beef",
+  "city": "Kanab",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://mineralspringsbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef shares",
+    "1/8 box",
+    "organ box",
+    "bone box",
+    "grilling and meal bundles"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "are grass fed & grain finished, making them perfectly tender and flavorful",
+    "source_url": "https://mineralspringsbeef.com/pages/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://mineralspringsbeef.com/products/quarter-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://mineralspringsbeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://mineralspringsbeef.com/",
+  "resold_note": "Ground beef box is sourced from local farms.",
+  "notes": "Scout 2026-12-17: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Quarter-beef page contradicts the about page (says 100% grass-fed for their entire lives); cautious grain-finished. Free home delivery or FedEx shipping, no area named, so no shipping channel. Half and whole pork listed with unstated source, left out. Town from the page meta description. Share delivery dates shown are July to September 2026 (stale)."
+}

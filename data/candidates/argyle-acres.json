@@ -1,0 +1,60 @@
+{
+  "id": "argyle-acres",
+  "slug": "argyle-acres",
+  "farm_name": "Argyle Acres",
+  "city": "Eden",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.argyleacres.farm/",
+  "phone": "801-391-2221",
+  "social_urls": [
+    "https://www.instagram.com/argyle_acres/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "lamb",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "whole chickens",
+    "chicken parts",
+    "turkeys",
+    "beef shares",
+    "pork halves and wholes",
+    "whole lamb",
+    "chicken eggs",
+    "duck eggs",
+    "organs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Beef - grass fed and finished",
+    "source_url": "https://www.argyleacres.farm/prices"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Logan to Provo (Thursday delivery)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Amanda's salon, downtown Ogden (limited windows)"
+    ],
+    "source_url": "https://www.argyleacres.farm/prices"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.argyleacres.farm/",
+  "notes": "Scout 2026-12-17: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Only the prices page was read; homepage and species pages were refused (PROVENANCE_REQUIRED), so feeding of chicken, pork, lamb and turkeys is unread and the Verifier should check the pastured-* pages. Town from the farm stand pickup in Eden. Orders by phone, text or email; online store not yet open. Delivery flat fee $25 under $500. Beef shown as 2026 SOLD OUT on 2026-12-17; other products still listed."
+}

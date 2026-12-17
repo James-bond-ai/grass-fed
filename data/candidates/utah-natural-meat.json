@@ -1,0 +1,69 @@
+{
+  "id": "utah-natural-meat",
+  "slug": "utah-natural-meat",
+  "farm_name": "Utah Natural Meat",
+  "city": "West Jordan",
+  "state": "UT",
+  "zip": "84081",
+  "address_public": true,
+  "address": "7400 South 5600 West, West Jordan, UT",
+  "website": "https://www.utahnaturalmeat.com/",
+  "phone": "801-896-3276",
+  "social_urls": [
+    "https://www.facebook.com/utahnaturalmeat",
+    "https://www.youtube.com/user/UtahNaturalMeat",
+    "https://www.instagram.com/utahnaturalmeatandmilk"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "dry-aged beef",
+    "lamb",
+    "pork",
+    "pastured chicken",
+    "turkey",
+    "eggs",
+    "offal",
+    "raw milk",
+    "raw cream",
+    "raw butter",
+    "raw ice cream",
+    "meat shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef and lamb are raised on grass and forage from start to finish",
+    "source_url": "https://www.utahnaturalmeat.com/home-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.utahnaturalmeat.com/delivery"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cream",
+    "butter",
+    "ice-cream"
+  ],
+  "ordering_url": "https://www.utahnaturalmeat.com/bulk-orders",
+  "data_source": "web-search",
+  "source_url": "https://www.utahnaturalmeat.com/",
+  "resold_note": "Also sells wild Alaskan salmon and local goods such as bread, honey and kombucha from other producers.",
+  "notes": "Scout 2026-12-17: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Farm store open Tue, Thu, Sat. Pork is fed grass, sprouts and a no corn/no soy feed mix (not grass-only). Jersey cows fed grass, hay and barley sprouts, no grain; raw milk sold only at the farm store under a Utah license (raw milk is legal only in some states). Delivery page says farm delivery routes are paused (home delivery via Crofter Market); FAQ still lists Salt Lake Valley, Utah County and Weber/Davis routes, so no local areas recorded. Shares: beef eighth to whole, pork half and whole, whole lamb. Phone from the text link on the market page; ZIP from the directions link."
+}
