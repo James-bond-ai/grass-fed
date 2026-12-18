@@ -1,0 +1,68 @@
+{
+  "id": "sunnyside-up-pastures",
+  "slug": "sunnyside-up-pastures",
+  "farm_name": "Sunnyside Up Pastures",
+  "city": "Centerfield",
+  "state": "UT",
+  "zip": "84622",
+  "address_public": true,
+  "address": "241 W Jensen Ln., Centerfield, UT",
+  "website": "https://supastures.net/",
+  "phone": "801-885-4859",
+  "social_urls": [
+    "https://www.facebook.com/SUPastures",
+    "https://www.instagram.com/supfarms/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "roasts",
+    "beef bundles",
+    "bones and organs",
+    "beef sticks",
+    "bulk beef",
+    "pork",
+    "chicken",
+    "tallow"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass fed beef - Never fed grain",
+    "source_url": "https://supastures.net/products/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "UT",
+      "AZ",
+      "CA",
+      "CO",
+      "ID",
+      "NV",
+      "NM",
+      "WA",
+      "WY"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://supastures.net/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://supastures.net/collections/product-catalog",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/?p=18868",
+  "notes": "Scout 2026-12-18: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. FAQ: all meat sold came from the farm in Centerfield; pork and chicken pages not read, so their feeding is unknown, and egg and butter origin is not stated (left out). Shipping policy: UPS ground anywhere in Utah plus Arizona, California, Colorado, Idaho, Nevada, New Mexico, Washington, Wyoming. Pickup at the farm on request. Bulk eighth and half available, quarter and whole sold out; 2027 bulk preorders open. Second phone 435-851-3224."
+}

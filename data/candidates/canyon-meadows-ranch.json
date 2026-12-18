@@ -1,0 +1,56 @@
+{
+  "id": "canyon-meadows-ranch",
+  "slug": "canyon-meadows-ranch",
+  "farm_name": "Canyon Meadows Ranch",
+  "city": "Altamont",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.cmrbeef.com/",
+  "phone": "435-823-3253",
+  "social_urls": [
+    "http://Facebook.com/CanyonMeadowsRanch",
+    "http://instagram.com/canyonmeadowsranch"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "quarter, half and whole beef",
+    "jerky",
+    "patties",
+    "bratwurst"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef animals graze on our pastures and never receive any grains.",
+    "source_url": "https://www.cmrbeef.com/grassfedbeef/information"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "online-order",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Park City Farmers Market",
+    "Downtown Salt Lake City Farmers Market (Pioneer Park)",
+    "Wasatch Front Farmers Market (Wheeler Farm)",
+    "Winter Farmers Market at The Leonardo, Salt Lake City"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.cmrbeef.com/grassfedbeef/retail-restaurants"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://canyon-meadows-ranch.localline.ca",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/?p=8740",
+  "notes": "Scout 2026-12-18: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Ranch near Altamont, 140 miles east of Salt Lake City. Same page also says grass fed from start to finish; winter hay fed as needed. Quarter, half and whole June through December, $100 deposit. About 11 Utah retail stores plus restaurants. Home delivery along the Wasatch Front appears only in page metadata, so no local area recorded. No shipping stated. Site footer says 2020."
+}

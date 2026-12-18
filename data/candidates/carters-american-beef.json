@@ -1,0 +1,66 @@
+{
+  "id": "carters-american-beef",
+  "slug": "carters-american-beef",
+  "farm_name": "Carter's American Beef",
+  "city": "Cleveland",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.cartersamericanbeef.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61557010381309",
+    "https://www.instagram.com/cartersamericanbeef/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "stew meat",
+    "beef shares",
+    "beef bundles"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed, quality grain-finished, and dry-aged 14–21 days for rich flavor and tenderness you can taste.",
+    "source_url": "https://www.cartersamericanbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "ships-regional",
+    "online-order",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "anywhere in Utah"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "AZ",
+      "CO",
+      "ID",
+      "NV",
+      "NM",
+      "WY"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://www.cartersamericanbeef.com/products/1-2"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.cartersamericanbeef.com/collections/all",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/member-directory/listing/carters-american-beef/",
+  "availability": {
+    "status": "waitlist",
+    "note": "2026 beef shares sold out; taking deposits for fall 2027 shares. Some ready-to-ship packs in stock.",
+    "checked_on": "2026-12-18"
+  },
+  "notes": "Scout 2026-12-18: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Our Story page also says 100% grass-fed; category follows the repeated grain-finished wording. Free delivery in Utah. Shipping states listed only on the half share page. Eighth, quarter, half and whole shares by deposit. Pickup products exist but no pickup place is named. Verifier should recheck the en dash in the quote."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "golden-hour-farm",
+  "slug": "golden-hour-farm",
+  "farm_name": "Golden Hour Farm",
+  "city": "Hyrum",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.goldenhourranchutah.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "frozen Highland beef"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We are most proud of the fact that our cows are pasture-raised in the hills of Cache Valley.",
+    "source_url": "https://www.goldenhourranchutah.com/pages/about-us-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://www.goldenhourranchutah.com/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.goldenhourranchutah.com/",
+  "data_source": "state-program",
+  "source_url": "https://agritourism.utah.gov/?p=9367",
+  "notes": "Scout 2026-12-18: facts from web-fetch helper reports (quotes may be capped near 125 characters); Verifier should recheck the exact quote wording. Town from the Utah agritourism directory; site says only Cache Valley, Utah. Old domain goldenhourfarmutah.com redirects here. Shipping policy: nationwide shipping for frozen Highland beef. Product pages refused (PROVENANCE_REQUIRED), so cuts, prices and bulk shares unknown. Mainly a registered Highland breeding ranch (live cattle, embryos, tours). Category pastured because the site says pasture-raised and grazing but never grass-fed or finished."
+}

@@ -539,4 +539,12 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - 10 Acre Farms, Logan (10acrefarms.com): Katahdin lamb on pasture, but order buttons link nowhere and inner pages are template text. 2026-12-17
 - Red Acre Farm CSA, Cedar City (redacrefarmcsa.org): raw cow and goat milk and eggs from its own animals, meat bought in from partners; homepage refused (PROVENANCE_REQUIRED) and feeding of its own animals not found. 2026-12-17
 - Sage Mountain Beef / Sage Mountain Farm (sagemountainbeef.com, store on Barn2Door): every page refused or redirected; town unknown. 2026-12-17
-- Named by Red Acre as its meat partners: Sunnyside Up Pastures (supastures.net), Christiansen's Family Farm, Old Home Place (Vernal); unchecked. Also unchecked from searches: Morris Hill Farm (morrishillfarm.com), Sweet Mercy Farms (sweetmercyfarms.com), Lau Family Farm (CSA Utah listing), Crosbie Farm (locallygrown.app), Utah Beef Council local beef directory (utahbeef.org/ranchers/local-beef-ranchers). 2026-12-17
+- Scout 2026-12-18 checked Sunnyside Up Pastures, Canyon Meadows Ranch, Carter's American Beef, Christiansen's Family Farm, 3 Springs Land and Livestock, Sunnyfield Farm, Ballerina Farm, Golden Hour Farm, Rocky Mountain Farmstead, Redmond Heritage Farms and McMurdie Ranches (now candidates) and rejected Chaston Livestock and Jones Creek Beef. Lau Family Farm is already listed (Soda Springs, ID). Morris Hill Farm is in Maryland, not Utah. Unchecked or blocked:
+- Old Home Place, Vernal: named by Red Acre as a meat partner; no website found. 2026-12-18
+- Kate's Land and Cattle, Boulder (grassfedbeefbykatie.com): Utah's Own says grass-fed and grass-finished beef; site renders by JavaScript and returned no text. 2026-12-18
+- Irey Acres Farm, Plymouth (ireyacresfarm.com): raw goat milk, yogurt and cheese per Utah agritourism directory; every page refused (client error). 2026-12-18
+- Finney Farm Dairy & Country Store, Hildale: raw milk and grass-fed beef, stores in Hildale, St. George and Cedar City per news; only a Facebook page found. 2026-12-18
+- Sorensen Farm (Mean Company), Spring City: 100% grass fed beef by the pound and shares per a St. George News notice; no website found. 2026-12-18
+- Buck Brand Beef, Johnson Canyon near Kanab: grass-fed then alfalfa and corn (grain-finished), phone orders per a 2022 article; no website found. 2026-12-18
+- Bar-W Beef, Nephi: retail store and restaurants, cattle fed at a feedlot per Deseret News; not checked. 2026-12-18
+- Unchecked names from Utah's Own meat tag: The Kinlands, Double L Ranch Meats, The Utah Meat Collective; Crosbie Farm (locallygrown.app) and Utah Beef Council directory still unchecked. 2026-12-18
