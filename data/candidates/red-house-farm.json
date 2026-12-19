@@ -1,0 +1,63 @@
+{
+  "id": "red-house-farm",
+  "slug": "red-house-farm",
+  "farm_name": "Red House Farm",
+  "city": "Bunker Hill",
+  "state": "WV",
+  "zip": "25413",
+  "address_public": true,
+  "address": "455 Cheshire Rd, Bunker Hill, WV",
+  "website": "https://www.redhousefarmwv.com/",
+  "phone": "240-285-8745",
+  "social_urls": [
+    "https://www.instagram.com/redhousefarmwv/",
+    "https://www.facebook.com/redhousefarmwv"
+  ],
+  "species": [
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "heritage pork",
+    "whole chicken",
+    "chicken cuts",
+    "heritage turkeys",
+    "chicken eggs",
+    "duck eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "free-ranged on our organically managed pastures",
+    "source_url": "https://www.redhousefarmwv.com/duck-eggs"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "csa"
+  ],
+  "farmers_markets": [
+    "Charles Town Farmers Market, Charles Town (Saturdays, April to October)",
+    "Shepherdstown Farmers Market, Shepherdstown (Sundays, March to December)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.redhousefarmwv.com/about-us"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://extension.wvu.edu/files/d/8990f1f9-47ca-4c90-85f5-4bf64e4ec89f/eastern-panhandle-farm-guide.pdf",
+  "resold_note": "Also sells grassfed lamb from a Maryland shepherd.",
+  "availability": {
+    "status": "sold-out",
+    "note": "2026 turkeys and chicken CSA memberships are sold out or closed; check back for 2027. Chicken season runs May to October.",
+    "checked_on": "2026-12-19"
+  },
+  "notes": "Scout 2026-12-19: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Pork raised from piglets bought from a Virginia farm, fed goat whey, garden produce and GMO-free feed. Turkeys forage plus non-GMO grain. Lamb page says lambs come from a Maryland shepherdess and were sold out until December 2026; recorded as resold. Contact-free on-farm pickup Monday to Friday. Monthly chicken CSA picked up at markets or the farm. Footer copyright 2023 but 2026 price lists present."
+}

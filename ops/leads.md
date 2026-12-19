@@ -548,3 +548,16 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Buck Brand Beef, Johnson Canyon near Kanab: grass-fed then alfalfa and corn (grain-finished), phone orders per a 2022 article; no website found. 2026-12-18
 - Bar-W Beef, Nephi: retail store and restaurants, cattle fed at a feedlot per Deseret News; not checked. 2026-12-18
 - Unchecked names from Utah's Own meat tag: The Kinlands, Double L Ranch Meats, The Utah Meat Collective; Crosbie Farm (locallygrown.app) and Utah Beef Council directory still unchecked. 2026-12-18
+
+## WV
+- Scout 2026-12-19 started WV from the WV Grown directory (2025 regional pages) and the WVU Eastern Panhandle farm guide (2022). Checked Dollinger Farm, Arbaugh Farm, Graystone Acres, Steel House Farm, Riffle Farms, Triple E Farms, Farm One-Eleven, Fifth Season Farms, Red House Farm and Mountain State Farm (now candidates) and rejected Wilfong Farms. Unchecked or blocked:
+- Teets Cattle Company / Lost River Butcher Block, Lost River (teetscattlecompany.com): readable pages say non-GMO corn-fed beef with no grass or pasture wording; homepage refused (PROVENANCE_REQUIRED), so not rejected yet. 2026-12-19
+- Promised Land Meats, Aurora (promisedlandmeats.com): family-farm beef and pork, ships 48 states, free delivery 10 miles; no grass or pasture wording on readable pages, about and FAQ refused. 2026-12-19
+- Warbirds Cattle & Farm, Inwood (warbirdscattle.com): grass-fed beef per WV Grown; site is a JavaScript shell with no text. 2026-12-19
+- Back Creek Bend Farm, Hedgesville (grassfedbeefwv.com): beef, pork, chicken, CSA page; https to http redirect loop. 2026-12-19
+- Caring Acres Farm, Lewisburg (caringacresfarm.com): beef, lamb, eggs; every page returned a client error. 2026-12-19
+- Southwood Farm Forge, Kearneysville (southwoodfarmforge.com): turkeys and grass-fed lamb per site metadata; body did not render, turkey page dated 2025. 2026-12-19
+- Roxley Farms, Kearneysville (roxleyfarmsbeef.com) and Tudor Hall Farm, Kearneysville (tudorhallfarmwv.com): grass-fed beef per WVU guide; domains not found by search. 2026-12-19
+- Weese Farm, Fisher (weesefarm.com) and White's Creek Family Farm, Prichard (whitescreekfamilyfarm.com): beef per WV Grown; domains not found by search. 2026-12-19
+- Riffle Farms suppliers Bradley Farm (Taylor County, grass-finished beef) and Winnow Glen Farm (Taylor County, pasture-raised chicken): no sites searched. 2026-12-19
+- WV Grown names with grass or pasture wording but no website: Elmcrest Farm (Wayne), Five Springs Farm (Fayetteville), Jennings Brae Bank Farm (New Martinsville), Valhalla Ranch (Sistersville), Gibson Farm NC (New Cumberland), Novak Farms (Weston), Overholt Homestead (Ripley), Fruit Meadow Farms (Martinsburg), Green Family Farm (Burlington), Nicole's Natural Beef & Pork (Mathias), Harmony Hill Farm (Shenandoah Junction), Amandus Family Farm (Ona), Jordan Ridge Farm (Elkview), Middle Mountain Farmstead (White Sulphur Springs), Trailhead Farm Meats and More (Gassaway, Facebook only). Jamestowne Dairy (Letart) has a Local Line store only. 2026-12-19

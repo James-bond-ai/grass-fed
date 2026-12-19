@@ -1,0 +1,47 @@
+{
+  "id": "arbaugh-farm",
+  "slug": "arbaugh-farm",
+  "farm_name": "Arbaugh Farm",
+  "city": "Asbury",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://arbaughfarm.com/",
+  "phone": "304-573-3053",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "brisket",
+    "stew meat",
+    "shanks",
+    "beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "I provide my cows with plenty of pasture and clean water to drink.",
+    "source_url": "https://arbaughfarm.com/pages/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": 50,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://arbaughfarm.com/pages/grass-fed-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nrgv",
+  "notes": "Scout 2026-12-19: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Site says \"grass fed\" but never grass-finished, so cautious grass-fed. Beef is local delivery (about 50 miles) and pickup only, not sold online; eighth, quarter, half and whole beef for winter/spring pickup, processed April and October. Online store and WV-only shipping cover cornmeal, grits, flour and sorghum from the farm mill. FAQ markets (Alderson, White Sulphur Springs) and retail stores appear to carry mill products, so not recorded for beef. Town Asbury from the WV Grown directory; site says only south east WV. Second phone 304-645-6216 on the beef page and FAQ."
+}

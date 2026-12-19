@@ -1,0 +1,78 @@
+{
+  "id": "triple-e-farms",
+  "slug": "triple-e-farms",
+  "farm_name": "Triple E Farms",
+  "city": "Romney",
+  "state": "WV",
+  "zip": "26757",
+  "address_public": true,
+  "address": "7120 Jersey Mountain Rd, Romney, WV",
+  "website": "https://tripleefarming.com/",
+  "phone": "304-790-2918",
+  "social_urls": [
+    "https://www.facebook.com/tripleefarming",
+    "https://www.instagram.com/tripleefarms/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "beef bundles",
+    "pork",
+    "pastured chicken",
+    "turkey",
+    "eggs",
+    "raw milk",
+    "cream",
+    "butter",
+    "yogurt",
+    "cottage cheese",
+    "cheese",
+    "bone broth",
+    "tallow",
+    "lard"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Yes. 100% grass, start to finish.",
+    "source_url": "https://tripleefarming.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "greater DC area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://tripleefarming.com/home-delivery"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cream",
+    "butter",
+    "yogurt",
+    "cheese"
+  ],
+  "ordering_url": "https://tripleefarming.com/store",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-ep",
+  "resold_note": "Also sells products from a group of small local farms it does not name, raw goat and camel milk, baked goods, flour, granola and honey.",
+  "notes": "Scout 2026-12-19: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Quote answers the FAQ question \"Is your beef grass fed AND grass finished?\". Jersey and Jersey/Fleckvieh cows \"100% grass fed, year round. No grain.\" Pork and poultry get corn and soy free grain. FAQ: \"Some things come from our home farm. The rest comes from a group of small, local regenerative farmers\", so Verifier should judge own-animal share. Ships to all lower 48 states; raw milk sold for humans only in WV (raw milk is legal only in some states), labeled for pets elsewhere. Dairy farm at 929 JR Rannells Rd. Pickup locations via zip finder, none named. Half and quarter beef. Footer copyright 2024; holiday banners from October 2026."
+}

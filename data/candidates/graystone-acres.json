@@ -1,0 +1,55 @@
+{
+  "id": "graystone-acres",
+  "slug": "graystone-acres",
+  "farm_name": "Graystone Acres",
+  "city": "Mannington",
+  "state": "WV",
+  "zip": "26582",
+  "address_public": true,
+  "address": "487 Plum Run Rd, Mannington, WV",
+  "website": "https://graystoneacres.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/GrayStoneAcres",
+    "https://www.instagram.com/graystoneacres/"
+  ],
+  "species": [
+    "beef",
+    "poultry"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "beef subscription boxes",
+    "whole chicken",
+    "chicken cuts",
+    "beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We raise 100% grass-fed and grass-finished beef cattle in North Central West Virginia.",
+    "source_url": "https://graystoneacres.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Fairmont",
+      "Morgantown"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://graystoneacres.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/graystoneacres/all",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nc",
+  "notes": "Scout 2026-12-19: facts from web-fetch helper reports (some quotes capped near 125 characters); Verifier should recheck the exact quote wording. Contact page: different pick-up locations (not named) plus deliveries to Fairmont and Morgantown; pickup and delivery one Saturday a month each. Chicken pasture-raised, non-GMO. Whole, half and quarter beef with deposit, picked up from the butcher. No farm visits, no shipping mentioned. Barn2Door store not read. Locality Plum Run, Mannington."
+}
