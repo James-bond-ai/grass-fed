@@ -1,0 +1,53 @@
+{
+  "id": "salt-river-ranch",
+  "slug": "salt-river-ranch",
+  "farm_name": "Salt River Ranch",
+  "city": "Star Valley",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://saltriverranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "brisket",
+    "jerky",
+    "beef sticks",
+    "summer sausage",
+    "tallow",
+    "stock up bundle"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "We grow them on pasture and finish them with a grain mixture of rolled oats, barley, corn, beets, and molasses.",
+    "source_url": "https://saltriverranch.com/pages/our-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Ranch store (locals, by appointment)"
+    ],
+    "source_url": "https://saltriverranch.com/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://saltriverranch.com/collections/beef",
+  "data_source": "web-search",
+  "source_url": "https://wyomingmeat.com/ranches/",
+  "notes": "Scout 2026-12-20: facts from web-fetch helper reports (quotes from non-preapproved sources capped near 125 characters); Verifier should recheck the exact quote wording. Family ranch in Star Valley; no town or street address published, so city is the valley name. Ships every Tuesday nationwide. Only bulk item is an eighth-beef Stock Up Bundle, so no shares recorded. Two phone numbers with 949 area codes (949-290-6879 and 949-735-9917), left out pending a check. Email amy@saltriverranch.com."
+}

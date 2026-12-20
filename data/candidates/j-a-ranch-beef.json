@@ -1,0 +1,48 @@
+{
+  "id": "j-a-ranch-beef",
+  "slug": "j-a-ranch-beef",
+  "farm_name": "J A Ranch Beef",
+  "city": "Daniel",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://jaranchbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "beef jerky",
+    "beef sticks"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "Our cows are fed nothing but grass from the time they are weaned until harvest",
+    "source_url": "https://jaranchbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://jaranchbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://wyomingmeat.com/ranches/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Quarter, half and whole beef deposits all show sold out.",
+    "checked_on": "2026-12-20"
+  },
+  "notes": "Scout 2026-12-20: facts from web-fetch helper reports (quotes from non-preapproved sources capped near 125 characters); Verifier should recheck the exact quote wording. James Arno Ranch, Daniel (Green River Valley), about 300 cows. Sentence continues that grain finishing is available on request (\"100% Grass-Fed or Grain Finished\"), so category both. Only the homepage loaded; buy, contact and product pages refused (PROVENANCE_REQUIRED), so pickup or delivery details unknown. Quarter about $8.00/lb with $500 deposit."
+}

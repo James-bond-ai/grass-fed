@@ -552,12 +552,31 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 ## WV
 - Scout 2026-12-19 started WV from the WV Grown directory (2025 regional pages) and the WVU Eastern Panhandle farm guide (2022). Checked Dollinger Farm, Arbaugh Farm, Graystone Acres, Steel House Farm, Riffle Farms, Triple E Farms, Farm One-Eleven, Fifth Season Farms, Red House Farm and Mountain State Farm (now candidates) and rejected Wilfong Farms. Unchecked or blocked:
 - Teets Cattle Company / Lost River Butcher Block, Lost River (teetscattlecompany.com): readable pages say non-GMO corn-fed beef with no grass or pasture wording; homepage refused (PROVENANCE_REQUIRED), so not rejected yet. 2026-12-19
-- Promised Land Meats, Aurora (promisedlandmeats.com): family-farm beef and pork, ships 48 states, free delivery 10 miles; no grass or pasture wording on readable pages, about and FAQ refused. 2026-12-19
 - Warbirds Cattle & Farm, Inwood (warbirdscattle.com): grass-fed beef per WV Grown; site is a JavaScript shell with no text. 2026-12-19
-- Back Creek Bend Farm, Hedgesville (grassfedbeefwv.com): beef, pork, chicken, CSA page; https to http redirect loop. 2026-12-19
+- Back Creek Bend Farm, Hedgesville (grassfedbeefwv.com): beef, pork, chicken, CSA page; https to http redirect loop (again on 2026-12-20). 2026-12-19
 - Caring Acres Farm, Lewisburg (caringacresfarm.com): beef, lamb, eggs; every page returned a client error. 2026-12-19
 - Southwood Farm Forge, Kearneysville (southwoodfarmforge.com): turkeys and grass-fed lamb per site metadata; body did not render, turkey page dated 2025. 2026-12-19
 - Roxley Farms, Kearneysville (roxleyfarmsbeef.com) and Tudor Hall Farm, Kearneysville (tudorhallfarmwv.com): grass-fed beef per WVU guide; domains not found by search. 2026-12-19
 - Weese Farm, Fisher (weesefarm.com) and White's Creek Family Farm, Prichard (whitescreekfamilyfarm.com): beef per WV Grown; domains not found by search. 2026-12-19
 - Riffle Farms suppliers Bradley Farm (Taylor County, grass-finished beef) and Winnow Glen Farm (Taylor County, pasture-raised chicken): no sites searched. 2026-12-19
 - WV Grown names with grass or pasture wording but no website: Elmcrest Farm (Wayne), Five Springs Farm (Fayetteville), Jennings Brae Bank Farm (New Martinsville), Valhalla Ranch (Sistersville), Gibson Farm NC (New Cumberland), Novak Farms (Weston), Overholt Homestead (Ripley), Fruit Meadow Farms (Martinsburg), Green Family Farm (Burlington), Nicole's Natural Beef & Pork (Mathias), Harmony Hill Farm (Shenandoah Junction), Amandus Family Farm (Ona), Jordan Ridge Farm (Elkview), Middle Mountain Farmstead (White Sulphur Springs), Trailhead Farm Meats and More (Gassaway, Facebook only). Jamestowne Dairy (Letart) has a Local Line store only. 2026-12-19
+- Scout 2026-12-20 added Promised Land Meats and Fruit Meadow Farms (candidates) and rejected Good Time Ridge Farm (live breeding animals only). Rechecked Caring Acres (client error again), Southwood Farm Forge (Square shell, no body) and Back Creek Bend (redirect loop). New unchecked or blocked:
+- Novak Farms, Weston (novakfarms.com): pasture-raised chicken, pork sausage per page titles; Square Online site returns metadata only. 2026-12-20
+- Rawlings Farm, Summit Point (rawlingsfarm.com, redirects to sites.google.com/view/rawlings-farm): Angus beef per WVU guide; Google Site refused (PROVENANCE_REQUIRED). 2026-12-20
+- Powder Keg Farms, High View (powderkegfarms.com): CSA with own eggs and chicken, "free-range" only, no grass or pasture wording on readable pages; farm fare and delivery pages robots-blocked. 2026-12-20
+- Crossroads Farms, Valley Head (sites.google.com/view/crossroadsfarmswv): raw Jersey/Guernsey milk and eggs; no grass or pasture wording on readable pages, homepage refused. 2026-12-20
+- Swift Level Fine Meats, Lewisburg (theswiftlevel.com per Monroe Farm Market): grass-finished beef per Turnrow hub profile; domain not found by search. 2026-12-20
+- Kindred Hollow Farms, Philippi (kindredhollowfarms.com, free-range eggs), Poe Run Craft and Provisions, Elkins (poerun.com, lamb), One Blessed Farm, Kenna (cavemountainsoapcompany.com, pastured hens): domains not found by search. 2026-12-20
+- Names without own sites, grass or pasture wording: Blue Ray Ranch (Union, grass-finished beef and eggs, Turnrow), Eagles Landing Farm (Frankford, pastured pork and poultry, Turnrow), Cedar Dawn Farm (Monroe County, grassfed beef and goats), Stirring Spirit Farm (Gandeeville, grass-fed lamb), Gibson Farm NC, Valhalla Ranch, Jennings Brae Bank Farm, Patriot Ridge Farm (Fairmont), Overholt Homestead (Ripley), Garton Farms (Jane Lew, grass fed/finished cattle), Big Rock Farm (Hillsboro, pastured pork and chicken). 2026-12-20
+
+## WY
+- Scout 2026-12-20 started WY from web searches and the wyomingmeat.com ranch list (independent paid-listing guide, names only). Added Bates Creek Grass Fed Beef, J A Ranch Beef, Sagebrush Beef, CR Angus Ranch, Wyoming Wholesome, Beck Ranch Premium Beef, Carter Country Meats, Big Horn Mountain Farms and Salt River Ranch. Unchecked or blocked:
+- Harding Ranch, Meriden (hardingranchcattle.com): beef cuts and shares, delivery in WY and northern CO per directory; site refused (PROVENANCE_REQUIRED). 2026-12-20
+- Berry Beef Company, Cheyenne area (berrybeefwyo.com): whole, half and quarter beef; site refused. 2026-12-20
+- Yes Ma'am Country Harvest, northeast WY (yesmaamcountryharvest.com): grass-fed beef per directory; site refused. 2026-12-20
+- LU Ranch, Meeteetse area (lubeef.co redirects to luranch.com): not read. 2026-12-20
+- Meadow Maid Foods / Ridenour Ranch (meadowmaidfoods.com): homepage is a bare template, other pages refused; state (WY or MT) unconfirmed. 2026-12-20
+- Real Red Meat / Three Bar Ranch, Farson: grass-fed beef per directory, no own site linked. 2026-12-20
+- Meriwether Farms, Wheatland (meriwetherfarms.com from email): grass-fed, grain-finished beef subscriptions per localmeatmilkeggs; not checked. 2026-12-20
+- Cross E Dairy & Beef and Box Cross Road Farms (free-range eggs), Sheridan: UW Extension specialty crop directory names; not checked. Other UW Extension county pages (22 counties) not yet read. 2026-12-20
+- Lohof Grass-Finished Meats (lohofgrassfinishedbeef.com) is in Otter, MT, not WY; belongs in MT if anywhere. 2026-12-20

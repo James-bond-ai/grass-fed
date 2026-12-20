@@ -1,0 +1,49 @@
+{
+  "id": "promised-land-meats",
+  "slug": "promised-land-meats",
+  "farm_name": "Promised Land Meats",
+  "city": "Aurora",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://promisedlandmeats.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "brisket",
+    "ribs",
+    "organ meats",
+    "Christmas boxes"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Every pound comes from cattle raised on grass and finished on quality grains",
+    "source_url": "https://promisedlandmeats.com/products/ground-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": 10,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://promisedlandmeats.com/pages/about-us"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nc",
+  "notes": "Scout 2026-12-20: facts from web-fetch helper reports (quotes from non-preapproved sources capped near 125 characters); Verifier should recheck the exact quote wording. Only the about page and ground beef page loaded; homepage, collections, FAQ and shipping pages refused (PROVENANCE_REQUIRED). Site banner: nationwide shipping Mondays and Wednesdays, free local delivery within 10 miles of the Aurora farm. Working cattle farm owned by the Stoner family since 2011, sales since 2020. Site also sells pork, but the about page does not say the farm raises pigs, so pork is left out pending a check. Farm-to-Family Club collection unread. Ground beef showed sold out on 2026-12-20. Email only, no phone on pages read."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "sagebrush-beef",
+  "slug": "sagebrush-beef",
+  "farm_name": "Sagebrush Beef",
+  "city": "Douglas",
+  "state": "WY",
+  "zip": "82633",
+  "address_public": true,
+  "address": "1003 Dull Center Rd, Douglas, WY 82633",
+  "website": "https://www.sagebrushbeef.com/",
+  "phone": "307-351-7694",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "grass-fed beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We have Wyoming grassfed grass finished beef available at several retail locations.",
+    "source_url": "https://www.sagebrushbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.sagebrushbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.sagebrushbeef.com/",
+  "notes": "Scout 2026-12-20: facts from web-fetch helper reports (quotes from non-preapproved sources capped near 125 characters); Verifier should recheck the exact quote wording. Run by Reed Livestock, eastern Wyoming prairie, since 1947. Quote is from the homepage meta description; visible badge reads \"100% GRASS FED\". Audubon Certified Bird Friendly claimed (not a listed program, not added). Only the homepage loaded; shop, delivery, FAQ and about pages refused (PROVENANCE_REQUIRED), so retail stores, delivery and shares unknown. Footer 2025. Second phone 307-351-0537."
+}
