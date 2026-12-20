@@ -1,0 +1,50 @@
+{
+  "id": "triple-t-brand",
+  "slug": "triple-t-brand",
+  "farm_name": "Triple T Brand",
+  "city": "Selby",
+  "state": "SD",
+  "zip": "57472",
+  "address_public": true,
+  "address": "14052 300th Ave",
+  "website": "https://www.tripletbrand.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/triple.t.brand/",
+    "https://www.facebook.com/tttbrand1"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steak and burger box",
+    "25 lb burger box",
+    "wellness box",
+    "tallow balm"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are raised on diverse regenerative pastures with no grain finishing, no added hormones, and no antibiotics.",
+    "source_url": "https://www.tripletbrand.com/products/assorted-box"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.tripletbrand.com/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.tripletbrand.com/collections/products",
+  "data_source": "web-search",
+  "source_url": "https://sdfreshconnect.com/seller/triple-t-brand/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

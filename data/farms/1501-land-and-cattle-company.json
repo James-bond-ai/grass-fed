@@ -1,0 +1,44 @@
+{
+  "id": "1501-land-and-cattle-company",
+  "slug": "1501-land-and-cattle-company",
+  "farm_name": "1501 Land & Cattle Company",
+  "city": "Guthrie",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://1501beef.com/",
+  "phone": "(405) 925-2166",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Wagyu beef",
+    "whole, half and quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are raised on native grasses and finished with grains",
+    "source_url": "https://1501beef.com/118-2/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://1501beef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://1501beef.com/order-beef/",
+  "data_source": "web-search",
+  "source_url": "https://1501beef.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

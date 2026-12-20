@@ -1,0 +1,63 @@
+{
+  "id": "3-springs-land-and-livestock",
+  "slug": "3-springs-land-and-livestock",
+  "farm_name": "3 Springs Land and Livestock",
+  "city": "Oakley",
+  "state": "UT",
+  "zip": "84055",
+  "address_public": true,
+  "address": "580 W Weber Canyon Rd, Oakley, UT 84055",
+  "website": "https://3springsutah.com/",
+  "phone": "(435) 731-4313",
+  "social_urls": [
+    "https://www.facebook.com/3SpringsUtah/",
+    "https://www.instagram.com/3springsutah/",
+    "https://www.youtube.com/@3springsutah"
+  ],
+  "species": [
+    "beef",
+    "poultry"
+  ],
+  "products": [
+    "grass-finished beef",
+    "pasture-raised chicken",
+    "raw honey"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef comes from our own herd of grass-fed and finished cattle grazing on diverse high-mountain pastures until maturity.",
+    "source_url": "https://3springsutah.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Park City Farmers Market, 1490 Lowell Ave, Park City (Wednesdays, July to October)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "most of Summit County",
+      "Wasatch County",
+      "Salt Lake County"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Millcreek (Tuesday)",
+      "Park City Farmers Market (Wednesday)"
+    ],
+    "source_url": "https://3springsutah.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/3springsutah/all",
+  "data_source": "state-program",
+  "source_url": "https://agritourism.utah.gov/farm-directory/listing/3-springs-land-and-livestock",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

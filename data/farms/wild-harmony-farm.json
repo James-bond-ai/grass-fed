@@ -1,0 +1,65 @@
+{
+  "id": "wild-harmony-farm",
+  "slug": "wild-harmony-farm",
+  "farm_name": "Wild Harmony Farm",
+  "city": "Exeter",
+  "state": "RI",
+  "zip": "02822",
+  "address_public": false,
+  "website": "https://wildharmonyfarm.com/",
+  "phone": "401-268-4555",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "1/8, quarter, half and whole beef",
+    "ground beef and burger boxes",
+    "beef bones",
+    "organic pasture-raised pork",
+    "half hog",
+    "monthly subscription"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass-fed, 100% of the time.",
+    "source_url": "https://wildharmonyfarm.com/pages/what-we-produce"
+  },
+  "certifications": [
+    {
+      "body": "Baystate Organic Certifiers",
+      "program": "usda-organic",
+      "cert_id": "2202401300",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Wild Harmony Farm LLC\" (Exeter, RI), livestock certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-20"
+    }
+  ],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "csa",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "47 zip codes throughout RI and CT (monthly home delivery)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://wildharmonyfarm.com/pages/online-store"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wildharmonyfarm.com/pages/online-store",
+  "data_source": "web-search",
+  "source_url": "https://www.risheep.org/local-meat.htm",
+  "resold_note": "Also sells pasture-raised chicken from partner farm Justice Homestead.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

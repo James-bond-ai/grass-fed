@@ -42,8 +42,8 @@
   "ordering_url": "https://poiemafarm.localline.ca/shop",
   "data_source": "web-search",
   "source_url": "https://www.poiemafarm.com/",
-  "notes": "Unpublished 2026-11-29: homepage, About and Contact read; site links a Local Line shop with chicken, lamb and turkey categories, but poiemafarm.localline.ca/shop was refused and shop.poiemafarm.com did not load, so whether anything is currently for sale, prices, and the delivery area (homepage only says delivered to your door) are unconfirmed. Next Verifier: read the shop and its delivery or pickup settings, then publish if products are offered.",
+  "notes": "Unpublished 2026-11-29: homepage, About and Contact read; site links a Local Line shop with chicken, lamb and turkey categories, but poiemafarm.localline.ca/shop was refused and shop.poiemafarm.com did not load, so whether anything is currently for sale, prices, and the delivery area (homepage only says delivered to your door) are unconfirmed. Next Verifier: read the shop and its delivery or pickup settings, then publish if products are offered. 2026-12-20: homepage reached (shop links, \"delivered to your door\", no delivery area); the Local Line shop page returns only a JavaScript placeholder and shop.poiemafarm.com failed (robots unreachable), so current products and delivery area are still unconfirmed.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-11-29",
+  "last_verified_at": "2026-12-20",
   "verification_method": "auto"
 }

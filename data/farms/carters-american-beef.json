@@ -1,0 +1,67 @@
+{
+  "id": "carters-american-beef",
+  "slug": "carters-american-beef",
+  "farm_name": "Carter's American Beef",
+  "city": "Cleveland",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.cartersamericanbeef.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61557010381309",
+    "https://www.instagram.com/cartersamericanbeef/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "40 lb ground beef bundle",
+    "steaks",
+    "roasts",
+    "stew meat",
+    "eighth, quarter, half and whole beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Grass-fed, quality grain-finished beef, dry aged 14-21 days and delivered from our farm to your freezer.",
+    "source_url": "https://www.cartersamericanbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "ships-regional",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Utah (free delivery within Utah)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "AZ",
+      "CO",
+      "ID",
+      "NV",
+      "NM",
+      "WY"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://www.cartersamericanbeef.com/products/1-2"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.cartersamericanbeef.com/collections/all",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/member-directory/listing/carters-american-beef/",
+  "availability": {
+    "status": "waitlist",
+    "note": "2026 beef shares sold out; reserving fall 2027 shares by deposit. Some bundles still offered.",
+    "checked_on": "2026-12-20"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

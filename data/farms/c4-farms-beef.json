@@ -1,0 +1,59 @@
+{
+  "id": "c4-farms-beef",
+  "slug": "c4-farms-beef",
+  "farm_name": "C4 Farms Beef",
+  "city": "Tierra Amarilla",
+  "state": "NM",
+  "zip": "87575",
+  "address": "427 NM-573, Tierra Amarilla, NM 87575",
+  "address_public": true,
+  "website": "https://c4farmsbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef packages",
+    "ground beef",
+    "patties"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We are committed to sustainable practices, which is why we continue to pasture-raise all of our cattle.",
+    "source_url": "https://c4farmsbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": 170,
+    "ships_to": [],
+    "pickup_locations": [
+      "Smart freezer kiosk, The Block, Plaza at Enchanted Hills, Rio Rancho",
+      "Smart freezer kiosk, Elite Physique Gym, Rio Rancho",
+      "Smart freezer kiosk, The Open Gym, Albuquerque"
+    ],
+    "source_url": "https://c4farmsbeef.com/store/p/whole-beef-package"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://c4farmsbeef.com/store",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "availability": {
+    "status": "sold-out",
+    "note": "Whole, half and quarter beef deposits sold out; butchering and delivery start in September.",
+    "checked_on": "2026-12-20"
+  },
+  "resold_note": "Some beef comes from cattle raised by family members, neighbors and friends rather than C4 itself.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: homepage says packaged beef comes from cattle grown by either C4 or one of several family members, neighbors and friends who are also producers. Owner to decide whether this producer network qualifies, or whether C4 raises most of the beef it sells."
+}

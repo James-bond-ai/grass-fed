@@ -1,0 +1,60 @@
+{
+  "id": "sweet-and-salty-farm",
+  "slug": "sweet-and-salty-farm",
+  "farm_name": "Sweet & Salty Farm",
+  "city": "Little Compton",
+  "state": "RI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://sweetandsaltyfarm.com/",
+  "phone": "(917) 941-5898",
+  "social_urls": [],
+  "species": [
+    "dairy-cow",
+    "beef"
+  ],
+  "products": [
+    "cheese",
+    "yogurt",
+    "grass-fed veal (when available)",
+    "beef (seasonal)"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We milk a small herd of grass-fed Jersey cows and process all of our own milk into yogurt and cheese at our on-farm creamery.",
+    "source_url": "https://sweetandsaltyfarm.com/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "retail",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Hope Street Farmers Market, Lippitt Park, Providence (Saturdays, May to October)",
+    "Farm Fresh Market, 10 Sims Avenue, Providence (Saturdays, November to April)",
+    "Westport Indoor Farmers Market, Westport, MA (Saturdays, late November and December)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Hope Street Farmers Market, Lippitt Park, Providence (May to October)",
+      "Farm Fresh Market, 10 Sims Avenue, Providence (November to April)"
+    ],
+    "source_url": "https://sweetandsaltyfarm.com/where-to-buy/"
+  },
+  "dairy_products": [
+    "cheese",
+    "yogurt"
+  ],
+  "ordering_url": "https://sweet-salty-farm.localline.ca/cheeseandyogurt",
+  "data_source": "web-search",
+  "source_url": "https://sweetandsaltyfarm.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

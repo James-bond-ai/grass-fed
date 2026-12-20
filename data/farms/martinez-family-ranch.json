@@ -1,0 +1,46 @@
+{
+  "id": "martinez-family-ranch",
+  "slug": "martinez-family-ranch",
+  "farm_name": "Martinez Family Ranch",
+  "city": "Taos",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://martinezfamilyranch.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/martinez.family.ranch"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "half beef sides, custom cut"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Irrigated pastures in the Taos Valley provide hay for winter feed during the summer and pasture for the cattle from the Fall through the Spring",
+    "source_url": "https://martinezfamilyranch.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://martinezfamilyranch.com/how-to-order/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://martinezfamilyranch.com/how-to-order/",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

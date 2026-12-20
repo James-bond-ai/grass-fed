@@ -1,0 +1,79 @@
+{
+  "id": "triple-e-farms",
+  "slug": "triple-e-farms",
+  "farm_name": "Triple E Farms",
+  "city": "Romney",
+  "state": "WV",
+  "zip": "26757",
+  "address_public": true,
+  "address": "7120 Jersey Mountain Rd, Romney, WV 26757",
+  "website": "https://tripleefarming.com/",
+  "phone": "304-790-2918",
+  "social_urls": [
+    "https://www.facebook.com/tripleefarming",
+    "https://www.instagram.com/tripleefarms/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "beef sausages",
+    "beef jerky and snack sticks",
+    "quarter and half beef",
+    "pork",
+    "pork sausages",
+    "pastured chicken",
+    "eggs",
+    "duck eggs",
+    "raw milk",
+    "cream",
+    "butter",
+    "yogurt",
+    "cottage cheese",
+    "bone broth",
+    "tallow"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Yes. 100% grass, start to finish.",
+    "source_url": "https://tripleefarming.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "greater DC area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://tripleefarming.com/faq"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cream",
+    "butter",
+    "yogurt"
+  ],
+  "ordering_url": "https://tripleefarming.com/store",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-ep",
+  "resold_note": "Also sells meat and other foods from a group of small local farms, plus baked goods, flours, grains and granola.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

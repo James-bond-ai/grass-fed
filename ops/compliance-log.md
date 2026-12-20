@@ -230,3 +230,6 @@ All 80 reviewed against each farm's own website and the USDA Organic Integrity s
 
 ## 2026-12-06
 - Organic review: 1 row. Twogood Farm (NE) possibly matches USDA record Ryan Twogood (Stromsburg, Organic Certifiers, Inc.). Same town and surname, and the farm's site mentions organic hay, but the farm's own site does not name Ryan Twogood, and the record certifies crops only (livestock not certified), so no usda-organic label added; recorded as reviewed (no) without a usda_record link. Matcher also gave The Farm at Glenwood (NJ) usda-organic-pasture automatically.
+
+## 2026-12-20
+- Organic review: 4 rows from farms the Verifier published today, all recorded as reviewed (no), no usda-organic label added. Every record certifies something other than livestock. Ballerina Farm (UT, Kamas) vs Ballerina Farm Garden & Produce LLC (Kamas, CCOF): same name and town, but a separate produce LLC that the farm's own site does not name as its meat operation, so no usda_record link was set. The other 3 are different businesses that only share a town: Black Hills Beef (Spearfish) vs Budding Moon Farm, Rocky Mountain Farmstead (Ogden) vs Mountain States Produce, and Utah Natural Meat (West Jordan) vs Flowers Baking Company of Utah. Matcher also labeled Wild Harmony Farm (RI) and Wild Idea Buffalo Company (SD) usda-organic from exact matches.

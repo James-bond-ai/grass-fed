@@ -1,0 +1,55 @@
+{
+  "id": "sile-pastures",
+  "slug": "sile-pastures",
+  "farm_name": "Sile Pastures",
+  "city": "Sile",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.silepastures.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61573049400143",
+    "https://www.instagram.com/silepastures/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "poultry"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "pastured chicken",
+    "tallow skincare"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "When we say our beef is 100% grass-fed and finished",
+    "source_url": "https://www.silepastures.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Taos Farmers Market, Taos",
+    "Corrales Growers Market, Corrales",
+    "Santa Fe Farmers Market, Santa Fe"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.silepastures.com/markets"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

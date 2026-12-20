@@ -1,0 +1,48 @@
+{
+  "id": "osage-county-beef",
+  "slug": "osage-county-beef",
+  "farm_name": "Osage County Beef",
+  "city": "Pawhuska",
+  "state": "OK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://osagebeef.com/",
+  "phone": "918-440-7676",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "half and whole beef shares, custom cut"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Each morning they get a balanced grain supplement on top of their grass, for the marbling and flavor grain feeding brings.",
+    "source_url": "https://osagebeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Within 50 miles of the ranch (the animal is delivered to a processor the buyer chooses)"
+    ],
+    "local_radius_miles": 50,
+    "ships_to": [],
+    "pickup_locations": [
+      "Butcher House Meats, Hominy (processor pickup)"
+    ],
+    "source_url": "https://osagebeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://osagebeef.com/contact",
+  "data_source": "web-search",
+  "source_url": "https://www.oklabeef.org/ok-beef-directory",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: every page footer on osagebeef.com still says \"Website preview · not yet live\", so the farm has not launched the site; owner must decide whether to list it now or wait until the preview notice is gone. Feeding: home page describes year-round native pasture plus a daily grain supplement; the older beef-quality page calls the beef grain-fed. Delivery is of the animal to a processor within 50 miles, buyers collect boxed beef from the processor."
+}

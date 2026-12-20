@@ -1,0 +1,60 @@
+{
+  "id": "promised-land-meats",
+  "slug": "promised-land-meats",
+  "farm_name": "Promised Land Meats",
+  "city": "Aurora",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://promisedlandmeats.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "ground beef",
+    "hamburger patties",
+    "bulk ground beef",
+    "steaks",
+    "roasts",
+    "organ meats",
+    "monthly beef boxes",
+    "Christmas boxes",
+    "pork",
+    "tallow skincare"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Every pound comes from cattle raised on grass and finished on quality grains",
+    "source_url": "https://promisedlandmeats.com/products/ground-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "local-delivery",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "within 10 miles of the farm in Aurora, WV",
+      "Thomas, WV (weekly)",
+      "Oakland, MD (weekly)"
+    ],
+    "local_radius_miles": 10,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://promisedlandmeats.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://promisedlandmeats.com/collections",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nc",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

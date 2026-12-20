@@ -1,0 +1,47 @@
+{
+  "id": "pirtle-farms",
+  "slug": "pirtle-farms",
+  "farm_name": "Pirtle Farms",
+  "city": "Roswell",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.pirtlefarmsnm.com/",
+  "phone": "575-500-2017",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole, half and quarter beef (grass-fed and forage-fed lines)",
+    "ground beef",
+    "short ribs",
+    "brisket"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "This custom blend, with only 15% corn, supports better digestion, boosts healthy n-3 fatty acids,",
+    "source_url": "https://www.pirtlefarmsnm.com/product-page/half-beef-forage-fed"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.pirtlefarmsnm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.pirtlefarmsnm.com/forage-fed-conventional-raised-beef",
+  "data_source": "web-search",
+  "source_url": "https://www.pirtlefarmsnm.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

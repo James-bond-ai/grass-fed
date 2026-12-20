@@ -1,0 +1,62 @@
+{
+  "id": "cr-angus-ranch",
+  "slug": "cr-angus-ranch",
+  "farm_name": "CR Angus Ranch",
+  "city": "Cody",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.thebeefbox.com/",
+  "phone": "307-410-0392",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef by the cut",
+    "beef bundles",
+    "Beef Box Club monthly subscription",
+    "tallow products"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Pasture-raised on grass and alfalfa hay, our cattle are finished with a 45–60 day corn ration",
+    "source_url": "https://www.thebeefbox.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farmers-market",
+    "local-delivery",
+    "ships-regional"
+  ],
+  "farmers_markets": [
+    "Saturday market (name not given on the site)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "WY",
+      "MT",
+      "UT",
+      "CO",
+      "ID",
+      "OR",
+      "WA"
+    ],
+    "pickup_locations": [
+      "Saturday market"
+    ],
+    "source_url": "https://www.thebeefbox.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.thebeefbox.com/",
+  "data_source": "web-search",
+  "source_url": "https://www.thebeefbox.com/packages",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "City is the scout's market town; the site says only Northern Wyoming. Shipping and delivery limited to WY, MT, UT, CO, ID, OR and WA per site banner; tallow ships nationwide."
+}

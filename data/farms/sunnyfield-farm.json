@@ -1,0 +1,48 @@
+{
+  "id": "sunnyfield-farm",
+  "slug": "sunnyfield-farm",
+  "farm_name": "Sunnyfield Farm",
+  "city": "Eden",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://sunnyfield-farm.com/",
+  "phone": "",
+  "social_urls": [
+    "http://www.facebook.com/sunnyfieldfarm",
+    "http://www.instagram.com/sunnyfieldfarm"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Highland beef quarter share"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "They eat pasture as long as the weather permits and when it doesn't they eat hay from our own fields.",
+    "source_url": "https://sunnyfield-farm.com/products/sunnyfield-raised-highland-beef-share"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://sunnyfield-farm.com/products/sunnyfield-raised-highland-beef-share"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sunnyfield-farm.com/collections/all",
+  "data_source": "state-program",
+  "source_url": "https://agritourism.utah.gov/farm-directory/listing/sunnyfield-farm",
+  "resold_note": "Its on-farm butcher shop, Sunnyfield Meats, also sells beef and other meat from other local producers.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

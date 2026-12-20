@@ -1,0 +1,57 @@
+{
+  "id": "jersey-girl-cheese",
+  "slug": "jersey-girl-cheese",
+  "farm_name": "Jersey Girl Cheese",
+  "city": "Branchville",
+  "state": "NJ",
+  "zip": "07826",
+  "address": "2 Davis Road, Branchville, NJ 07826",
+  "address_public": true,
+  "website": "https://www.jerseygirlcheese-llc.com/",
+  "phone": "973-703-5148",
+  "social_urls": [
+    "https://www.instagram.com/jersey_girl_cheese/"
+  ],
+  "species": [
+    "dairy-cow",
+    "beef"
+  ],
+  "products": [
+    "fresh mozzarella",
+    "aged cheeses",
+    "milk",
+    "beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Yes, our beautiful \"Jersey girls\" are grass fed.",
+    "source_url": "https://www.jerseygirlcheese-llc.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Cheese Shop, 179 East Main Street, Rockaway"
+    ],
+    "source_url": "https://www.jerseygirlcheese-llc.com/about"
+  },
+  "dairy_products": [
+    "cheese",
+    "milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.jerseygirlcheese-llc.com/",
+  "resold_note": "The farm store also sells eggs, bread, pork and pantry goods that the site does not say come from the farm.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

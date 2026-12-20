@@ -1,0 +1,58 @@
+{
+  "id": "fruit-meadow-farms",
+  "slug": "fruit-meadow-farms",
+  "farm_name": "Fruit Meadow Farms",
+  "city": "Martinsburg",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.fruitmeadowfarms.com/",
+  "phone": "304-676-4552",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "goat"
+  ],
+  "products": [
+    "ground beef",
+    "beef roasts",
+    "brisket",
+    "ground lamb",
+    "lamb stew meat",
+    "ground chevon",
+    "chevon roast",
+    "meat boxes",
+    "monthly and every-other-month meat box subscriptions",
+    "bone broth"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Animals are grass-fed and corn-finished for marbling and flavor.",
+    "source_url": "https://www.fruitmeadowfarms.com/shop-meats/p/monthly-beef-box-subscription"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "csa"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.fruitmeadowfarms.com/shop-meats/p/monthly-beef-box-subscription"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.fruitmeadowfarms.com/shop-meats",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-eastern-panhandle",
+  "resold_note": "Also sells PTF pork products (ground pork, sausage, bacon, bratwurst); the site does not say the farm raises pigs.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Subscription boxes are delivered to the door with delivery scheduled at checkout; the site names no delivery area and no shipping."
+}

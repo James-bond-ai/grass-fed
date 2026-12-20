@@ -1,0 +1,108 @@
+{
+  "id": "wishbone-heritage-farms",
+  "slug": "wishbone-heritage-farms",
+  "farm_name": "Wishbone Heritage Farms",
+  "city": "St. George",
+  "state": "SC",
+  "zip": "29477",
+  "address_public": true,
+  "website": "https://wishbonefarms.com/",
+  "phone": "(843) 823-2000",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "chicken",
+    "pork",
+    "sausage",
+    "bacon",
+    "bone broth",
+    "beef tallow",
+    "eggs",
+    "variety packs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Pasture raised eggs, grass-fed and grass-finished beef, pasture raised chicken, and pasture raised pork",
+    "source_url": "https://wishbonefarms.com/collections/shop"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "ships-regional",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Sea Island Farmers Market, Johns Island (Saturdays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "downtown Charleston",
+      "West Ashley",
+      "James Island",
+      "Johns Island",
+      "North Charleston",
+      "Park Circle",
+      "Hanahan",
+      "Daniel Island",
+      "Mount Pleasant",
+      "Goose Creek",
+      "Ladson",
+      "Summerville",
+      "Ridgeville",
+      "St. George"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "AL",
+      "CT",
+      "DE",
+      "DC",
+      "FL",
+      "GA",
+      "IL",
+      "IN",
+      "KY",
+      "MD",
+      "MA",
+      "MS",
+      "NJ",
+      "NY",
+      "NC",
+      "OH",
+      "PA",
+      "RI",
+      "SC",
+      "TN",
+      "VA",
+      "WV"
+    ],
+    "pickup_locations": [
+      "Coastal Coffee Roasters, Summerville",
+      "Park Circle, North Charleston",
+      "Cooper River Coffee Roasters, Mount Pleasant",
+      "Off Track Ice Cream, Charleston",
+      "Sea Island Farmers Market, Johns Island",
+      "Farm pickup, St. George"
+    ],
+    "source_url": "https://wishbonefarms.com/pages/delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wishbonefarms.com/collections/shop",
+  "data_source": "web-search",
+  "source_url": "https://wishbonefarms.com/",
+  "address": "1070 W Raysor Street",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "44-magnum-farm-and-ranch",
+  "slug": "44-magnum-farm-and-ranch",
+  "farm_name": "44 Magnum Farm & Ranch",
+  "city": "West Mountain",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.44magnummeats.com/",
+  "phone": "(801) 328-2333",
+  "social_urls": [
+    "http://instagram.com/44_magnum_beef"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "lamb"
+  ],
+  "products": [
+    "quarter, half and whole beef shares",
+    "Mangalitsa pork packages",
+    "half and whole pork",
+    "lamb packages",
+    "half and whole lamb",
+    "beef jerky strips"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We graze our cows on mountain pastures during the summer and on dormant hay pasture during the winter.",
+    "source_url": "https://www.44magnummeats.com/our-story"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "most Utah cities (free delivery)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.44magnummeats.com/our-story"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.44magnummeats.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.44magnummeats.com/",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

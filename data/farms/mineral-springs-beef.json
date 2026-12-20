@@ -1,0 +1,50 @@
+{
+  "id": "mineral-springs-beef",
+  "slug": "mineral-springs-beef",
+  "farm_name": "Mineral Springs Beef",
+  "city": "Kanab",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://mineralspringsbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef",
+    "1/8 box",
+    "organ box",
+    "bone box",
+    "ground box",
+    "grilling and meal bundles"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our animals are humanely raised on our Southern Utah ranch, and are grass fed & grain finished.",
+    "source_url": "https://mineralspringsbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://mineralspringsbeef.com/products/quarter-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://mineralspringsbeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://mineralspringsbeef.com/",
+  "notes": "Unpublished 2026-12-20: Contradictory feeding wording. Homepage and About page say the animals are grass fed & grain finished, while the quarter beef and Family Meal Bundle pages say the cows are 100% grass-fed for their entire lives; check which is true before setting the category (kept cautious at grain-finished). Half and whole pork are listed with no statement on who raises the pigs, so pork left out. Delivery: free home delivery or FedEx shipping with no area named, so no shipping channel. Quarter beef page still shows July to September 2026 delivery dates, so confirm current availability.",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "unpublished"
+}

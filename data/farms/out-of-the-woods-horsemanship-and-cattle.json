@@ -1,0 +1,45 @@
+{
+  "id": "out-of-the-woods-horsemanship-and-cattle",
+  "slug": "out-of-the-woods-horsemanship-and-cattle",
+  "farm_name": "Out of the Woods Horsemanship & Cattle",
+  "city": "Estancia",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.outofthewoodshorsemanship.com/cattle",
+  "phone": "505-306-1511",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole and half beef, custom cut, dry-aged"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed and grain finished.",
+    "source_url": "https://www.outofthewoodshorsemanship.com/cattle"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Within 100 mile radius of Albuquerque"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.outofthewoodshorsemanship.com/cattle"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.outofthewoodshorsemanship.com/cattle",
+  "data_source": "web-search",
+  "source_url": "https://www.outofthewoodshorsemanship.com/cattle",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

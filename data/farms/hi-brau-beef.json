@@ -1,0 +1,55 @@
+{
+  "id": "hi-brau-beef",
+  "slug": "hi-brau-beef",
+  "farm_name": "Hi Bräu Beef",
+  "city": "Newberry",
+  "state": "SC",
+  "zip": "29108",
+  "address_public": false,
+  "website": "https://www.hibraubeef.com/",
+  "phone": "803-271-0827",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "bone broth",
+    "bundles",
+    "American Wagyu and Akaushi beef",
+    "dry-aged beef",
+    "bulk beef shares"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "Our grain-finished cattle and swine still roam pastures but get a locally mixed feed for a little extra marbling.",
+    "source_url": "https://www.hibraubeef.com/meat"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Newberry farm, Tuesdays 4 to 6 PM"
+    ],
+    "source_url": "https://www.hibraubeef.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.hibraubeef.com/category/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.hibraubeef.com/",
+  "resold_note": "Also sells pork raised at Nicholson Farms, the farm manager's family farm nearby.",
+  "notes": "Ships by one-day ground to areas roughly east of the Mississippi River (FAQ); the site names no shipping states.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

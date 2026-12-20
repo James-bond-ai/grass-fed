@@ -1,0 +1,52 @@
+{
+  "id": "treaty-rock-farm",
+  "slug": "treaty-rock-farm",
+  "farm_name": "Treaty Rock Farm",
+  "city": "Little Compton",
+  "state": "RI",
+  "zip": "02837",
+  "address_public": false,
+  "website": "https://treatyrockbeef.com/",
+  "phone": "(401) 635-2329",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef and patties",
+    "short ribs",
+    "brisket",
+    "shanks",
+    "organ meats",
+    "monthly beef subscription"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They eat only grass and hay in accordance with their natural ruminant design",
+    "source_url": "https://treatyrockbeef.com/services/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://treatyrockbeef.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://treatyrockbeef.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://treatyrockbeef.com/",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-20: site is frozen at 2010 (copyright 2010, 2010 price list, restaurant list from that era) and names no current way to buy beyond 'Delivery Service Available' and 'Monthly Beef Subscription Available' (contact for details). Owner to confirm the farm still sells beef to the public before publishing."
+}

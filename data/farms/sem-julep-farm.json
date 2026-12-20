@@ -1,0 +1,68 @@
+{
+  "id": "sem-julep-farm",
+  "slug": "sem-julep-farm",
+  "farm_name": "Sem Julep Farm",
+  "city": "Palermo",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.semjulep.com/",
+  "phone": "",
+  "social_urls": [
+    "http://instagram.com/semjulepfarm/",
+    "https://www.facebook.com/profile.php?id=100068744004019"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "half and whole beef",
+    "half and whole pork shares",
+    "whole chickens",
+    "eggs",
+    "raw milk (herd share and membership)",
+    "tallow balm",
+    "soap"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Pasture raised, supplemented with non-gmo grains",
+    "source_url": "https://www.semjulep.com/home-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Williston (weekly)",
+      "Berthold and Minot (every other Thursday)",
+      "Tioga and Ray (every other Thursday)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.semjulep.com/home-1"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.semjulep.com/",
+  "availability": {
+    "status": "available",
+    "note": "Half and whole beef taking 2027 deposits; pork and chicken sold out for the year; raw milk herd share sold out, membership spots limited.",
+    "checked_on": "2026-12-20"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

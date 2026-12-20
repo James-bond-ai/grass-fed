@@ -1,0 +1,59 @@
+{
+  "id": "watson-farms-sc",
+  "slug": "watson-farms-sc",
+  "farm_name": "Watson Farms",
+  "city": "Chester",
+  "state": "SC",
+  "zip": "29706",
+  "address_public": true,
+  "website": "https://watsonfarmsbeef.com/",
+  "phone": "803-581-8926",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "beef bundles",
+    "whole chickens",
+    "chicken cuts",
+    "sausage",
+    "bacon",
+    "pork chops",
+    "quarter pig bundle"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grass-fed and grass-finished beef raised on our family farm.",
+    "source_url": "https://watsonfarmsbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://watsonfarmsbeef.com/ordering-and-delivery/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://watsonfarmsbeef.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://watsonfarmsbeef.com/",
+  "address": "713 Colony Road, Chester, SC 29706",
+  "resold_note": "The online shop also carries items tagged as from partner producers, such as Hickory Nut Gap and Thomas Family Farm.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

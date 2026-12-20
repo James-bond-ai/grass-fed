@@ -1,0 +1,70 @@
+{
+  "id": "bluestone-ranch",
+  "slug": "bluestone-ranch",
+  "farm_name": "Bluestone Ranch",
+  "city": "Sawyer",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.bluestoneranch.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/bluestoneranch/",
+    "https://www.instagram.com/bluestoneranch/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "beef box",
+    "ground beef",
+    "steaks",
+    "organ meats",
+    "soup bones",
+    "quarter beef bundle",
+    "half beef",
+    "pork bundle",
+    "whole pig",
+    "Mangalitsa pork",
+    "bacon",
+    "ground pork",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "That's right, our beef is 100% grass-fed!",
+    "source_url": "https://www.bluestoneranch.com/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "SD",
+      "MN",
+      "NE",
+      "IL",
+      "IA",
+      "MO"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://www.bluestoneranch.com/products-store/pork/shipping/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.bluestoneranch.com/products-store/",
+  "data_source": "web-search",
+  "source_url": "https://www.bluestoneranch.com/",
+  "notes": "Unpublished 2026-12-20: About and animals pages confirmed (Sawyer, ND; beef 100% grass-fed; cattle also get a treat of an organic mix of barley, oats, wheat, flaxseed and molasses; pigs pastured in a forested area on corn and soy free grower feed; hens free-range on organic feed), but store pages name ground beef Grass Fed + Finished, which conflicts with the grain treat. Owner should decide the category. Store, product and shipping pages would not load (robots.txt unreachable), so products, bulk shares, the Speedee shipping states (SD, MN, NE, IL, IA, MO) and local pickup are still unconfirmed from the scout's report.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

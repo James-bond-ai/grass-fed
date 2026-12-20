@@ -1,0 +1,69 @@
+{
+  "id": "sunnyside-up-pastures",
+  "slug": "sunnyside-up-pastures",
+  "farm_name": "Sunnyside Up Pastures",
+  "city": "Centerfield",
+  "state": "UT",
+  "zip": "84622",
+  "address_public": true,
+  "address": "241 W Jensen Ln., Centerfield, UT",
+  "website": "https://supastures.net/",
+  "phone": "801-885-4859",
+  "social_urls": [
+    "https://www.facebook.com/SUPastures",
+    "https://www.instagram.com/supfarms/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "beef by the pound",
+    "bulk beef (eighth, quarter, half, whole)",
+    "bones and organs",
+    "beef sticks",
+    "chicken",
+    "pork",
+    "stew chicken",
+    "tallow",
+    "lard"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and finished",
+    "source_url": "https://supastures.net/products/bulk-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "UT",
+      "AZ",
+      "CA",
+      "CO",
+      "ID",
+      "NV",
+      "NM",
+      "WA",
+      "WY"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://supastures.net/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://supastures.net/collections/product-catalog",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/?p=18868",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

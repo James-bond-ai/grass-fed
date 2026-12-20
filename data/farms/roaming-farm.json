@@ -38,7 +38,7 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://roamingfarm.com/",
-  "notes": "Unpublished 2026-11-29: only the homepage could be read (Highland Beef, Price List and Contact pages are HTTP-only and redirect), so products, prices, how to buy and feeding details are not confirmed beyond one page; read those pages before publishing. Earlier check: Verified 2026-11-29 against the homepage only; Highland Beef, Price List and Contact subpages are HTTP-only and could not be fetched (redirect). Homepage labels the Highland beef Pasture Raised and Pasture Fed with no grass-only or grain wording, sold by the package or cut, farm open by appointment. Next recheck: read Price List for shares and Highland Beef for feeding.",
+  "notes": "Unpublished 2026-11-29: only the homepage could be read (Highland Beef, Price List and Contact pages are HTTP-only and redirect), so products, prices, how to buy and feeding details are not confirmed beyond one page; read those pages before publishing. Earlier check: Verified 2026-11-29 against the homepage only; Highland Beef, Price List and Contact subpages are HTTP-only and could not be fetched (redirect). Homepage labels the Highland beef Pasture Raised and Pasture Fed with no grass-only or grain wording, sold by the package or cut, farm open by appointment. Next recheck: read Price List for shares and Highland Beef for feeding. 2026-12-20: Highland Beef and Price List pages still redirect to HTTP-only URLs and could not be read; homepage fetch returned only the 2026-11-29 stored copy. Unresolved.",
   "listing_status": "unpublished",
   "last_verified_at": "2026-11-29",
   "verification_method": "auto"

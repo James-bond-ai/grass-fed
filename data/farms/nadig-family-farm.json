@@ -1,0 +1,63 @@
+{
+  "id": "nadig-family-farm",
+  "slug": "nadig-family-farm",
+  "farm_name": "Nadig Family Farm",
+  "city": "Nisland",
+  "state": "SD",
+  "zip": "57762",
+  "address_public": true,
+  "address": "19028 Vale Cut Off Rd",
+  "website": "https://www.nadigfamilyfarm.com/",
+  "phone": "(815) 748-3782",
+  "social_urls": [
+    "https://www.facebook.com/NadigFarm/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "dairy-cow"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef",
+    "individual beef cuts",
+    "lamb",
+    "pork",
+    "raw milk herdshares"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Nadig Family Farm raises 100% grass-fed beef in Nisland, South Dakota",
+    "source_url": "https://www.nadigfamilyfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "South Dakota"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Processor pickup",
+      "Black Hills drop-off sites"
+    ],
+    "source_url": "https://www.nadigfamilyfarm.com/shop/grass-fed-beef-1-4th/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "https://www.nadigfamilyfarm.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/south-dakota/nisland/nadig-family-farm-yojhk",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

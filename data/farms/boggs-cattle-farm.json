@@ -1,0 +1,56 @@
+{
+  "id": "boggs-cattle-farm",
+  "slug": "boggs-cattle-farm",
+  "farm_name": "Boggs Cattle Farm",
+  "city": "Pelzer",
+  "state": "SC",
+  "zip": "",
+  "address_public": true,
+  "website": "https://boggscattlefarm.com/",
+  "phone": "(864) 444-7140",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "stew beef",
+    "organ meats",
+    "soup bones",
+    "oxtail",
+    "cooking tallow",
+    "half and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "The difference with grain-finished is that our cattle are grass-fed until 60-90 days prior to butchering.",
+    "source_url": "https://boggscattlefarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Storefront, 1252 Cherokee Rd, Pelzer (Friday 12 to 6, Saturday 9 to 3)"
+    ],
+    "source_url": "https://boggscattlefarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://boggscattlefarm.com/",
+  "address": "1252 Cherokee Rd, Pelzer, SC",
+  "resold_note": "The storefront also sells pork and chicken; the site does not say whether the farm raises them.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

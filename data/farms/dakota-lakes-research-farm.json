@@ -1,0 +1,52 @@
+{
+  "id": "dakota-lakes-research-farm",
+  "slug": "dakota-lakes-research-farm",
+  "farm_name": "Dakota Lakes Research Farm",
+  "city": "Pierre",
+  "state": "SD",
+  "zip": "57501",
+  "address_public": true,
+  "address": "21310 308th Ave.",
+  "website": "https://dakotalakes.com/",
+  "phone": "(605) 224-6357",
+  "social_urls": [
+    "https://www.facebook.com/dakotalakesresearchfarm/",
+    "https://www.instagram.com/dakotalakesresearchfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "We also feed grains produced on our farm, such as peas, milo, and oilseed meal.",
+    "source_url": "https://dakotalakes.com/beef-for-sale/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Butcher pickup (Miller or Hayes, SD)"
+    ],
+    "source_url": "https://dakotalakes.com/beef-for-sale/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://dakotalakes.com/beef-for-sale/",
+  "notes": "Unpublished 2026-12-20: Research farm (research by South Dakota State University, production by the not-for-profit Dakota Lakes Research Farm Corporation); owner must decide whether a research farm fits the listing rules. Beef for sale page (quarters, halves, wholes at $3.25/lb hanging weight, order by phone, pick up at the butcher in Miller or Hayes, SD) was last modified 2024-05-23 and its butcher dates show no year; homepage and news do not mention beef sales (latest news June 2025), so confirm beef is still sold to the public. Cattle graze pastures and crop fields with hay and farm-grown grain, so category percentage.",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "unpublished"
+}

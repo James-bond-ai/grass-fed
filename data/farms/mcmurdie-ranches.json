@@ -1,0 +1,62 @@
+{
+  "id": "mcmurdie-ranches",
+  "slug": "mcmurdie-ranches",
+  "farm_name": "McMurdie Ranches",
+  "city": "Tremonton",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.naturallyraisedbeef.com/",
+  "phone": "435-230-2436",
+  "social_urls": [
+    "https://www.facebook.com/mcmurdienaturallyraisedbeef",
+    "https://www.instagram.com/janamcmurdie/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half, three-quarter and whole beef shares",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "ground beef patties",
+    "beef liver",
+    "tallow"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "For our customers who prefer a grain-finished beef, we offer grain-finished beef to meet these needs.",
+    "source_url": "https://www.naturallyraisedbeef.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within a 100 mile radius of Tremonton"
+    ],
+    "local_radius_miles": 100,
+    "ships_to": [],
+    "pickup_locations": [
+      "Tractor Supply, Perry (Brigham City drop spot, monthly)",
+      "IFA, Ogden (drop spot, monthly)",
+      "Costco, Bountiful (drop spot, monthly)",
+      "Sam's Club, Logan (drop spot, monthly)"
+    ],
+    "source_url": "https://www.naturallyraisedbeef.com/projects-3"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.naturallyraisedbeef.com/shop",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/member-directory/listing/mcmurdie-ranches/",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: contradictory feeding wording. The About page (naturallyraisedbeef.com/about) says grain-finished beef is offered for customers who prefer it (supplemented with grains grown on the ranch), while the home page says \"Our beef is 100% grass-fed and finished beef.\" and the beef share page says \"All of our beef is grass-fed and finished.\" and \"We do not offer grain-finished beef.\" Owner must decide between both and grass-finished; if grass-finished, quote the share page."
+}

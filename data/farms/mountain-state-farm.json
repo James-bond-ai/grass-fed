@@ -1,0 +1,60 @@
+{
+  "id": "mountain-state-farm",
+  "slug": "mountain-state-farm",
+  "farm_name": "Mountain State Farm",
+  "city": "Strange Creek",
+  "state": "WV",
+  "zip": "25063",
+  "address_public": true,
+  "website": "https://mountainstatefarm.com/",
+  "phone": "(304) 644-8941",
+  "social_urls": [
+    "https://www.facebook.com/MountainStateFarm",
+    "https://www.instagram.com/mountainstatefarm/"
+  ],
+  "species": [
+    "bison"
+  ],
+  "products": [
+    "bison steaks",
+    "ground bison",
+    "bison brats",
+    "roasts",
+    "brisket",
+    "organ meats",
+    "bones",
+    "box bundles"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Never Hormones, Artificial Insemination, or GMOs - Always 100% Grass-Fed and Finished",
+    "source_url": "https://mountainstatefarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://mountainstatefarm.com/pages/pick-up-locations"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://mountainstatefarm.com/collections/all",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-mov",
+  "address": "575 Given Lane, Strange Creek, WV 25063",
+  "availability": {
+    "status": "sold-out",
+    "note": "The first 16 of 46 bison products in the online shop were marked sold out.",
+    "checked_on": "2026-12-20"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

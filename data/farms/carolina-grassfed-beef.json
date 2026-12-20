@@ -1,0 +1,54 @@
+{
+  "id": "carolina-grassfed-beef",
+  "slug": "carolina-grassfed-beef",
+  "farm_name": "Carolina Grassfed Beef",
+  "city": "Anderson",
+  "state": "SC",
+  "zip": "",
+  "address_public": true,
+  "website": "https://carolinagrassfedbeef.com/",
+  "phone": "864-844-1621",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "eggs"
+  ],
+  "products": [
+    "half and whole beef",
+    "ground beef",
+    "steaks",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is from grassfed grass-finished animals that never receive grain or grain by-products.",
+    "source_url": "https://carolinagrassfedbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://carolinagrassfedbeef.com/faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://carolinagrassfedbeef.com/prices",
+  "data_source": "web-search",
+  "source_url": "https://carolinagrassfedbeef.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "Half and whole beef waiting list about 18 months out.",
+    "checked_on": "2026-12-20"
+  },
+  "address": "3450 South Carolina 187, Anderson, SC",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

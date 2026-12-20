@@ -1,0 +1,59 @@
+{
+  "id": "jx-ranch-natural-beef",
+  "slug": "jx-ranch-natural-beef",
+  "farm_name": "JX Ranch Natural Beef",
+  "city": "Tucumcari",
+  "state": "NM",
+  "zip": "88401",
+  "address": "6237 State Highway 209, Tucumcari, NM 88401",
+  "address_public": true,
+  "website": "https://leannaturalbeef.com/",
+  "phone": "575-403-6904",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "custom-cut whole, half and quarter beef",
+    "beef packs (10 to 25 lb)",
+    "retail cuts"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed/finished, harvested at a young age and dry-aged for two to three weeks",
+    "source_url": "https://leannaturalbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Roswell",
+      "Edgewood",
+      "Santa Fe",
+      "Las Vegas NM",
+      "Alamogordo"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Fort Sumner Processing, Fort Sumner (custom-cut beef)",
+      "Pickup at the ranch (retail cuts and beef packs)"
+    ],
+    "source_url": "https://leannaturalbeef.com/faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://leannaturalbeef.com/custom-cut-beef/",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: only stored copies of unknown date loaded (homepage still says \"Spring 2024 Sold Out! Fall 2024 now open\"); FAQ says retail cuts and beef packs ship anywhere in the continental U.S. and can be picked up at the ranch, but the 2026-12-07 scout saw a homepage notice that retail cut sales moved to No Bull Prime Meats in Albuquerque. Check the live site: are retail cuts and beef packs still sold and shipped? If not, drop ships-nationwide, farm-pickup and those products and publish with custom-cut beef only."
+}

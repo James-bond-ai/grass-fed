@@ -1,0 +1,63 @@
+{
+  "id": "kitzan-family-farms",
+  "slug": "kitzan-family-farms",
+  "farm_name": "Kitzan Family Farms",
+  "city": "Nisland",
+  "state": "SD",
+  "zip": "57762",
+  "address_public": false,
+  "website": "https://www.kitzanfamilyfarm.com/",
+  "phone": "605-430-8052",
+  "social_urls": [
+    "https://www.facebook.com/KitzanFamilyFarms/"
+  ],
+  "species": [
+    "lamb"
+  ],
+  "products": [
+    "lamb chops",
+    "leg of lamb",
+    "shoulder",
+    "ground lamb",
+    "shanks",
+    "ribs",
+    "stew and kabob meat",
+    "organ meats",
+    "bones",
+    "tallow",
+    "frozen lamb meals",
+    "whole and half lamb",
+    "whole mutton"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "We grass/grain feed our lamb in order to provide it year round.",
+    "source_url": "https://www.kitzanfamilyfarm.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "retail"
+  ],
+  "farmers_markets": [
+    "Black Hills Farmers Market, Rapid City (Saturdays, May to October)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Wall Meats, Rapid City",
+      "Dakota Seafood, Rapid City"
+    ],
+    "source_url": "https://www.kitzanfamilyfarm.com/about"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://blackhillsfarmersmarket.localfoodmarketplace.com/Producer/9527ef1d-8579-452f-8382-a48841d65156",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

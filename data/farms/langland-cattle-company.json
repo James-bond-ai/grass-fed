@@ -1,0 +1,57 @@
+{
+  "id": "langland-cattle-company",
+  "slug": "langland-cattle-company",
+  "farm_name": "Langland Cattle Company",
+  "city": "Bruce",
+  "state": "SD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://langlandcc.com/",
+  "phone": "(605) 695-0204",
+  "social_urls": [
+    "https://www.facebook.com/people/Langland-Cattle-Company/61595492334162/",
+    "https://www.instagram.com/langlandcc/",
+    "https://x.com/tglangland"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef",
+    "tallow skincare"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We sell 100% grass-fed, grass-finished beef by the quarter, half, or whole.",
+    "source_url": "https://langlandcc.com/pages/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Local processor (all beef picked up there)"
+    ],
+    "source_url": "https://langlandcc.com/pages/grass-fed-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://langlandcc.com/pages/grass-fed-beef",
+  "availability": {
+    "status": "waitlist",
+    "note": "Booked 4 to 6 months ahead; taking 2027 reservations by email.",
+    "checked_on": "2026-12-20"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

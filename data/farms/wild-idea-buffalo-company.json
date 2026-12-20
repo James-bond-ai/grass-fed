@@ -1,0 +1,71 @@
+{
+  "id": "wild-idea-buffalo-company",
+  "slug": "wild-idea-buffalo-company",
+  "farm_name": "Wild Idea Buffalo Company",
+  "city": "Hermosa",
+  "state": "SD",
+  "zip": "57744",
+  "address_public": true,
+  "address": "16425 Lower Spring Creek Rd",
+  "website": "https://www.wildideabuffalo.com/",
+  "phone": "(605) 215-1244",
+  "social_urls": [
+    "https://www.facebook.com/WildIdeaBuffaloCo",
+    "https://www.instagram.com/wildideabuffalo",
+    "https://www.youtube.com/@wildideabuffalo"
+  ],
+  "species": [
+    "bison"
+  ],
+  "products": [
+    "ground bison",
+    "burgers",
+    "steaks",
+    "roasts",
+    "ribs",
+    "stew meat",
+    "hot dogs",
+    "sausages",
+    "jerky",
+    "organ meats",
+    "bundles",
+    "pet food"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and finished, prairie-harvested buffalo",
+    "source_url": "https://wildideabuffalo.com/collections/all-products"
+  },
+  "certifications": [
+    {
+      "body": "CCOF Certification Services, LLC",
+      "program": "usda-organic",
+      "cert_id": "5561007469",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Cheyenne River Buffalo Ranch LLC\" (Hermosa, SD), livestock certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-20"
+    }
+  ],
+  "sales_channels": [
+    "ships-nationwide",
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://wildideabuffalo.com/pages/shipping-information"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wildideabuffalo.com/collections/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.travelsouthdakota.com/rapid-city/wild-idea-buffalo-co",
+  "notes": "Unpublished 2026-12-20: Owner should check whether the bison sold come only from the family's Cheyenne River Ranch herd or also from partner ranchers and Indigenous community herds (the scout found partner wording; the about page could not be fetched today, PROVENANCE_REQUIRED). Shipping page confirms nationwide shipping with a $100 minimum; store locator for retail stores not read.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

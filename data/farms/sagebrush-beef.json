@@ -1,0 +1,60 @@
+{
+  "id": "sagebrush-beef",
+  "slug": "sagebrush-beef",
+  "farm_name": "Sagebrush Beef",
+  "city": "Douglas",
+  "state": "WY",
+  "zip": "82633",
+  "address_public": true,
+  "address": "1003 Dull Center Rd, Douglas, WY 82633",
+  "website": "https://www.sagebrushbeef.com/",
+  "phone": "307-351-7694",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef and patties",
+    "ribs",
+    "brisket",
+    "stew meat",
+    "summer sausage",
+    "organs",
+    "soup bones",
+    "bundles",
+    "quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We have Wyoming grassfed grass finished beef available at several retail locations.",
+    "source_url": "https://www.sagebrushbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Laramie, WY",
+      "Cheyenne, WY",
+      "Ft. Collins, CO and points south of Cheyenne"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.sagebrushbeef.com/delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.sagebrushbeef.com/",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

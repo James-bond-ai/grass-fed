@@ -1,0 +1,54 @@
+{
+  "id": "wilson-beef",
+  "slug": "wilson-beef",
+  "farm_name": "Wilson Beef",
+  "city": "Carrizozo",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.wilsonbeefnm.com/",
+  "phone": "575-430-8141",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "short ribs",
+    "stew meat",
+    "organ meats and bones",
+    "whole, half and quarter beef"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cows spend the majority of their lives happily grazing in wide open pastures and are finished on a grain diet",
+    "source_url": "https://www.wilsonbeefnm.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.wilsonbeefnm.com/package-deals"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.wilsonbeefnm.com/beef-portions",
+  "data_source": "web-search",
+  "source_url": "https://nmbeef.com/local-beef-directory",
+  "availability": {
+    "status": "waitlist",
+    "note": "Few cuts left for 2026; whole, half and quarter beef orders taken for spring 2027.",
+    "checked_on": "2026-12-20"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

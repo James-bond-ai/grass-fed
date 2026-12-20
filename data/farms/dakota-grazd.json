@@ -1,0 +1,52 @@
+{
+  "id": "dakota-grazd",
+  "slug": "dakota-grazd",
+  "farm_name": "Dakota Graz'd",
+  "city": "Alexander",
+  "state": "ND",
+  "zip": "58831",
+  "address_public": false,
+  "website": "https://www.dakotagrazd.com/",
+  "phone": "701-770-4139",
+  "social_urls": [
+    "https://www.facebook.com/dakotagrazd",
+    "https://www.instagram.com/dakotagrazd/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "half and whole beef (deposit)",
+    "quarter beef bundle",
+    "eighth beef bundle",
+    "ground beef bundles (30 and 50 lb)",
+    "retail cuts"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "our cattle are born on grass . raised on grass . finished on grass",
+    "source_url": "https://www.dakotagrazd.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.dakotagrazd.com/new-page-1"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.dakotagrazd.com/new-products",
+  "data_source": "state-program",
+  "source_url": "https://www.prideofdakota.nd.gov/companies/profile/dakotagrazd",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

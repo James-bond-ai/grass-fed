@@ -1,0 +1,66 @@
+{
+  "id": "christiansens-family-farm",
+  "slug": "christiansens-family-farm",
+  "farm_name": "Christiansen's Family Farm",
+  "city": "Fairfield",
+  "state": "UT",
+  "zip": "84013",
+  "address_public": true,
+  "address": "59 North 200 East, Fairfield, UT",
+  "website": "https://christiansenfarm.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/ChristiansensFamilyFarm/",
+    "https://www.instagram.com/christiansensfamilyfarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "lamb"
+  ],
+  "products": [
+    "beef cuts",
+    "whole, half and quarter beef",
+    "beef bundles",
+    "Berkshire cross pork",
+    "whole and half hogs",
+    "bacon",
+    "lamb",
+    "whole and half lamb"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Our Cattle are mostly grass fed and given extra hay, alfalfa and barley.",
+    "source_url": "https://christiansenfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Utah County and Salt Lake County monthly drop sites"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Springville Meat, Springville",
+      "Lindon Home Depot, Lindon",
+      "Lehi Cabela's parking lot, Lehi",
+      "Walmart, South Jordan",
+      "Intermountain Centre I, South Salt Lake"
+    ],
+    "source_url": "https://christiansenfarm.com/contact-schedule/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/QO7BQ/all",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/?p=3604",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

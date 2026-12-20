@@ -1,0 +1,52 @@
+{
+  "id": "big-horn-mountain-farms",
+  "slug": "big-horn-mountain-farms",
+  "farm_name": "Big Horn Mountain Farms",
+  "city": "Buffalo",
+  "state": "WY",
+  "zip": "82834",
+  "address_public": true,
+  "address": "680 French Creek Rd., Buffalo, WY 82834",
+  "website": "https://www.bighornmountainfarms.com/",
+  "phone": "307-217-9119",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "Wagyu-Angus beef cuts",
+    "beef bundles and gift boxes",
+    "pork cuts",
+    "quarter, half and whole beef",
+    "half and whole hogs"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "Bulk beef customers may choose either non-GMO grain-finished or 100% grass-finished beef.",
+    "source_url": "https://www.bighornmountainfarms.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://www.bighornmountainfarms.com/shipping-and-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.bighornmountainfarms.com/bulk-beef-pork-reservations",
+  "data_source": "web-search",
+  "source_url": "https://wyomingmeat.com/ranches/",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

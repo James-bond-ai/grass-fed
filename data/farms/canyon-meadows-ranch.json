@@ -1,0 +1,58 @@
+{
+  "id": "canyon-meadows-ranch",
+  "slug": "canyon-meadows-ranch",
+  "farm_name": "Canyon Meadows Ranch",
+  "city": "Altamont",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.cmrbeef.com/",
+  "phone": "435-823-3253",
+  "social_urls": [
+    "http://Facebook.com/CanyonMeadowsRanch",
+    "http://instagram.com/canyonmeadowsranch"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "quarter, half and whole beef",
+    "jerky",
+    "patties",
+    "bratwurst"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is grass fed from start to finish.",
+    "source_url": "https://www.cmrbeef.com/grassfedbeef/information"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "online-order",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Park City Farmers Market (Wednesdays, June to October)",
+    "Downtown Salt Lake City Farmers Market, Pioneer Park (Saturdays, June to October)",
+    "Wasatch Front Farmers Market, Wheeler Farm (Sundays, June to October)",
+    "Winter Farmers Market at The Leonardo, Salt Lake City (Saturdays, November to April)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.cmrbeef.com/grassfedbeef/retail-restaurants"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://canyon-meadows-ranch.localline.ca",
+  "data_source": "state-program",
+  "source_url": "https://utahsown.org/?p=8740",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

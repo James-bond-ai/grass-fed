@@ -1,0 +1,72 @@
+{
+  "id": "utah-natural-meat",
+  "slug": "utah-natural-meat",
+  "farm_name": "Utah Natural Meat",
+  "city": "West Jordan",
+  "state": "UT",
+  "zip": "84081",
+  "address_public": true,
+  "address": "7400 South 5600 West, West Jordan, UT",
+  "website": "https://www.utahnaturalmeat.com/",
+  "phone": "801-896-3276",
+  "social_urls": [
+    "https://www.facebook.com/utahnaturalmeat",
+    "https://www.youtube.com/user/UtahNaturalMeat",
+    "https://www.instagram.com/utahnaturalmeatandmilk"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "pork",
+    "pastured chicken",
+    "turkey",
+    "eggs",
+    "offal",
+    "tallow and lard",
+    "raw milk",
+    "raw cream",
+    "raw butter",
+    "raw ice cream",
+    "beef, pork and lamb shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef and lamb are raised on grass and forage from start to finish",
+    "source_url": "https://www.utahnaturalmeat.com/home-1"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.utahnaturalmeat.com/delivery"
+  },
+  "dairy_products": [
+    "raw-milk",
+    "cream",
+    "butter",
+    "ice-cream"
+  ],
+  "ordering_url": "https://www.utahnaturalmeat.com/bulk-orders",
+  "data_source": "web-search",
+  "source_url": "https://www.utahnaturalmeat.com/",
+  "resold_note": "Also sells wild Alaskan salmon and goods such as bread, honey and kombucha from other producers.",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

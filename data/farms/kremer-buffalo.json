@@ -1,0 +1,55 @@
+{
+  "id": "kremer-buffalo",
+  "slug": "kremer-buffalo",
+  "farm_name": "Kremer Buffalo",
+  "city": "Keystone",
+  "state": "SD",
+  "zip": "57751",
+  "address_public": true,
+  "address": "24704 Iron Mountain Rd, Keystone, SD 57751",
+  "website": "https://kremerbuffalo.com/",
+  "phone": "(605) 431-0057",
+  "social_urls": [
+    "https://www.facebook.com/KremerBuffaloCompany",
+    "https://www.instagram.com/kremerbuffalo/",
+    "https://www.youtube.com/channel/UCNZ3csMONzBDnhOk8kLvJXw"
+  ],
+  "species": [
+    "bison"
+  ],
+  "products": [
+    "ground bison",
+    "bison burgers",
+    "steaks",
+    "roasts",
+    "ribs",
+    "stew meat",
+    "sausages",
+    "quarters, halves and whole carcasses"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "our buffalo are strictly 100% grass-fed and grass-finished, as well as antibiotic and hormone free.",
+    "source_url": "https://kremerbuffalo.com/meats-merch/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://kremerbuffalo.com/meats-merch/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://kremerbuffalo.com/meats-merch/",
+  "data_source": "web-search",
+  "source_url": "https://thebuffalowoolco.com/blogs/ranches/kremer-buffalo-llc-keystone-sd",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

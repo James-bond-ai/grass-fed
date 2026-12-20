@@ -1,0 +1,61 @@
+{
+  "id": "riffle-farms",
+  "slug": "riffle-farms",
+  "farm_name": "Riffle Farms",
+  "city": "Terra Alta",
+  "state": "WV",
+  "zip": "26764",
+  "address_public": true,
+  "address": "5160 Saltlick Rd, Terra Alta, WV 26764",
+  "website": "https://www.rifflefarms.com/",
+  "phone": "304-519-4588",
+  "social_urls": [
+    "https://www.instagram.com/rifflefarmsbiso",
+    "https://www.facebook.com/rifflefarmsbison",
+    "https://www.youtube.com/c/countryroadscowgirl"
+  ],
+  "species": [
+    "bison"
+  ],
+  "products": [
+    "bison steaks",
+    "ground bison",
+    "burger patties",
+    "bratwurst",
+    "hot dogs",
+    "snack sticks"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Riffle Farms raises grass-fed and finished bison tucked in the hills of Preston County, where the grasses are cool and the snow is heavy.",
+    "source_url": "https://www.rifflefarms.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "East Beach Farmers Market, Norfolk, VA (Saturdays)",
+    "Oozelfinch Harvest Market, Hampton, VA (Sundays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Riffle Farms Market & Co-op, 4301 Pleasant Ave, Norfolk, VA"
+    ],
+    "source_url": "https://www.rifflefarms.com/contact"
+  },
+  "dairy_products": [],
+  "ordering_url": "http://riffle-farms-store.square.site/",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nc",
+  "resold_note": "Also sells grass-finished beef from Bradley Farm, chicken from Winnow Glen Farm, turkey from Goffle Road Poultry and duck from a farm in New York.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "fifth-season-farms",
+  "slug": "fifth-season-farms",
+  "farm_name": "Fifth Season Farms",
+  "city": "Nallen",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.fifthseasonfarms.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/fifthseasonfarmswv/",
+    "https://www.instagram.com/fifthseasonfarmswv/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "grass fed ground beef",
+    "beef organs",
+    "whole and half beef shares",
+    "pork",
+    "whole chicken",
+    "turkey",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Allowing the cows to forage on an all grass fed diet results in an omega 6-3 ratio of 3:1",
+    "source_url": "https://www.fifthseasonfarms.com/product/beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Lookout",
+      "Summersville",
+      "Ansted",
+      "Beckley",
+      "Oak Hill",
+      "Fayetteville",
+      "Charleston",
+      "Huntington",
+      "Lewisburg"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.fifthseasonfarms.com/faqs/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.fifthseasonfarms.com/shop/",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nrgv",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "beaver-brook-ranch",
+  "slug": "beaver-brook-ranch",
+  "farm_name": "Beaver Brook Ranch",
+  "city": "Hope",
+  "state": "NJ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://beaverbrookranch.com/",
+  "phone": "(908) 509-7102",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef shares (eighth, quarter, half, full)",
+    "dry-aged beef cuts",
+    "ground beef and blends",
+    "snack sticks and jerky",
+    "pork shares and cuts",
+    "sausage",
+    "pastured chickens",
+    "pasture-raised turkeys",
+    "pasture-raised eggs",
+    "tallow products"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "All of our steers and cows are 100% Grass Fed & Finished.",
+    "source_url": "https://beaverbrookranch.com/about-our-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://beaverbrookranch.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://beaverbrookranch.com/shop-now/",
+  "data_source": "web-search",
+  "source_url": "https://beaverbrookranch.com/",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

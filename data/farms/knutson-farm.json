@@ -1,0 +1,48 @@
+{
+  "id": "knutson-farm",
+  "slug": "knutson-farm",
+  "farm_name": "Knutson Farm",
+  "city": "Volga",
+  "state": "SD",
+  "zip": "57071",
+  "address_public": true,
+  "address": "45915 210th St.",
+  "website": "https://knutsonfarm.com/",
+  "phone": "(605) 627-9400",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our herd is exclusively grass-fed from conception to finish.",
+    "source_url": "https://knutsonfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Hudson Meats, Hudson (processor)"
+    ],
+    "source_url": "https://knutsonfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/south-dakota/volga/knutson-farm-brdlm",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "dakota-bluffs",
+  "slug": "dakota-bluffs",
+  "farm_name": "Dakota Bluffs",
+  "city": "Platte",
+  "state": "SD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.dakotabluffs.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=100089346631959",
+    "https://www.instagram.com/dakotabluffsfarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "bundles",
+    "sampler box",
+    "eighth beef",
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass-finished, meaning our cattle eat only grass and forage their entire lives.",
+    "source_url": "https://www.dakotabluffs.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "ships-nationwide",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://www.dakotabluffs.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.dakotabluffs.com/collections/bulk-beef",
+  "data_source": "web-search",
+  "source_url": "https://www.dakotabluffs.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

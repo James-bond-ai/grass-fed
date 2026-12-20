@@ -1,0 +1,58 @@
+{
+  "id": "dx-beef",
+  "slug": "dx-beef",
+  "farm_name": "DX Beef",
+  "city": "Gettysburg",
+  "state": "SD",
+  "zip": "57442",
+  "address_public": true,
+  "address": "16736 BIA Route 8, Gettysburg, SD 57442",
+  "website": "https://dxbeef.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/mydxbeef/",
+    "https://www.instagram.com/mydxbeef/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "short ribs",
+    "brisket",
+    "oxtail",
+    "organ meats",
+    "1/8, 1/4, 1/2 and whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Use grain as a feedstuff for animal",
+    "source_url": "https://dxbeef.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [
+    "Black Hills Farmers Market, Rapid City"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://dxbeef.com/products/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/dxbeef/all",
+  "data_source": "web-search",
+  "source_url": "https://dxbeef.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

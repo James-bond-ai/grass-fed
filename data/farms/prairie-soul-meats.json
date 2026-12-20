@@ -1,0 +1,54 @@
+{
+  "id": "prairie-soul-meats",
+  "slug": "prairie-soul-meats",
+  "farm_name": "Prairie Soul Meats by Sand Ranch",
+  "city": "Ashley",
+  "state": "ND",
+  "zip": "58413",
+  "address_public": true,
+  "address": "10064 66th Ave SE, Ashley, ND 58413",
+  "website": "https://sandranch-prairiesoulmeats.com/",
+  "phone": "701-535-1052",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "ground beef bundles",
+    "eighth beef bundle",
+    "quarter beef bundle",
+    "half beef bundle",
+    "beef hot dogs",
+    "summer sausage",
+    "beef sticks",
+    "beef jerky"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-fed and Grass-finished",
+    "source_url": "https://sandranch-prairiesoulmeats.com/about-our-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sandranch-prairiesoulmeats.com/store",
+  "data_source": "state-program",
+  "source_url": "https://www.prideofdakota.nd.gov/companies/profile/prairiesoul",
+  "resold_note": "The store also lists Desa's Pastured Pork and seasonal grass-fed lamb that the site does not say the ranch raises.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

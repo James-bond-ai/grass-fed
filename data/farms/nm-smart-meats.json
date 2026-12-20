@@ -1,0 +1,44 @@
+{
+  "id": "nm-smart-meats",
+  "slug": "nm-smart-meats",
+  "farm_name": "NM Smart Meats",
+  "city": "Edgewood",
+  "state": "NM",
+  "zip": "87015",
+  "address_public": false,
+  "website": "https://www.nmsmartmeats.com/",
+  "phone": "505-553-2366",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole and half beef (halves can be split as quarters)"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We raise all natural, antibiotic free, hormone free, grass fed beef for you and your family.",
+    "source_url": "https://www.nmsmartmeats.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.nmsmartmeats.com/pricing"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.nmsmartmeats.com/contact",
+  "data_source": "web-search",
+  "source_url": "https://www.nmsmartmeats.com/",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: about page says the steers come from a local ranch in Claunch, NM and are bought as yearlings to finish on grass pasture at the company ranch in the Estancia Valley, so calves are not born on the farm (same policy question as All Grass Farms). Owner to decide. Also confirm pickup place (pricing page names Jaramillo Custom Meats, Los Lunas, but fees from Western Way Meats) and whether the business is still active (newest dated content is December 2022)."
+}

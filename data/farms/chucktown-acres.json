@@ -1,0 +1,78 @@
+{
+  "id": "chucktown-acres",
+  "slug": "chucktown-acres",
+  "farm_name": "Chucktown Acres",
+  "city": "McClellanville",
+  "state": "SC",
+  "zip": "29458",
+  "address_public": false,
+  "website": "https://chucktownacres.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "quarter, half and whole beef shares",
+    "beef cuts",
+    "forested pork",
+    "pastured chicken",
+    "pasture-raised eggs",
+    "bone broth",
+    "tallow",
+    "lard",
+    "produce"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass-fed and grass-finished on regenerative pasture right here in McClellanville",
+    "source_url": "https://chucktownacres.com/grass-fed-beef-pasture-raised-pork-charleston-sc/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farmers-market",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "South Mount Pleasant market (Tuesdays, April to September)",
+    "Hampton Park market (Wednesdays)",
+    "North Mount Pleasant first-Saturday market"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "McClellanville to Downtown Charleston",
+      "Awendaw",
+      "Mount Pleasant",
+      "Isle of Palms",
+      "Sullivan's Island",
+      "Daniel Island",
+      "Summerville",
+      "Goose Creek",
+      "Hanahan",
+      "Park Circle",
+      "West Ashley",
+      "James Island"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Local Jo's Natural Foods, 1440 Ben Sawyer Blvd, Mount Pleasant",
+      "Maddex Mercantile, 716 South Shelmore, Mount Pleasant (Wednesdays 12 to 2:30)"
+    ],
+    "source_url": "https://chucktownacres.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/chucktownacres/all",
+  "data_source": "web-search",
+  "source_url": "https://chucktownacres.com/",
+  "resold_note": "Also sells raw honey from an Edisto Island beekeeper, and the farm store offers bread and raw milk on Fridays that the site does not say come from the farm.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lowcountry-family-farms",
+  "slug": "lowcountry-family-farms",
+  "farm_name": "Lowcountry Family Farms",
+  "city": "Beaufort",
+  "state": "SC",
+  "zip": "",
+  "address_public": false,
+  "website": "https://lowcountryfamilyfarms.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter, half and whole beef shares",
+    "Black Angus beef cuts",
+    "dry aged ground beef",
+    "beef subscription boxes",
+    "tallow balm"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our beef is inspected, grass-fed, and grain-finished on pasture",
+    "source_url": "https://lowcountryfamilyfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "the Lowcountry (home delivery by zip code at checkout)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Pickup at the farm's listed upcoming events"
+    ],
+    "source_url": "https://lowcountryfamilyfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lowcountryfamilyfarms.com/collections/frontpage",
+  "data_source": "web-search",
+  "source_url": "https://lowcountryfamilyfarms.com/",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: about page says the herd begins \"with hand-selected cattle from top local producers\" before a grazing and feeding program on the farm, so the cattle are bought in rather than born there; owner to decide whether that counts as raising its own animals. Eggs and farm store items of unstated origin left out; shipping \"coming soon\"."
+}

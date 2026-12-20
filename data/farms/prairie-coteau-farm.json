@@ -1,0 +1,62 @@
+{
+  "id": "prairie-coteau-farm",
+  "slug": "prairie-coteau-farm",
+  "farm_name": "Prairie Coteau Farm",
+  "city": "Astoria",
+  "state": "SD",
+  "zip": "57213",
+  "address_public": true,
+  "address": "19079 487th Ave",
+  "website": "https://prairiegarlic.com/",
+  "phone": "(605) 695-1305",
+  "social_urls": [
+    "https://www.facebook.com/prairiecoteaufarm/",
+    "https://www.instagram.com/prairiecoteaufarm/"
+  ],
+  "species": [
+    "lamb"
+  ],
+  "products": [
+    "lamb cuts",
+    "lamb bundles",
+    "whole lamb",
+    "half lamb",
+    "sheepskins",
+    "fleece and yarn",
+    "garlic"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our lambs are never fed grain, but graze a diverse mix of grasses and legumes throughout the growing season",
+    "source_url": "https://prairiegarlic.com/products/"
+  },
+  "certifications": [
+    {
+      "body": "Midwest Organic Services Association, Inc.",
+      "program": "usda-organic-pasture",
+      "cert_id": "9950004008",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Prairie Coteau Farm\" (Astoria, SD), pasture or hay certified; livestock not certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-20"
+    }
+  ],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/prairiegarlic/all",
+  "data_source": "web-search",
+  "source_url": "https://dakotafresh.localfoodmarketplace.com/Producer/497a59f1-5d77-4100-b532-5e6cb2a23147",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

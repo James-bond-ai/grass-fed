@@ -1,0 +1,59 @@
+{
+  "id": "dollinger-farm",
+  "slug": "dollinger-farm",
+  "farm_name": "Dollinger Farm",
+  "city": "Rio",
+  "state": "WV",
+  "zip": "26755",
+  "address_public": true,
+  "address": "1652 Briar Lick Road, Rio, WV 26755",
+  "website": "https://www.dollingerfarmwv.com/",
+  "phone": "304-266-1136",
+  "social_urls": [
+    "https://www.instagram.com/dollingerfarmwv/",
+    "https://www.facebook.com/DollingerFarmWV"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef cuts",
+    "pork cuts",
+    "half and quarter beef",
+    "whole broiler chickens",
+    "Thanksgiving turkeys",
+    "chicken eggs",
+    "duck eggs",
+    "turkey eggs"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle and hogs at Dollinger Farm enjoy open spaces and are raised in small numbers, primarily on a diet of grass and finished with grain, without any added hormones or antibiotics.",
+    "source_url": "https://www.dollingerfarmwv.com/products"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.dollingerfarmwv.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-ep",
+  "resold_note": "Also sells local maple, clover and wildflower honey.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "wild-west-cattle-ranch",
+  "slug": "wild-west-cattle-ranch",
+  "farm_name": "Wild West Cattle Ranch",
+  "city": "Mt. Pleasant",
+  "state": "UT",
+  "zip": "84647",
+  "address_public": true,
+  "address": "1042 N Pasture Rd, Mt. Pleasant, UT 84647",
+  "website": "https://wildwestcattleranch.com/",
+  "phone": "(801) 231-8303",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "ground beef and burgers",
+    "roasts and brisket",
+    "curated boxes",
+    "cow shares",
+    "Ranch Club subscription"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "No grain, ever. Pure pasture to the very end.",
+    "source_url": "https://wildwestcattleranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order",
+    "ships-nationwide",
+    "csa"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://wildwestcattleranch.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wildwestcattleranch.com/shop.html",
+  "data_source": "web-search",
+  "source_url": "https://wildwestcattleranch.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

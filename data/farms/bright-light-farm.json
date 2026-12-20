@@ -1,0 +1,52 @@
+{
+  "id": "bright-light-farm",
+  "slug": "bright-light-farm",
+  "farm_name": "Bright Light Farm",
+  "city": "Marietta",
+  "state": "SC",
+  "zip": "",
+  "address_public": false,
+  "website": "https://brightlightfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "whole hog",
+    "bulk pork",
+    "bacon",
+    "sausage",
+    "pork cuts",
+    "organ meat",
+    "lard and fatback",
+    "eggs (15-dozen boxes)"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "That's because we move our chickens to fresh pasture regularly, so that they can feast on grasses, bugs, worms and more.",
+    "source_url": "https://brightlightfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://brightlightfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://brightlightfarm.com/",
+  "data_source": "web-search",
+  "source_url": "https://brightlightfarm.com/",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

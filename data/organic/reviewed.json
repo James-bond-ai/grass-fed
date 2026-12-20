@@ -17,6 +17,11 @@
    "date": "2026-10-26",
    "snapshot": "2026-10-01"
   },
+  "ballerina-farm": {
+   "decision": "no",
+   "date": "2026-12-20",
+   "snapshot": "2026-11-01"
+  },
   "barr-farms": {
    "decision": "no",
    "date": "2026-11-22",
@@ -36,6 +41,11 @@
    "decision": "no",
    "date": "2026-10-26",
    "snapshot": "2026-10-01"
+  },
+  "black-hills-beef": {
+   "decision": "no",
+   "date": "2026-12-20",
+   "snapshot": "2026-11-01"
   },
   "blackwater-pastures": {
    "decision": "no",
@@ -345,6 +355,11 @@
    "date": "2026-10-26",
    "snapshot": "2026-10-01"
   },
+  "rocky-mountain-farmstead": {
+   "decision": "no",
+   "date": "2026-12-20",
+   "snapshot": "2026-11-01"
+  },
   "rocky-river-farms": {
    "decision": "no",
    "date": "2026-10-26",
@@ -411,6 +426,11 @@
    "decision": "no",
    "date": "2026-10-26",
    "snapshot": "2026-10-01"
+  },
+  "utah-natural-meat": {
+   "decision": "no",
+   "date": "2026-12-20",
+   "snapshot": "2026-11-01"
   },
   "valley-ridge-farms": {
    "decision": "no",

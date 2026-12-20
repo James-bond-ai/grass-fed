@@ -1,0 +1,58 @@
+{
+  "id": "black-hills-beef",
+  "slug": "black-hills-beef",
+  "farm_name": "Black Hills Beef",
+  "city": "Spearfish",
+  "state": "SD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.blackhillsbeef.com/",
+  "phone": "605-645-4776",
+  "social_urls": [
+    "https://facebook.com/blackhillsbeef",
+    "https://twitter.com/blackhillsbeef",
+    "https://instagram.com/blackhillsbeef"
+  ],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "beef bundles (25 to 400 lbs)",
+    "quarter, half and whole beef",
+    "American Wagyu cross beef",
+    "restaurant primals",
+    "pastured pork"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our grass-fed beef comes from cattle that live on open range 24/7, from birth to market.",
+    "source_url": "https://www.blackhillsbeef.com/american-wagyu-grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": 300,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.blackhillsbeef.com/frequently-asked-questions/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.grassfedjunction.com/directory/south-dakota/spearfish/black-hills-beef-51rg5",
+  "availability": {
+    "status": "sold-out",
+    "note": "Sold out for 2026; taking orders for 2027.",
+    "checked_on": "2026-12-20"
+  },
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

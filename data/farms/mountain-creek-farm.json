@@ -1,0 +1,52 @@
+{
+  "id": "mountain-creek-farm",
+  "slug": "mountain-creek-farm",
+  "farm_name": "Mountain Creek Farm",
+  "city": "Anderson",
+  "state": "SC",
+  "zip": "29626",
+  "address_public": false,
+  "website": "https://www.mountaincreekfarmsc.com/",
+  "phone": "478-731-7566",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "poultry"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "whole broiler chickens"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef and lamb are on 100% forage, and never receive any grain.",
+    "source_url": "https://www.mountaincreekfarmsc.com/about-the-farm"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "anywhere within 1 hour of the farm (orders over 50 lbs)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.mountaincreekfarmsc.com/shipping-and-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.mountaincreekfarmsc.com/category/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.mountaincreekfarmsc.com/",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: beef and lamb are described as 100% grass-fed and finished, but the online shop lists only whole broiler chicken (out of stock) and the site gives no way to buy beef or lamb or say when they are available; footer is 2024. Check that the farm still sells beef and lamb to the public before publishing."
+}

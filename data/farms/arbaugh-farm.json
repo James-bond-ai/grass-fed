@@ -1,0 +1,53 @@
+{
+  "id": "arbaugh-farm",
+  "slug": "arbaugh-farm",
+  "farm_name": "Arbaugh Farm",
+  "city": "Asbury",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://arbaughfarm.com/",
+  "phone": "304-645-6216",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "brisket",
+    "stew meat",
+    "kabobs",
+    "shanks",
+    "ground beef",
+    "eighth, quarter, half and whole beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Grass fed cattle take a bit longer to grow into slaughter weight.",
+    "source_url": "https://arbaughfarm.com/pages/about-arbaugh-farm"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Within about 50 miles of the farm"
+    ],
+    "local_radius_miles": 50,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://arbaughfarm.com/pages/grass-fed-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://agriculture.wv.gov/wvg-directory-2025-nrgv",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}

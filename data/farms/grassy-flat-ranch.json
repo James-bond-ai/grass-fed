@@ -1,0 +1,56 @@
+{
+  "id": "grassy-flat-ranch",
+  "slug": "grassy-flat-ranch",
+  "farm_name": "Grassy Flat Ranch",
+  "city": "St. George",
+  "state": "UT",
+  "zip": "",
+  "address_public": false,
+  "website": "https://grassyflatranch.com/",
+  "phone": "435-414-4354",
+  "social_urls": [
+    "https://www.facebook.com/grassyflatranch",
+    "https://www.instagram.com/grassyflatranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "brisket",
+    "roasts",
+    "tri-tip",
+    "skirt steak",
+    "ground beef patties",
+    "prime rib roast",
+    "steaks",
+    "bones"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our animals eat grass their entire lives all the way through finishing.",
+    "source_url": "https://grassyflatranch.com/pages/what-is-grass-finished"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Bluff Street Smiths, 20 N. Bluff St., St. George (scheduled pickup dates)"
+    ],
+    "source_url": "https://grassyflatranch.com/pages/pickup-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://grassyflatranch.com/collections/meats",
+  "data_source": "web-search",
+  "source_url": "https://grassyflatranch.com/",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto",
+  "notes": "Unpublished 2026-12-20: confirm the ranch still sells beef to the public. Site banner reads \"FINAL BIG BEEF SALE\", the only beef-shares item is a sold-out roast, many cuts are sold out, and the pickup page lists no dates after November 3, 2026 (Bluff Street Smiths, St. George). Feeding wording confirmed grass-finished; orders are pickup only, no shipping. A 1/2 beef share product page exists with no price, so bulk_shares left false."
+}

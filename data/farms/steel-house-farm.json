@@ -1,0 +1,64 @@
+{
+  "id": "steel-house-farm",
+  "slug": "steel-house-farm",
+  "farm_name": "Steel House Farm",
+  "city": "Gerrardstown",
+  "state": "WV",
+  "zip": "25420",
+  "address_public": true,
+  "address": "400 National Fruit Road, Gerrardstown, WV 25420",
+  "website": "https://www.steelhousefarm.com/",
+  "phone": "304-582-5707",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "pork",
+    "sausage",
+    "whole chicken",
+    "eggs",
+    "pork halves and wholes"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our Cattle live out on pasture all year round.  Never fed grain or given antibiotics or hormones.",
+    "source_url": "https://www.steelhousefarm.com/dana-buckley"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Berkeley Springs Farmers Market, Berkeley Springs (Sundays 10 AM to 2 PM, April to November)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "downtown Martinsburg",
+      "Charles Town"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Bushel & Peck Market, Charles Town",
+      "Community Garden Market, Shepherdstown"
+    ],
+    "source_url": "https://www.steelhousefarm.com/where-to-get-it"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://extension.wvu.edu/files/d/8990f1f9-47ca-4c90-85f5-4bf64e4ec89f/eastern-panhandle-farm-guide.pdf",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-20",
+  "verification_method": "auto"
+}
