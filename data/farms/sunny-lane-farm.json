@@ -22,7 +22,8 @@
     "beef cuts, brats, hot dogs and summer sausage",
     "lamb cuts",
     "pork cuts, sausage and bacon",
-    "whole and cut-up chicken"
+    "whole and cut-up chicken",
+    "whole, half and quarter animals"
   ],
   "feeding_claim": {
     "category": "grass-finished",
@@ -39,7 +40,7 @@
     "Webb City Farmers Market",
     "Nevada Vernon County Farmers Market"
   ],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
@@ -53,8 +54,8 @@
   "ordering_url": "https://sunnylanefarm.grazecart.com/store",
   "data_source": "web-search",
   "source_url": "https://sunnylanefarm.grazecart.com/about-our-farm",
-  "notes": "Online orders are collected at pickup points; the Webb City location showed no scheduled dates on 2026-11-08. Also sold at several area health food stores. Pork and chicken get non-GMO feed from a local feed store.",
+  "notes": "Online orders are collected at pickup points; the Webb City location showed no scheduled dates on 2026-11-08. Also sold at several area health food stores. Pork and chicken get non-GMO feed from a local feed store. Pigs are bought as 30 lb feeder pigs from a local farmer and raised on the farm.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-21",
   "verification_method": "auto"
 }

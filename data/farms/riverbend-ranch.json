@@ -25,7 +25,7 @@
   "feeding_claim": {
     "category": "grass-finished",
     "verbatim": "grass-fed and finished beef",
-    "source_url": "https://www.rb-ranch.com/shop-1"
+    "source_url": "https://www.rb-ranch.com/grass-fed-beef"
   },
   "certifications": [],
   "sales_channels": [
@@ -38,7 +38,9 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": [],
+    "pickup_locations": [
+      "Butcher shop, for custom orders"
+    ],
     "source_url": "https://www.rb-ranch.com/product-page/whole-beef"
   },
   "dairy_products": [],
@@ -48,6 +50,6 @@
   "address": "3735 Skookumchuck Rd SE, Tenino, WA 98589",
   "notes": "Meat shop at the ranch east entrance; site gives no shop hours. Shipping is not available; beef shares are picked up at the ranch or a neutral pickup point. Pork described as naturally raised, with no feeding detail. Some pages carry the name Riverbrook Ranch; the site footer and email use Riverbend.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-08",
+  "last_verified_at": "2026-12-21",
   "verification_method": "auto"
 }
