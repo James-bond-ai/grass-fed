@@ -1,0 +1,53 @@
+{
+  "id": "harding-ranch",
+  "slug": "harding-ranch",
+  "farm_name": "Harding Ranch",
+  "city": "Meriden",
+  "state": "WY",
+  "zip": "82081",
+  "address_public": true,
+  "address": "4408 RD 232, Meriden, WY 82081",
+  "website": "https://hardingranchcattle.com/",
+  "phone": "307-256-6825",
+  "social_urls": [
+    "https://www.facebook.com/hardingranch/",
+    "https://www.instagram.com/harding_ranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "beef shares",
+    "snack sticks",
+    "bones",
+    "beef fat"
+  ],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "Grass-fed cattle stay here to finish, while grain-finished cattle go to one of our feedlot partners",
+    "source_url": "https://hardingranchcattle.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "all of Wyoming",
+      "northern Colorado"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://hardingranchcattle.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hardingranchcattle.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://hardingranchcattle.com/",
+  "notes": "Homepage describes the beef as grain-finished; the about page says grass-fed cattle finish on the ranch."
+}

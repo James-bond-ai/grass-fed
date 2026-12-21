@@ -1,0 +1,52 @@
+{
+  "id": "monnett-farms",
+  "slug": "monnett-farms",
+  "farm_name": "Monnett Farms",
+  "city": "Prince Frederick",
+  "state": "MD",
+  "zip": "20678",
+  "address_public": false,
+  "website": "https://www.monnettfarms.com/",
+  "phone": "410-535-4357",
+  "social_urls": [
+    "https://www.facebook.com/monnettfarms",
+    "https://www.instagram.com/monnettfarms"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "goat",
+    "pork"
+  ],
+  "products": [
+    "beef cuts",
+    "quarter beef",
+    "lamb cuts",
+    "ground lamb",
+    "goat",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is exclusively grass fed.",
+    "source_url": "https://www.monnettfarms.com/products"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.monnettfarms.com/price-list"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.monnettfarms.com/price-list",
+  "data_source": "web-search",
+  "source_url": "https://calvertcountymd.gov/3352/Meats-Seafood",
+  "notes": "Products page also says cattle occasionally get soy hulls as a treat, so not marked grass-finished. Pork is mentioned on the story page but is not on the price list; confirm it is still sold. Newest dated posts are old. Street number differs between pages (4830 and 4825 Dennis Monnett Road)."
+}

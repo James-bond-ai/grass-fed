@@ -82,6 +82,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - No website (Facebook or directory only): Mahon River Farm, Dover (pastured poultry); Hudson Blooms, Harbeson (eggs); TS Smith & Sons, Bridgeville; Tomahawk Cattle, Greenwood; Beyond Wits End Farm, Harrington; Twisted Steel Cattle Company, Frederica 2026-11-12
 - Whole+sum Farm, Middletown and Locust Grove Farm, Middletown: own websites still not found 2026-11-16
 - Dittmar Family Farms: every page still a client error 2026-11-23; Rieley Brothers Farm (rieleybrothers.com): bot-check page, state unconfirmed 2026-11-23; NEBPI Delaware beef directory gave no new names 2026-11-23
+- Future Harvest 2019 directory names: Tappahanna Creek Farms, Georgetown and C&J Farms, Seaford (no sites); Sharon's Natural Gardens, Delmar (sharonsnaturalgardens.com, eggs, no pasture claim seen). No DC farms listed there. 2026-12-21
 
 ## FL
 - Ferguson Farms, Central Florida (fergusonfarms.farm): grass-finished beef and pastured chicken but says it raises and sources from partner farms, also bison, elk, venison and seafood; no town; likely mostly resold 2026-12-01
@@ -362,15 +363,20 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Clark's Elioak Farm, Ellicott City (clarklandfarm.com): beef and pork on a break per an apparently 2021 page, status unclear 2026-11-22
 - Ferguson Family Farm, Parkton (fergusonfamilyfarm.com): sales paused after the founder's death, no products listed 2026-11-22
 - Seneca Ayr Farms Beef, Laytonsville: grass fed and grain finished, no website 2026-11-22
-- Lovell Grass Fed Cattle Company, New Windsor; Hedgeapple Farm, Buckeystown: no farm website found 2026-11-22
 - QCF Angus Grass Fed Beef (qcfangusgrassfedbeef.com), Hard Bargain Farm: not opened, states unconfirmed 2026-11-22
-- Maryland's Best producer pages seen in search, unchecked 2026-11-24: Lovell Grass Fed Cattle Company (marylandsbest.maryland.gov/producers/lovell-grass-fed-cattle-company/, may have a site after all); Columbine Manor; His Grace Farm; Newark Farms; also Prigel Family Creamery (grass-fed dairy, sells through Grand View Farm)
+- Scout 2026-12-21 added Milling Ritter Meat, Monnett Farms, Patuxent Harvest, Wilson Dowell Farms, Lovell Grassfed Cattle Company, Grid Iron Hill Farm and New Roots Farm (candidates). Unchecked or blocked:
+- Windy Willow Farm, Sunderland (windywillowfarm.com; store windy-willow-farm.square.site): county page says pasture-finished beef and lamb, but the farm's own readable pages say only all-natural; store refused (PROVENANCE_REQUIRED). 2026-12-21
+- From the 2019 Future Harvest "Amazing Grazing" directory (futureharvest.org PDF, old, so confirm each farm is still selling). Own sites not yet opened, with grass-fed or pasture wording in the directory: 5 Cow Farm, Lutherville (5cowfarmboards.com); Albright Farms, Phoenix (albrightfarms.com); Backbone Food Farm, Oakland (backbonefarm.com); Bohemia Lea Farm, Cecilton (bohemialea.com); Cabin Creek Heritage Farm, Upper Marlboro (cabincreekheritagefarm.com); Catoctin Mountain Farm, Sabillasville (catoctinmountainfarm.com); Cedar Run Cattle, Sudlersville (cedarruncattle.com); Clagett Farm, Upper Marlboro (clagettgrassfed.wordpress.com); Country Pleasures Farm, Middletown (countrypleasuresfarm.com); Crow Farm, Kennedyville (crowvineyardandwinery.com); Eder Farm, Elkton (ederfarm.com); En-Tice-Ment Farm Raised Meats, Harwood (enticementfarmraisedmeats.com); Flying Plow Farm, Rising Sun (flyingplowfarm.com); Fox Hollow Farm, Gaithersburg (foxhollowfarm.org); Full Cellar Farm, Jefferson (fullcellarfarm.com). 2026-12-21
+- Same directory, continued: Good Run Farm, Westminster (goodrunfarm.com); Grazy Days Family Farm, Union Bridge (grazydays.com); Green Akeys Family Farm, Westminster (greenakeys.com); Hedgeapple Farm, Buckeystown (hedgeapplefarm.com); Hensing's Hilltop Acres, Woodbine (hensingfarm.com); Jehovah-Jireh Farm, Dickerson (jehovahjirehfarm.com, eggs); Kitchen Girl Farm, Upperco (kitchengirlfarm.com, eggs); Locust Point Farm, Elkton (locustpointfarm.eatfromfarms.com); Longview Farm, Accokeek (longviewfarmdc.com); Lucky Lane Farm, White Hall (luckylane.farm, lamb); Chestnut Creek Farm, Westminster (chestnutcreekfarm.com). 2026-12-21
+- Same directory, second half (read only as a summary, so confirm names and sites): Nice Farms Creamery, Federalsburg (nicefarmsmd.com, dairy); Nick's Organic Farm, Adamstown (nicksorganicfarm.com); One Straw Farm, White Hall (onestrawfarm.com); Open Book Farm, Middletown (openbookfarm.com); P.A. Bowen Farmstead, Brandywine (pabowenfarmstead.com, raw milk cheese); Porch View Farm, Woodbine (porchviewfarmllc.com); Rocklands Farm, Poolesville (rocklandfarmmd.com); Rumbleway Farm, Conowingo (rumblewayfarm.com); St. Giles Farm, Hebron (stgilesfarmstead.com); Spring Pastures Farm, Frederick County (springpasturesfarm.com); Springfield Farm, Sparks (ourspringfieldfarm.com); Springfield Lamb, Rock Hall (springfieldlamb.com); St. Brigid's Farm, Kennedyville (stbrigidsfarm.com); The Farm at Glen Mary, Park Hall (glenmarygrassfed.com); Trossbach Family Meats, Dameron (trossbachfamilymeats.farm); Wagon Wheel Ranch, Mt. Airy (wagonwheelranch.org). 2026-12-21
+- Maryland's Best producer pages, unchecked: Columbine Manor; His Grace Farm; Newark Farms; Prigel Family Creamery (grass-fed dairy). Its beef search page (marylandsbest.maryland.gov/search/beef/) lists about 100 producers, mostly unchecked. 2026-12-21
 
 ## MA
 - Walker Farm at Whortleberry Hill, New Braintree (walkergrassfed.com, 508-867-8097): site is HTTP-only so WebFetch loops; AGW listing (agreenerworld.org/agw-listings/united-states/massachusetts/new-braintree/beef-1/walker-farm-at-whortleberry-hill/) shows Animal Welfare Approved only; AGW article says grass-fed and finished 2026-11-26
 - Kinne Brook Farm, Worthington (kinnebrookfarm.com, 413-238-8001): HTTP-only site; AGW listing (agreenerworld.org/awa-listings/kinne-brook-farm/) shows AWA and Certified Grassfed by AGW, farm sales by appointment, also Four Corners Farmstand 2026-11-26
 - Poplar Hill Farm, Whately (poplarhillfarminc.com): checked 2026-11-26, cattle raised on field corn, hay and corn silage, beef sold to restaurants and butchers; Farm Store page server error, direct sales unconfirmed; held back
 - Unchecked: Appleton Farms (The Trustees), Ipswich (site not found); Caledonia Farm, Barre (site not found) 2026-11-25
+- Scout 2026-12-21 added Wheel-View Farm, Stillman Quality Meats and Off the Shelf Farm (candidates). Unchecked: Freeman Farm (freemanfarm.biz, town not seen); names in theorganicfoodguide.org beef tag and the Berkshire United Way food and farms guide PDF not read. 2026-12-21
 
 ## MS
 - Black Creek Farm, Picayune (4421 Hwy 43N): no own website found, only Facebook (juneaufamilyfarm) and a Crescent City Farmers Market profile 2026-11-27
@@ -571,12 +577,8 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 
 ## WY
 - Scout 2026-12-20 started WY from web searches and the wyomingmeat.com ranch list (independent paid-listing guide, names only). Added Bates Creek Grass Fed Beef, J A Ranch Beef, Sagebrush Beef, CR Angus Ranch, Wyoming Wholesome, Beck Ranch Premium Beef, Carter Country Meats, Big Horn Mountain Farms and Salt River Ranch. Unchecked or blocked:
-- Harding Ranch, Meriden (hardingranchcattle.com): beef cuts and shares, delivery in WY and northern CO per directory; site refused (PROVENANCE_REQUIRED). 2026-12-20
-- Berry Beef Company, Cheyenne area (berrybeefwyo.com): whole, half and quarter beef; site refused. 2026-12-20
-- Yes Ma'am Country Harvest, northeast WY (yesmaamcountryharvest.com): grass-fed beef per directory; site refused. 2026-12-20
-- LU Ranch, Meeteetse area (lubeef.co redirects to luranch.com): not read. 2026-12-20
-- Meadow Maid Foods / Ridenour Ranch (meadowmaidfoods.com): homepage is a bare template, other pages refused; state (WY or MT) unconfirmed. 2026-12-20
 - Real Red Meat / Three Bar Ranch, Farson: grass-fed beef per directory, no own site linked. 2026-12-20
-- Meriwether Farms, Wheatland (meriwetherfarms.com from email): grass-fed, grain-finished beef subscriptions per localmeatmilkeggs; not checked. 2026-12-20
 - Cross E Dairy & Beef and Box Cross Road Farms (free-range eggs), Sheridan: UW Extension specialty crop directory names; not checked. Other UW Extension county pages (22 counties) not yet read. 2026-12-20
 - Lohof Grass-Finished Meats (lohofgrassfinishedbeef.com) is in Otter, MT, not WY; belongs in MT if anywhere. 2026-12-20
+- Scout 2026-12-21 added Harding Ranch, Berry Beef Company, Yes Ma'am Country Harvest and Meadow Maid Foods (candidates) and rejected Meriwether Farms (brand buying from Wyoming ranches).
+- LU Ranch, northwest Wyoming (lubeef.co now redirects to luranch.com): readable pages describe a cow-calf herd selling heifers and calves, no retail beef or feeding claim; the old beef shop looks closed, likely reject if it stays that way. 2026-12-21

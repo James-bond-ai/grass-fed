@@ -1,0 +1,43 @@
+{
+  "id": "patuxent-harvest",
+  "slug": "patuxent-harvest",
+  "farm_name": "Patuxent Harvest",
+  "city": "St. Leonard",
+  "state": "MD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.patuxentharvest.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "poultry"
+  ],
+  "products": [
+    "Thanksgiving turkeys",
+    "chicken"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "All of our animals are raised on organic pasture with Non-GMO local crushed whole grains.",
+    "source_url": "https://www.patuxentharvest.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://patuxent-harvest-farm-493107.square.site/",
+  "data_source": "web-search",
+  "source_url": "https://calvertcountymd.gov/3352/Meats-Seafood",
+  "notes": "Retail stores and pickup details are not named on the homepage; the Square store was not readable. County directory also lists pork and eggs, not confirmed on the farm site."
+}

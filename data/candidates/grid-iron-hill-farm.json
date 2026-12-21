@@ -1,0 +1,58 @@
+{
+  "id": "grid-iron-hill-farm",
+  "slug": "grid-iron-hill-farm",
+  "farm_name": "Grid Iron Hill Farm",
+  "city": "Havre de Grace",
+  "state": "MD",
+  "zip": "21078",
+  "address_public": true,
+  "address": "600 Craig's Corner Road, Havre de Grace, MD 21078",
+  "website": "https://gridironhillfarm.com/",
+  "phone": "443-417-8195",
+  "social_urls": [
+    "https://www.facebook.com/gridironhillfarm",
+    "https://www.instagram.com/gridironhillfarm"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef shares",
+    "lamb shares",
+    "pork shares",
+    "samplers",
+    "chicken",
+    "turkey",
+    "eggs",
+    "organ meats"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Beef - 100% Grassfed, Heritage Randall",
+    "source_url": "https://gridironhillfarm.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://gridironhillfarm.com/preorderonline/bulk-boxes"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://gridironhillfarm.com/preorderonline/bulk-boxes",
+  "data_source": "web-search",
+  "source_url": "https://gridironhillfarm.com/about",
+  "notes": "The shop also has salmon and raw milk categories; the pages read do not say where either comes from, so neither is listed. Pork ration is grain based. Homepage not read."
+}

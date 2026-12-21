@@ -1,0 +1,55 @@
+{
+  "id": "wheel-view-farm",
+  "slug": "wheel-view-farm",
+  "farm_name": "Wheel-View Farm",
+  "city": "Shelburne",
+  "state": "MA",
+  "zip": "01370",
+  "address_public": true,
+  "address": "212 Reynolds Road, Shelburne, MA 01370",
+  "website": "https://wheelviewfarm.com/",
+  "phone": "413-625-2900",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "stew beef",
+    "sausage",
+    "organ meats",
+    "pork",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our grassfed animals eat only grass from our pastures and hay from our fields from birth to market.",
+    "source_url": "https://wheelviewfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Clarkdale Fruit Farm, Deerfield",
+      "River Valley Market Co-op, Northampton and Easthampton"
+    ],
+    "source_url": "https://wheelviewfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wheelviewfarm.com/pricelist2/",
+  "data_source": "web-search",
+  "source_url": "https://wheelviewfarm.com/",
+  "notes": "Pork shares page not read; pastured pork named in the site header."
+}

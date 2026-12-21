@@ -1,0 +1,63 @@
+{
+  "id": "stillman-quality-meats",
+  "slug": "stillman-quality-meats",
+  "farm_name": "Stillman Quality Meats",
+  "city": "Hardwick",
+  "state": "MA",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.stillmanqualitymeats.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/stillmanqualitymeats/",
+    "https://www.facebook.com/StillmanQualityMeats/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "pork",
+    "chicken",
+    "turkey",
+    "duck",
+    "eggs",
+    "sausages",
+    "charcuterie",
+    "bone broth"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef and lamb are 100% grass-fed, and our pigs, chickens, and turkeys are raised on pasture and fed all-natural, supplemental grain grown locally.",
+    "source_url": "https://www.stillmanqualitymeats.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "local-delivery",
+    "farmers-market"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Worcester Butcher Shop"
+    ],
+    "source_url": "https://www.stillmanqualitymeats.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.stillmanqualitymeats.com/collections",
+  "data_source": "web-search",
+  "source_url": "https://www.stillmanqualitymeats.com/",
+  "resold_note": "Also sells locally sourced cheese, bread and seafood from other producers.",
+  "notes": "Only the homepage was readable. Farmers market names, delivery area and phone are on pages that refused to load."
+}

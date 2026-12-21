@@ -1,0 +1,60 @@
+{
+  "id": "new-roots-farm",
+  "slug": "new-roots-farm",
+  "farm_name": "New Roots Farm",
+  "city": "West River",
+  "state": "MD",
+  "zip": "20778",
+  "address_public": true,
+  "address": "4956 Muddy Creek Rd, West River, MD 20778",
+  "website": "https://www.newroots.farm/",
+  "phone": "443-994-4864",
+  "social_urls": [
+    "https://www.instagram.com/newroots.farm",
+    "https://www.facebook.com/newrootsfarmmd"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "pork",
+    "sausage",
+    "meat CSA boxes",
+    "whole and half animals"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We raise grass-finished beef, grass-fed lamb, pastured pork, and wool products using intensive rotational grazing practices.",
+    "source_url": "https://www.newroots.farm/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "csa",
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.newroots.farm/meat-csa"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://new-roots-farm-2.localline.ca/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.newroots.farm/",
+  "availability": {
+    "status": "available",
+    "note": "Whole and half beef reservations for 2026 are sold out; pork reservations, CSA boxes and store cuts are still offered.",
+    "checked_on": "2026-12-21"
+  },
+  "notes": "Chicken is sold seasonally but the site does not say who raises it. Site mentions pickup at market without naming one, and says CSA home delivery is coming soon."
+}
