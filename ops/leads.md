@@ -582,3 +582,6 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Lohof Grass-Finished Meats (lohofgrassfinishedbeef.com) is in Otter, MT, not WY; belongs in MT if anywhere. 2026-12-20
 - Scout 2026-12-21 added Harding Ranch, Berry Beef Company, Yes Ma'am Country Harvest and Meadow Maid Foods (candidates) and rejected Meriwether Farms (brand buying from Wyoming ranches).
 - LU Ranch, northwest Wyoming (lubeef.co now redirects to luranch.com): readable pages describe a cow-calf herd selling heifers and calves, no retail beef or feeding claim; the old beef shop looks closed, likely reject if it stays that way. 2026-12-21
+
+## DC
+- Only place in the directory with no published farm (Monitor 2026-12-21). No named leads. A farm based inside the District is unlikely, so farms in MD, VA, WV, PA and DE that deliver to DC or sell at DC farmers markets matter more: record DC in `delivery` when their own site says so. 2026-12-21
