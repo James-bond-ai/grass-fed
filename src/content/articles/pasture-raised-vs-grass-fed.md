@@ -1,5 +1,6 @@
 ---
 title: "Pasture-raised, pastured and grass-fed: what these meat and dairy labels mean"
+seo_title: "Pasture-raised vs grass-fed: what the labels mean"
 description: "What pasture-raised, pastured and grass-fed tell you about how animals lived and what they ate, who checks each claim, and which seals add real rules."
 kind: guide
 published: 2026-12-07

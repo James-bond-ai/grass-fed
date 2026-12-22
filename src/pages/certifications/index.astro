@@ -7,7 +7,7 @@ const count = Object.fromEntries(programs.map((p) => [p.program, p.farms.length]
 // One "See the farms" button per program that has at least one confirmed farm.
 const see = (keys: string[]) => keys.filter((k) => (count[k] ?? 0) > 0).map((k) => ({ href: certPath(k), text: certButtonText(k, count[k]) }));
 ---
-<Page title="Grass-fed certifications explained" crumb="Certifications" description="What AGA, Certified Grassfed by AGW, OPT Grass-Fed Organic, USDA's small producer grass-fed program, Animal Welfare Approved and USDA Organic each require, and what a plain grass-fed label means.">
+<Page title="Grass-fed certifications explained" crumb="Certifications" description="What AGA, AGW, OPT, USDA small producer grass-fed, Animal Welfare Approved and USDA Organic each require, and what a plain grass-fed label means.">
   <p class="lede">"Grass-fed" on a label can mean very different things. Third-party certifications set written standards and send inspectors to check them. Here is what each one requires, in brief.</p>
 
   <h2 class="glance-h">Farms we've confirmed, by certification</h2>

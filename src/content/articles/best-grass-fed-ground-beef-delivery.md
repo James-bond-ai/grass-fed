@@ -1,5 +1,6 @@
 ---
 title: "Grass-fed ground beef by mail, compared: lean ratios, bundles and price per pound"
+seo_title: "Grass-fed ground beef by mail, compared by price"
 description: "How to read lean/fat labels on grass-fed ground beef, and what 1 pound packs and bulk bundles cost from four sellers that ship."
 kind: best
 published: 2026-12-14

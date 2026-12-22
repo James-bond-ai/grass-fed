@@ -25,12 +25,21 @@ const articles = (await getCollection('articles'))
 
 const top3 = topRated(farms, 3);
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'grassfed.food',
-  url: 'https://grassfed.food/',
-};
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'grassfed.food',
+    url: 'https://grassfed.food/',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'grassfed.food',
+    url: 'https://grassfed.food/',
+    description: 'A directory of US farms selling grass-fed meat and dairy, with every listing checked against the farm\'s own website.',
+  },
+];
 ---
 <Base title="Grass-fed beef and dairy farms near you, verified" description="Find US farms selling grass-fed and grass-finished beef, lamb, bison and dairy. Every listing is checked against the farm's own website and dated." jsonLd={jsonLd}>
   <Hero slot="hero" latestCheck={latestCheck} />

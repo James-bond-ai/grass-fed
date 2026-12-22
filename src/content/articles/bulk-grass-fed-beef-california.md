@@ -1,5 +1,6 @@
 ---
 title: "Buying grass-fed beef in bulk in California: farms, processors and what to expect"
+seo_title: "Bulk grass-fed beef in California: farms and processors"
 description: "How California bulk beef sales work under CDFA and USDA rules, why shares are priced on live weight, and which California grass-fed ranches sell quarters and halves."
 kind: guide
 published: 2026-12-14

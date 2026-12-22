@@ -200,6 +200,9 @@ function checkArticle(file) {
   for (const k of ['title', 'description', 'kind', 'published', 'updated', 'sources']) if (!fm[k]) err(file, `frontmatter missing "${k}"`);
   if (fm.kind && !['guide', 'review', 'compare', 'best'].includes(fm.kind)) err(file, 'kind must be guide, review, compare, or best');
   if (fm.title && fm.title.length > 90) err(file, 'title over 90 characters');
+  if (fm.description && fm.description.length > 160 && fm.description.length <= 170) warn(file, `description is ${fm.description.length} characters, so Google will cut it off; aim for 160 or fewer`);
+  if (fm.seo_title && String(fm.seo_title).length > 60) err(file, 'seo_title over 60 characters');
+  if (fm.title && fm.title.length > 60 && !fm.seo_title) warn(file, `title is ${fm.title.length} characters, so Google will cut it off; add a seo_title of 60 characters or fewer`);
   if (fm.description && (fm.description.length < 50 || fm.description.length > 170)) err(file, 'description must be 50 to 170 characters');
   const pub = String(fm.published ?? ''), upd = String(fm.updated ?? '');
   if (pub && !DATE.test(pub.slice(0, 10))) err(file, 'published must be YYYY-MM-DD');

@@ -1,5 +1,6 @@
 ---
 title: "Force of Nature Meats: where its meat comes from and what its claims cover"
+seo_title: "Force of Nature Meats: sourcing and claims checked"
 description: "Where Force of Nature sources its grass-fed beef, bison, elk and venison, which claims are certified, what it costs per pound and how shipping works."
 kind: review
 published: 2026-12-07

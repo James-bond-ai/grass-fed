@@ -1,5 +1,6 @@
 ---
 title: "\"Product of USA\" on grass-fed beef: what the label means for imported grass-fed"
+seo_title: "\"Product of USA\" grass-fed beef: what the label means"
 description: "What the 2026 Product of USA rule requires on beef, why much grass-fed beef sold in the US is imported, and how to tell where yours was raised."
 kind: guide
 published: 2026-12-21

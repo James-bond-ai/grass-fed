@@ -34,7 +34,7 @@ const related = page.related.map((p: string) => ({ program: p, n: certFarms(p, a
 const source = certSourceName(program);
 const title = page.h1;
 const description = n
-  ? `${n} verified ${n === 1 ? page.one : page.many} in ${plural(byState.length, 'state')}, each confirmed in ${source}. What the label guarantees and what it doesn't, with feeding, delivery and pickup for every farm.`
+  ? `${n} verified ${n === 1 ? page.one : page.many} in ${plural(byState.length, 'state')}, each confirmed in ${source}, with what the label guarantees.`
   : `What ${cert.name} guarantees and what it doesn't. We haven't confirmed any ${page.many} yet.`;
 const url = `https://grassfed.food/certifications/${program}/`;
 const jsonLd = [

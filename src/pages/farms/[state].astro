@@ -58,7 +58,7 @@ const plural = (k: number, w: string) => `${k} ${w}${k === 1 ? '' : 's'}`;
 const title = n ? `Grass-fed farms in ${st.name}` : `Grass-fed farms that ship to ${st.name}`;
 const description = n
   ? `${plural(n, 'verified farm')} based in ${st.name}, plus ${sN} in other states that ship here. Filter by grass-finished, organic, delivery and shipping.`
-  : `No ${st.name}-based farms are listed yet. ${plural(sN, 'grass-fed farm')} in other states ship to ${st.name}. Filter by grass-finished, organic and what they sell.`;
+  : `No ${st.name}-based farms are listed yet. ${plural(sN, 'grass-fed farm')} in other states ship to ${st.name}. Filter by grass-finished and organic.`;
 const jsonLd = [
   {
     '@context': 'https://schema.org',

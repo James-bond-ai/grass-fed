@@ -1,5 +1,6 @@
 ---
 title: "ButcherBox vs Crowd Cow for grass-fed beef: price, origin and shipping"
+seo_title: "ButcherBox vs Crowd Cow: grass-fed price and origin"
 description: "How ButcherBox and Crowd Cow compare on grass-fed beef prices per pound, where the cattle come from, shipping costs and subscription rules in December 2026."
 kind: compare
 published: 2026-12-07

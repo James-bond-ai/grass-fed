@@ -1,0 +1,42 @@
+// Last-changed dates for the sitemap, so Google recrawls pages that changed
+// first. Farm pages use the farm's last verification date, state pages the
+// newest verification among the farms listed there, and guides their
+// "updated" date. Pages not covered here get no lastmod.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse as parseYaml } from 'yaml';
+import { STATES, sellsDairy } from './states.mjs';
+import { loadPublishedFarms } from './farms.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const ARTICLES = path.join(ROOT, 'src', 'content', 'articles');
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+const newest = (dates) => dates.filter((d) => DATE.test(d ?? '')).sort().at(-1);
+
+export function lastmodByPath() {
+  const out = new Map();
+  const farms = loadPublishedFarms();
+  for (const f of farms) if (DATE.test(f.last_verified_at ?? '')) out.set(`/farm/${f.slug}/`, f.last_verified_at);
+  for (const s of STATES) {
+    const here = farms.filter((f) => f.state === s.abbr);
+    const all = newest(here.map((f) => f.last_verified_at));
+    if (all) out.set(`/farms/${s.slug}/`, all);
+    const dairy = newest(here.filter(sellsDairy).map((f) => f.last_verified_at));
+    if (dairy) out.set(`/dairy/${s.slug}/`, dairy);
+  }
+  if (fs.existsSync(ARTICLES)) {
+    for (const file of fs.readdirSync(ARTICLES).filter((n) => n.endsWith('.md'))) {
+      const fm = fs.readFileSync(path.join(ARTICLES, file), 'utf8').match(/^---\n([\s\S]*?)\n---/)?.[1];
+      if (!fm) continue;
+      try {
+        const updated = String(parseYaml(fm).updated ?? '').slice(0, 10);
+        if (DATE.test(updated)) out.set(`/guides/${file.replace(/\.md$/, '')}/`, updated);
+      } catch {
+        // validate.mjs reports bad frontmatter
+      }
+    }
+  }
+  return out;
+}

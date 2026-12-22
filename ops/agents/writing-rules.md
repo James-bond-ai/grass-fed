@@ -29,7 +29,8 @@ File: `src/content/drafts/{slug}.md` (the Writer) or `src/content/articles/{slug
 ```yaml
 ---
 title: "Under 90 characters, plain and specific"
-description: "50 to 170 characters that say what the reader will learn."
+seo_title: "60 characters or fewer, starting with the words a reader would search. Required when title is over 60 characters"
+description: "50 to 160 characters that say what the reader will learn. Google cuts off longer ones."
 kind: guide        # guide | review | compare | best
 published: YYYY-MM-DD
 updated: YYYY-MM-DD

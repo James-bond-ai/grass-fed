@@ -1,6 +1,9 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { noindexPaths } from './src/data/noindex.mjs';
+import { lastmodByPath } from './src/data/lastmod.mjs';
+
+const lastmod = lastmodByPath();
 
 export default defineConfig({
   site: 'https://grassfed.food',
@@ -15,6 +18,10 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => !noindexPaths().some((p) => page.endsWith(p)),
+      serialize(item) {
+        const date = lastmod.get(new URL(item.url).pathname);
+        return date ? { ...item, lastmod: date } : item;
+      },
     }),
   ],
 });

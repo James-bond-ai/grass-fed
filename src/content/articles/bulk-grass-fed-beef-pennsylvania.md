@@ -1,5 +1,6 @@
 ---
 title: "Buying grass-fed beef in bulk in Pennsylvania: farms, processors and what to expect"
+seo_title: "Bulk grass-fed beef in Pennsylvania: farms and processors"
 description: "How bulk beef sales work in Pennsylvania, what custom exempt and USDA-inspected mean, what a quarter can cost, and which farms sell grass-fed shares."
 kind: guide
 published: 2026-12-21

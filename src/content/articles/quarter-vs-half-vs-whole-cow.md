@@ -1,5 +1,6 @@
 ---
 title: "Quarter vs half vs whole cow: which share size fits your household"
+seo_title: "Quarter vs half vs whole cow: which size fits you"
 description: "How to pick a quarter, half or whole beef share: how much meat each gives, how fast you need to eat it, freezer space, upfront cost and splitting."
 kind: guide
 published: 2026-11-02

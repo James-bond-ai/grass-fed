@@ -1,5 +1,6 @@
 ---
 title: "Best grass-fed beef delivery services, compared by price per pound"
+seo_title: "Best grass-fed beef delivery, compared by price per pound"
 description: "Six national grass-fed beef delivery services compared on ground beef price per pound, shipping costs, grass-finished wording and certifications."
 kind: best
 published: 2026-11-02

@@ -1,5 +1,6 @@
 ---
 title: "Grass-fed milk and butter brands, and what their labels certify"
+seo_title: "Grass-fed milk and butter brands and their labels"
 description: "What grass-fed means on Organic Valley, Maple Hill, Kalona, Kerrygold and Vital Farms dairy, which certifier stands behind each claim, and what to check."
 kind: best
 published: 2026-12-14
