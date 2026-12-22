@@ -12,6 +12,7 @@ export function noindexPaths() {
     (s) => `/farms/${s.slug}/`
   );
   paths.push('/shortlist/'); // a visitor's own saved farms, never indexed
+  paths.push('/listed-badge/'); // for listed farms, not for searchers
   const dairy = farmsByState(loadPublishedFarms().filter(sellsDairy));
   for (const s of STATES) {
     const k = dairy[s.abbr]?.length ?? 0;
