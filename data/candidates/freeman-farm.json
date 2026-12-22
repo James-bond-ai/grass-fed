@@ -1,0 +1,35 @@
+{
+  "id": "freeman-farm",
+  "slug": "freeman-farm",
+  "farm_name": "Freeman Farm",
+  "city": "Heath",
+  "state": "MA",
+  "zip": "",
+  "address_public": false,
+  "website": "https://freemanfarm.squarespace.com/",
+  "phone": "413-768-8101",
+  "social_urls": [],
+  "species": ["beef", "pork", "lamb", "poultry"],
+  "products": ["steaks", "ground beef", "roasts", "short ribs", "pork sausage", "bacon", "lamb sausage", "whole chickens", "meat shares", "maple syrup"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our animals are grass fed and we raise them using organic practices.",
+    "source_url": "https://freemanfarm.squarespace.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farmers-market", "csa", "local-delivery", "retail", "restaurants"],
+  "farmers_markets": ["Ashfield Farmers Market, Ashfield (Saturdays May to October, indoor winter market November to December)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Farm Stand Fridays at Good Bunch Farm, Shelburne Falls", "Buckland-Shelburne Elementary autumn market (Sunday before Thanksgiving)"],
+    "source_url": "https://freemanfarm.squarespace.com/where-to-find-us"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://freemanfarm.squarespace.com/new-page-2",
+  "data_source": "web-search",
+  "source_url": "https://www.buylocalfood.org/directory/listing/freeman-farm",
+  "notes": "Site also served at freemanfarm.biz (custom domain named on Where to find us page); confirm preferred URL. Beef page offers half or whole animals and 6-month meat shares; orders by text or email with meeting place or delivery arranged, no delivery area stated. Retail outlets named: McCuskers Market, Green Fields Market, Mountain View Farm, Hart Farm; restaurants: Skinny Pancake (Hadley), StoneMan Brewery. Second phone 413-522-5565 (Mike). Pork, lamb and chicken pages not read; pork labelled Pastured Pork in menu."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "freedom-food-farm",
+  "slug": "freedom-food-farm",
+  "farm_name": "Freedom Food Farm",
+  "city": "Raynham",
+  "state": "MA",
+  "zip": "02767",
+  "address_public": true,
+  "address": "471 Leonard St, Raynham, MA 02767",
+  "website": "https://www.freedomfoodfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb", "pork", "eggs"],
+  "products": ["beef", "lamb", "pork cuts", "eggs", "produce", "grains", "preserves"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our cows and sheep are grass fed year-round.",
+    "source_url": "https://www.freedomfoodfarm.com/pastureraised-meat"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery", "farmers-market", "csa", "online-order"],
+  "farmers_markets": [
+    "Union Square Farmers Market, Somerville (Saturdays mid-May to October)",
+    "Somerville Winter Farmers Market, Somerville (Saturdays November to mid-April)",
+    "Providence Winter Farmers Market, Providence RI (Saturdays November to mid-April)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["within roughly 25 miles of the farm"],
+    "local_radius_miles": 25,
+    "ships_to": [],
+    "pickup_locations": ["Farm pickup Fridays, 471 Leonard St, Raynham", "Edgewood, Cranston RI, 179 Pawtuxet Ave (Saturdays)"],
+    "source_url": "https://www.freedomfoodfarm.com/home-delivery-pick-up"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://freedom-food-farm-107398.square.site",
+  "data_source": "web-search",
+  "source_url": "https://www.freedomfoodfarm.com/our-farm",
+  "notes": "Pigs get certified organic grain from Green Mountain Feeds plus pasture and rooting (pork would be pastured). Site says certified organic farm; not added, run organic match script. Farm Store, CSA, Subscription and Farmers' Markets pages not read (on-farm-store not added pending hours). Online store category page returned no product text. Winter hay partly from other regional farmers."
+}

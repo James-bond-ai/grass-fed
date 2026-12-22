@@ -1,0 +1,36 @@
+{
+  "id": "butterfield-farms",
+  "slug": "butterfield-farms",
+  "farm_name": "Butterfield Farms",
+  "city": "Pollock",
+  "state": "LA",
+  "zip": "71467",
+  "address_public": true,
+  "address": "228 Butterfield Lane, Pollock, LA 71467",
+  "website": "https://www.butterfieldfarms.net/",
+  "phone": "318-446-6495",
+  "social_urls": ["https://www.facebook.com/butterfieldfarm"],
+  "species": ["beef"],
+  "products": ["beef shares", "retail beef cuts"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "The cattle in our grass-fed program only eat grass or hay.",
+    "source_url": "https://www.butterfieldfarms.net/group-events"
+  },
+  "certifications": [],
+  "sales_channels": ["csa", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.butterfieldfarms.net/eat"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://squareup.com/store/butterfield-farms",
+  "data_source": "web-search",
+  "source_url": "https://www.butterfieldfarms.net/eat",
+  "notes": "Sells 100% grass-fed beef and an All Natural beef line given supplemental grain, hence category both. Beef shares sold as CSA (quarter, half, whole) with deposit. Pickup or delivery method not stated; /story, /visit, /why-grassfed and the Square store not read."
+}

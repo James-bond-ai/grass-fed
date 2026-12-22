@@ -1,0 +1,53 @@
+{
+  "id": "wolfes-neck-center",
+  "slug": "wolfes-neck-center",
+  "farm_name": "Wolfe's Neck Center for Agriculture & the Environment",
+  "city": "Freeport",
+  "state": "ME",
+  "zip": "04032",
+  "address_public": true,
+  "address": "184 Burnett Road, Freeport, ME 04032",
+  "website": "https://www.wolfesneck.org",
+  "phone": "207-865-4469",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef cuts",
+    "bulk beef",
+    "lamb",
+    "pork cuts",
+    "eggs",
+    "raw milk"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Our cattle are supplemented with grain to provide a more balanced diet through the entirety of their life.",
+    "source_url": "https://wolfesneck.org/pasture-raised-meats/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://wolfesneck.org/pasture-raised-meats/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://wolfesneck.org/pasture-raised-meats/",
+  "notes": "Nonprofit farm. Beef page says cattle are fed primarily pasture, baleage and hay with grain supplement for life (percentage; Verifier may judge grain-finished more cautious). Lamb raised almost entirely on grass with starter grain at lambing. Farm store sells beef June to October, pork May to November, eggs July to November; in winter the store is in the Little River Farmhouse with limited offerings. Food page says raw (non-pasteurized) milk sold seasonally at the farm store; raw milk is legal only in some states. Organic dairy supplies Stonyfield; run organic match script (one USDA record mentions Wolfe). Square store (wolfesneckcenter.square.site) linked but not read, so online-order not added. Farm store also sells other local products; not identified which."
+}

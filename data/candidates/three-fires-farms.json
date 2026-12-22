@@ -1,0 +1,35 @@
+{
+  "id": "three-fires-farms",
+  "slug": "three-fires-farms",
+  "farm_name": "Three Fires Farms",
+  "city": "Poplarville",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.threefiresfarms.com/",
+  "phone": "(504) 908-2750",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["Akaushi Wagyu beef whole and half shares"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "While remaining on pasture, cattle have access to a custom grain ration during the final finishing phase",
+    "source_url": "https://www.threefiresfarms.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["New Orleans area"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.threefiresfarms.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.threefiresfarms.com/beef/p/wagyu-beef-whole-cow",
+  "data_source": "web-search",
+  "source_url": "https://www.threefiresfarms.com/beef",
+  "notes": "Only the beef page was read. Deposit reserves a steer; beef is personally delivered to the buyer's home. New Orleans area comes from the page meta description only; recheck the delivery area and whether quarter shares are offered (meta mentions 1/4, body says half and whole). Store filter showed no results, so current stock unclear though page says Now Accepting Deposits. Homepage not read. Name first seen on halfacowclub.com."
+}

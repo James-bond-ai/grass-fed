@@ -1,0 +1,35 @@
+{
+  "id": "wahrmund-farms",
+  "slug": "wahrmund-farms",
+  "farm_name": "Wahrmund Farms",
+  "city": "Springfield",
+  "state": "AR",
+  "zip": "72157",
+  "address_public": false,
+  "website": "https://wahrmundfarms.com/",
+  "phone": "501-208-2010",
+  "social_urls": ["https://www.facebook.com/100541955012056", "https://www.instagram.com/wahrmundfarms"],
+  "species": ["beef"],
+  "products": ["beef", "gift boxes"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Arkansas grown beef. Grass raised and grain finished to provide high quality, great tasting beef for your family and ours.",
+    "source_url": "https://wahrmundfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "online-order", "ships-nationwide"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://wahrmundfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wahrmundfarms.com/shop-online",
+  "data_source": "web-search",
+  "source_url": "https://wahrmundfarms.com/",
+  "notes": "Only the homepage was read; the feeding quote is from its meta description (body says feed and grass are grown alongside the herd). Products, shop and harvesting services pages unchecked, so bulk shares unknown; the farm also offers harvesting services. Site says it ships within the contiguous 48 states. Homepage gives two addresses (11 Wahrmund Road in the footer, 4013 Hwy 9 for shopping and pickup), so address left out. Second phone 501-208-2086 (Rhonda)."
+}

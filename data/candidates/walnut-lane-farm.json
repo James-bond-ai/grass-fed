@@ -1,0 +1,37 @@
+{
+  "id": "walnut-lane-farm",
+  "slug": "walnut-lane-farm",
+  "farm_name": "Walnut Lane Farm",
+  "city": "Dudley",
+  "state": "MA",
+  "zip": "01571",
+  "address_public": true,
+  "address": "39 Koebke Rd, Dudley, MA 01571",
+  "website": "https://walnutlanefarm.com/",
+  "phone": "508-245-8826",
+  "social_urls": ["https://www.facebook.com/WalnutLaneFarm", "https://instagram.com/walnutlanefarm/"],
+  "species": ["beef", "pork", "eggs"],
+  "products": ["beef cuts", "beef sausage", "pork cuts", "smoked pork", "pork sausage", "eggs", "compost"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Raising cattle on a 100% grass diet does mean that it takes longer to get them to market weight.",
+    "source_url": "https://walnutlanefarm.com/products"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://walnutlanefarm.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://walnutlanefarm.com/products",
+  "data_source": "web-search",
+  "source_url": "https://walnutlanefarm.com/",
+  "resold_note": "Also sells Real Pickles ferments, maple syrup from Harms Family Farm and raw honey from Flying Wagon Farm.",
+  "notes": "Farm store open 3 days a week, hours on Contact page (not read). About Us and Contact pages not read. Pork is pastured (raised on pasture, in the woods and inside by season). A homepage testimonial mentions raw milk; no dairy offered on the products page, so none listed. No quarter/half/whole beef or shipping seen."
+}

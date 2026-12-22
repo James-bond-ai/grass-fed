@@ -1,0 +1,35 @@
+{
+  "id": "black-mountain-beef",
+  "slug": "black-mountain-beef",
+  "farm_name": "Black Mountain Beef",
+  "city": "Red Rock",
+  "state": "AZ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://blackmountainbeef.com/",
+  "phone": "520-400-7035",
+  "social_urls": ["https://www.facebook.com/profile.php?id=61590784727970"],
+  "species": ["beef"],
+  "products": ["whole beef share", "half beef share", "quarter beef share", "beef box"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and grass-finished",
+    "source_url": "https://blackmountainbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["local-delivery", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["within 50 miles of Red Rock, AZ"],
+    "local_radius_miles": 50,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://blackmountainbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://blackmountainbeef.com/contact-us/",
+  "data_source": "web-search",
+  "source_url": "https://blackmountainbeef.com/",
+  "notes": "Only the homepage was read; share pages, products, blog and contact pages unchecked. Orders by request form, then delivery or pickup arranged. Homepage also says cattle graze pastures, cotton fields and desert forage. A second phone number (480-272-5889) also appears on the homepage. Page title says Tucson; body names Red Rock, AZ."
+}

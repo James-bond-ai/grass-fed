@@ -1,0 +1,35 @@
+{
+  "id": "hillhouse-pastures",
+  "slug": "hillhouse-pastures",
+  "farm_name": "Hillhouse Pastures",
+  "city": "Oxford",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.hillhousepastures.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb"],
+  "products": ["sides of beef", "small beef shares", "ground beef", "lamb cuts"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our animals feed on grass and natural minerals, not grains, and have access to clean water.",
+    "source_url": "https://www.hillhousepastures.com/about-the-farm"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Kroger, Oxford"],
+    "source_url": "https://www.hillhousepastures.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.hillhousepastures.com/personalized-meat-cuts",
+  "data_source": "web-search",
+  "source_url": "https://www.hillhousepastures.com/",
+  "notes": "Category set cautiously to grass-fed: site says not grains and only grasses and non-grain feed, which may justify grass-finished; lamb described as finished without saying on what. FAQ offers pickup at Kroger in Oxford, farm pickup by appointment, or delivery for an extra fee (area not stated). Sides are about half a cow, 1/8 shares also offered. Order page and contact page not read. Name first seen on halfacowclub.com."
+}

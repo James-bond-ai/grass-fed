@@ -1,0 +1,36 @@
+{
+  "id": "born-and-grazed",
+  "slug": "born-and-grazed",
+  "farm_name": "Born & Grazed",
+  "city": "Skull Valley",
+  "state": "AZ",
+  "zip": "86338",
+  "address_public": true,
+  "address": "12200 West Range View Road, Skull Valley, AZ 86338",
+  "website": "https://bornandgrazedaz.com/",
+  "phone": "928-235-2334",
+  "social_urls": ["https://www.facebook.com/profile.php?id=61555203868734"],
+  "species": ["beef", "poultry"],
+  "products": ["ground beef", "steaks", "roasts", "brisket", "short ribs", "soup bones", "organ meats", "chicken"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are 100% grass-fed and grass-finished",
+    "source_url": "https://bornandgrazedaz.com/store/regenerative-grass-finished-beef"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bornandgrazedaz.com/locations"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bornandgrazedaz.com/store",
+  "data_source": "web-search",
+  "source_url": "https://bornandgrazedaz.com/store/regenerative-grass-finished-beef",
+  "notes": "Beef is raised by Iron Springs Ranch and poultry by Born & Grazed, both at the same Skull Valley address and sold through one store. Poultry is pasture-raised with certified organic supplemental feed. Quarter, half and whole beef taken as deposits with ETA 3/30/27; several cuts sold out. Site links pickup locations, farmers markets, retail, restaurants and wholesale pages, but /locations named no sites and the market-locations page was not read; a home delivery pop-up gives no areas. Recheck channels, markets and pickup points. Store also lists an organic feed category (Modesto Milling), likely resold."
+}
