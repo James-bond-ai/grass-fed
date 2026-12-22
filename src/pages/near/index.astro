@@ -1,0 +1,17 @@
+---
+import Page from '../../layouts/Page.astro';
+import { STATES } from '../../data/states.mjs';
+import { nearPages, RADIUS_MILES, MIN_FARMS } from '../../data/near.mjs';
+
+const pages = nearPages();
+const byState = STATES.map((s) => ({ s, pages: pages.filter((p) => p.st === s.abbr).sort((a, b) => a.name.localeCompare(b.name)) })).filter((x) => x.pages.length);
+---
+<Page title="Grass-fed beef near you, by city" crumb="Farms by city" description={`Beef farms within ${RADIUS_MILES} miles of ${pages.length} US cities, nearest first, with how each farm feeds its cattle and how to buy from it.`}>
+  <p>Each city page lists the farms selling beef within {RADIUS_MILES} miles of the city centre, nearest first. A city is listed once at least {MIN_FARMS} such farms are verified nearby, so more cities appear as the directory grows. If yours isn't here, the <a href="/farms/">state pages</a> list every farm, including those that ship.</p>
+  {byState.map(({ s, pages: ps }) => (
+    <>
+      <h2>{s.name}</h2>
+      <ul class="inline-links">{ps.map((p) => <li><a href={`/near/${p.slug}/`}>{p.name}</a> <span class="muted">({p.beef.length})</span></li>)}</ul>
+    </>
+  ))}
+</Page>
