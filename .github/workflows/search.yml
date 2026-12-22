@@ -1,0 +1,36 @@
+name: Search data from Google Search Console
+
+# Weekly, early Sunday Pacific time, ten minutes after the GA4 job, so the
+# Monday Monitor report reads fresh figures. Rewrites ops/search.md with clicks,
+# impressions, CTR and position by month, plus the top pages, top searches and
+# near misses of the last 28 days. Uses the same GA4_CREDENTIALS secret as the
+# GA4 job and needs the GSC_SITE_URL repository variable
+# ("sc-domain:grassfed.food" or "https://grassfed.food/"); without them the
+# job logs why and changes nothing.
+on:
+  schedule:
+    - cron: '51 13 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test scripts/search/gsc.test.mjs
+      - run: node scripts/search/gsc.mjs
+        env:
+          GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ops/search.md
+          git diff --cached --quiet || git commit -m "Search data from Google Search Console $(date -u +%F)"
+          git pull --rebase origin main && git push origin HEAD:main

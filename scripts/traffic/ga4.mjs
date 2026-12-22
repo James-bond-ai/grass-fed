@@ -23,10 +23,11 @@ const TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const b64url = (v) => Buffer.from(typeof v === 'string' ? v : JSON.stringify(v)).toString('base64url');
 
 // Signs a service-account assertion and trades it for a short-lived access token.
-export async function accessToken(key, fetchImpl = fetch) {
+// The Search Console job reuses this with its own read-only scope.
+export async function accessToken(key, fetchImpl = fetch, scope = SCOPE) {
   const now = Math.floor(Date.now() / 1000);
   const unsigned = `${b64url({ alg: 'RS256', typ: 'JWT' })}.${b64url({
-    iss: key.client_email, scope: SCOPE, aud: key.token_uri || TOKEN_URL, iat: now, exp: now + 3600,
+    iss: key.client_email, scope, aud: key.token_uri || TOKEN_URL, iat: now, exp: now + 3600,
   })}`;
   const signature = crypto.sign('RSA-SHA256', Buffer.from(unsigned), key.private_key).toString('base64url');
   const res = await fetchImpl(key.token_uri || TOKEN_URL, {
