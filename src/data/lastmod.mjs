@@ -1,6 +1,6 @@
 // Last-changed dates for the sitemap, so Google recrawls pages that changed
-// first. Farm pages use the farm's last verification date, state pages the
-// newest verification among the farms listed there, and guides their
+// first. Farm pages use the farm's last verification date, state and city
+// pages the newest verification among the farms listed there, and guides their
 // "updated" date. Pages not covered here get no lastmod.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { STATES, sellsDairy } from './states.mjs';
 import { loadPublishedFarms } from './farms.mjs';
+import { nearPages } from './near.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const ARTICLES = path.join(ROOT, 'src', 'content', 'articles');
@@ -25,6 +26,10 @@ export function lastmodByPath() {
     if (all) out.set(`/farms/${s.slug}/`, all);
     const dairy = newest(here.filter(sellsDairy).map((f) => f.last_verified_at));
     if (dairy) out.set(`/dairy/${s.slug}/`, dairy);
+  }
+  for (const p of nearPages()) {
+    const d = newest([...p.beef, ...p.other].map((x) => x.farm.last_verified_at));
+    if (d) out.set(`/near/${p.slug}/`, d);
   }
   if (fs.existsSync(ARTICLES)) {
     for (const file of fs.readdirSync(ARTICLES).filter((n) => n.endsWith('.md'))) {

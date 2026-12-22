@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import FarmRow from '../../components/FarmRow.astro';
+import Filters from '../../components/Filters.astro';
+import FeedingKey from '../../components/FeedingKey.astro';
+import { STATE_BY_ABBR, INDEX_THRESHOLD, servesState } from '../../data/states.mjs';
+import { loadPublishedFarms } from '../../data/farms.mjs';
+import { sellsBulkBeef } from '../../data/bulk.mjs';
+import { nearPages, nearbyPlaces, RADIUS_MILES } from '../../data/near.mjs';
+
+export function getStaticPaths() {
+  return nearPages().map((page) => ({ params: { place: page.slug }, props: { page } }));
+}
+const { page } = Astro.props;
+const st = STATE_BY_ABBR[page.st];
+const place = `${page.name}, ${page.st}`;
+const beef = page.beef;
+const n = beef.length;
+const finished = beef.filter((x: any) => x.farm.feeding_claim?.category === 'grass-finished').length;
+const bulk = beef.filter((x: any) => sellsBulkBeef(x.farm)).length;
+const nearest = Math.max(1, Math.round(beef[0].miles));
+const all = loadPublishedFarms();
+const shipIn = all.filter((f) => f.state !== page.st && servesState(f, page.st)).length;
+const bulkStateN = all.filter((f) => f.state === page.st && sellsBulkBeef(f)).length;
+const others = nearbyPlaces(page);
+const crossState = beef.some((x: any) => x.farm.state !== page.st);
+const title = `Grass-fed beef near ${place}`;
+const description = `${n} beef farms within ${RADIUS_MILES} miles of ${place}, ${finished} grass-finished and ${bulk} selling quarter or half cows. Each listing is checked against the farm's own website.`;
+const url = `https://grassfed.food/near/${page.slug}/`;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://grassfed.food/' },
+      { '@type': 'ListItem', position: 2, name: 'Farms by city', item: 'https://grassfed.food/near/' },
+      { '@type': 'ListItem', position: 3, name: `Near ${place}`, item: url },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: title,
+    itemListElement: beef.map((x: any, i: number) => ({ '@type': 'ListItem', position: i + 1, url: `https://grassfed.food/farm/${x.farm.slug}/`, name: x.farm.farm_name })),
+  },
+];
+---
+<Base title={title} description={description} jsonLd={jsonLd} ogImage={`/og/state/${st.slug}.png`}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/near/">Farms by city</a> / Near {page.name}</nav>
+  <h1>{title}</h1>
+  <p class="lede">{n} farms selling beef are based within {RADIUS_MILES} miles of {page.name}, the nearest about {nearest} {nearest === 1 ? 'mile' : 'miles'} away. Distances are straight-line miles from the city centre, so the drive is usually longer.</p>
+  <div class="glance" aria-label={`Beef farms near ${place} at a glance`}>
+    <a href="#near-list"><b>{finished}</b><span>{finished === 1 ? 'farm says its' : 'farms say their'} cattle are <strong>grass-fed and grass-finished</strong>, in the farm's own words.</span></a>
+    <a href="#near-list"><b>{bulk}</b><span>{bulk === 1 ? 'farm sells' : 'farms sell'} <strong>quarter, half or whole cows</strong> for your freezer.</span></a>
+    <a href={`/farms/${st.slug}/#ships-here`}><b>{shipIn}</b><span>{shipIn === 1 ? 'farm' : 'farms'} in <strong>other states ship to {st.name}</strong>, if you'd rather order online.</span></a>
+  </div>
+  <FeedingKey />
+  <section id="near-list">
+    <h2>Beef farms within {RADIUS_MILES} miles of {page.name}<span class="section-count">{n}</span></h2>
+    <p class="muted">Nearest first.{crossState && ' Some are across the state line; each row says where the farm is.'}</p>
+    <Filters listId="near" total={n} />
+    <ul class="farm-list" id="near">{beef.map((x: any) => <FarmRow farm={x.farm} miles={x.miles} />)}</ul>
+  </section>
+  {page.other.length > 0 && (
+    <section>
+      <h2>Other farms near {page.name}</h2>
+      <p class="muted">Farms within {RADIUS_MILES} miles that sell dairy, lamb, pork, poultry or bison but not beef.</p>
+      <ul class="farm-list">{page.other.map((x: any) => <FarmRow farm={x.farm} miles={x.miles} />)}</ul>
+    </section>
+  )}
+  <section>
+    <h2>Before you buy</h2>
+    <p>Planning to buy a quarter or half cow? <a href="/guides/how-to-buy-a-quarter-cow/">How to buy a quarter cow</a> covers the costs and the cut sheet, and <a href="/guides/how-to-vet-a-grass-fed-farm/">how to vet a local farm</a> lists the questions worth asking first.</p>
+    <p>
+      <a href={`/farms/${st.slug}/`}>All grass-fed farms in {st.name}</a>
+      {bulkStateN >= INDEX_THRESHOLD && <> · <a href={`/bulk-beef/${st.slug}/`}>Bulk beef in {st.name}</a></>}
+    </p>
+  </section>
+  {others.length > 0 && (
+    <section>
+      <h2>Nearby cities</h2>
+      <ul class="inline-links">{others.map((p: any) => <li><a href={`/near/${p.slug}/`}>Grass-fed beef near {p.name}, {p.st}</a></li>)}</ul>
+    </section>
+  )}
+  <p class="small muted" style="margin-top:2rem">Feeding descriptions are in each farm's own words, from its website. City locations from <a href="https://www.geonames.org/" rel="nofollow">GeoNames</a> (CC BY 4.0); distances use each farm's town, ZIP code or listed map point. <a href="/methodology/">How we verify</a></p>
+</Base>

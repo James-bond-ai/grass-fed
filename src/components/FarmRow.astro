@@ -3,8 +3,8 @@ import GoogleRating from './GoogleRating.astro';
 import Stamp from './Stamp.astro';
 import FeedingLabel from './FeedingLabel.astro';
 import { STATE_BY_ABBR, SPECIES, CERTIFICATIONS, DAIRY_PRODUCTS, isOrganic, hasOrganicPasture, sellsDairy, reach, feedingLabel } from '../data/states.mjs';
-interface Props { farm: any; showState?: boolean; shipsFrom?: boolean }
-const { farm, showState = true, shipsFrom = false } = Astro.props;
+interface Props { farm: any; showState?: boolean; shipsFrom?: boolean; miles?: number }
+const { farm, showState = true, shipsFrom = false, miles } = Astro.props;
 const st = STATE_BY_ABBR[farm.state];
 const certs = (farm.certifications ?? []).filter((c) => CERTIFICATIONS[c.program] && !c.program.startsWith('usda-organic'));
 const organicDairyOnly = !(farm.certifications ?? []).some((c) => c.program === 'usda-organic') && (farm.certifications ?? []).some((c) => c.program === 'usda-organic-dairy');
@@ -32,7 +32,7 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
   data-pickup={pickup ? '1' : '0'}>
   <div>
     <h3><a href={`/farm/${farm.slug}/`}>{farm.farm_name}</a></h3>
-    <p class="where">{shipsFrom ? <><span class="from">Ships from {st?.name}</span> ({farm.city})</> : <>{farm.city}{showState && st ? `, ${st.name}` : ''}</>}</p>
+    <p class="where">{shipsFrom ? <><span class="from">Ships from {st?.name}</span> ({farm.city})</> : <>{farm.city}{showState && st ? `, ${st.name}` : ''}</>}{miles !== undefined && `, about ${Math.max(1, Math.round(miles))} ${Math.round(miles) <= 1 ? 'mile' : 'miles'} away`}</p>
     <FeedingLabel farm={farm} />
     <GoogleRating slug={farm.slug} />
     {farm.availability && farm.availability.status !== 'available' && <p class="avail">{farm.availability.note}</p>}

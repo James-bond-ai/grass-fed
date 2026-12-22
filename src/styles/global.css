@@ -391,3 +391,6 @@ main { padding-top: clamp(24px, 3.5vw, 44px); }
 .site-header.glass, .has-hero .site-header.glass { background: rgba(246,248,242,0.96); box-shadow: 0 1px 0 rgba(31,64,41,0.10); }
 .hero-coin { background: radial-gradient(circle at 35% 30%, #fffdf6, #f6ecd2 70%); border: 2px solid rgba(168,122,20,0.55); box-shadow: 0 6px 18px rgba(24,48,30,0.15); }
 .feed-key, .reach, .glance a, .species-row a, .filters { box-shadow: none; }
+
+/* Link lists on city and state pages */
+.inline-links { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }

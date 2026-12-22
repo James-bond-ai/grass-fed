@@ -10,6 +10,7 @@ import { STATES, INDEX_THRESHOLD, SPECIES, servesState, isOrganic, sellsDairy } 
 import { loadPublishedFarms, farmsByState } from '../../data/farms.mjs';
 import { fmtDate } from '../../data/format.mjs';
 import { sellsBulkBeef } from '../../data/bulk.mjs';
+import { nearPagesInState } from '../../data/near.mjs';
 
 export function getStaticPaths() {
   return STATES.map((s) => ({ params: { state: s.slug }, props: { st: s } }));
@@ -28,6 +29,7 @@ const certified = farms.filter((f) => (f.certifications ?? []).length).length;
 const bulk = farms.filter((f) => f.bulk_shares).length;
 const bulkBeefN = farms.filter(sellsBulkBeef).length;
 const latest = farms.map((f) => f.last_verified_at).sort().at(-1);
+const cityPages = nearPagesInState(st.abbr);
 const speciesCount: Record<string, number> = {};
 for (const f of farms) for (const s of f.species ?? []) speciesCount[s] = (speciesCount[s] ?? 0) + 1;
 const topSpecies = Object.entries(speciesCount).sort((a, b) => b[1] - a[1]).slice(0, 4);
@@ -136,6 +138,12 @@ const jsonLd = [
   )}
   {dairyN > 0 && <p><a href={`/dairy/${st.slug}/`}>Grass-fed dairy farms in {st.name}</a></p>}
   {bulkBeefN > 0 && <p><a href={`/bulk-beef/${st.slug}/`}>Buy a quarter or half cow in {st.name}</a></p>}
+  {cityPages.length > 0 && (
+    <section>
+      <h2>Grass-fed beef near cities in {st.name}</h2>
+      <ul class="inline-links">{cityPages.map((p) => <li><a href={`/near/${p.slug}/`}>Near {p.name}</a> <span class="muted">({p.beef.length})</span></li>)}</ul>
+    </section>
+  )}
   <p class="small muted" style="margin-top:2rem">Feeding descriptions are in each farm's own words, from its website. Certifications are shown only when we found the farm in the certifier's own listing. <a href="/methodology/">How we verify</a></p>
 </Base>
 <script>

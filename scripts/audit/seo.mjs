@@ -77,7 +77,7 @@ export function expectedTypes(urlPath) {
   if (urlPath === '/') return ['WebSite', 'Organization'];
   // A farm without a public street address is described as an Organization.
   if (/^\/farm\/[^/]+\/$/.test(urlPath)) return ['LocalBusiness or Organization', 'BreadcrumbList'];
-  if (/^\/(farms|dairy|bulk-beef)\/[^/]+\/$/.test(urlPath)) return ['ItemList', 'BreadcrumbList'];
+  if (/^\/(farms|dairy|bulk-beef|near)\/[^/]+\/$/.test(urlPath)) return ['ItemList', 'BreadcrumbList'];
   if (/^\/guides\/.+\/$/.test(urlPath)) return ['Article', 'BreadcrumbList'];
   if (/^\/certifications\/[^/]+\/$/.test(urlPath)) return ['BreadcrumbList'];
   return [];
