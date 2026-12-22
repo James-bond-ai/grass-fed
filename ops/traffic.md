@@ -18,3 +18,14 @@ Google Analytics 4, read by the weekly "Traffic from Google Analytics" job (`.gi
 
 | Month | Sessions | Pageviews | Share from US/UK/CA/AU/NZ | Entered by |
 |---|---|---|---|---|
+| 2026-01 | 8 | 8 | 88% | GA4 job |
+| 2026-03 | 3 | 4 | 100% | GA4 job |
+| 2026-04 | 2 | 2 | 100% | GA4 job |
+| 2026-05 | 2 | 2 | 100% | GA4 job |
+| 2026-06 | 4 | 4 | 100% | GA4 job |
+| 2026-07 | 3 | 4 | 100% | GA4 job |
+| 2026-08 | 5 | 5 | 60% | GA4 job |
+| 2026-09 | 5 | 7 | 100% | GA4 job |
+| 2026-10 | 45 | 164 | 93% | GA4 job |
+| 2026-11 | 258 | 428 | 75% | GA4 job |
+| 2026-12 (through Dec 21) | 333 | 432 | 55% | GA4 job |
