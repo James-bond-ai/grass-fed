@@ -42,7 +42,7 @@ export async function accessToken(key, fetchImpl = fetch, scope = SCOPE) {
   return body.access_token;
 }
 
-async function runReport(property, token, request, fetchImpl) {
+export async function runReport(property, token, request, fetchImpl) {
   const res = await fetchImpl(`https://analyticsdata.googleapis.com/v1beta/properties/${property}:runReport`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },

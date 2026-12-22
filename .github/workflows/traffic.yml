@@ -5,10 +5,20 @@ name: Traffic from Google Analytics
 # ops/traffic.md. Needs the GA4_CREDENTIALS repository secret (a read-only
 # service account key) and the GA4_PROPERTY_ID repository variable (numeric
 # property ID); without them the job logs why and changes nothing.
+#
+# The same run counts clicks from the site to each farm's website (outbound
+# clicks from GA4, matched to farm listings) and rewrites ops/farm-clicks.md.
+#
+# A pull request that changes these scripts runs the job against the live
+# property as a check and prints what it would write, but commits nothing.
 on:
   schedule:
     - cron: '41 13 * * 0'
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/traffic/**'
+      - '.github/workflows/traffic.yml'
 
 permissions:
   contents: write
@@ -20,15 +30,26 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node --test scripts/traffic/ga4.test.mjs
+      - run: node --test scripts/traffic/ga4.test.mjs scripts/traffic/clicks.test.mjs
       - run: node scripts/traffic/ga4.mjs
         env:
           GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
           GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
+      - run: node scripts/traffic/farm-clicks.mjs
+        # A failure here must not hold back the traffic figures above; the
+        # Monitor reads this step's log when ops/farm-clicks.md is stale.
+        continue-on-error: true
+        env:
+          GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
+          GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
+      - name: Show what would change
+        if: github.event_name == 'pull_request'
+        run: git diff --stat; cat ops/farm-clicks.md
       - name: Commit
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ops/traffic.md
+          git add ops/traffic.md ops/farm-clicks.md
           git diff --cached --quiet || git commit -m "Traffic from Google Analytics $(date -u +%F)"
           git pull --rebase origin main && git push origin HEAD:main
