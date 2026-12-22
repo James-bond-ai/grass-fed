@@ -1,0 +1,34 @@
+name: Traffic from Google Analytics
+
+# Weekly, early Sunday Pacific time, so the Monday Monitor report reads fresh
+# figures. Writes monthly sessions, pageviews and the US/UK/CA/AU/NZ share to
+# ops/traffic.md. Needs the GA4_CREDENTIALS repository secret (a read-only
+# service account key) and the GA4_PROPERTY_ID repository variable (numeric
+# property ID); without them the job logs why and changes nothing.
+on:
+  schedule:
+    - cron: '41 13 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test scripts/traffic/ga4.test.mjs
+      - run: node scripts/traffic/ga4.mjs
+        env:
+          GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
+          GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ops/traffic.md
+          git diff --cached --quiet || git commit -m "Traffic from Google Analytics $(date -u +%F)"
+          git pull --rebase origin main && git push origin HEAD:main
