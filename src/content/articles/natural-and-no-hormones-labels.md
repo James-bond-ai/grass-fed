@@ -1,5 +1,6 @@
 ---
 title: "\"Natural,\" \"no added hormones\" and \"grass-fed\": what beef label claims mean"
+seo_title: "\"Natural\" and \"no added hormones\" beef labels explained"
 description: "What natural, no added hormones and grass-fed each tell you on a meat label, who approves them, and why none of them stands in for the others."
 kind: guide
 published: 2026-12-21

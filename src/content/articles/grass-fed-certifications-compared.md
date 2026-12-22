@@ -1,5 +1,6 @@
 ---
 title: "Grass-fed certifications compared: AGA, AGW, OPT and USDA Organic"
+seo_title: "Grass-fed certifications compared: AGA, AGW, OPT, USDA"
 description: "How AGA, Certified Grassfed by AGW, Animal Welfare Approved, OPT and USDA Organic differ on grain, pasture, drugs, audits and species."
 kind: guide
 published: 2026-10-26

@@ -5,6 +5,8 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string().max(90),
+    // Shorter title for the browser tab and Google, when title runs past 60 characters.
+    seo_title: z.string().max(60).optional(),
     description: z.string().min(50).max(170),
     kind: z.enum(['guide', 'review', 'compare', 'best']),
     published: z.coerce.date(),

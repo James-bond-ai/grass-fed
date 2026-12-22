@@ -1,5 +1,6 @@
 ---
 title: "Grass-fed yogurt and kefir: what the label claims and which certifications cover them"
+seo_title: "Grass-fed yogurt and kefir: what the labels mean"
 description: "What federal yogurt rules cover, why grass-fed on yogurt or kefir is the brand's own claim, and what the OPT, AGA, AGW and organic seals require."
 kind: guide
 published: 2026-12-14

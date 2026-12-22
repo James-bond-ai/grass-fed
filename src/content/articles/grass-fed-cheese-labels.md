@@ -1,5 +1,6 @@
 ---
 title: "Grass-fed cheese: what the label means and which certifications cover it"
+seo_title: "Grass-fed cheese: what the label means"
 description: "Why grass-fed on a cheese label has no federal definition, what the AGA, AGW, OPT, PCO and organic seals require, and how to check a cheese yourself."
 kind: guide
 published: 2026-12-14

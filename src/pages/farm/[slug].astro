@@ -11,6 +11,7 @@ import FeedingLabel from '../../components/FeedingLabel.astro';
 import GoogleRating from '../../components/GoogleRating.astro';
 import { BROWSE } from '../../data/browse.mjs';
 import FarmOrderPanel from '../../components/FarmOrderPanel.astro';
+import { farmCoords, milesBetween } from '../../data/geo.mjs';
 
 export function getStaticPaths() {
   const all = loadPublishedFarms();
@@ -20,7 +21,14 @@ const { farm, all } = Astro.props;
 const st = STATE_BY_ABBR[farm.state];
 const certs = (farm.certifications ?? []).filter((c) => CERTIFICATIONS[c.program]);
 const claim = farm.feeding_claim ?? { category: 'unknown' };
-const nearby = all.filter((f) => f.state === farm.state && f.slug !== farm.slug).slice(0, 5);
+// The closest farms in the same state, so each page links to its real neighbours.
+const here = farmCoords(farm);
+const nearby = all
+  .filter((f) => f.state === farm.state && f.slug !== farm.slug)
+  .map((f) => { const c = here && farmCoords(f); return { f, d: c ? milesBetween(here, c) : Infinity }; })
+  .sort((a, b) => a.d - b.d)
+  .slice(0, 5)
+  .map(({ f }) => f);
 const KEYPAD: Record<string, string> = { A:'2',B:'2',C:'2',D:'3',E:'3',F:'3',G:'4',H:'4',I:'4',J:'5',K:'5',L:'5',M:'6',N:'6',O:'6',P:'7',Q:'7',R:'7',S:'7',T:'8',U:'8',V:'8',W:'9',X:'9',Y:'9',Z:'9' };
 const telDigits = (p: string) => p.toUpperCase().replace(/[A-Z]/g, (c) => KEYPAD[c]).replace(/[^\d+]/g, '');
 const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
@@ -146,7 +154,7 @@ const description = `${farm.farm_name} in ${farm.city}, ${st.name}${species.leng
 
   {nearby.length > 0 && (
     <section>
-      <h2>More farms in {st.name}</h2>
+      <h2>{here ? `Nearest farms in ${st.name}` : `More farms in ${st.name}`}</h2>
       <ul class="farm-list">{nearby.map((f) => <FarmRow farm={f} showState={false} />)}</ul>
       <p><a href={`/farms/${st.slug}/`}>All {st.name} farms</a></p>
     </section>

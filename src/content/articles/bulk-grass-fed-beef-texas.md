@@ -1,5 +1,6 @@
 ---
 title: "Buying grass-fed beef in bulk in Texas: farms, processors and what to expect"
+seo_title: "Bulk grass-fed beef in Texas: farms and processors"
 description: "How Texas bulk beef sales work under state rules, what a custom harvest agreement should cover, and which Texas grass-fed farms sell quarters and halves."
 kind: guide
 published: 2026-12-07

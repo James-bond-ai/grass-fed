@@ -1,5 +1,6 @@
 ---
 title: "Grass-fed beef on a budget: cheaper cuts, bulk buying and fewer wasted pounds"
+seo_title: "Grass-fed beef on a budget: cheaper cuts and bulk buys"
 description: "Practical ways to pay less for grass-fed beef: budget cuts and how to cook them, stretching ground beef, splitting a share, freezer costs and SNAP."
 kind: guide
 published: 2026-12-14

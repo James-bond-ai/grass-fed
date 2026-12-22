@@ -32,6 +32,11 @@ jobs:
         run: npm run validate
       - name: Build site
         run: npm run build
+      - run: node --test scripts/audit/seo.test.mjs
+      - name: Search engine audit
+        # Fails only on errors (missing title, description or canonical, broken
+        # internal links, a noindex page in the sitemap). Warnings are printed.
+        run: node scripts/audit/seo.mjs dist
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

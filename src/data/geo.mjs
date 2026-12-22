@@ -48,3 +48,10 @@ export function farmCoords(f) {
   if (c) return { lat: c[0], lng: c[1], by: 'city' };
   return null;
 }
+
+// Straight-line miles between two { lat, lng } points.
+export function milesBetween(a, b) {
+  const r = Math.PI / 180;
+  const h = Math.sin(((b.lat - a.lat) * r) / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(((b.lng - a.lng) * r) / 2) ** 2;
+  return 3958.8 * 2 * Math.asin(Math.sqrt(h));
+}
