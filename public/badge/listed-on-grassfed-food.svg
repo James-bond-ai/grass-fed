@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="64" viewBox="0 0 200 64" role="img" aria-labelledby="t">
+  <title id="t">Listed on grassfed.food</title>
+  <rect x="1" y="1" width="198" height="62" rx="12" fill="#f6f8f2" stroke="#2f5d3a" stroke-width="2"/>
+  <g transform="translate(16 15)">
+    <circle cx="17" cy="17" r="17" fill="#2f5d3a"/>
+    <path d="M10 22c0-8 6-13 15-13-1 9-6 14-13 14" fill="#cfdeae"/>
+    <path d="M9 26c3-5 7-9 12-12" stroke="#2f5d3a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="60" y="27" font-family="'Public Sans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#4a5a50">LISTED ON</text>
+  <text x="60" y="46" font-family="'Fraunces', Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1c2a22">grassfed<tspan fill="#a87a14">.</tspan>food</text>
+</svg>

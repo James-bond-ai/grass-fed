@@ -10,7 +10,7 @@ You are one of six grassfed.food agents. Each run is a fresh session with no mem
 ## Limits
 - The shell cannot reach most websites. Use WebSearch and WebFetch for the web. If a fetch or search limit is hit, stop new web work and finish what you have.
 - Never change `src/data/site.mjs` (analytics, affiliate and ad switches), `.github/`, or another agent's area unless your file says so.
-- Never create accounts, send email, apply to programs, or contact farms.
+- Never create accounts, send email, apply to programs, or contact farms. That includes telling farms about the listing badge (`/listed-badge/`); any outreach is Harry's decision.
 - Never use em dashes in anything you write.
 - The site has no way for visitors to contact us. Never add contact or correction forms, farm sign-up pages, email addresses, mailto links or links to GitHub issues to the site.
 

@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadPublishedFarms } from '../data/farms.mjs';
+import { STATE_BY_ABBR } from '../data/states.mjs';
+
+// A free badge a listed farm can put on its own website, linking to its
+// listing. Kept out of search results and the sitemap (src/data/noindex.mjs),
+// and linked from nowhere on the site. No sign-up and no way to contact us:
+// the code is built in the visitor's browser from the farm they pick.
+const farms = loadPublishedFarms().map((f) => ({ slug: f.slug, label: `${f.farm_name}, ${f.city}, ${STATE_BY_ABBR[f.state]?.abbr ?? f.state}` }));
+const BADGE = 'https://grassfed.food/badge/listed-on-grassfed-food.svg';
+---
+<Base title="A free badge for farms listed on grassfed.food" description="If your farm is listed on grassfed.food, you can add a free badge to your website that links customers to your listing." noindex>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Listing badge</nav>
+  <article class="prose">
+    <h1>A free badge for farms listed on grassfed.food</h1>
+    <p>If your farm is listed here, you can put this badge on your own website. It links to your listing, so customers can see how you raise your animals, how to buy and when the listing was last checked. It's free and optional, and there is nothing to sign up for.</p>
+    <p><img src="/badge/listed-on-grassfed-food.svg" alt="Listed on grassfed.food" width="200" height="64" /></p>
+
+    <h2>Get the code for your farm</h2>
+    <form class="badge-form" onsubmit="return false">
+      <label for="badge-farm">Your farm</label>
+      <select id="badge-farm">
+        <option value="">Choose your farm</option>
+        {farms.map((f) => <option value={f.slug}>{f.label}</option>)}
+      </select>
+    </form>
+    <div id="badge-out" hidden>
+      <p>Paste this where you want the badge to appear, for example in your website's footer or on your "Where to buy" page. Most website builders (Squarespace, Wix, Shopify, WordPress) have an "embed code" or "custom HTML" block for this.</p>
+      <textarea id="badge-code" rows="4" readonly aria-label="Badge code to copy"></textarea>
+      <p><button type="button" id="badge-copy">Copy the code</button> <span id="badge-copied" class="muted" aria-live="polite"></span></p>
+      <p>Prefer plain text? This link works too:</p>
+      <textarea id="badge-text" rows="2" readonly aria-label="Text link to copy"></textarea>
+      <p>Your listing: <a id="badge-listing" href="/farms/">your farm's page</a></p>
+    </div>
+    <noscript><p>Turn on JavaScript to build the code, or link the badge image, <code>{BADGE}</code>, to your farm's page on grassfed.food.</p></noscript>
+
+    <h2>Good to know</h2>
+    <ul>
+      <li>The badge doesn't mean grassfed.food certifies or endorses your farm. It says your farm is listed, and the listing shows what your own website says.</li>
+      <li>Your listing is checked against your own website. <a href="/methodology/">How we verify</a> explains what we check and how often.</li>
+      <li>If your farm is no longer listed, please take the badge down, since the link would no longer lead to a listing.</li>
+    </ul>
+  </article>
+</Base>
+
+<script define:vars={{ BADGE }}>
+  const select = document.getElementById('badge-farm');
+  const out = document.getElementById('badge-out');
+  const code = document.getElementById('badge-code');
+  const text = document.getElementById('badge-text');
+  const listing = document.getElementById('badge-listing');
+  const copied = document.getElementById('badge-copied');
+  select.addEventListener('change', () => {
+    const slug = select.value;
+    out.hidden = !slug;
+    if (!slug) return;
+    const url = `https://grassfed.food/farm/${slug}/`;
+    code.value = `<a href="${url}" title="Our listing on grassfed.food"><img src="${BADGE}" alt="Listed on grassfed.food" width="200" height="64"></a>`;
+    text.value = `<a href="${url}">See our listing on grassfed.food</a>`;
+    listing.href = `/farm/${slug}/`;
+    listing.textContent = url;
+    copied.textContent = '';
+  });
+  document.getElementById('badge-copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(code.value);
+      copied.textContent = 'Copied.';
+    } catch {
+      code.select();
+      copied.textContent = 'Select the code and copy it.';
+    }
+  });
+</script>
+
+<style>
+  .badge-form { display: grid; gap: 0.4rem; max-width: 32rem; }
+  .badge-form select, #badge-code, #badge-text { width: 100%; font: inherit; }
+  #badge-code, #badge-text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; padding: 0.6rem; border: 1px solid var(--rule); border-radius: var(--radius-sm); background: #fff; }
+</style>
