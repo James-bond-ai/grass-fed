@@ -78,7 +78,8 @@ export function countClicks(rows, match, throughDate) {
   const month = addDays(throughDate, -27);
   const farms = new Map();
   const other = { week: 0, month: 0, all: 0 };
-  const otherHosts = new Map(); // outside sites that are not a farm, for the job log
+  const otherHosts = new Map(); // outside sites that are not a farm
+  const months = new Map(); // "2026-12" -> clicks to farm sites
   const totals = { week: 0, month: 0, all: 0 };
   let first = null;
   for (const r of rows ?? []) {
@@ -100,11 +101,12 @@ export function countClicks(rows, match, throughDate) {
     }
     if (slug) {
       add(totals);
+      months.set(date.slice(0, 7), (months.get(date.slice(0, 7)) ?? 0) + count);
       if (!first || date < first) first = date;
     }
   }
   const ranked = [...farms.values()].sort((a, b) => b.all - a.all || b.month - a.month || b.week - a.week || a.slug.localeCompare(b.slug));
-  return { ranked, totals, other, otherHosts, first, week, month };
+  return { ranked, totals, other, otherHosts, months, first, week, month };
 }
 
 // Names, states and pages for the table, from the farm listings.
@@ -121,7 +123,13 @@ const row = (r, i) => `| ${i + 1} | ${farmCell(r)} | ${r.state} | ${fmt(r.week)}
 const HEAD = '| Rank | Farm | State | Last 7 days | Last 28 days | All time |\n|---|---|---|---|---|---|';
 
 // Writes the whole of ops/farm-clicks.md.
-export function render({ ranked, totals, other, first, week, month }, throughDate) {
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const monthName = (key, throughDate) => {
+  const name = `${MONTH_NAMES[Number(key.slice(5, 7)) - 1]} ${key.slice(0, 4)}`;
+  return key === throughDate.slice(0, 7) ? `${name} (through ${short(throughDate).replace(/, \d{4}$/, '')})` : name;
+};
+
+export function render({ ranked, totals, other, otherHosts = new Map(), months = new Map(), first, week, month }, throughDate) {
   const lines = [
     '# Clicks to farm websites',
     '',
@@ -146,6 +154,12 @@ export function render({ ranked, totals, other, first, week, month }, throughDat
     `| Farms clicked | ${fmt(ranked.filter((r) => r.week).length)} | ${fmt(ranked.filter((r) => r.month).length)} | ${fmt(ranked.length)} |`,
     `| Clicks to other outside sites | ${fmt(other.week)} | ${fmt(other.month)} | ${fmt(other.all)} |`,
     '',
+    '### By month',
+    '',
+    '| Month | Clicks to farm sites |',
+    '|---|---|',
+    ...[...months].sort((a, b) => b[0].localeCompare(a[0])).map(([key, n]) => `| ${monthName(key, throughDate)} | ${fmt(n)} |`),
+    '',
     `## Top ${TOP_N} farms`,
     '',
     'Ranked by all-time clicks, then the last 28 days.',
@@ -156,6 +170,19 @@ export function render({ ranked, totals, other, first, week, month }, throughDat
   );
   if (ranked.length > TOP_N) {
     lines.push('## All farms with clicks', '', HEAD, ...ranked.map(row), '');
+  }
+  const hosts = [...otherHosts].filter(([h]) => h !== '(no address)').sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, TOP_N);
+  if (hosts.length) {
+    lines.push(
+      '## Other outside sites',
+      '',
+      `The ${TOP_N} most clicked sites that are not a listed farm (brands, certifiers, sources), all time.`,
+      '',
+      '| Site | Clicks |',
+      '|---|---|',
+      ...hosts.map(([h, n]) => `| ${cell(h)} | ${fmt(n)} |`),
+      '',
+    );
   }
   return `${lines.join('\n').replace(/\n+$/, '')}\n`;
 }

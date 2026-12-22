@@ -51,6 +51,10 @@ test('countClicks splits the windows and ranks farms', () => {
   assert.deepEqual(c.other, { week: 0, month: 7, all: 7 });
   assert.equal(c.otherHosts.get('policies.google.com'), 7);
   assert.equal(c.first, '2026-10-20');
+  assert.deepEqual([...c.months], [['2026-12', 9], ['2026-10', 5]]);
+  const out = render({ ...c, ranked: describe(c.ranked, FARMS) }, '2026-12-21');
+  assert.match(out, /\| December 2026 \(through Dec 21\) \| 9 \|\n\| October 2026 \| 5 \|/);
+  assert.match(out, /## Other outside sites[\s\S]*\| policies\.google\.com \| 7 \|/);
 });
 
 test('render writes the totals, the top farms and the full list', () => {
