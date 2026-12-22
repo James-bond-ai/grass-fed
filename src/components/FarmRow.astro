@@ -50,7 +50,6 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
   <div class="fr-side">
     <Stamp date={farm.last_verified_at} />
     <button type="button" class="sl-save" data-slug={farm.slug} aria-pressed="false" hidden>
-      <svg class="sl-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
       <span class="sl-text">Save</span><span class="visually-hidden"> {farm.farm_name} to your shortlist</span>
     </button>
   </div>
@@ -88,6 +87,8 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
     };
 
     for (const b of buttons) {
+      // The heart icon is added here, not in the HTML, so long lists stay light.
+      b.insertAdjacentHTML('afterbegin', HEART);
       b.hidden = false;
       b.addEventListener('click', () => {
         const slug = b.dataset.slug!;
@@ -118,7 +119,8 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
   }
 </script>
 
-<style>
+<style is:global>
+  /* Global, not scoped: scoped styles stamp an attribute on every element of every row, which adds about a fifth to long farm lists. */
   .fr-side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.7rem; }
   .sl-save {
     display: inline-flex; align-items: center; gap: 0.4rem; min-height: 40px; padding: 0.35rem 0.95rem;
@@ -128,14 +130,14 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
   }
   .sl-save[hidden] { display: none; }
   .sl-save:hover { border-color: var(--pasture); background: #fff; }
-  .sl-save :global(svg) { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+  .sl-save svg { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
   .sl-save[aria-pressed='true'] { background: var(--clover); border-color: #9fb977; }
-  .sl-save[aria-pressed='true'] :global(svg) { fill: var(--alert); stroke: var(--alert); }
+  .sl-save[aria-pressed='true'] svg { fill: var(--alert); stroke: var(--alert); }
   @media (max-width: 560px) {
     .fr-side { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 0.75rem 1rem; }
   }
 
-  :global(.sl-pill) {
+  .sl-pill {
     position: fixed; z-index: 40;
     right: calc(16px + env(safe-area-inset-right, 0px));
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
@@ -144,17 +146,17 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
     background: linear-gradient(180deg, #3b7346 0%, var(--pasture) 55%, var(--pasture-deep) 100%);
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), 0 8px 22px rgba(24,48,30,0.30);
   }
-  :global(.sl-pill[hidden]) { display: none; }
-  :global(.sl-pill:hover) { color: #fff; filter: saturate(1.15); }
-  :global(.sl-pill svg) { flex: none; fill: #fff; stroke: #fff; stroke-width: 2; stroke-linejoin: round; }
-  :global(.sl-pill:focus-visible) { outline: 3px solid var(--hay); outline-offset: 3px; }
+  .sl-pill[hidden] { display: none; }
+  .sl-pill:hover { color: #fff; filter: saturate(1.15); }
+  .sl-pill svg { flex: none; fill: #fff; stroke: #fff; stroke-width: 2; stroke-linejoin: round; }
+  .sl-pill:focus-visible { outline: 3px solid var(--hay); outline-offset: 3px; }
   /* Room under the footer so the pill never covers the last links on the page. */
-  :global(body.has-sl-pill .site-footer) { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  body.has-sl-pill .site-footer { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
   @media (prefers-reduced-motion: no-preference) {
-    :global(.sl-pill) { animation: sl-in 260ms cubic-bezier(.2,.8,.2,1) both; }
-    :global(.sl-pill.sl-bump) { animation: sl-bump 380ms cubic-bezier(.2,.9,.3,1.4); }
+    .sl-pill { animation: sl-in 260ms cubic-bezier(.2,.8,.2,1) both; }
+    .sl-pill.sl-bump { animation: sl-bump 380ms cubic-bezier(.2,.9,.3,1.4); }
   }
   @keyframes sl-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
   @keyframes sl-bump { 0% { transform: scale(1); } 40% { transform: scale(1.1); } 100% { transform: scale(1); } }
-  @media print { :global(.sl-pill) { display: none; } .sl-save { display: none; } }
+  @media print { .sl-pill { display: none; } .sl-save { display: none; } }
 </style>

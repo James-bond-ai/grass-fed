@@ -394,3 +394,6 @@ main { padding-top: clamp(24px, 3.5vw, 44px); }
 
 /* Link lists on city and state pages */
 .inline-links { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+
+/* Long farm lists: the browser skips laying out and painting rows that are off screen until you scroll near them. Rows stay in the page, so search, filters, links and find-in-page all still work. */
+.farm-list > .farm-row { content-visibility: auto; contain-intrinsic-size: auto 150px; }
