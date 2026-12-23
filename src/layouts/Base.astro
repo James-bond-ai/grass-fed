@@ -67,8 +67,11 @@ const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       <>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
         <script is:inline define:vars={{ id: GA_MEASUREMENT_ID }}>
+          // define:vars wraps this script in a function, so gtag has to be put on
+          // window by hand; otherwise every gtag('event', ...) elsewhere on the
+          // site finds no gtag and silently sends nothing.
           window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
+          window.gtag = function gtag(){ window.dataLayer.push(arguments); };
           gtag('js', new Date());
           gtag('config', id);
         </script>
