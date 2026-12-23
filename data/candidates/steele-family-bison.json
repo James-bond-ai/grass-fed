@@ -1,0 +1,35 @@
+{
+  "id": "steele-family-bison",
+  "slug": "steele-family-bison",
+  "farm_name": "Steele Family Bison",
+  "city": "New Rockford",
+  "state": "ND",
+  "zip": "58356",
+  "address_public": false,
+  "website": "https://www.steelefamilybison.com/",
+  "phone": "701-799-2157",
+  "social_urls": ["https://www.facebook.com/steelefamilybison/"],
+  "species": ["bison"],
+  "products": ["bison cuts"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "We offer both non GMO grain finished bison meat, and 100% grass fed bison meat.",
+    "source_url": "https://www.steelefamilybison.com/farming-practices"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.steelefamilybison.com/drop-site-info"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.steelefamilybison.com/how-to-order",
+  "data_source": "web-search",
+  "source_url": "https://www.steelefamilybison.com/",
+  "notes": "Read homepage, farming-practices and drop-site-info. Homepage headline says non GMO grain finished bison; farming-practices says both grain finished (own organically raised non GMO oats) and 100% grass fed meat are offered, hence category both. Drop-site page says 'DROPSITE DELIVERY IS CURRENTLY NOT AVAILABLE'; no pickup locations, shipping or farm pickup stated, so channel is only the online order form; confirm how buyers receive orders. Cuts-and-pricing, cut-description and how-to-order pages unread; check for bulk (quarter/half/whole) options. ZIP 58356 appears on the homepage; no street address recorded. Processed under North Dakota State Meat Inspection."
+}

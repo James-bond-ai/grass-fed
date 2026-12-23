@@ -1,0 +1,35 @@
+{
+  "id": "hauoli-moa-hula-cluckhouse",
+  "slug": "hauoli-moa-hula-cluckhouse",
+  "farm_name": "Hau'oli Moa Hula Cluckhouse",
+  "city": "Kapaau",
+  "state": "HI",
+  "zip": "96755",
+  "address_public": false,
+  "website": "https://moahulacluckhouse.com/",
+  "phone": "808-756-9334",
+  "social_urls": [],
+  "species": ["eggs"],
+  "products": ["fertilized colored eggs"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "During the day, the flock is then let out to explore over an acre of pasture and gulch.",
+    "source_url": "https://moahulacluckhouse.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "retail"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Kohala Grown Market, Hawi"],
+    "source_url": "https://moahulacluckhouse.com/contact-the-cluckhouse"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://moahulacluckhouse.com/contact-the-cluckhouse",
+  "data_source": "web-search",
+  "source_url": "https://moahulacluckhouse.com/eggs/colored-eggs",
+  "notes": "Read homepage, colored eggs page and contact page; breed, poultry-for-sale, hatching and blog pages unread. Eating eggs are bought by contacting the farm for pickup, or at Kohala Grown Market in Hawi; homepage caption also names Kohala Food Hub. Shipping on the site covers only hatching eggs and chicks (all USPS-served Hawaii islands), not eating eggs, so ships_to left empty. Colored eggs page also says hens get organic, non-GMO feed, so category is pastured. Phone 808-756-9334 on homepage and contact page; colored eggs page shows 808-756-9444, confirm. Published address is 54-396 Union Mill Road #1330, Kapaau 96755, which looks like a mailing address, so address_public is false. Farm also sells chicks, pullets and hatching eggs (not food, not listed). Site says organic and fertilized; no certifier named."
+}

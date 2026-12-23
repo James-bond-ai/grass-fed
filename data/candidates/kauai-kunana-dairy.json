@@ -1,0 +1,42 @@
+{
+  "id": "kauai-kunana-dairy",
+  "slug": "kauai-kunana-dairy",
+  "farm_name": "Kauai Kunana Dairy",
+  "city": "Kilauea",
+  "state": "HI",
+  "zip": "96754",
+  "address": "4552 Kapuna Rd, Kilauea, HI 96754",
+  "address_public": true,
+  "website": "https://www.kauaikunanadairy.com/",
+  "phone": "808-651-5046",
+  "social_urls": ["https://instagram.com/kauaikunana", "https://www.facebook.com/pages/Kauai-Kunana-Dairy/255154709408"],
+  "species": ["dairy-goat"],
+  "products": ["goat cheese"],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "From undeveloped grassland, we planted fruit orchards, fenced in pastures, built animal housing",
+    "source_url": "https://www.kauaikunanadairy.com/ourstory"
+  },
+  "certifications": [
+    {
+      "program": "awa",
+      "evidence_url": "https://agreenerworld.org/west/kauai-kunana-dairy-kilauea-hi/",
+      "verified_on": "2026-12-23"
+    }
+  ],
+  "sales_channels": ["csa", "farmers-market", "farm-pickup", "local-delivery", "online-order", "restaurants"],
+  "farmers_markets": ["Kilauea Farmers Market at Anainahou, Saturdays 9 am to 12 pm", "Princeville Community Center", "Kilauea Namahana Farmers Market"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["Kauai"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["CSA pickup locations between Kalaheo and Hanalei"],
+    "source_url": "https://www.kauaikunanadairy.com/"
+  },
+  "dairy_products": ["cheese"],
+  "ordering_url": "https://kauai-kunana-dairy.square.site/s/order",
+  "data_source": "web-search",
+  "source_url": "https://kauaifamilymagazine.com/eat-local-support-local-farmers/",
+  "notes": "Read homepage and our story page; about-3, CSA signup, events (Find Us), visit us and the Square order site unread. Own herd of over 80 goats (30 milking does). Feeding category left unknown: the only grass or pasture wording found is fenced pastures on the story page; please look for grazing wording on unread pages. AWA listing (AGW page, dairy goats since 2009) also names pasture-raised laying hens and eggs, but the farm's own pages read do not mention hens or eggs, so eggs not listed. Site does not say whether milk is sold or whether it is raw; only cheese listed. CSA also includes produce, juices, sauces, pesto and baked goods (not animal products). Orders over $50 get home delivery on Kauai; under $50 picked up between Kalaheo and Hanalei; farm pickup Saturdays 8 to 11 am. Story page names 4 weekly markets but only 3 names came through; confirm market list and days on the events page. Site calls the farm organic; no certifier named, left to the match script. First homepage fetch on the bare domain was refused; the www domain loaded."
+}

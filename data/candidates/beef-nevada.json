@@ -1,0 +1,35 @@
+{
+  "id": "beef-nevada",
+  "slug": "beef-nevada",
+  "farm_name": "Beef-Nevada",
+  "city": "Eureka",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://beef-nevada.com/",
+  "phone": "775-346-0791",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef", "beef boxes", "beef cuts"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our Great Basin Angus enjoy vast range and pasture to grow and nurture their young.",
+    "source_url": "https://beef-nevada.com/index.php"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Central delivery location, Fallon, NV", "Central delivery location, Reno, NV", "Central delivery location, Carson City, NV", "Central delivery location, Minden, NV", "Central delivery location, Auburn, CA", "Central delivery location, Folsom, CA", "Central delivery location, Sacramento, CA"],
+    "source_url": "https://beef-nevada.com/order/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://beef-nevada.com/order/",
+  "data_source": "web-search",
+  "source_url": "https://beef-nevada.com/",
+  "notes": "Read homepage (index.php, incl. About and Our Beef sections) and order page via WebFetch summaries; recipes and contact pages unread; raw HTML fetch blocked by proxy so verbatim came from a word-for-word WebFetch request, please recheck. Site describes itself as a coop of historic Central Nevada ranches (Torre Creek Ranch plus Bank, Eunice's, Pastorino, Arambel, Underwood named as historic ranches), letter signed by Robert Beck, Bruce Bushore, Matt Noorlander and High Country Ranches; confirm the coop members raise the cattle themselves (unlike Alpine Ranch Co-op lead). Site says pasture-grazed, forage-based and free range but never says grass-fed, grass-finished or grain, so category set to pastured cautiously. Order page lists delivery to central locations in Fallon, Reno, Carson City, Minden, Auburn, Folsom and Sacramento; balance due at pick-up; special shipping arrangements by request outside that area, so no ships channel. Deposits: 600 whole, 300 half, 150 quarter. Check relation to other Eureka NV listings (Sadler Ranch Meat Co., Snowball Ranch Organics); none seen."
+}

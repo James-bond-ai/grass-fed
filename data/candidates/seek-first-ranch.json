@@ -1,0 +1,35 @@
+{
+  "id": "seek-first-ranch",
+  "slug": "seek-first-ranch",
+  "farm_name": "Seek First Ranch",
+  "city": "Hazen",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.seekfirstranch.com/",
+  "phone": "701-400-0591",
+  "social_urls": [],
+  "species": ["beef", "lamb"],
+  "products": ["ground beef", "steaks", "ribs", "roasts", "stew meat", "soup bones", "quarter beef", "half beef", "whole beef", "lamb"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grassfed + Grass Finished Angus Beef",
+    "source_url": "https://www.seekfirstranch.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Pickup in western or central North Dakota"],
+    "source_url": "https://www.seekfirstranch.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.seekfirstranch.com/beef",
+  "data_source": "web-search",
+  "source_url": "https://www.seekfirstranch.com/beef",
+  "notes": "Read homepage, /beef and /how-we-raise-your-beef. The beef page says shipping not available and pickup only in western or central North Dakota; exact pickup sites not named. How-we-raise page lists cattle as free from corn and grain and says home-grown and local hay is fed in winter. Homepage headline names pastured lamb from hair sheep, but no lamb product or price page was read; confirm lamb is sold. Order form (Retail, Bundle and Bulk options) not opened. No social links found on the pages read."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "red-hot-poker-farms",
+  "slug": "red-hot-poker-farms",
+  "farm_name": "Red Hot Poker Farms",
+  "city": "Roswell",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://redhotpokerfarms.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["ground beef box", "family box", "steak and ground box"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Instead we finish them off with a unique balanced nutrition program put together by Suther Feeds.",
+    "source_url": "https://redhotpokerfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://redhotpokerfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://redhotpokerfarms.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://redhotpokerfarms.com/",
+  "notes": "Only the homepage was read; shop, store, product and contact pages unread. Homepage headline says Grass Fed, Pasture Raised, cattle graze irrigated grass pasture with hay in winter, but finishing is on a Suther Feeds nutrition program (feed type not stated), so category set cautiously to percentage; Verifier should check whether grain is fed and consider grain-finished. Homepage says orders ship straight to your door but names no states, so no shipping channel recorded. Homepage mentions GAP 4 pasture raised standards; not checked in GAP's own listing, so no certification added. No phone on homepage. Steaks marked coming soon. Site also promotes dog puppies (not a farm product for listing)."
+}

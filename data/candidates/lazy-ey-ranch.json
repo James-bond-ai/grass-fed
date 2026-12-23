@@ -1,0 +1,35 @@
+{
+  "id": "lazy-ey-ranch",
+  "slug": "lazy-ey-ranch",
+  "farm_name": "Lazy EY Ranch",
+  "city": "Marmarth",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://lazyeyranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["quarter beef", "half beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "grass-fed and finished on Grain with native pastures with grass beneath their feet 100% of the time",
+    "source_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota"
+  },
+  "certifications": [],
+  "sales_channels": ["local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["anywhere in North Dakota"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota",
+  "data_source": "web-search",
+  "source_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota",
+  "notes": "Read homepage, waitlist page and purchase-information-pricing page. Waitlist page also says 'Pastured Beef Finished on a Corn, Soy and Wheat-Free Grain Ration'; confirm the verbatim wording exactly. Sold by the quarter or half only (page says whole beef no longer offered); billed on hanging weight; processing in June and December at Hilltop Meats in Hazen; buyers join a waitlist for order openings, so consider availability waitlist. Free delivery anywhere in North Dakota per waitlist page. Mailing address is a PO Box in Marmarth; no phone published, contact form only. Site also sells SweetPro and Redmond livestock supplements and herd sires (not food). Contact and request-a-quote pages unread; Facebook and Instagram links exist but URLs not captured."
+}

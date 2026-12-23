@@ -1,0 +1,43 @@
+{
+  "id": "pats-pastured",
+  "slug": "pats-pastured",
+  "farm_name": "Pat's Pastured",
+  "city": "East Greenwich",
+  "state": "RI",
+  "zip": "02818",
+  "address": "830 South Road, East Greenwich, RI 02818",
+  "address_public": true,
+  "website": "https://patspastured.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry", "eggs"],
+  "products": ["ground beef", "steaks", "roasts", "beef snack sticks", "summer sausage", "pork", "chicken", "turkey", "duck", "eggs", "bundles"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "No, our cattle are 100% grass-fed, meaning they only eat grass in the growing season and hay (dried grass) in the winter.",
+    "source_url": "https://patspastured.com/pages/faqs"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farmers-market", "csa", "local-delivery", "ships-regional", "online-order"],
+  "farmers_markets": [
+    "Hope Street Farmers Market, Providence (Saturday, summer)",
+    "Casey Farm, Saunderstown (Saturday, summer)",
+    "Aquidneck Growers Market, Middletown (Saturday, summer)",
+    "Aquidneck Growers Market, Newport (Wednesday, summer; Saturday, winter)",
+    "Farm Fresh RI winter market, Providence (Saturday, winter)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["East Greenwich", "Warwick", "North Kingstown", "Cranston", "Providence", "East Providence", "Riverside", "Pawtucket", "Bristol", "Barrington", "Warren", "Portsmouth", "Seekonk, MA"],
+    "local_radius_miles": null,
+    "ships_to": ["CT", "DC", "DE", "IN", "KY", "MA", "MD", "ME", "NC", "NH", "NJ", "NY", "OH", "PA", "RI", "VA", "VT", "WV"],
+    "pickup_locations": ["Farm store, East Greenwich", "Farmers market pickup"],
+    "source_url": "https://patspastured.com/pages/ways-to-shop"
+  },
+  "dairy_products": [],
+  "resold_note": "The farm store also sells dairy, pantry items and other partner products.",
+  "ordering_url": "https://patspastured.com/collections",
+  "data_source": "web-search",
+  "source_url": "https://patspastured.com/pages/ways-to-shop",
+  "notes": "Read: ways-to-shop, FAQ, about-us and beef collection pages. Not read: Our Farm, Omnivore CSA, Bundles, other product collections, farm store page, contact. Category set cautiously to grass-fed: the beef collection page also says 'With no grain, no feedlots, and no shortcuts' and the FAQ quote says cattle eat only grass and hay, which may justify grass-finished, but another FAQ line says 'our animals eat an all-natural diet of green grass, hay, and non-GMO grains' (likely about poultry and pigs). About page says pigs and poultry also get non-GMO grain. Lamb and mutton are sold but the about page lists only cattle, chickens, ducks, turkeys and pigs as raised on its own land, so lamb is left out; confirm source. No phone published on pages read. Some delivery areas (Warwick) and some shipping zip codes (KY, ME, NC, NY, PA) are partly excluded per the site. CSA is a prepaid account style Omnivore CSA. No bulk shares seen. Earlier lead note (2026-12-12) said all own-site pages refused; they loaded on 2026-12-23."
+}
