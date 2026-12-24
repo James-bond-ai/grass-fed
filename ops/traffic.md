@@ -28,4 +28,4 @@ Google Analytics 4, read by the weekly "Traffic from Google Analytics" job (`.gi
 | 2026-09 | 5 | 7 | 100% | GA4 job |
 | 2026-10 | 45 | 164 | 93% | GA4 job |
 | 2026-11 | 258 | 428 | 75% | GA4 job |
-| 2026-12 (through Dec 21) | 333 | 432 | 55% | GA4 job |
+| 2026-12 (through Dec 23) | 359 | 468 | 56% | GA4 job |
