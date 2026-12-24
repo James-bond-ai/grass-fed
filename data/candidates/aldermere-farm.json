@@ -1,0 +1,36 @@
+{
+  "id": "aldermere-farm",
+  "slug": "aldermere-farm",
+  "farm_name": "Aldermere Farm",
+  "city": "Rockport",
+  "state": "ME",
+  "zip": "",
+  "address_public": true,
+  "address": "20 Russell Ave, Rockport, ME",
+  "website": "https://www.aldermere.org/",
+  "phone": "207-236-2739",
+  "social_urls": ["https://www.facebook.com/aldermere/"],
+  "species": ["beef"],
+  "products": ["ground beef", "tenderloin steaks", "whole tenderloin roast", "beef sausage", "beef quarters", "beef bones for dogs"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Aldermere Belties are all raised on pasture and hay, then finished on grain.",
+    "source_url": "https://www.aldermere.org/products/beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Curbside pickup at the Rockport office, Tuesdays at 4pm, scheduled by email after ordering"],
+    "source_url": "https://www.aldermere.org/products/beef/beef-order-form/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.aldermere.org/products/beef/beef-order-form/",
+  "data_source": "web-search",
+  "source_url": "https://www.aldermere.org/products/beef/",
+  "notes": "Read the beef page and the beef order form page only (homepage, about and Belted Galloway pages not read). Belted Galloway herd on a Maine Coast Heritage Trust preserve; pasture-raised, grain-finished, so category grain-finished. Self-serve beef freezer in the Welcome Center at 20 Russell Ave (cash or check), listed as on-farm-store. Beef page says beef cannot be shipped out of Maine; no in-state shipping or delivery offered, so ships_to left empty. Order form: $50 minimum, quarters ($5.00/lb hanging weight) marked out of stock at fetch time, so bulk_shares true but the Verifier may want to set availability or check if quarters return. Order form footer says last updated Feb 21, 2024. Zip not shown on pages read."
+}

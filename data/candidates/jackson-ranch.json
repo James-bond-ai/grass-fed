@@ -1,0 +1,36 @@
+{
+  "id": "jackson-ranch",
+  "slug": "jackson-ranch",
+  "farm_name": "Jackson Ranch",
+  "city": "Huachuca City",
+  "state": "AZ",
+  "zip": "85616",
+  "address_public": false,
+  "website": "https://jacksonranchaz.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/Jacksoncattleranch/"],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef bundle box", "beef bundles", "beef subscriptions", "beef cuts"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "raising grass-fed cattle since the 1950s",
+    "source_url": "https://jacksonranchaz.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery", "ships-nationwide"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Huachuca City", "Sierra Vista", "Whetstone"],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://jacksonranchaz.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://jacksonranchaz.com/products/",
+  "resold_note": "Also sells locally sourced products from Laveen Brothers alongside its own beef cuts.",
+  "data_source": "web-search",
+  "source_url": "https://jacksonranchaz.com/",
+  "notes": "Read /products/, /about/ and /contact/; homepage fetch was blocked (PROVENANCE_REQUIRED). Verbatim is from the about page meta description; about body also says \"Our herd is never in an enclosure. They live their lives on pasture with room to graze and live low-stress lives.\" No finishing wording found on the own site. Open point: the Arizona Farm Bureau Fill Your Plate listing (fillyourplate.org/find-farm-product/jackson-ranch) says buyers can choose cattle kept on grass only or finished with corn and sweet feed, and gives phone 520.456.5681; if the own site's shop (Barn2Door) shows grain-finished options, change category to both. Phone left empty because it is not on the own site. Zip is from the contact page P.O. Box 4548, Huachuca City, AZ 85616. Contact page: delivery to Huachuca City, Sierra Vista and Whetstone, and \"Shipping is available throughout the USA.\" Bulk whole and half by deposit with final invoice on hanging weight. No prices on /products/. Wording came from WebFetch summaries."
+}

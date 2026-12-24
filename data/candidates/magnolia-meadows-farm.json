@@ -1,0 +1,36 @@
+{
+  "id": "magnolia-meadows-farm",
+  "slug": "magnolia-meadows-farm",
+  "farm_name": "Magnolia Meadows Farm",
+  "city": "De Queen",
+  "state": "AR",
+  "zip": "71832",
+  "address_public": true,
+  "address": "859 East Red Bridge Road, De Queen, AR 71832",
+  "website": "https://magnoliameadowsfarm.com/",
+  "phone": "870-642-8937",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["beef bundles", "ground beef", "quarter beef", "half beef", "whole beef"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed, grass-finished, pasture-raised beef",
+    "source_url": "https://magnoliameadowsfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-regional"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": ["AR", "TX", "LA", "OK", "TN"],
+    "pickup_locations": ["Stilwell's Restaurant (scheduled pickup date and time)"],
+    "source_url": "https://magnoliameadowsfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://magnoliameadowsfarm.com/store",
+  "data_source": "web-search",
+  "source_url": "https://magnoliameadowsfarm.com/",
+  "notes": "Scout helper 2026-12-24: facts and verbatim from WebFetch reports of the homepage and /store. Red Devon beef, \"zero commercial feed\" per homepage; store header \"100% Arkansas grass-fed & finished beef!\" Shipping wording: \"Now shipping to all of Arkansas, Dallas, Shreveport, Oklahoma City, and the Memphis area\", so ships_to lists AR plus the states of those cities (TX, LA, OK, TN); Verifier may prefer naming the metro areas. Store bundles include 1/2 Beef Bundle, Whole Beef Bundle and Family Bundle (\"1/4 of a Beef\"), so bulk_shares true. Pickup at Stilwell's Restaurant (town not given; /locations/stilwell-s-restaurant not read). Phone may also be used to order. Not read: /about-our-farm, /our-grass, /about-grass-fed-beef, /contact, the pickup location page. Social links exist in the footer but URLs were not captured."
+}

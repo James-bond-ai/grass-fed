@@ -1,0 +1,43 @@
+{
+  "id": "wholly-cow-farms",
+  "slug": "wholly-cow-farms",
+  "farm_name": "Wholly Cow Farms",
+  "city": "Judsonia",
+  "state": "AR",
+  "zip": "",
+  "address_public": false,
+  "website": "https://whollycowfarms.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/whollycowfarms.co",
+    "https://www.instagram.com/whollycowfarms/"
+  ],
+  "species": ["beef"],
+  "products": ["bulk beef packages", "beef boxes", "monthly beef box subscription"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "committed to organic, grass fed and grass finished farming without any of the genetically modified grains",
+    "source_url": "https://whollycowfarms.com/pages/our-farm"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-regional"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": ["AR"],
+    "pickup_locations": [],
+    "source_url": "https://whollycowfarms.com/pages/our-farm"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://whollycowfarms.com/collections",
+  "availability": {
+    "status": "paused",
+    "note": "Site says all online orders are on hold until 2027.",
+    "checked_on": "2026-12-24"
+  },
+  "data_source": "web-search",
+  "source_url": "https://whollycowfarms.com/pages/our-farm",
+  "notes": "Scout helper 2026-12-24: facts and verbatim from WebFetch reports of /pages/our-farm, /policies/contact-information (stored copy, email admin@whollycowfarms.com only) and /collections/frontpage (Bulk Beef Packages collection shows 0 products). Shipping wording: \"Currently shipping in Arkansas only. Please email to coordinate out of state shipping.\" Orders: \"All online orders are currently on hold until 2027.\" Own site gives no town, address or phone; Judsonia comes from an earlier Arkansas Grown lead (615 Graham Rd., 72081, 501-593-2666), so Verifier should confirm the town or treat it as unconfirmed; phone and zip left out because the own site does not publish them. Site claims USDA certified organic, but the local USDA Organic Integrity snapshot (data/organic/us-operations.json, 2026-11-01) has no Judsonia record, so no certification added; run scripts/organic/match.mjs. bulk_shares false because the bulk collection is empty and quarter, half or whole are not named. Homepage, beef boxes collection and blog not read. Not listed for pickup or local delivery since the site does not mention them."
+}

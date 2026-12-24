@@ -1,0 +1,40 @@
+{
+  "id": "the-seasonal-homestead-farm",
+  "slug": "the-seasonal-homestead-farm",
+  "farm_name": "The Seasonal Homestead Farm",
+  "city": "Benton County",
+  "state": "AR",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.theseasonalhomesteadfarm.com/",
+  "phone": "",
+  "social_urls": ["https://www.instagram.com/theseasonalhomesteadfarm/", "https://www.youtube.com/channel/UCp5ABXcBBekH9mUrUqTE8UA"],
+  "species": ["beef", "pork", "eggs"],
+  "products": ["quarter beef", "ground beef bundle", "quarter pork bundle", "pork bundles", "bacon", "sausage", "ham", "pork chops", "ribs", "eggs", "egg subscription"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "All animals on our farm are raised on pasture.",
+    "source_url": "https://www.theseasonalhomesteadfarm.com/shop"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["NW Arkansas area (Benton County, AR)"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.theseasonalhomesteadfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.theseasonalhomesteadfarm.com/shop",
+  "availability": {
+    "status": "sold-out",
+    "note": "Every item in the online shop, including beef, pork and eggs, shows Sold out.",
+    "checked_on": "2026-12-24"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.theseasonalhomesteadfarm.com/",
+  "notes": "Read homepage, /our-story, /shop and /contact (no FAQ page linked). No town, address or phone anywhere on the site; homepage says it is a 52 acre farm serving the NW Arkansas area (Benton County, AR) with free delivery of bulk meat purchases, so city is set to Benton County. Category is pastured (cautious): shop says pork and chickens are supplemented with non-GMO feed and garden scraps, while /our-story says \"The cows are 100% grass fed and grass finished.\" Verifier may prefer grass-finished if beef is treated as the main line. All 16 shop items show Sold out, and /our-story still says USDA inspected pork is expected December 2022, so the site may be stale; check that the farm is still active (Instagram) before publishing. Contact is a web form only; the shop names theseasonalhomesteadfarm@gmail.com for delivery questions. Shop has a 1/4 Cow and a 1/4 pork bundle (bulk). Wording came from WebFetch summaries."
+}
