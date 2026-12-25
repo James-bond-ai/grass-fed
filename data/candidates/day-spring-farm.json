@@ -1,0 +1,35 @@
+{
+  "id": "day-spring-farm",
+  "slug": "day-spring-farm",
+  "farm_name": "Day Spring Farm",
+  "city": "Augusta",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.dayspringfarmva.com/",
+  "phone": "540-454-3145",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry", "eggs", "dairy-cow"],
+  "products": ["grass-finished beef", "pork", "chicken", "Thanksgiving turkey", "eggs", "raw milk herd share", "monthly meat share"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is grass fed and grass finished.",
+    "source_url": "https://www.dayspringfarmva.com/new-products"
+  },
+  "certifications": [],
+  "sales_channels": ["csa", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Fort Bacon Farm Store, 36258 Snickersville Tpk, Purcellville, VA (self-serve Tue/Wed and Fri/Sat 8 am to 8 pm; meat by appointment)"],
+    "source_url": "https://www.dayspringfarmva.com/pick-up-times"
+  },
+  "dairy_products": ["raw-milk"],
+  "ordering_url": "https://www.dayspringfarmva.com/farm-share",
+  "data_source": "web-search",
+  "source_url": "https://www.dayspringfarmva.com/new-products",
+  "notes": "Site footer gives Augusta, WV, but the only pickup named is in Purcellville, VA (domain ends in va), so buyers are mostly Northern Virginia; recheck on-farm pickup. Pork and chicken are pastured with organic, soy-free, non-GMO grain; dairy cows get pasture plus a small amount of grain; beef is grass finished. Raw milk is sold through an annual herd share (raw milk is legal only in some states, and herd share rules vary). Monthly meat shares (15 or 30 lb) and vegetable CSA. Site also sells vegetables, flowers and puppies. No quarter or half beef mentioned. Name first seen on findbeeflocal.com."
+}

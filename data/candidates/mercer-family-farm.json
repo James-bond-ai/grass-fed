@@ -1,0 +1,35 @@
+{
+  "id": "mercer-family-farm",
+  "slug": "mercer-family-farm",
+  "farm_name": "Mercer Family Farm",
+  "city": "Hurricane",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://mercerfarmwv.com/",
+  "phone": "304-389-3307",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["half beef share", "whole beef share"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are grass-fed and grain-finished.",
+    "source_url": "https://mercerfarmwv.com/beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://mercerfarmwv.com/beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://mercerfarmwv.com/beef/",
+  "notes": "Beef sold as half (about 120 lb packaged) or whole (about 240 lb packaged) shares by email inquiry (mercerfarm243@gmail.com); no online ordering. Beef page says the farm confirms cuts, quote, processing date and pickup or delivery before you commit, but names no delivery area, so local-delivery not set. Second phone 304-546-1419. Eggs page says free-range hens but 'We aren't taking new egg orders yet', so eggs left out; recheck. Also runs a sawmill. Name first seen in a web search result."
+}

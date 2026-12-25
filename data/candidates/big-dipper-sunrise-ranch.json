@@ -1,0 +1,35 @@
+{
+  "id": "big-dipper-sunrise-ranch",
+  "slug": "big-dipper-sunrise-ranch",
+  "farm_name": "Big Dipper Sunrise Ranch",
+  "city": "Smith",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.bigdippersunriseranch.com/",
+  "phone": "775-576-4258",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["quarter beef", "half beef", "beef boxes", "steak box", "ground beef", "beef jerky", "tallow"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "They will spend a few more months on pasture before they start receiving grain added into the diet.",
+    "source_url": "https://www.bigdippersunriseranch.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Smith Valley (Smith, Wellington)", "Mason Valley (Yerington, Mason, Wabuska)", "Antelope Valley (Topaz, Coleville, Walker)", "Carson Valley (Gardnerville, Gardnerville Ranchos, Minden, Johnson Lane, Genoa)"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.bigdippersunriseranch.com/shop"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.bigdippersunriseranch.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.bigdippersunriseranch.com/",
+  "notes": "Own site names no town; city taken from the Made in Nevada listing (Smith, NV 89430, madeinnevada.org/places/big-dipper-sunrise-ranch/); Nevada Beef Council gives Wellington (same valley). Confirm with the ranch. FAQ: raised on grass their entire life until they enter the finishing program, where they are fed grain in addition. Cattle graze the Pinenut and Sweetwater ranges. Home delivery usually second and fourth Wednesday (homepage says every second Thursday; inconsistent), order cutoff Tuesday 9 pm, delivery offered only to zip codes in the radius; shop's Antelope Valley list says TRE, read as Topaz. Quarter and half share deposits 100 each via reservation form. Email ashley@bigdippersunriseranch.com. Some pages were stored copies from November 2026."
+}

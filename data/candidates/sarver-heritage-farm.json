@@ -1,0 +1,40 @@
+{
+  "id": "sarver-heritage-farm",
+  "slug": "sarver-heritage-farm",
+  "farm_name": "Sarver Heritage Farm",
+  "city": "Ronceverte",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://sarverheritagefarm.com/",
+  "phone": "304-647-5482",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["whole beef", "side of beef", "quarter share", "beef by the package", "rose veal"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "In 1980 Lacy decided to forego feeding grains, converting the farm to 100% grass fed.",
+    "source_url": "https://sarverheritagefarm.com/pages/about-us"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://sarverheritagefarm.com/pages/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sarverheritagefarm.com/collections/100-grass-fed-beef",
+  "data_source": "web-search",
+  "source_url": "https://sarverheritagefarm.com/pages/products",
+  "availability": {
+    "status": "sold-out",
+    "note": "Online whole, side and quarter beef deposits all marked sold out; beef by the package may still be sold at the farm store.",
+    "checked_on": "2026-12-25"
+  },
+  "notes": "Products page heading reads '100% Grass Fed/Finished Beef'; practices page says cattle get pasture and farm-raised hay in winter, with trace mineral salt as the only supplement. Farm store open Saturdays 10 to 6 or by arrangement; site says 'We do not ship our beef products.' Beef processed May to November; rose veal in spring. Own site names no town: Ronceverte comes from directory listings (findbeeflocal.com, MapQuest), so confirm. Site also sells eggs from free-ranging hens, soaps and feed; eggs left out because own-flock origin and pasture wording unclear. Name first seen on findbeeflocal.com."
+}

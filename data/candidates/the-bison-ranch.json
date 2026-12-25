@@ -1,0 +1,41 @@
+{
+  "id": "the-bison-ranch",
+  "slug": "the-bison-ranch",
+  "farm_name": "The Bison Ranch",
+  "city": "Pingree",
+  "state": "ND",
+  "zip": "58476",
+  "address_public": true,
+  "address": "2193 71st Avenue SE, Pingree, ND 58476",
+  "website": "https://www.thebisonranch.com",
+  "phone": "701-269-1558",
+  "social_urls": [],
+  "species": ["bison"],
+  "products": ["whole bison (via hunt package)", "boneless bison cuts"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our herd is 100% grass fed, all natural, with no grains, hormones, or antibiotic supplements of any type.",
+    "source_url": "https://www.thebisonranch.com"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.thebisonranch.com/bison"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.thebisonranch.com/copy-of-bison-hunts-1",
+  "data_source": "web-search",
+  "source_url": "https://www.thebisonranch.com/bison",
+  "availability": {
+    "status": "sold-out",
+    "note": "Fall 2027 bison sold out; Fall 2028 booking opens after the New Year.",
+    "checked_on": "2026-12-25"
+  },
+  "notes": "REVIEW FIT: this is a hunting outfitter and lodge. The only way the site offers meat is a bison hunt package (one 17 to 22 month bull or heifer; Base Package $4,600 new or $4,100 repeat; Butcher's Package adds processing in the ranch's state-approved custom exempt butcher shop, $5,300 new or $4,800 repeat). Buyer takes the meat home, about 33 to 40 percent of live weight in boneless cuts. No meat-only or non-hunter option listed; site says to call or email for questions. Bison page adds that the herd is supplemented with an alfalfa-grass mix in winter. Shop page (category/all-products) failed to load. Read homepage, Bison page and Packages page; FAQ and Know Your Meat pages not read."
+}

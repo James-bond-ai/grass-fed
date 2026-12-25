@@ -1,0 +1,40 @@
+{
+  "id": "smiley-beef-ranch",
+  "slug": "smiley-beef-ranch",
+  "farm_name": "Smiley Beef Ranch",
+  "city": "Lamoille",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://smileybeefranch.com/",
+  "phone": "775-848-7393",
+  "social_urls": ["https://www.facebook.com/1815058368807275", "https://www.instagram.com/smileybeefranch/"],
+  "species": ["beef"],
+  "products": ["half beef", "whole beef", "custom freezer beef", "Wagyu beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "With a specially formulated, non-GMO and organic grain ration, Smiley Beef steers grow slow and steady.",
+    "source_url": "https://smileybeefranch.com/about-the-ranch"
+  },
+  "certifications": [],
+  "sales_channels": [],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://smileybeefranch.com/order-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://smileybeefranch.com/order-beef",
+  "data_source": "web-search",
+  "source_url": "https://smileybeefranch.com/",
+  "availability": {
+    "status": "waitlist",
+    "note": "2026 sold out; taking deposits for 2027 halves and wholes",
+    "checked_on": "2026-12-25"
+  },
+  "notes": "Homepage gives P.O. Box 281244, Lamoille, NV 89828 (mailing box, so zip left out). About page: cattle get a blend of pasture grasses plus a non-GMO organic grain ration and the ranch has finishing shelters, so grain-finished chosen cautiously (could be read as percentage). Sells half and whole steers only (about 400 or 800 lb of meat), 500 deposit for a half, 1000 for a whole, signed contract required; custom cut and wrap butcher bill extra; processed at a USDA inspected facility. No page says how buyers receive the beef (pickup, processor or delivery), so sales_channels left empty; ask the ranch. Order page reading was a stored copy from 2026-10-03, FAQ from 2026-12-21."
+}

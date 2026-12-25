@@ -1,0 +1,35 @@
+{
+  "id": "fox-hill-farm",
+  "slug": "fox-hill-farm",
+  "farm_name": "Fox Hill Farm",
+  "city": "Meridian",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://foxhillfarmms.com/",
+  "phone": "",
+  "social_urls": ["https://www.instagram.com/foxhillfarmms/"],
+  "species": ["beef", "eggs"],
+  "products": ["pasture-finished beef", "pasture-raised eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "from animals finished entirely on pasture that are not fed supplemental grain as part of the finishing ration",
+    "source_url": "https://foxhillfarmms.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://foxhillfarmms.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://foxhillfarmms.com/beef",
+  "notes": "FAQ says buyers can come to the farm to purchase and should email foxhillfarmms@gmail.com for details; no prices, bulk shares, delivery or shipping stated. Beef page says the animals are sourced as young cows and heifers and turned out on pasture through summer into early fall before harvest, so the farm finishes cattle it buys in rather than breeding them; editor may want to judge whether that counts as raising. Hens free-range on a thirty acre pasture. Site also has market garden and Earth's Bounty pages, not read. Homepage and contact page not read."
+}

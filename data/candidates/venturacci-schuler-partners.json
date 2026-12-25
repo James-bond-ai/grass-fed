@@ -1,0 +1,36 @@
+{
+  "id": "venturacci-schuler-partners",
+  "slug": "venturacci-schuler-partners",
+  "farm_name": "Venturacci Schuler Partners",
+  "city": "Reno",
+  "state": "NV",
+  "zip": "89521",
+  "address_public": true,
+  "address": "2215 Rhodes Rd, Reno NV 89521",
+  "website": "https://vspbeef.com/",
+  "phone": "775-722-8323",
+  "social_urls": ["https://www.facebook.com/profile.php?id=61554774223198", "https://www.instagram.com/vspbeef/"],
+  "species": ["beef"],
+  "products": ["quarter beef", "half beef", "whole beef", "beef boxes", "ground beef", "organs", "bones", "tallow"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Custom grass finished beef available in quarters, half or whole, butchered to your needs.",
+    "source_url": "https://vspbeef.com/services/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://vspbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://vspbeef.com/faq/",
+  "data_source": "web-search",
+  "source_url": "https://vspbeef.com/",
+  "notes": "Site brands itself Venturacci Schuler Beef (VSP Beef); ranches in Reno, Fallon and Carson Valley, a testimonial places it in Pleasant Valley. Homepage says born and raised on pasture with rotation grazing, baled hay and silage in winter; no grain mentioned anywhere read. Homepage says beef is available for pick-up (address is 2215 Rhodes Rd, Reno); no delivery or shipping mentioned. Products page: quarter, half or whole at 7.75 per lb hanging weight, beef boxes (Premium Steak, Griller, Cowboy) at 350, ground beef 10 per lb for 10 lb or more, all by reservation; orders by emailed order form (vspbeef@gmail.com) or phone. Read homepage, products and FAQ pages via WebFetch summaries; order form PDF and team page not read."
+}
