@@ -1,0 +1,35 @@
+{
+  "id": "glenarvi-lamb-and-wool",
+  "slug": "glenarvi-lamb-and-wool",
+  "farm_name": "Glenarvi Lamb and Wool",
+  "city": "Fairbanks",
+  "state": "AK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://glenarvilambandwool.wordpress.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["lamb"],
+  "products": ["lamb cuts", "whole lamb", "mutton"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "naturally occurring summer pasture, hay, and locally produced grains",
+    "source_url": "https://glenarvilambandwool.wordpress.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "retail"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://glenarvilambandwool.wordpress.com/726-2/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://glenarvilambandwool.wordpress.com/726-2/",
+  "data_source": "web-search",
+  "source_url": "https://glenarvilambandwool.wordpress.com/",
+  "notes": "Small sheep farm in Fairbanks (homepage). Read homepage, Our Story (/about/) and Special Ordering (/726-2/). Lamb sold seasonally as USDA-inspected cuts and whole lambs; orders by email (glenarvi.lamb@outlook.com) for a current price list, cash or check only. Special Ordering page says meat is only available for pickup in Fairbanks; wool and household goods ship anywhere in the USA but that is not food, so ships_to is empty. Our Story says lamb is also carried seasonally at The Roaming Root Cellar (listed as retail). Feeding wording is a mixed diet of summer pasture, hay and locally produced grains, so category is percentage; homepage separately says sheep are fed high-quality, locally produced feed. Verbatim quote is a clause from a longer About sentence, and the fetch tool would not return the full sentence; Verifier should recheck exact wording. No owner name, phone or address on pages read. Contact, Product Gallery, blog and events pages not read. Image paths dated 2026/11 suggest the site is current."
+}

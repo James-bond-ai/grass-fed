@@ -1,0 +1,37 @@
+{
+  "id": "lilly-valley-farm",
+  "slug": "lilly-valley-farm",
+  "farm_name": "Lilly Valley Farm",
+  "city": "Vail",
+  "state": "AZ",
+  "zip": "85641",
+  "address": "1912 W Baylee Drew Ln, Vail, AZ 85641",
+  "address_public": true,
+  "website": "https://lillyvalleyfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["poultry", "eggs", "lamb"],
+  "products": ["whole chicken", "chicken thighs", "boneless chicken thighs", "chicken tenderloin", "custom-order chicken", "turkey (seasonal pre-order)", "eggs", "lamb", "bone broth"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Whole Chicken, 100% Pasture-Raised in Vail, AZ.",
+    "source_url": "https://lillyvalleyfarm.com/product/pastured-chicken/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "farmers-market", "local-delivery", "online-order", "ships-regional"],
+  "farmers_markets": ["Rincon Valley Heirloom Farmers Market (Saturdays)", "Rillito Heirloom Farmers Market (Sundays)"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["greater Tucson area"],
+    "local_radius_miles": 25,
+    "ships_to": ["AZ"],
+    "pickup_locations": ["Self-serve farm stand at the farm, Monday to Saturday", "Rincon Valley market pickup, Saturdays", "Rillito market pickup, Sundays"],
+    "source_url": "https://lillyvalleyfarm.com/delivery/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lillyvalleyfarm.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://lillyvalleyfarm.com/about-lilly-valley-farm/",
+  "resold_note": "Also sells raw milk from Fond du Lac Farms plus coffee, bakery items, wild caught fish and other pantry goods it does not raise.",
+  "notes": "Read homepage, about, delivery, market-days, shop (category list only, stored copy dated 2026-10-12), FAQ and whole chicken product page. Owners Carlos and Candace. Homepage: 'We raise our animals on pasture'. FAQ says the farm raises pasture-raised chicken, turkey, lamb and eggs, moves chicken coops daily, does not feed an all-organic diet, offers local delivery throughout the greater Tucson area and shipping within Arizona. Delivery page gives distance bands (free over $125 within 25 miles, 25 to 60 miles, over 60 miles within Arizona) and lists the farm stand address. Shop has a Heritage Pork category (1 item) but no page says the farm raises pigs, so pork is left out; Verifier should check whether pork is raised or resold. Lamb and eggs categories exist but product pages were not opened. Dairy category (3 items) includes Fond du Lac Farms raw milk, treated as resold. Market towns not stated on site (Rincon Valley is Vail area, Rillito Park is Tucson). No phone on site."
+}

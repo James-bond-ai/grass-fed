@@ -1,0 +1,35 @@
+{
+  "id": "lone-mountain-wagyu",
+  "slug": "lone-mountain-wagyu",
+  "farm_name": "Lone Mountain Wagyu",
+  "city": "Golden",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.lonemountainwagyu.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["Fullblood Wagyu beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are pasture-raised, supplemented with a traditional corn-free blend of grain to cultivate marbling",
+    "source_url": "https://lonemountainwagyu.com/pages/what-we-do"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "retail", "restaurants"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.lonemountainwagyu.com/pages/wagyu-faqs"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.lonemountainwagyu.com/collections/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.ediblenm.com/?p=3464460",
+  "notes": "Read the what-we-do page, the Wagyu FAQs page and go.lonemountainwagyu.com/about; the about and shipping-information pages on the main domain were refused. About page puts the ranch in Golden, NM (27,000 acres under Lone Mountain, run by Mary Lloyd and Bob Estrin) and says cattle are pasture-raised with a corn-free grain blend at the ranch, then go to a partner feedlot on a barley and corn blend, so category is grain-finished; Verifier should decide whether this fits the directory at all. FAQ says cattle are raised at the ranch in New Mexico, processed in Nebraska and shipped from Ohio; no beef or pickup at the ranch; no phone. Ships by UPS/FedEx with ground excluded for Alaska and Hawaii (2-Day Air offered there on $250+ orders), but no page read says nationwide or lists states, so ships_to is left empty; recheck the shipping-information page and consider ships-nationwide. Also sold through restaurants and gourmet retailers (Where to Find Us map not read; Edible NM names Beck and Bulow in Santa Fe). Has a Wagyu Club subscription. Product catalog not read, so products list is minimal; Goldbelly lists Bushugyu A5 ribeyes under this brand, which may be bought-in Japanese beef and would belong in resold_note if confirmed."
+}

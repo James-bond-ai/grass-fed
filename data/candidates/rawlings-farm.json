@@ -1,0 +1,36 @@
+{
+  "id": "rawlings-farm",
+  "slug": "rawlings-farm",
+  "farm_name": "Rawlings Farm",
+  "city": "Summit Point",
+  "state": "WV",
+  "zip": "25446",
+  "address": "1373 Box Factory Road, Summit Point, WV 25446",
+  "address_public": true,
+  "website": "https://sites.google.com/view/rawlings-farm/Home",
+  "phone": "443-277-3860",
+  "social_urls": ["https://www.facebook.com/RawlingsFarm/"],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef", "individual beef cuts", "beef bundles"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are raised on pasture with supplemental hay and corn silage when grasses are limited.",
+    "source_url": "https://sites.google.com/view/rawlings-farm/Cattle"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Processor in Stephens City, VA (freezer beef pickup)"],
+    "source_url": "https://sites.google.com/view/rawlings-farm/Farm-to-Freezer/Freezer-Beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://rawlings-farm.square.site/",
+  "data_source": "web-search",
+  "source_url": "https://sites.google.com/view/rawlings-farm/Home",
+  "notes": "Read Home, Cattle, Freezer Beef, Beef Bundles, Goats and Contact pages on 2026-12-26. Cattle page says calves get grass, hay and corn silage until large enough to grain finish, and that cattle feed contains corn and soybean meal, so category is grain-finished; the quoted sentence is the pasture wording, the grain finishing wording is on the same page. Freezer beef (whole, half, split quarter) is preordered with a $100 deposit per quarter; the farm delivers the animal to a processor in Stephens City, VA, where buyers pick up. Individual cuts are ordered via a Google Form or the Square store and picked up at the farm by appointment. Square store (rawlings-farm.square.site) was not read. Farm also raises Boer-cross meat goats fed corn, supplements and hay; goat meat sales are only implied, so goat is not listed. rawlings-farm.com redirects to the Google Site. No shipping or delivery mentioned."
+}

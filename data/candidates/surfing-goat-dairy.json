@@ -1,0 +1,36 @@
+{
+  "id": "surfing-goat-dairy",
+  "slug": "surfing-goat-dairy",
+  "farm_name": "Surfing Goat Dairy",
+  "city": "Kula",
+  "state": "HI",
+  "zip": "96790",
+  "address": "3651 Omaopio Rd, Kula, HI 96790",
+  "address_public": true,
+  "website": "https://surfinggoatdairy.com/",
+  "phone": "(808) 878-2870",
+  "social_urls": ["https://www.facebook.com/surfinggoatdairy", "https://www.instagram.com/surfinggoatdairy"],
+  "species": ["dairy-goat"],
+  "products": ["goat cheese", "goat milk chocolate truffles"],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "Our goats graze naturally and sustainably, ensuring that your land is maintained without harmful chemicals or machinery.",
+    "source_url": "https://surfinggoatdairy.com/pages/goat-grazing-services"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "online-order", "ships-nationwide", "retail"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://surfinggoatdairy.com/pages/our-story"
+  },
+  "dairy_products": ["cheese"],
+  "ordering_url": "https://surfinggoatdairy.com/",
+  "data_source": "web-search",
+  "source_url": "https://surfinggoatdairy.com/pages/goat-grazing-services",
+  "notes": "Goat dairy in Kula, Maui with a herd of more than 120 milking goats that it milks daily (our-story page). Read homepage, our-story, wp/about-us, goat-grazing-services and goat-grazing-services-benefits. The only grass or grazing wording found is on the goat grazing services pages, where the farm rents its own herd out for firebreak and vegetation control (benefits page: Our goats' natural grazing abilities ... consuming dry grasses, shrubs, and other combustible plants). No page describes the herd's everyday diet or pasture at the farm; a tour page mentions alfalfa snacks. Category set to unknown for that reason; Verifier should decide whether this grazing wording is enough to qualify, and could read the FAQ (surfinggoatdairy.com/pages/faqs, fetch was blocked) for pasture or feed details and for pasteurized vs raw. Our-story page says cheeses and truffles ship across the United States. Farm Shop and Cafe open Tuesday to Saturday 9:30 to 5; also tours and an Enjoy Locally page listing local retailers. Also sells goat milk soap and merchandise (not listed). Phone and address are in the site footer."
+}

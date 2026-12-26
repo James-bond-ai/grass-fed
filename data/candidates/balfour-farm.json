@@ -1,0 +1,37 @@
+{
+  "id": "balfour-farm",
+  "slug": "balfour-farm",
+  "farm_name": "Balfour Farm",
+  "city": "Pittsfield",
+  "state": "ME",
+  "zip": "04967",
+  "address": "461 Webb Rd, Pittsfield, ME 04967",
+  "address_public": true,
+  "website": "https://heather-donahue-3l4b.squarespace.com/",
+  "phone": "(207) 213-3159",
+  "social_urls": [],
+  "species": ["dairy-cow", "pork", "eggs"],
+  "products": ["farmstead cheese", "raw milk aged cheese", "feta", "yogurt", "pork", "sausage", "cured salami", "eggs"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "the cows are fed a primarily grass-based diet, including seasonal rotational grazing, dry hay and baleage",
+    "source_url": "https://heather-donahue-3l4b.squarespace.com/about1"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://heather-donahue-3l4b.squarespace.com/faqs"
+  },
+  "dairy_products": ["cheese", "yogurt"],
+  "resold_note": "The farm's cheese shop also sells cheese from other Maine creameries and local foods.",
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://heather-donahue-3l4b.squarespace.com/about1",
+  "notes": "Read the about page (/about1), FAQ (/faqs) and The Little Cheese Shop page on the farm's Squarespace site; the homepage and shop page were refused by the fetch tool, so the custom domain (if any) and shop contents are unconfirmed. About page: about 20 Normande dairy cows on a mainly grass diet plus a little organic grain at the once-daily milking; FAQ says 1 to 2 scoops (8 to 10 lb) of grain each morning, so category is percentage. Pigs are fed whey from cheesemaking; laying hens for eggs. FAQ says hard cheeses are made from raw milk and fresh cheeses from pasteurized milk; no fluid milk sales seen, so raw-milk is not listed. FAQ also lists beef among products but no page says it is from their own herd, so beef is left out; recheck. The Little Cheese Shop at 461 Webb Rd is self-serve, open daily 10am to 6pm, and also sells cheese from other Maine creameries, local crafts and foods (resold, not listed). Online shop ships year-round by UPS ground or two-day air, Monday to Wednesday, but no states are named, so no shipping channel is set; Verifier should check the shop page for shipping area and set ships channel if stated. MOFGA-certified organic is claimed for the cows but not checked against the certifier; run the organic match script. Found via a web search (visitmaine.com and MOFGA results)."
+}

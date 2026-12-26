@@ -1,0 +1,35 @@
+{
+  "id": "lockhart-cattle-company",
+  "slug": "lockhart-cattle-company",
+  "farm_name": "Lockhart Cattle Company",
+  "city": "Jackson",
+  "state": "WY",
+  "zip": "83001",
+  "address_public": false,
+  "website": "https://lockhartcattle.com/",
+  "phone": "307-730-9155",
+  "social_urls": ["https://www.instagram.com/lockhartcattle"],
+  "species": ["beef"],
+  "products": ["whole steer", "half steer", "quarter steer", "beef cuts package", "ground beef"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our cows are born, raised, and butchered locally, they only eat grass, and are never given antibiotics or added hormones.",
+    "source_url": "https://shauna-lockhart.squarespace.com/grassfed-beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://shauna-lockhart.squarespace.com/beefshare"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://shauna-lockhart.squarespace.com/beefshare",
+  "data_source": "web-search",
+  "source_url": "https://shauna-lockhart.squarespace.com/grassfed-beef",
+  "notes": "Read the Grassfed Beef, Purchase Beef Share, Online Store and Philosophy pages, served at shauna-lockhart.squarespace.com; the page canonical URL is lockhartcattle.com, so that is used as the website (recheck it loads). Jackson Hole ranch; site gives only a mailing address PO Box 2812, Jackson, WY 83001, so zip is the PO box zip and no street address. Whole, half and quarter steers at a per pound hanging weight price, processing included, cut at the ranch's own in-house plant and picked up there; quarters have limited availability with a wait list. Store sells a cuts package and 40 lb ground beef, with no shipping or pickup details given. Feeding: says the cows only eat grass and contrasts with grainfed cattle, but never says finished; chose grass-fed as the cautious category, Verifier may judge grass-finished. Did not read Contact, Ranching History or News pages."
+}

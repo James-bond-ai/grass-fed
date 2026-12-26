@@ -1,0 +1,35 @@
+{
+  "id": "revolution-meat-co",
+  "slug": "revolution-meat-co",
+  "farm_name": "Revolution Meat Co",
+  "city": "Jena",
+  "state": "LA",
+  "zip": "71342",
+  "address_public": false,
+  "website": "https://revolutionmeatco.grazecart.com/",
+  "phone": "225-819-7977",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry"],
+  "products": ["grass-fed beef", "pastured heritage breed pork", "pastured heritage breed chicken"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "100% Grass Fed Beef",
+    "source_url": "https://revolutionmeatco.grazecart.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery", "ships-regional"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": ["LA"],
+    "pickup_locations": ["Pickup in central Louisiana, including Alexandria and Jena (no addresses or days given)"],
+    "source_url": "https://revolutionmeatco.grazecart.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://revolutionmeatco.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://revolutionmeatco.grazecart.com/about-our-farm",
+  "notes": "Read homepage, about-our-farm, contact, locations and store pages on 2026-12-26. Homepage says 100% Grass Fed Beef, pastured heritage breed pork and chickens, no confinement, and offers home delivery, FedEx shipping (free over $149) or pickup; it says pickup is in central Louisiana including Alexandria and Jena and shipping is statewide (Baton Rouge, Monroe, Shreveport, Lafayette, Lake Charles, New Orleans). About page calls it a family farm with Louisiana born, raised and harvested beef, pork and chicken but names no people or parish. Contact page gives 3264 N First Street, Jena, LA 71342 and phone 2258197977; address kept non-public because it is unclear whether it is the farm or a business address. Store page showed only a login prompt, so products, bulk options and finishing wording could not be read; recheck the store (may need an account) for grass-finished or grain wording and bulk shares. Home delivery area not stated. Confirm the farm raises the animals itself rather than sourcing from other Louisiana farms."
+}

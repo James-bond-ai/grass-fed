@@ -1,0 +1,35 @@
+{
+  "id": "moon-river-beef",
+  "slug": "moon-river-beef",
+  "farm_name": "Moon River Beef",
+  "city": "Phoenix",
+  "state": "AZ",
+  "zip": "85018",
+  "address_public": false,
+  "website": "https://moonriverbeef.com/",
+  "phone": "(602) 684-5517",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["ground beef", "ancestral blend ground beef", "beef shanks", "chuck roast", "london broil", "round steak", "short ribs", "bones", "burger box", "sampler packs", "bulk packs (about 50, 100, 200 and 400 lbs)", "subscription boxes"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "No more than 25% of feed being plant protein and grain",
+    "source_url": "https://moonriverbeef.com/sustainability/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["Arizona"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://moonriverbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://moonriverbeef.com/shop-beef/",
+  "data_source": "web-search",
+  "source_url": "https://localfirstaz.com/news-blog/2024/5/2/what-is-good-meat-and-where-to-find-it",
+  "notes": "Read homepage, shop-beef, the-family and sustainability pages. Cattle graze about 15,000 acres on the Verde River; the business address is in Phoenix (4971 E. Rockridge Rd., Phoenix, AZ 85018) and no ranch town is given, so city is Phoenix; Verifier may prefer a Verde Valley town if the site names one. Homepage FAQ: 'Yes, our cattle are raised on open ranges, grazing on natural grasses.' Sustainability page: best heifers and steers are selected for feeding in the Moon River Pasture, and the ranch partners with local hay and feed suppliers. The quoted 25% plant protein and grain line is from the TechniTrack Grass Raised (TT-GR) standard described on that page, which allows some grain, so category is percentage; site never says grass-fed or grass-finished. Verifier should confirm the ranch follows TT-GR (not just describes it) and check for a certifier listing. Homepage says local delivery in Arizona and lists delivery or pickup, no pickup location or shipping terms found. Bulk packs are sold by weight, not labeled quarter, half or whole, so bulk_shares is false. Owners Lisa, Alexander and Talia Khan."
+}
