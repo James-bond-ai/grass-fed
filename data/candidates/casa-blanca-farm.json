@@ -1,0 +1,35 @@
+{
+  "id": "casa-blanca-farm",
+  "slug": "casa-blanca-farm",
+  "farm_name": "Casa Blanca Farm",
+  "city": "Wiggins",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.casablanca.farm/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/profile.php?id=100067991493667&sk=about"],
+  "species": ["beef"],
+  "products": ["whole cows", "ground beef", "top round", "bottom round", "picanha", "filet", "New York strip", "ribeye", "flank steak", "hanger steak"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "provides high-quality, grass-finished, pasture-raised beef for consumers and businesses",
+    "source_url": "https://www.casablanca.farm/"
+  },
+  "certifications": [],
+  "sales_channels": [],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.casablanca.farm/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.casablanca.farm/price-per-pound",
+  "data_source": "web-search",
+  "source_url": "https://www.casablanca.farm/",
+  "notes": "Read homepage and price-per-pound page; the site appears to have no other content pages. Homepage heading describes grass-finished, pasture-raised whole cows; no grain wording seen. Price-per-pound page lists retail cuts with prices; whole cows are by inquiry through a contact form, so bulk_shares is true. The site gives no town beyond Wiggins, no phone, and no pickup, delivery, shipping or market details, so sales_channels is left empty. Verifier should check the Facebook page or contact the farm only if rules allow, and decide whether a buying channel (farm pickup or online order via the cart) can be confirmed from the site; otherwise unpublish."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "m-triangle-ranch",
+  "slug": "m-triangle-ranch",
+  "farm_name": "M Triangle Ranch",
+  "city": "Willcox",
+  "state": "AZ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://mtriangleranch.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/profile.php?id=61559751624253", "https://www.instagram.com/mtriangleranch/"],
+  "species": ["beef", "eggs"],
+  "products": ["quarter beef", "half beef", "whole beef", "chicken eggs"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our goal is to produce a grass fed-all natural beef animal that is hormone and antibiotic free.",
+    "source_url": "https://mtriangleranch.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Willcox", "Safford"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Willcox", "Safford", "Carter's Custom Cuts, Thatcher (processor)"],
+    "source_url": "https://mtriangleranch.com/shop"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://mtriangleranch.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://mtriangleranch.com/about-us",
+  "notes": "Read about-us and shop pages on 2026-12-27. Not read: homepage and contact-us. Owners Mark and Shelley Michaels; ranch is in southeast Arizona under Mt. Graham, with a second property (the Black Ranch) 10 miles northwest of Willcox; no town or phone given on pages read, Willcox chosen from the Black Ranch wording and a halfacowclub.com listing, so Verifier should confirm the town from the homepage or contact page. About page: cattle graze native range when available, otherwise irrigated pasture with wheat grass or mixed forages; no finishing or grain wording found, so category is grass-fed. Beef sold by quarter, half or whole, processed mostly at Carter's Custom Cuts in Thatcher, price by weight (no rate shown). Shop lists only chicken eggs at $5 a dozen, pickup or delivery; says the ranch 'can deliver to Willcox or Safford for local pickup' and sometimes to certain Tucson and Phoenix area locations. Pork, turkey and chicken meat are described as future plans, so left out. The Black Ranch name matches an AZ lead 'Black Ranch, Prescott' in leads.md but the town differs; likely unrelated."
+}

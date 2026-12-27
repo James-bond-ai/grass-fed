@@ -1,0 +1,41 @@
+{
+  "id": "pike-mountain-farm",
+  "slug": "pike-mountain-farm",
+  "farm_name": "Pike Mountain Farm",
+  "city": "Reedsville",
+  "state": "WV",
+  "zip": "26547",
+  "address": "3351 Kingwood Pike, Reedsville, WV 26547",
+  "address_public": true,
+  "website": "https://www.pikemountainfarm.com/",
+  "phone": "(304) 290-4949",
+  "social_urls": [],
+  "species": ["beef", "poultry"],
+  "products": ["beef (monthly subscription)", "pasture-raised chicken", "turkey (seasonal)", "half turkey", "boneless skinless turkey breast"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-fed grass finished beef back in stock soon.",
+    "source_url": "https://www.pikemountainfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "csa", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.pikemountainfarm.com/"
+  },
+  "dairy_products": [],
+  "availability": {
+    "status": "paused",
+    "note": "Online order form closed for the season and the beef subscription is full until spring; the farm says to call to buy meat.",
+    "checked_on": "2026-12-27"
+  },
+  "ordering_url": "https://www.pikemountainfarm.com/",
+  "data_source": "web-search",
+  "source_url": "https://www.pikemountainfarm.com/",
+  "notes": "Read homepage only (site links just home, events, Appalachian Farmcast, cart and search; no shop, FAQ or delivery page linked). Found by web search; earlier lead came from visitmountaineercountry.com. Feeding quote is a photo caption on the homepage; homepage body also says 'We finishing our own grassfed beef.' Chickens are moved daily on pasture and supplemented with non-GMO feed; pigs paused ('Taking a Break From Raising Pigs'), so pork left out. Nav shows 'eggs' but no egg product described, so eggs left out. Beef sold only by monthly Field to Freezer subscription (treated as csa), site says it does not sell wholes or halves. On-farm visits by appointment (farm-pickup). No markets, delivery or shipping named. Verifier should check whether category should stay grass-finished (beef) given poultry is pastured with feed, and recheck eggs and availability in spring."
+}

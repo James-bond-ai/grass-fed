@@ -1,0 +1,37 @@
+{
+  "id": "lilac-hedge-farm",
+  "slug": "lilac-hedge-farm",
+  "farm_name": "Lilac Hedge Farm",
+  "city": "Rutland",
+  "state": "MA",
+  "zip": "01543",
+  "address_public": true,
+  "address": "216 Wachusett St., Rutland, MA 01543",
+  "website": "https://lilachedgefarm.com/",
+  "phone": "774-245-5367",
+  "social_urls": [],
+  "species": ["beef", "lamb", "pork", "poultry"],
+  "products": ["beef cuts", "ground beef", "burger patties", "beef roasts", "quarter and half cow", "beef boxes", "lamb", "pork", "chicken", "turkey", "prepared meals", "marinated meats"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "supplementing their forage-based diet with minerals and spent brewer's grain from local breweries when available",
+    "source_url": "https://lilachedgefarm.com/store/black-angus-beef"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "farmers-market", "local-delivery", "online-order", "ships-regional"],
+  "farmers_markets": ["Roslindale Farmers Market (Saturdays, winter)", "Somerville Farmers Market (Saturdays, winter)", "Wayland Farmers Market (Saturdays, winter)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["most towns in Worcester, Essex, Middlesex, Suffolk, Norfolk, and Barnstable counties"],
+    "local_radius_miles": null,
+    "ships_to": ["MA", "ME", "NH", "VT", "CT", "RI", "NY", "NJ", "PA", "MD", "DE", "VA", "WV", "NC", "SC", "OH", "IN"],
+    "pickup_locations": ["Pre-order pickup at the Rutland farm"],
+    "source_url": "https://lilachedgefarm.com/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lilachedgefarm.com/store",
+  "data_source": "web-search",
+  "source_url": "https://unearththevoyage.com/skip-the-supermarket-and-buy-beef-from-the-farmers-who-raise-it-at-these-9-massachusetts-farms-9ea3d898/",
+  "resold_note": "Beef page says beef also comes from regional partner farms that follow its raising standards; also sells seafood, pantry goods and ice cream it does not raise.",
+  "notes": "Read homepage, farming-practices, black-angus-beef store page, home-delivery (stored copy 2026-10-07), locations and farmers-markets pages. Category set to percentage (cautious): farming-practices says cattle and sheep are grass-fed on pasture plus hay and silage, but the beef page says the diet is supplemented with spent brewer's grain, the farm does not follow a traditional grain-finishing program and does not call its beef 100% grass-fed and grass-finished. Poultry and hogs get free-choice grain with pasture or outdoor access. Verifier should check: (1) beef is partly from partner farms ('trusted regional farm partners'), decide if acceptable; (2) market dates on the farmers-markets page look like a past season (Roslindale address given as Bacon Academy, 814 South Street), confirm current markets; (3) home-delivery FAQ gives a different shipping list (adds Western MA, Bristol and Plymouth counties and DC, drops VT); MA added to ships_to because towns outside the delivery map get UPS Ground; (4) hens are raised but no egg category seen in the store, so eggs left out; turkey and duck category not opened, duck left out; (5) FAQ, history, meet-the-team and pickup pages not read. Also has an on-site kitchen, events and farm stays."
+}

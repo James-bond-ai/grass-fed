@@ -1,0 +1,35 @@
+{
+  "id": "gila-river-cattle",
+  "slug": "gila-river-cattle",
+  "farm_name": "Gila River Cattle",
+  "city": "Duncan",
+  "state": "AZ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://gilarivercattle.com/",
+  "phone": "(928) 766-7575",
+  "social_urls": ["https://www.facebook.com/gilarivercattlellc"],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our free range, grass fed cattle are raised on our family farm near Duncan AZ.",
+    "source_url": "https://gilarivercattle.com/grass-fed-beef-tucson-az/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Tucson area"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["University of Arizona Butcher Shop, Tucson", "Queen Creek processing location", "Thatcher processing location"],
+    "source_url": "https://gilarivercattle.com/grass-fed-beef-tucson-az/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://gilarivercattle.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://gilarivercattle.com/",
+  "notes": "Read homepage, Our Process and the Tucson location page on 2026-12-27. Not read: Our Story, Preparing For The Butcher, Queen Creek, Thatcher and Buckeye location pages, Contact. Homepage says the family has raised cattle since 2014 on its own pastures near Duncan and names 'our herd'. Our Process says '100% grass-fed beef' at $6.75/lb carcass weight and 'we also take special requests for grain-fed animals' at $6.25/lb; quarters $7/lb; buyer pays the butcher separately and picks up at the processor. Category set to grass-fed because no page read says grass-finished; Verifier should consider 'both' if another page confirms the grass line is finished on grass. Tucson page says the UA Meat Shop is not scheduling animals in 2024 due to a remodel (may be outdated) and mentions possible delivery from a Phoenix-area processor for Tucson buyers; check the Queen Creek, Thatcher and Buckeye pages for current processor names and towns. No shipping mentioned. Halfacowclub.com listing (name lead only) calls it Gila River Farms, San Tan Valley."
+}
