@@ -1,0 +1,58 @@
+{
+  "id": "seek-first-ranch",
+  "slug": "seek-first-ranch",
+  "farm_name": "Seek First Ranch",
+  "city": "Hazen",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.seekfirstranch.com/",
+  "phone": "701-400-0591",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "ribs",
+    "roasts",
+    "stew meat",
+    "soup bones",
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grassfed + Grass Finished Angus Beef",
+    "source_url": "https://www.seekfirstranch.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Pickup in western or central North Dakota",
+      "6 in 1 Meats, New Salem, ND (bulk beef)",
+      "The Meat Shop, Beulah, ND (bulk beef)",
+      "Moffit, ND processor (bulk beef)"
+    ],
+    "source_url": "https://www.seekfirstranch.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.seekfirstranch.com/beef",
+  "data_source": "web-search",
+  "source_url": "https://www.seekfirstranch.com/beef",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: beef page says no shipping; bulk deposits name processors in New Salem, Beulah and Moffit, ND. Homepage mentions pastured lamb from hair sheep but no lamb product or ordering is shown, so lamb is not listed."
+}

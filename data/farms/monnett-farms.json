@@ -1,0 +1,55 @@
+{
+  "id": "monnett-farms",
+  "slug": "monnett-farms",
+  "farm_name": "Monnett Farms",
+  "city": "Prince Frederick",
+  "state": "MD",
+  "zip": "20678",
+  "address_public": false,
+  "website": "https://www.monnettfarms.com/",
+  "phone": "410-535-4357",
+  "social_urls": [
+    "https://www.facebook.com/monnettfarms",
+    "https://www.instagram.com/monnettfarms"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "goat"
+  ],
+  "products": [
+    "beef cuts",
+    "quarter beef",
+    "ground lamb",
+    "lamb cuts",
+    "goat cuts",
+    "organ meats",
+    "beef bones"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is exclusively grass fed.",
+    "source_url": "https://www.monnettfarms.com/products"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.monnettfarms.com/price-list"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.monnettfarms.com/price-list",
+  "data_source": "web-search",
+  "source_url": "https://calvertcountymd.gov/3352/Meats-Seafood",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: order by phone or email, pickup on the farm by appointment; quarter beef listed as available now, limited quantity. Products page says cattle occasionally get soy hulls as a treat, so not marked grass-finished. Pork is named on the story page but not on the price list, so left out. Street number differs between pages (4830 and 4825 Dennis Monnett Road)."
+}

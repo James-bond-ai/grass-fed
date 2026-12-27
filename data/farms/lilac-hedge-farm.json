@@ -1,0 +1,93 @@
+{
+  "id": "lilac-hedge-farm",
+  "slug": "lilac-hedge-farm",
+  "farm_name": "Lilac Hedge Farm",
+  "city": "Rutland",
+  "state": "MA",
+  "zip": "01543",
+  "address_public": true,
+  "address": "216 Wachusett St., Rutland, MA 01543",
+  "website": "https://lilachedgefarm.com/",
+  "phone": "774-245-5367",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "burger patties",
+    "beef roasts",
+    "quarter and half cow",
+    "beef boxes",
+    "lamb",
+    "pork",
+    "chicken",
+    "turkey",
+    "prepared meals",
+    "marinated meats",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "supplementing their forage-based diet with minerals and spent brewer's grain from local breweries when available",
+    "source_url": "https://lilachedgefarm.com/store/black-angus-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [
+    "Roslindale Farmers Market (Saturdays, winter 2027)",
+    "Somerville Farmers Market (Saturdays, winter 2026 to 2027)",
+    "Wayland Farmers Market (Saturdays, winter 2027)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "most towns in Worcester, Essex, Middlesex, Suffolk, Norfolk, and Barnstable counties"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "MA",
+      "ME",
+      "NH",
+      "VT",
+      "CT",
+      "RI",
+      "NY",
+      "NJ",
+      "PA",
+      "MD",
+      "DE",
+      "VA",
+      "WV",
+      "NC",
+      "SC",
+      "OH",
+      "IN"
+    ],
+    "pickup_locations": [
+      "Pre-order pickup at the Rutland farm"
+    ],
+    "source_url": "https://lilachedgefarm.com/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lilachedgefarm.com/store",
+  "data_source": "web-search",
+  "source_url": "https://unearththevoyage.com/skip-the-supermarket-and-buy-beef-from-the-farmers-who-raise-it-at-these-9-massachusetts-farms-9ea3d898/",
+  "resold_note": "Beef also comes from regional partner farms that follow its raising standards; also sells seafood, produce, pantry goods and ice cream it does not raise.",
+  "notes": "Category percentage: cattle and sheep are grass-fed on pasture, hay and silage with spent brewer's grain added; the FAQ says the farm does not grain finish and does not call its beef 100% grass-fed and grass-finished. Poultry and hogs get free-choice grain with outdoor access. Eggs only by local home delivery. Shipping list from the main home-delivery section; the FAQ list differs slightly (adds DC, omits VT).",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

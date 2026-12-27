@@ -36,7 +36,9 @@
   ],
   "sales_channels": [
     "retail",
-    "online-order"
+    "online-order",
+    "farm-pickup",
+    "farmers-market"
   ],
   "farmers_markets": [],
   "bulk_shares": false,
@@ -44,8 +46,11 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": [],
-    "source_url": "https://fantellocreamery.com/where-to-buy"
+    "pickup_locations": [
+      "Farm pickup in Enumclaw by arrangement (text to schedule)",
+      "Weekend farmers market booths (four local markets, listed at checkout)"
+    ],
+    "source_url": "https://fantellocreamery.com/shop/p/7av3a8fdi1szsyn9vwm29ynzg9z7j6"
   },
   "dairy_products": [
     "raw-milk",
@@ -55,7 +60,7 @@
   "ordering_url": "https://fantellocreamery.com/shop",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/washington/enumclaw/cheese-1/fantello-farmstead-creamery/",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-27",
   "verification_method": "manual",
   "listing_status": "published",
   "address": "39719 236th Ave SE, Enumclaw, WA 98022"

@@ -1,0 +1,54 @@
+{
+  "id": "sarver-heritage-farm",
+  "slug": "sarver-heritage-farm",
+  "farm_name": "Sarver Heritage Farm",
+  "city": "Ronceverte",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://sarverheritagefarm.com/",
+  "phone": "304-647-5482",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef",
+    "side of beef",
+    "beef by the package",
+    "rose veal"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "In 1980 Lacy decided to forego feeding grains, converting the farm to 100% grass fed.",
+    "source_url": "https://sarverheritagefarm.com/pages/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://sarverheritagefarm.com/pages/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sarverheritagefarm.com/collections/100-grass-fed-beef",
+  "data_source": "web-search",
+  "source_url": "https://sarverheritagefarm.com/pages/products",
+  "availability": {
+    "status": "sold-out",
+    "note": "Online whole and side beef deposits are marked sold out; beef by the package may still be available at the farm store.",
+    "checked_on": "2026-12-27"
+  },
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: FAQ says 'No grain, ever'; farm store open Saturdays 10 to 6 or by arrangement; does not ship or deliver. Own site names no town; Ronceverte comes from directory listings, confirm with the farm if possible. Eggs from hens fed no corn/soy feed not listed."
+}

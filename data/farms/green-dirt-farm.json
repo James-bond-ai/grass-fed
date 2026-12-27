@@ -20,8 +20,8 @@
   ],
   "feeding_claim": {
     "category": "pastured",
-    "verbatim": "We are a working, grass-based, dairy and our farm is hilly and spread out.",
-    "source_url": "https://www.greendirtfarm.com/tour-and-tasting/"
+    "verbatim": "Our sheep live outside on pasture where they can graze, hang out together, and just be sheep.",
+    "source_url": "https://www.greendirtfarm.com/whats-green-dirt/"
   },
   "certifications": [
     {
@@ -42,7 +42,10 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": "nationwide",
-    "pickup_locations": [],
+    "pickup_locations": [
+      "Green Dirt Farm Creamery, Weston (free local pickup)",
+      "Green Dirt on Oak, Kansas City Crossroads (free local pickup)"
+    ],
     "source_url": "https://www.greendirtfarm.com/shop/"
   },
   "dairy_products": [
@@ -53,7 +56,8 @@
   "ordering_url": "https://www.greendirtfarm.com/shop/",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/missouri/weston/bath-and-body/green-dirt-farm/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "resold_note": "Some cheese is made with milk from partner small sheep dairies, not only the farm's own flock."
 }

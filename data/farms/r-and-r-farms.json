@@ -1,0 +1,62 @@
+{
+  "id": "r-and-r-farms",
+  "slug": "r-and-r-farms",
+  "farm_name": "R & R Farms",
+  "city": "Columbus",
+  "state": "MS",
+  "zip": "39702",
+  "address_public": true,
+  "address": "837 Oswalt Road, Columbus, MS 39702",
+  "website": "https://rrfarms.grazecart.com/",
+  "phone": "662-614-3821",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61567734953843"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "lamb"
+  ],
+  "products": [
+    "quarter beef box",
+    "half beef",
+    "whole beef",
+    "steaks",
+    "roasts",
+    "ground beef",
+    "brisket",
+    "whole hog",
+    "half hog",
+    "bacon",
+    "sausage",
+    "pork chops",
+    "ham",
+    "lamb"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Grass fed - Grain finished and Antibiotic free",
+    "source_url": "https://rrfarms.grazecart.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://rrfarms.grazecart.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://rrfarms.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://rrfarms.grazecart.com/about-us",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: orders placed online and collected at a chosen pickup location on a scheduled date (locations not listed publicly). Site banner mentions new delivery for Starkville; delivery terms not readable, so local delivery not added."
+}

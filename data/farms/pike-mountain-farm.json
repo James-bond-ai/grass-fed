@@ -1,0 +1,55 @@
+{
+  "id": "pike-mountain-farm",
+  "slug": "pike-mountain-farm",
+  "farm_name": "Pike Mountain Farm",
+  "city": "Reedsville",
+  "state": "WV",
+  "zip": "26547",
+  "address": "3351 Kingwood Pike, Reedsville, WV 26547",
+  "address_public": true,
+  "website": "https://www.pikemountainfarm.com/",
+  "phone": "(304) 290-4949",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "poultry"
+  ],
+  "products": [
+    "beef (monthly subscription)",
+    "pasture-raised chicken",
+    "turkey (seasonal)"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-fed grass finished beef back in stock soon.",
+    "source_url": "https://www.pikemountainfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "csa",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.pikemountainfarm.com/"
+  },
+  "dairy_products": [],
+  "availability": {
+    "status": "paused",
+    "note": "Order form closed for the season and the Field to Freezer beef subscription is full until spring; the farm asks buyers to call about meat.",
+    "checked_on": "2026-12-27"
+  },
+  "ordering_url": "https://www.pikemountainfarm.com/",
+  "data_source": "web-search",
+  "source_url": "https://www.pikemountainfarm.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: beef sold only by monthly subscription (no wholes or halves); chickens on pasture with non-GMO feed; pigs paused; eggs not offered on the site. Recheck availability in spring."
+}

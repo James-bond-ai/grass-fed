@@ -1,0 +1,60 @@
+{
+  "id": "m-triangle-ranch",
+  "slug": "m-triangle-ranch",
+  "farm_name": "M Triangle Ranch",
+  "city": "Willcox",
+  "state": "AZ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://mtriangleranch.com/",
+  "phone": "520-975-4337",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61559751624253",
+    "https://www.instagram.com/mtriangleranch/"
+  ],
+  "species": [
+    "beef",
+    "eggs"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "whole beef",
+    "chicken eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our goal is to produce a grass fed-all natural beef animal that is hormone and antibiotic free.",
+    "source_url": "https://mtriangleranch.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Willcox",
+      "Safford"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Willcox",
+      "Safford",
+      "Carter's Custom Cuts, Thatcher (processor)"
+    ],
+    "source_url": "https://mtriangleranch.com/shop"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://mtriangleranch.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://mtriangleranch.com/about-us",
+  "notes": "Ranch is under Mt. Graham in southeast Arizona with a second ranch 10 miles northwest of Willcox; town set to Willcox from that wording. Cattle graze native range or irrigated pasture; no finishing wording, so grass-fed. Quarter, half and whole beef processed at Carter's Custom Cuts in Thatcher; eggs sold too. Shop page could not be reread 2026-12-27; delivery details from the 2026-12-27 scout read.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

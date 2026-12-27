@@ -1,0 +1,39 @@
+{
+  "id": "aldermere-farm",
+  "slug": "aldermere-farm",
+  "farm_name": "Aldermere Farm",
+  "city": "Rockport",
+  "state": "ME",
+  "zip": "",
+  "address_public": true,
+  "address": "20 Russell Ave, Rockport, ME",
+  "website": "https://www.aldermere.org/",
+  "phone": "207-236-2739",
+  "social_urls": ["https://www.facebook.com/aldermere/"],
+  "species": ["beef"],
+  "products": ["ground beef", "tenderloin steaks", "beef sausage", "beef bones for dogs"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Aldermere Belties are all raised on pasture and hay, then finished on grain.",
+    "source_url": "http://www.aldermere.org/products/beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "http://www.aldermere.org/products/beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "http://www.aldermere.org/products/beef/",
+  "notes": "Verifier 2026-12-27: read the beef and products pages. Belted Galloway beef sold year-round from a self-serve freezer in the Welcome Center at 20 Russell Ave (cash or check). Beef cannot be shipped out of Maine. Current beef page shows no quarters and no online order form, so bulk_shares false and online-order dropped.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

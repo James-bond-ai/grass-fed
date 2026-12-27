@@ -1,0 +1,62 @@
+{
+  "id": "st-brigids-farm",
+  "slug": "st-brigids-farm",
+  "farm_name": "St. Brigid's Farm",
+  "city": "Kennedyville",
+  "state": "MD",
+  "zip": "21645",
+  "address": "12246 Locust Grove Rd., Kennedyville, MD 21645",
+  "address_public": true,
+  "website": "https://stbrigidsfarm.com/",
+  "phone": "410-652-5538",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "ground sirloin",
+    "brisket",
+    "short ribs",
+    "stew meat",
+    "soup bones",
+    "whole or half steer",
+    "monthly meat subscription"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "St. Brigid's Farm has been producing grass fed and finished beef for nearly two decades.",
+    "source_url": "https://stbrigidsfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "csa",
+    "online-order",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Chestertown"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Monthly Saturday pickup in Chestertown",
+      "At the farm by appointment"
+    ],
+    "source_url": "https://stbrigidsfarm.com/ordering/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://stbrigidsfarm.com/ordering/",
+  "data_source": "web-search",
+  "source_url": "https://stbrigidsfarm.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: Grass Fed Beef page lists Grass Fed & Finished; homepage mentions corn silage on 12 acres without saying which animals get it (farm is also a Jersey dairy). Price list PDF gives 410-648-5753; homepage and ordering page give 410.652.5538 (used) and 443.480.1853."
+}

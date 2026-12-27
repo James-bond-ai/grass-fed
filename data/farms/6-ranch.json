@@ -28,7 +28,9 @@
   "sales_channels": [
     "on-farm-store",
     "ships-nationwide",
-    "retail"
+    "retail",
+    "restaurants",
+    "online-order"
   ],
   "farmers_markets": [],
   "bulk_shares": false,
@@ -37,14 +39,16 @@
     "local_radius_miles": null,
     "ships_to": "nationwide",
     "pickup_locations": [
-      "Liza Jane's Farmstand, 87161 Hwy 82, Enterprise (honor-system farmstand, always open)"
+      "Liza Jane's Farmstand, 87161 Hwy 82, Enterprise (honor-system farmstand)",
+      "Butcher Butcher Walla Walla, 30 S. Colville St., Walla Walla, WA"
     ],
     "source_url": "https://6ranch.com/ordering-shipping"
   },
   "ordering_url": "https://6ranch.com/",
   "data_source": "web-search",
   "source_url": "https://6ranch.com/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Ships to the continental US, Alaska and Hawaii. Also served at several Wallowa County and Walla Walla restaurants listed on 6ranch.com/local."
 }

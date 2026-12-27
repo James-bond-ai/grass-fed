@@ -1,0 +1,65 @@
+{
+  "id": "wolfes-neck-center",
+  "slug": "wolfes-neck-center",
+  "farm_name": "Wolfe's Neck Center for Agriculture & the Environment",
+  "city": "Freeport",
+  "state": "ME",
+  "zip": "04032",
+  "address_public": true,
+  "address": "184 Burnett Road, Freeport, ME 04032",
+  "website": "https://www.wolfesneck.org",
+  "phone": "207-865-4469",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "eggs",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef cuts",
+    "bulk beef",
+    "lamb",
+    "pork cuts",
+    "eggs",
+    "raw milk"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "humanely raised on rotating, oceanfront pastures",
+    "source_url": "https://wolfesneck.org/visit/food/"
+  },
+  "certifications": [
+    {
+      "body": "MOFGA Certification Services, LLC - MCS",
+      "program": "usda-organic",
+      "cert_id": "7142074520",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Wolfe's Neck Center For Agriculture and Environment\" (Freeport, ME), livestock certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-27"
+    }
+  ],
+  "sales_channels": [
+    "on-farm-store"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://wolfesneck.org/pasture-raised-meats/"
+  },
+  "dairy_products": [
+    "raw-milk"
+  ],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://wolfesneck.org/pasture-raised-meats/",
+  "notes": "Unpublished 2026-12-27: could not open /pasture-raised-meats/ (tool refused), so the earlier quote that cattle are supplemented with grain for life is unconfirmed, while the What is Bistro Beef page says dairy bull calves eat 100% grass and milk. Confirm the current beef feeding wording and category, whether the Square store (wolfesneckcenter.square.site) takes online orders, and what the winter farm store in the Little River Farmhouse sells. Raw milk sold seasonally at the farm store (Food page); raw milk is legal only in some states.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

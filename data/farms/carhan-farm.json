@@ -4,8 +4,8 @@
   "farm_name": "Carhan Farm",
   "city": "Eatonton",
   "state": "GA",
-  "zip": "",
-  "address_public": false,
+  "zip": "31024",
+  "address_public": true,
   "website": "https://carhanfarm.com",
   "phone": "",
   "social_urls": [],
@@ -18,9 +18,9 @@
     "quarter, half and whole beef"
   ],
   "feeding_claim": {
-    "category": "grass-finished",
-    "verbatim": "Our calves are born and spend their entire life on our pastures, with rotational grazing and supplemented in the winter with hay we produce on the farm.",
-    "source_url": "https://carhanfarm.com/products/"
+    "category": "grass-fed",
+    "verbatim": "Our cattle live a natural life on beautiful pastures, and are 100% grass-fed.",
+    "source_url": "https://carhanfarm.com/"
   },
   "certifications": [],
   "sales_channels": [
@@ -40,7 +40,8 @@
   "ordering_url": "https://app.barn2door.com/3v875/all",
   "data_source": "web-search",
   "source_url": "https://www.georgiacattlemen.org/programs-and-resources/buy-local-beef",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "address": "365 Shady Dale Rd Northwest, Eatonton, GA 31024"
 }

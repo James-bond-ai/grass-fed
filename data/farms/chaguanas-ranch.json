@@ -41,7 +41,13 @@
   "ordering_url": "https://www.chaguanasblackangus.com/product/",
   "data_source": "web-search",
   "source_url": "https://www.georgiacattlemen.org/programs-and-resources/buy-local-beef",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "availability": {
+    "status": "waitlist",
+    "note": "2027 wait list is open; whole-carcass ground beef bundle marked unavailable.",
+    "checked_on": "2026-12-27",
+    "source_url": "https://www.chaguanasblackangus.com/product/"
+  }
 }

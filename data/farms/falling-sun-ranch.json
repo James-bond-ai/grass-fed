@@ -49,7 +49,8 @@
   "ordering_url": "https://app.barn2door.com/fallingsunranch/all",
   "data_source": "web-search",
   "source_url": "https://www.feastmagazine.com/community/how-to-buy-sustainable-beef-directly-from-st-louis-area-farmers/article_12f82424-c831-11ed-b62c-e7ba46c07967.html",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-27",
   "verification_method": "manual",
-  "listing_status": "published"
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-27: website shows a Barn2Door \"Website no longer hosted here\" placeholder on every page; no products or ordering. Check whether the farm has a new website or a live store before republishing."
 }

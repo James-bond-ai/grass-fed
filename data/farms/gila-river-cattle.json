@@ -1,0 +1,38 @@
+{
+  "id": "gila-river-cattle",
+  "slug": "gila-river-cattle",
+  "farm_name": "Gila River Cattle",
+  "city": "Duncan",
+  "state": "AZ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://gilarivercattle.com/",
+  "phone": "(928) 766-7575",
+  "social_urls": ["https://www.facebook.com/gilarivercattlellc"],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "As some customers prefer grain-fed beef, we also take special requests for grain-fed animals which also sell for $6.25/lb.",
+    "source_url": "https://gilarivercattle.com/our-process/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Tucson area"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Miller's Southwest Processing, San Tan Valley", "Processor at 1045 E Monroe Ave, Buckeye", "University of Arizona Butcher Shop, Tucson"],
+    "source_url": "https://gilarivercattle.com/grass-fed-beef-tucson-az/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://gilarivercattle.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://gilarivercattle.com/",
+  "notes": "Verifier 2026-12-27: Our Process page sells 100% grass-fed beef at $6.75/lb and grain-fed animals on special request, so category is both. Buyers pick up at the processor. Tucson page still says the UA Meat Shop is not scheduling animals in 2024 (remodel) and offers Tucson delivery from a Phoenix-area processor for a fee. Buckeye processor is named both Carter's Custom Cut and West Valley Processing on different pages.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

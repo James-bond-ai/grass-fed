@@ -1,0 +1,47 @@
+{
+  "id": "three-fires-farms",
+  "slug": "three-fires-farms",
+  "farm_name": "Three Fires Farms",
+  "city": "Poplarville",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.threefiresfarms.com/",
+  "phone": "(504) 908-2750",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork"
+  ],
+  "products": [
+    "Akaushi Wagyu beef quarter, half and whole shares",
+    "Berkshire pork whole and half hog shares"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "While remaining on pasture, cattle have access to a custom grain ration during the final finishing phase.",
+    "source_url": "https://www.threefiresfarms.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.threefiresfarms.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.threefiresfarms.com/beef/p/wagyu-beef-whole-cow",
+  "data_source": "web-search",
+  "source_url": "https://www.threefiresfarms.com/beef",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: beef and pork are delivered to the buyer's home; the page body names no delivery area (meta text mentions the New Orleans area). Pigs raised on pasture under pecan groves and woods. Beef page says now accepting deposits but the store filter showed no share listings."
+}

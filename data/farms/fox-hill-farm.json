@@ -1,0 +1,39 @@
+{
+  "id": "fox-hill-farm",
+  "slug": "fox-hill-farm",
+  "farm_name": "Fox Hill Farm",
+  "city": "Meridian",
+  "state": "MS",
+  "zip": "39305",
+  "address_public": true,
+  "address": "8343 Russell Topton Rd, Meridian, MS 39305",
+  "website": "https://foxhillfarmms.com/",
+  "phone": "",
+  "social_urls": ["https://www.instagram.com/foxhillfarmms/"],
+  "species": ["beef", "eggs"],
+  "products": ["pasture-finished beef", "pasture-raised eggs"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "turned out on lush spring pasture as soon as the growing season begins.",
+    "source_url": "https://foxhillfarmms.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "farmers-market"],
+  "farmers_markets": ["Earth's Bounty, downtown Meridian next to Union Station (first Saturday of each month)"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://foxhillfarmms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://foxhillfarmms.com/beef",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-27: owner to decide whether the beef counts as raised here; the beef page says the animals are sourced as young cows and heifers and then grazed through the season, so cattle appear to be bought in and finished on pasture. Also recheck the FAQ (https://foxhillfarmms.com/faq, fetch refused this run) for the no-supplemental-grain finishing wording; if confirmed, change category to grass-finished with that quote. Homepage says buy directly from the farm and at Earth's Bounty market (meta description names Meridian Farmers Market). Email foxhillfarmms@gmail.com; no prices or bulk shares stated."
+}

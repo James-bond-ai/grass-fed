@@ -27,7 +27,7 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "100% grassfed and grass finished, never fed grain",
+    "verbatim": "Our beef is always 100% grassfed and grass finished.",
     "source_url": "https://green-acres.org/grass-fed-and-finished-beef/"
   },
   "certifications": [],
@@ -42,15 +42,15 @@
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [
-      "Greenacres Michaela Farm store, Batesville, IN"
+      "Greenacres Michaela Farm store, 3127 IN-229, Batesville, IN 47006"
     ],
     "source_url": "https://green-acres.org/farm-market/"
   },
   "dairy_products": [],
-  "ordering_url": "https://green-acres.org/farm-store-product-availability/",
+  "ordering_url": "https://green-acres.org/farm-market-product-availability/",
   "data_source": "web-search",
   "source_url": "https://green-acres.org/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published"
 }

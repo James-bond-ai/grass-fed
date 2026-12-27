@@ -1,0 +1,39 @@
+{
+  "id": "g-g-meat-co",
+  "slug": "g-g-meat-co",
+  "farm_name": "G/G Meat Co.",
+  "city": "Burns",
+  "state": "WY",
+  "zip": "82053",
+  "address": "4720 Road 217, Burns, WY 82053",
+  "address_public": true,
+  "website": "https://ggmeat.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "bison", "pork"],
+  "products": ["beef cuts", "half and quarter beef boxes", "bison cuts", "pork cuts", "half pork", "meat subscription boxes"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Locally sourced whole grains is added to their diet for the last 6 weeks to give them great marbling.",
+    "source_url": "https://ggmeat.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery", "online-order", "csa"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Burns", "Cheyenne", "Pine Bluffs"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Fort Collins area drop-off (location to be determined)"],
+    "source_url": "https://ggmeat.com/contact-us/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://ggmeat.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://ggmeat.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: veteran and family owned; pages say our cows and our pigs and no buying in is mentioned, though jerky uses beef from other Wyoming ranchers and is left out. Beef is pasture raised with grain for the last 6 weeks; bison rotationally grazed. Half and quarter beef boxes marked limited for the foreseeable future; half pork by deposit for fall or early winter delivery. On-farm pickup weekdays 5 to 8 pm and Saturdays 8 am to noon. Lamb appears only in page titles, so it is left out. No shipping stated."
+}

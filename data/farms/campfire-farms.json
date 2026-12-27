@@ -17,7 +17,10 @@
   "products": [
     "pork",
     "chicken",
-    "duck",
+    "bacon",
+    "sausage",
+    "hot dogs",
+    "ham",
     "meat boxes",
     "quarter and half hog boxes",
     "smoked pork snack sticks"
@@ -70,8 +73,9 @@
   "ordering_url": "https://campfirefarms.com/collections/all",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/oregon/mulino/pork-1/campfire-farms/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
-  "resold_note": "Less than 10% of what it sells comes from Campfire Incubator Program farms that raise animals to its guidelines."
+  "resold_note": "Less than 10% of what it sells comes from Campfire Incubator Program farms that raise animals to its guidelines.",
+  "notes": "Checked 2026-12-27: every item in the online shop, including gift cards, showed \"Sold out\" (possibly a page display issue); farmers markets and stockists still listed. Poultry ships only within Oregon; meat boxes ship to the West Coast. Duck no longer appears in products."
 }

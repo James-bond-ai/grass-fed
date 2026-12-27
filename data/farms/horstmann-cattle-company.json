@@ -44,8 +44,8 @@
   "ordering_url": "https://showmepastures.com/",
   "data_source": "web-search",
   "source_url": "https://mofb.org/missouri-meat-producers/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "notes": "Since its partnership with Show Me Pastures, the farm no longer takes orders on its own site; its beef is ordered through Show Me Pastures for Tuesday St. Louis home delivery or Saturday pickup at Tower Grove Farmers Market."
 }

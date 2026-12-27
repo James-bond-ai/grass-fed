@@ -15,6 +15,7 @@
   "products": [
     "quarter, half and whole beef",
     "individual cuts",
+    "build-your-own bulk boxes",
     "grass-fed and finished beef by special order"
   ],
   "feeding_claim": {
@@ -36,7 +37,8 @@
     "local_radius_miles": 50,
     "ships_to": [],
     "pickup_locations": [
-      "Central Florida Beef store, 605 E Jefferson St, Brooksville (processed beef shares)"
+      "Central Florida Beef store, 605 E Jefferson St, Brooksville",
+      "Greens and Goodness, Inverness (listed as another location)"
     ],
     "source_url": "https://centralfloridabeef.com/"
   },
@@ -44,8 +46,8 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://floridafarmfinder.com/pages/fl-grass-finish-producers",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "address": "605 E Jefferson St, Brooksville, FL 34601",
   "resold_note": "Also sells chicken and pork in build-a-box bundles; the site does not say these are raised on the ranch."

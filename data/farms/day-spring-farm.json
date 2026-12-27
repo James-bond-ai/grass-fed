@@ -1,0 +1,38 @@
+{
+  "id": "day-spring-farm",
+  "slug": "day-spring-farm",
+  "farm_name": "Day Spring Farm",
+  "city": "Augusta",
+  "state": "WV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.dayspringfarmva.com/",
+  "phone": "540-454-3145",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry", "eggs", "dairy-cow"],
+  "products": ["grass-finished beef", "pork", "bulk pork box", "chicken", "bulk chicken box", "Thanksgiving turkey", "eggs", "raw milk herd share", "monthly meat share"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is grass fed and grass finished.",
+    "source_url": "https://www.dayspringfarmva.com/new-products"
+  },
+  "certifications": [],
+  "sales_channels": ["csa", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Ft. Bacon Farm, 36258 Snickersville Tpk., Purcellville, VA (self-serve Tue/Wed or Fri/Sat, 8 am to 8 pm)"],
+    "source_url": "https://www.dayspringfarmva.com/farm-share"
+  },
+  "dairy_products": ["raw-milk"],
+  "ordering_url": "https://www.dayspringfarmva.com/farm-share",
+  "data_source": "web-search",
+  "source_url": "https://www.dayspringfarmva.com/new-products",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: farm moved to Augusta, WV but still serves Loudoun County, VA through the Purcellville pickup (veggies, milk, eggs weekly; meat monthly). Beef on pasture three seasons and organic hay in winter; pigs, chickens and hens get organic, soy-free grain with pasture; dairy cows get a small amount of grain. Raw milk is sold only through a herd share (raw milk is legal only in some states). Membership agreement allows buying a quarter or half of a live animal. Site also sells vegetables, flowers, baked goods and puppies."
+}

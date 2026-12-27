@@ -22,28 +22,31 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "We will never feed grain!",
+    "verbatim": "All of our cows at Grassway Organics are 100% grass-fed, with no grain, ever.",
     "source_url": "https://www.grasswayorganics.com/about"
   },
   "certifications": [],
   "sales_channels": [
     "on-farm-store",
     "online-order",
-    "local-delivery"
+    "local-delivery",
+    "ships-nationwide"
   ],
   "farmers_markets": [],
   "bulk_shares": false,
-  "ordering_url": "https://grasswayorganics.grazecart.com/store",
+  "ordering_url": "https://grasswayorganics.com/store",
   "data_source": "web-search",
   "source_url": "https://www.grasswayorganics.com",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "address": "W2716 Friemoth Road, East Troy, WI 53120",
   "delivery": {
-    "local_areas": [],
+    "local_areas": [
+      "Madison area"
+    ],
     "local_radius_miles": null,
-    "ships_to": [],
+    "ships_to": "nationwide",
     "pickup_locations": [
       "Brookfield (Sundays)",
       "Mequon (Sundays)",
@@ -55,7 +58,7 @@
       "Kenosha (Wednesdays)",
       "Madison Area (Fridays)"
     ],
-    "source_url": "https://grasswayorganics.grazecart.com/homepage-3"
+    "source_url": "https://grasswayorganics.com/"
   },
-  "resold_note": "Also sells pork raised at Golden Bear Farm in Kiel, WI, plus honey and cheese from other local producers."
+  "resold_note": "Also sells pork raised at Golden Bear Farm in Kiel, WI, plus cheese, honey and grocery items from other producers."
 }

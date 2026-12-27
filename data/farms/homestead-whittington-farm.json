@@ -1,0 +1,54 @@
+{
+  "id": "homestead-whittington-farm",
+  "slug": "homestead-whittington-farm",
+  "farm_name": "Homestead Whittington Farm",
+  "city": "Brookhaven",
+  "state": "MS",
+  "zip": "39601",
+  "address_public": true,
+  "address": "946 US-51 South, Brookhaven, MS 39601",
+  "website": "https://www.homesteadwhittingtonfarm.com/",
+  "phone": "601-748-4706",
+  "social_urls": [
+    "https://www.facebook.com/homestead.whittington.farm"
+  ],
+  "species": [
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "whole chickens",
+    "Cornish game hens",
+    "eggs",
+    "chicken livers",
+    "chicken hearts",
+    "chicken feet"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our birds live on fresh pasture, enjoying a natural diet that enhances their health and, in turn, yours.",
+    "source_url": "https://www.homesteadwhittingtonfarm.com/pastured"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.homesteadwhittingtonfarm.com/pastured"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.homesteadwhittingtonfarm.com/pastured",
+  "data_source": "web-search",
+  "source_url": "https://www.homesteadwhittingtonfarm.com/pastured",
+  "notes": "Verifier 2026-12-27: online pre-order store (pay at order, first come first served) for pickup at the farm or a coordinated location. Eggs ($6/dozen) and whole chickens in stock; game hens, feet, hearts and livers out of stock. Page heading still says pre-orders for mid-late June. Meat birds on pasture with non-GMO feed. Business also runs an event venue and nursery.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

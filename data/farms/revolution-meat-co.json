@@ -1,0 +1,52 @@
+{
+  "id": "revolution-meat-co",
+  "slug": "revolution-meat-co",
+  "farm_name": "Revolution Meat Co",
+  "city": "Jena",
+  "state": "LA",
+  "zip": "71342",
+  "address_public": false,
+  "website": "https://revolutionmeatco.grazecart.com/",
+  "phone": "225-819-7977",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "grass-fed beef",
+    "pastured heritage breed pork",
+    "pastured heritage breed chicken"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "100% Grass Fed Beef",
+    "source_url": "https://revolutionmeatco.grazecart.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [
+      "LA"
+    ],
+    "pickup_locations": [],
+    "source_url": "https://revolutionmeatco.grazecart.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://revolutionmeatco.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://revolutionmeatco.grazecart.com/about-our-farm",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-27: check whether Revolution Meat Co raises the animals itself; the site says only 'From our family farm' and 'supporting your local farming family' and names no farmer, farm location or parish. Store requires login and the pickup locations page lists none, so products, bulk options, finishing wording and pickup sites are unconfirmed. Site offers home delivery, FedEx shipping statewide in Louisiana and pickup in central Louisiana."
+}

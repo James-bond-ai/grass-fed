@@ -19,7 +19,9 @@
     "beef cuts",
     "ground beef and patties",
     "hot dogs",
-    "organ meats"
+    "marrow bones",
+    "organ meats",
+    "stew meat"
   ],
   "feeding_claim": {
     "category": "percentage",
@@ -57,8 +59,9 @@
   "ordering_url": "",
   "data_source": "state-program",
   "source_url": "https://agriculture.ny.gov/dairy/raw-milk-permit-holders",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
-  "address": "357 County Route 12, Hudson, NY 12534"
+  "address": "357 County Route 12, Hudson, NY 12534",
+  "resold_note": "The farm store also sells kefir, yogurt and butter from other dairies and packaged foods from other makers."
 }

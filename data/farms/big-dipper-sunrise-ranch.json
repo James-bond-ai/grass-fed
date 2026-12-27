@@ -1,0 +1,56 @@
+{
+  "id": "big-dipper-sunrise-ranch",
+  "slug": "big-dipper-sunrise-ranch",
+  "farm_name": "Big Dipper Sunrise Ranch",
+  "city": "Smith",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.bigdippersunriseranch.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef",
+    "beef boxes",
+    "steak box",
+    "ground beef",
+    "beef jerky",
+    "tallow"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "They will spend a few more months on pasture before they start receiving grain added into the diet.",
+    "source_url": "https://www.bigdippersunriseranch.com/about-us"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Smith Valley (Smith, Wellington)",
+      "Mason Valley (Yerington, Mason, Wabuska)",
+      "Antelope Valley (Topaz, Coleville, Walker)",
+      "Carson Valley (Gardnerville, Gardnerville Ranchos, Minden, Johnson Lane, Genoa)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.bigdippersunriseranch.com/shop"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.bigdippersunriseranch.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.bigdippersunriseranch.com/",
+  "notes": "Verifier 2026-12-27: read homepage, shop and about pages. Cattle graze public rangeland in the Pinenut and Sweetwater ranges, then get grain added before harvest, so grain-finished. Quarter and half shares by 100 deposit, boxes, ground beef, jerky and tallow sold online with home delivery to zip codes in the listed valleys (shop says second and fourth Wednesday, homepage says every second Thursday). Own site names no town; Smith taken from the Made in Nevada listing. No phone seen on pages read, so removed; email ashley@bigdippersunriseranch.com.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

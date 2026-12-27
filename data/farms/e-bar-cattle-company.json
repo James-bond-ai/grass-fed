@@ -58,13 +58,14 @@
   "ordering_url": "https://ebarcattlecompany.com/",
   "data_source": "web-search",
   "source_url": "https://floridafarmfinder.com/pages/fl-grass-finish-producers",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-27",
   "verification_method": "manual",
-  "listing_status": "published",
+  "listing_status": "unpublished",
   "availability": {
     "status": "sold-out",
     "note": "Sold out for the remainder of 2026, including half, quarter and whole beef.",
     "checked_on": "2026-10-27",
     "source_url": "https://ebarcattlecompany.com/collections/packages"
-  }
+  },
+  "notes": "Unpublished 2026-12-27: the Shopify store (homepage and product pages) is behind a password page, so nothing can be ordered or read. Check whether the store reopens before republishing."
 }

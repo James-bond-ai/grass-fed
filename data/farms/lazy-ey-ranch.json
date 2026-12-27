@@ -1,0 +1,55 @@
+{
+  "id": "lazy-ey-ranch",
+  "slug": "lazy-ey-ranch",
+  "farm_name": "Lazy EY Ranch",
+  "city": "Marmarth",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://lazyeyranch.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/lazyeyangus",
+    "http://instagram.com/lazyeyranchnd"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "quarter beef",
+    "half beef"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Lazy EY Ranch currently offers USDA-Inspected Grass-Fed, Pastured Beef Finished on a Corn, Soy and Wheat-Free Grain Ration.",
+    "source_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "anywhere in North Dakota"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota",
+  "data_source": "web-search",
+  "source_url": "https://lazyeyranch.com/pages/the-best-beef-comes-from-north-dakota",
+  "notes": "Quarter or half beef only, priced on hanging weight with processing included, processed at Hilltop Meats in Hazen, ND; free delivery anywhere in North Dakota. Also sells livestock supplements and herd sires (not food).",
+  "availability": {
+    "status": "waitlist",
+    "note": "Beef is processed in June and December; buyers join a waitlist to hear when orders open.",
+    "checked_on": "2026-12-27"
+  },
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

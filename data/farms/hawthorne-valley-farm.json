@@ -88,8 +88,8 @@
   "ordering_url": "https://store.hawthornevalley.org",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/new-york/ghent/beef-1/hawthorne-valley-farm-store/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "address": "327 County Route 21C, Ghent, NY 12075",
   "resold_note": "Yogurt is made with milk from the farm's own cows plus milk from a few local dairies."

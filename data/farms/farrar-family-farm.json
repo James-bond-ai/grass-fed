@@ -26,8 +26,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Even as they approach harvest, we never feed them grain.",
-    "source_url": "https://farrarfamilyfarmkc.com/"
+    "verbatim": "We raise strictly grass-fed grass-finished beef that is never fed any grain or treated with hormones or antibiotics.",
+    "source_url": "https://farrarfamilyfarmkc.com/products/"
   },
   "certifications": [],
   "sales_channels": [
@@ -64,7 +64,7 @@
   "ordering_url": "https://farrarfamilyfarmkc.grazecart.com/store",
   "data_source": "web-search",
   "source_url": "https://mofb.org/missouri-meat-producers/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published"
 }

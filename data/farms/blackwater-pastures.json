@@ -32,7 +32,8 @@
     "farmers-market",
     "ships-regional",
     "online-order",
-    "local-delivery"
+    "local-delivery",
+    "farm-pickup"
   ],
   "farmers_markets": [
     "Decatur Market",
@@ -41,7 +42,7 @@
     "Piedmont Green Market",
     "SaltAir Farmer's Market",
     "Grant Park Market",
-    "Brookhaven Farmers Market"
+    "Avondale Estates Farmers Market"
   ],
   "bulk_shares": true,
   "delivery": {
@@ -68,15 +69,16 @@
       "Piedmont Green Market, Atlanta, GA",
       "SaltAir Farmer's Market, Port St. Joe, FL",
       "Grant Park Market, Atlanta, GA",
-      "Brookhaven Farmers Market, Brookhaven, GA",
-      "Scheduled Atlanta pickup locations for online orders (order at least 24 hours ahead)"
+      "Avondale Estates Farmers Market, Avondale Estates, GA",
+      "Local Pickup at the farm or a market for online orders (order at least 24 hours before the market)"
     ],
     "source_url": "https://blackwater-pastures.com/pages/shipping-policy"
   },
   "ordering_url": "https://blackwater-pastures.com/collections/all",
   "data_source": "web-search",
   "source_url": "https://www.georgiacattlemen.org/programs-and-resources/buy-local-beef",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: the 100% grass-finished option was marked out of stock; grain-finished beef was available."
 }

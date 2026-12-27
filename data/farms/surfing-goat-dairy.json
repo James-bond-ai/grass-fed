@@ -1,0 +1,54 @@
+{
+  "id": "surfing-goat-dairy",
+  "slug": "surfing-goat-dairy",
+  "farm_name": "Surfing Goat Dairy",
+  "city": "Kula",
+  "state": "HI",
+  "zip": "96790",
+  "address": "3651 Omaopio Rd, Kula, HI 96790",
+  "address_public": true,
+  "website": "https://surfinggoatdairy.com/",
+  "phone": "(808) 878-2870",
+  "social_urls": [
+    "https://www.facebook.com/surfinggoatdairy",
+    "https://www.instagram.com/surfinggoatdairy"
+  ],
+  "species": [
+    "dairy-goat"
+  ],
+  "products": [
+    "goat cheese",
+    "goat milk chocolate truffles"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "who roam freely on our lush pastures, grazing on the finest grasses and vegetation.",
+    "source_url": "https://surfinggoatdairy.com/blogs/surfing-goat-dairy-blog/from-farm-to-table-the-journey-of-goat-cheese"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "ships-nationwide",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://surfinggoatdairy.com/pages/our-story"
+  },
+  "dairy_products": [
+    "cheese"
+  ],
+  "ordering_url": "https://surfinggoatdairy.com/",
+  "data_source": "web-search",
+  "source_url": "https://surfinggoatdairy.com/pages/goat-grazing-services",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: pasture wording is from the farm's own blog post; the FAQ says nothing on feed or whether milk is pasteurized, so only cheese listed. Ships cheese and truffles across the US per the our-story page."
+}

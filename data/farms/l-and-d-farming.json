@@ -1,0 +1,61 @@
+{
+  "id": "l-and-d-farming",
+  "slug": "l-and-d-farming",
+  "farm_name": "L&D Farming",
+  "city": "Las Cruces",
+  "state": "NM",
+  "zip": "88007",
+  "address": "1900 Fischer Rd, Las Cruces, NM 88007",
+  "address_public": true,
+  "website": "https://landdfarming.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/lynanddavidsfarm/"
+  ],
+  "species": [
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "pork",
+    "chicken",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Pastured Meats & Eggs",
+    "source_url": "https://landdfarming.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "online-order"
+  ],
+  "farmers_markets": [
+    "Las Cruces Farmers Market (Saturdays, 8:30 am to 1 pm, 200 block of Main Street)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Las Cruces (Thursdays)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Farm kitchen pickup, Fridays 1 pm to 6 pm, notify ahead",
+      "Las Cruces Farmers Market, Saturdays"
+    ],
+    "source_url": "https://landdfarming.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/landdfarming/all",
+  "data_source": "web-search",
+  "source_url": "https://sourced.farm/farms/new-mexico",
+  "notes": "Unpublished 2026-12-27: pasture fit unclear. The only pasture wording on the farm's site is the homepage title 'Pastured Meats & Eggs' and a products page meta description; body text says chickens forage in a chicken yard, hens have a 2500 sq ft outdoor run, and pigs help till the soil. Owner to decide if this counts as pasture-raised. Barn2Door shop not read (no bulk hog offers seen). No phone on site.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "rawlings-farm",
+  "slug": "rawlings-farm",
+  "farm_name": "Rawlings Farm",
+  "city": "Summit Point",
+  "state": "WV",
+  "zip": "25446",
+  "address": "1373 Box Factory Road, Summit Point, WV 25446",
+  "address_public": true,
+  "website": "https://sites.google.com/view/rawlings-farm/Home",
+  "phone": "443-277-3860",
+  "social_urls": [
+    "https://www.facebook.com/RawlingsFarm/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef",
+    "half beef",
+    "quarter beef",
+    "individual beef cuts",
+    "beef bundles"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle feed contains corn, soybean meal, and supplements to create a balanced diet.",
+    "source_url": "https://sites.google.com/view/rawlings-farm/Cattle"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Processing facility in Stephens City, VA (freezer beef pickup)"
+    ],
+    "source_url": "https://sites.google.com/view/rawlings-farm/Farm-to-Freezer/Freezer-Beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://rawlings-farm.square.site/",
+  "data_source": "web-search",
+  "source_url": "https://sites.google.com/view/rawlings-farm/Home",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: Cattle page says cattle are raised on pasture with hay and corn silage, then grain finished. Freezer beef preorders open only at certain times of year ($100 deposit per quarter); beef bundles year-round, picked up at the farm. Goats raised but goat meat sales not stated."
+}

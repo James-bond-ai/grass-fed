@@ -1,0 +1,48 @@
+{
+  "id": "hauoli-moa-hula-cluckhouse",
+  "slug": "hauoli-moa-hula-cluckhouse",
+  "farm_name": "Hau'oli Moa Hula Cluckhouse",
+  "city": "Kapaau",
+  "state": "HI",
+  "zip": "96755",
+  "address_public": false,
+  "website": "https://moahulacluckhouse.com/",
+  "phone": "808-756-9334",
+  "social_urls": [],
+  "species": [
+    "eggs"
+  ],
+  "products": [
+    "fertilized colored eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "During the day, the flock is then let out to explore over an acre of pasture and gulch.",
+    "source_url": "https://moahulacluckhouse.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup",
+    "retail"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Kohala Grown Market, Hawi",
+      "Kohala Food Hub"
+    ],
+    "source_url": "https://moahulacluckhouse.com/contact-the-cluckhouse"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://moahulacluckhouse.com/contact-the-cluckhouse",
+  "data_source": "web-search",
+  "source_url": "https://moahulacluckhouse.com/eggs/colored-eggs",
+  "notes": "Verifier 2026-12-27: eating eggs are bought by contacting the farm to arrange pickup, or at Kohala Grown Market in Hawi; homepage also says to buy at Kohala Food Hub. Hens range over an acre of pasture and gulch and get organic, non-GMO feed. Shipping covers only hatching eggs and chicks. Colored eggs page lists 808-756-9444 for food businesses; main phone is 808-756-9334.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

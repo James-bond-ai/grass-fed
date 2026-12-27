@@ -1,0 +1,82 @@
+{
+  "id": "stillman-quality-meats",
+  "slug": "stillman-quality-meats",
+  "farm_name": "Stillman Quality Meats",
+  "city": "Hardwick",
+  "state": "MA",
+  "zip": "",
+  "address_public": true,
+  "website": "https://www.stillmanqualitymeats.com/",
+  "phone": "413-277-9600",
+  "social_urls": [
+    "https://www.instagram.com/stillmanqualitymeats/",
+    "https://www.facebook.com/StillmanQualityMeats/"
+  ],
+  "species": [
+    "beef",
+    "lamb",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef",
+    "lamb",
+    "pork",
+    "chicken",
+    "turkey",
+    "duck",
+    "eggs",
+    "sausages",
+    "charcuterie",
+    "bone broth"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "For the farm ruminants- cows and sheep- they are 100% grass-fed.",
+    "source_url": "https://www.stillmanqualitymeats.com/pages/faq"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order",
+    "farmers-market",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [
+    "Somerville Winter Farmers' Market (Saturdays, December to mid-April)",
+    "Jamaica Plain Centre St Farmers' Market (Saturdays, year round)",
+    "Brighton Winter Farmers' Market (Saturdays, biweekly, January to April)",
+    "Harvard Square Farmers' Market, Cambridge (Sundays, year round)",
+    "Copley Square Farmers' Market, Boston (Tuesdays and Fridays, mid-May to November)",
+    "Brighton Farmers' Market (Wednesdays, June to October)",
+    "Brookline Farmers' Market (Thursdays, June to November)",
+    "Canal District Kendall Square Farmers' Market, Cambridge (Thursdays, mid-May to November)",
+    "Union Square Farmers' Market, Somerville (Saturdays, mid-May to November)",
+    "Cambridgeport Farmers' Market, Cambridge (Saturdays, June to November)",
+    "Jamaica Plain Farmers' Market (Saturdays, year round)",
+    "Canton Farmers' Market (Sundays, June to October)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [
+      "Worcester Butcher Shop, 157 Harding Street, Worcester, MA",
+      "The Farmstead & Butchery, Hardwick, MA",
+      "Massachusetts farmers markets"
+    ],
+    "source_url": "https://www.stillmanqualitymeats.com/pages/how-it-works"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.stillmanqualitymeats.com/collections",
+  "data_source": "web-search",
+  "source_url": "https://www.stillmanqualitymeats.com/",
+  "resold_note": "Also sells locally sourced cheese, bread and seafood from other producers.",
+  "address": "3674 Greenwich Road, Hardwick, MA",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: ships to the 48 contiguous states; beef and lamb 100% grass-fed, pigs and poultry on pasture with local grain. Worcester Butcher Shop phone 774-530-6950."
+}

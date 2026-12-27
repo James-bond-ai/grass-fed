@@ -1,0 +1,64 @@
+{
+  "id": "top-knot-farms",
+  "slug": "top-knot-farms",
+  "farm_name": "Top Knot Farms",
+  "city": "Benson",
+  "state": "AZ",
+  "zip": "85602",
+  "address": "535 N. Calle Tortuga, Benson, AZ 85602",
+  "address_public": true,
+  "website": "https://topknotfarms.com/",
+  "phone": "602-679-6948",
+  "social_urls": [],
+  "species": [
+    "poultry"
+  ],
+  "products": [
+    "whole chicken",
+    "chicken breast",
+    "chicken legs",
+    "chicken thighs",
+    "chicken livers",
+    "chicken feet",
+    "whole duck",
+    "duck breast",
+    "duck legs",
+    "duck confit",
+    "duck pate",
+    "quail",
+    "ground turkey",
+    "holiday turkey",
+    "geese"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "fed non-GMO feed produced in AZ, supplemented by natural foraging",
+    "source_url": "https://topknotfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farmers-market",
+    "farm-pickup"
+  ],
+  "farmers_markets": [
+    "Rillito Park Heirloom Farmers Market (Sundays)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Rillito Park Heirloom Farmers Market, Sundays from 9:00am"
+    ],
+    "source_url": "https://topknotfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://topknotfarms.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: single-page site (last modified 2024-03-12); preorders by contacting the farm for pickup. Owner's number in the body is 602-679-6948 (used); footer shows (602) 697.6948. Site does not say whether quail and geese are raised on the farm."
+}

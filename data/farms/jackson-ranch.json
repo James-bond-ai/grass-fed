@@ -1,0 +1,59 @@
+{
+  "id": "jackson-ranch",
+  "slug": "jackson-ranch",
+  "farm_name": "Jackson Ranch",
+  "city": "Huachuca City",
+  "state": "AZ",
+  "zip": "85616",
+  "address_public": false,
+  "website": "https://jacksonranchaz.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.facebook.com/Jacksoncattleranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef",
+    "half beef",
+    "quarter beef bundle box",
+    "beef bundles",
+    "beef subscriptions",
+    "beef cuts",
+    "seasoning blends"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our cattle live their entire lives out on pasture.",
+    "source_url": "https://jacksonranchaz.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "ships-nationwide"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Huachuca City",
+      "Sierra Vista",
+      "Whetstone"
+    ],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://jacksonranchaz.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/Jacksonranchaz/all",
+  "resold_note": "Also sells locally sourced products from Laveen Brothers alongside its own beef cuts.",
+  "data_source": "web-search",
+  "source_url": "https://jacksonranchaz.com/",
+  "notes": "Verifier 2026-12-27: homepage, about, products and contact pages describe grass-fed Angus and Angus Hereford cattle living on pasture, with no grain or finishing wording. The Arizona Farm Bureau Fill Your Plate listing says buyers can choose grass-only or corn and sweet feed finished cattle; the Barn2Door shop was not opened, so check it for a grain-finished option (category both). Delivery to Huachuca City, Sierra Vista and Whetstone; contact page says shipping is available throughout the USA. Bulk whole and half by deposit, ranch delivers from the butcher.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

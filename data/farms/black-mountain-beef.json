@@ -1,0 +1,52 @@
+{
+  "id": "black-mountain-beef",
+  "slug": "black-mountain-beef",
+  "farm_name": "Black Mountain Beef",
+  "city": "Red Rock",
+  "state": "AZ",
+  "zip": "",
+  "address_public": false,
+  "website": "https://blackmountainbeef.com/",
+  "phone": "520-400-7035",
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61590784727970"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef share",
+    "half beef share",
+    "quarter beef share",
+    "Arizona Box"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Raised 100% grass-fed and finished, never given antibiotics or growth hormones.",
+    "source_url": "https://blackmountainbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "within 50 miles of Red Rock, AZ"
+    ],
+    "local_radius_miles": 50,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://blackmountainbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://blackmountainbeef.com/contact-us/",
+  "data_source": "web-search",
+  "source_url": "https://blackmountainbeef.com/",
+  "notes": "Verifier 2026-12-27: read homepage (share, products and blog pages not opened). Family ranch near Red Rock, AZ raising its own cattle 100% grass-fed and finished on pasture, cotton fields and desert forage. Whole, half and quarter shares and a starter box, requested by contact form; delivery within 50 miles of Red Rock or pickup arranged. No shipping. Homepage also has a second phone, 480-272-5889.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

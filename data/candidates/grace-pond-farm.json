@@ -9,16 +9,40 @@
   "address": "530 Main Street, Thomaston, ME 04861",
   "website": "https://gracepondfarm.squarespace.com/",
   "phone": "(207) 354-5299",
-  "social_urls": ["http://instagram.com/gracepondfarm", "https://www.facebook.com/gracepondfarm/"],
-  "species": ["beef", "pork", "poultry", "dairy-cow"],
-  "products": ["beef cuts", "ground beef", "rose veal sausage", "pork cuts", "half and whole pigs", "bacon", "sausage", "whole chickens", "chicken parts", "turkeys", "raw milk"],
+  "social_urls": [
+    "http://instagram.com/gracepondfarm",
+    "https://www.facebook.com/gracepondfarm/"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "dairy-cow"
+  ],
+  "products": [
+    "beef cuts",
+    "ground beef",
+    "rose veal sausage",
+    "pork cuts",
+    "half and whole pigs",
+    "bacon",
+    "sausage",
+    "whole chickens",
+    "chicken parts",
+    "turkeys",
+    "raw milk"
+  ],
   "feeding_claim": {
     "category": "pastured",
     "verbatim": "We carry a variety of our own pasture raised beef, pork and chicken.",
     "source_url": "https://gracepondfarm.squarespace.com/the-barn-store"
   },
   "certifications": [],
-  "sales_channels": ["on-farm-store", "farm-pickup", "retail"],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "retail"
+  ],
   "farmers_markets": [],
   "bulk_shares": true,
   "delivery": {
@@ -28,9 +52,11 @@
     "pickup_locations": [],
     "source_url": "https://gracepondfarm.squarespace.com/available-now-products-and-pricing"
   },
-  "dairy_products": ["raw-milk"],
+  "dairy_products": [
+    "raw-milk"
+  ],
   "ordering_url": "https://gracepondfarm.squarespace.com/the-barn-store",
   "data_source": "web-search",
   "source_url": "https://gracepondfarm.squarespace.com/products",
-  "notes": "Read the Products, The Barn Store and Available Now pricing pages (WebFetch served a stored copy retrieved 2026-11-16). Verbatim is from the Barn Store page. Category pastured because the pricing page (read only as a paraphrase) says beef cattle graze in season with organic hay year-round plus a very small organic grain ration; pork gets organic grain, farm milk and whey plus forage; poultry pastured with organic and Maine-grown grain. Products page says the dairy herd is grass-fed. Self-serve Barn Store open 9-6 daily; order ahead by email for farm pickup. Raw milk described as certified raw milk (raw milk sales legal in Maine). Half and whole pigs by hanging weight, available in November, so bulk_shares true; beef sold by the cut only. Chickens, turkeys and milk also sold through retail partners (Where to Find Us and Partners pages not read). Site says organically certified (MOFGA); not added, run the organic match script. Cheese and yogurt are made by others from the farm's milk and are not listed. Note: Old Crow Ranch listing resells Grace Pond chicken and raw milk. No delivery or shipping mentioned."
+  "notes": "Read the Products, The Barn Store and Available Now pricing pages (WebFetch served a stored copy retrieved 2026-11-16). Verbatim is from the Barn Store page. Category pastured because the pricing page (read only as a paraphrase) says beef cattle graze in season with organic hay year-round plus a very small organic grain ration; pork gets organic grain, farm milk and whey plus forage; poultry pastured with organic and Maine-grown grain. Products page says the dairy herd is grass-fed. Self-serve Barn Store open 9-6 daily; order ahead by email for farm pickup. Raw milk described as certified raw milk (raw milk sales legal in Maine). Half and whole pigs by hanging weight, available in November, so bulk_shares true; beef sold by the cut only. Chickens, turkeys and milk also sold through retail partners (Where to Find Us and Partners pages not read). Site says organically certified (MOFGA); not added, run the organic match script. Cheese and yogurt are made by others from the farm's milk and are not listed. Note: Old Crow Ranch listing resells Grace Pond chicken and raw milk. No delivery or shipping mentioned. 2026-12-27 Verifier: could not read site (squarespace.com pages refused with PROVENANCE_REQUIRED; the farm's own domain gracepondfarm.com redirects https to http in a loop our fetch tool cannot follow). The live domain appears to be gracepondfarm.com; consider updating website."
 }

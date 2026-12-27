@@ -1,0 +1,54 @@
+{
+  "id": "mississippi-beef-bros",
+  "slug": "mississippi-beef-bros",
+  "farm_name": "Mississippi Beef Bros",
+  "city": "Pontotoc",
+  "state": "MS",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.mississippibeefbros.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/mississippibeefbros/",
+    "https://www.facebook.com/profile.php?id=61556415514477"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "brisket",
+    "bones",
+    "organ meat"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "hormone and antibiotic-free, farm-raised, and grass-fed beef",
+    "source_url": "https://www.mississippibeefbros.com/our-story"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Weekend pop-up sales at select locations announced on social media (one was in New Albany)"
+    ],
+    "source_url": "https://www.mississippibeefbros.com/how-to-buy"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.mississippibeefbros.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: buy in person; farm visits by appointment (call or text, no number on the site) and weekend pop-up sales. Site has a shop with product pages but they did not load, so online ordering not set. No finishing wording."
+}

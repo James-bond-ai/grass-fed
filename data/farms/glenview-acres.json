@@ -39,7 +39,7 @@
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [
-      "Homestead Acres butcher, Mt Hope"
+      "Homestead Acres butcher, Mt Hope (Millersburg)"
     ],
     "source_url": "https://www.glenviewacres.com/beef"
   },
@@ -47,13 +47,13 @@
   "ordering_url": "https://www.glenviewacres.com/beef",
   "data_source": "web-search",
   "source_url": "https://www.glenviewacres.com/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "availability": {
     "status": "sold-out",
-    "note": "All 2026 beef and hog deposits are sold out.",
-    "checked_on": "2026-10-27",
+    "note": "All beef (quarter, half, whole) and hog (half, whole) deposits are marked sold out.",
+    "checked_on": "2026-12-27",
     "source_url": "https://www.glenviewacres.com/beef"
   }
 }

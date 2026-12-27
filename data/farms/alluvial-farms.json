@@ -13,7 +13,7 @@
     "pork"
   ],
   "products": [
-    "pork shares",
+    "pork shares (quarter, half, whole)",
     "a la carte pork cuts",
     "pork liver dog treats"
   ],
@@ -48,8 +48,8 @@
   "ordering_url": "https://alluvialfarms.com/collections/shop-all-products",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/washington/everson/pork-1/alluvial-farms/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "address": "6825 Goodwin Road, Everson, WA 98247",
   "notes": "Pork is local pickup only; only pet treats and skincare ship."

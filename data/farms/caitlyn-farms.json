@@ -44,15 +44,18 @@
     "pickup_locations": [
       "On-farm pickup by appointment, 1507 Toney Road, Mill Spring",
       "Hendersonville Farmers Market, Saturdays May to October",
-      "Candler, pickup by appointment"
+      "Candler, pickup by appointment",
+      "Mill Spring Farm Store, Mill Spring (individual cuts)",
+      "Candler Feed & Seed, Candler (individual cuts)"
     ],
     "source_url": "https://beefandbobwhites.com/buy-beef"
   },
   "ordering_url": "https://beefandbobwhites.com/buy-beef",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/north-carolina/mill-spring/beef-1/caitlyn-farms-sustainably-raised-beef/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
-  "address": "1507 Toney Road, Mill Spring, NC 28756"
+  "address": "1507 Toney Road, Mill Spring, NC 28756",
+  "notes": "Checked 2026-12-27: the homepage meta description says \"Grass-fed, Grain-finished beef\" while the buy page says 100% grassfed and finished, never fed grain; listing kept as grass-finished from the visible page text."
 }

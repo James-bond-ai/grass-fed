@@ -20,20 +20,21 @@
   "products": [
     "grass-fed beef",
     "pasture-raised chicken",
-    "heritage pork",
+    "pasture-raised pork",
     "charcuterie",
     "half and whole beef",
-    "half and whole hogs"
+    "tallow products"
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Grass fed & finished outdoors on pasture.",
-    "source_url": "https://1915farm.com/collections/dry-aged-grass-fed-beef"
+    "verbatim": "Grass fed & Grass finished",
+    "source_url": "https://1915farm.com/products/whole-half-side-of-grassfed-beef-limited-time-only"
   },
   "certifications": [],
   "sales_channels": [
     "online-order",
-    "ships-nationwide"
+    "ships-nationwide",
+    "farm-pickup"
   ],
   "farmers_markets": [],
   "bulk_shares": true,
@@ -42,13 +43,14 @@
     "local_radius_miles": null,
     "ships_to": "nationwide",
     "pickup_locations": [],
-    "source_url": "https://1915farm.com/pages/shipping"
+    "source_url": "https://1915farm.com/pages/shipping-1"
   },
   "dairy_products": [],
   "ordering_url": "https://1915farm.com/collections/shop-all",
   "data_source": "web-search",
   "source_url": "https://1915farm.com/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Raises grass-fed stocker calves and cows bought from local ranches. Half and whole beef can be picked up free at the farm or shipped at extra cost. Half and whole beef deposits are being taken for a late February ready date."
 }

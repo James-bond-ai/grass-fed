@@ -1,0 +1,39 @@
+{
+  "id": "born-and-grazed",
+  "slug": "born-and-grazed",
+  "farm_name": "Born & Grazed",
+  "city": "Skull Valley",
+  "state": "AZ",
+  "zip": "86338",
+  "address_public": true,
+  "address": "12200 West Range View Road, Skull Valley, AZ 86338",
+  "website": "https://bornandgrazedaz.com/",
+  "phone": "928-235-2334",
+  "social_urls": ["https://www.facebook.com/profile.php?id=61555203868734"],
+  "species": ["beef", "poultry"],
+  "products": ["ground beef", "steaks", "roasts", "brisket", "short ribs", "soup bones", "organ meats", "beef ranch packs", "quarter, half and whole beef", "pasture-raised chicken"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are 100% grass-fed and grass-finished, but more importantly, they're a cornerstone of our regenerative system.",
+    "source_url": "https://bornandgrazedaz.com/store/regenerative-grass-finished-beef"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bornandgrazedaz.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bornandgrazedaz.com/store",
+  "data_source": "web-search",
+  "source_url": "https://bornandgrazedaz.com/store/regenerative-grass-finished-beef",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-27: owner to decide whether the beef counts as raised by this farm. Homepage and Our Story say Born & Grazed (John Ross) raises the pasture-raised poultry, while the grass-finished beef comes from Iron Springs Ranch, a separate business on the same Skull Valley ranch, co-owned by Claire and Troy Eckard, with Katie Ross managing its cattle. Also check pickup points and markets: the locations and market-locations pages load no listings for our tools; homepage mentions online ordering with pickup, scheduled delivery routes chosen at checkout, and shipping only by special arrangement. Poultry gets Certified Organic supplemental feed. Quarter, half and whole beef taken by deposit with ETA 3/30/27; several cuts sold out."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "butterfield-farms",
+  "slug": "butterfield-farms",
+  "farm_name": "Butterfield Farms",
+  "city": "Pollock",
+  "state": "LA",
+  "zip": "71467",
+  "address_public": true,
+  "address": "228 Butterfield Lane, Pollock, LA 71467",
+  "website": "https://www.butterfieldfarms.net/",
+  "phone": "318-446-6495",
+  "social_urls": ["https://www.facebook.com/butterfieldfarm"],
+  "species": ["beef"],
+  "products": ["100% grass-fed beef", "all natural beef", "beef shares (quarter, half, whole)", "retail beef cuts"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "The cattle in our grass-fed program only eat grass or hay.",
+    "source_url": "https://www.butterfieldfarms.net/group-events"
+  },
+  "certifications": [],
+  "sales_channels": ["csa", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.butterfieldfarms.net/home/eat-mdblf"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://squareup.com/store/butterfield-farms",
+  "data_source": "web-search",
+  "source_url": "https://www.butterfieldfarms.net/home/eat-mdblf",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: sells a 100% grass-fed line and an All Natural line raised on pasture with supplemental grain, so category is both. Beef shares (one share is a quarter, $100 deposit each) and retail cuts through a Square store. Site gives no pickup, delivery or shipping details; visits by appointment. Homepage also mentions pastured poultry but no poultry products are described, so poultry is left out."
+}

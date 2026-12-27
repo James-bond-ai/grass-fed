@@ -1,0 +1,69 @@
+{
+  "id": "balfour-farm",
+  "slug": "balfour-farm",
+  "farm_name": "Balfour Farm",
+  "city": "Pittsfield",
+  "state": "ME",
+  "zip": "",
+  "address_public": false,
+  "website": "https://balfourfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "dairy-cow",
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "farmstead cheese",
+    "raw milk aged cheese",
+    "feta",
+    "yogurt",
+    "beef",
+    "pork",
+    "salami",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "The cheese they make is organic, and that's because of the land they graze and the care we give them daily.",
+    "source_url": "https://balfourfarm.com/pages/about"
+  },
+  "certifications": [
+    {
+      "body": "MOFGA Certification Services, LLC - MCS",
+      "program": "usda-organic",
+      "cert_id": "7142074143",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Balfour Farm\" (Pittsfield, ME), livestock certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-27"
+    }
+  ],
+  "sales_channels": [
+    "online-order",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Portland Farmers Market, Portland, ME"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://balfourfarm.com/pages/information"
+  },
+  "dairy_products": [
+    "cheese",
+    "yogurt"
+  ],
+  "ordering_url": "https://balfourfarm.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://balfourfarm.com/",
+  "notes": "Verifier 2026-12-27: farm now uses balfourfarm.com; read about, FAQ, information and find-us pages. Normande dairy herd grazes the farm; FAQ says pigs get non-GMO grain plus whey and pasture, and hens get organic grain, so category pastured. Beef is from the farm's own steers and retired dairy cows. Ships by UPS Mon to Wed (ground in New England, two-day air elsewhere) but no states or nationwide wording, so no ships channel. Hard cheeses are raw milk, fresh cheeses and yogurt pasteurized; no fluid milk sold. Street address and phone not shown on the new site. Claims MOFGA organic since 2006; run the organic match script.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

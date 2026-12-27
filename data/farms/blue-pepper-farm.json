@@ -19,6 +19,8 @@
   "products": [
     "sheep milk yogurt",
     "lamb",
+    "mutton",
+    "whole and half lamb",
     "eggs",
     "sheepskins",
     "yarn"
@@ -41,17 +43,18 @@
     "farm-pickup"
   ],
   "farmers_markets": [
-    "Keene Valley Farmers Market"
+    "Keene Valley Farmers Market (Sundays, late May to mid October)"
   ],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [
-      "On the farm in Jay, NY (by appointment)"
+      "On the farm in Jay, NY (by appointment)",
+      "Sugar House Creamery farm store, Upper Jay (lamb, mutton and eggs)"
     ],
-    "source_url": "https://www.bluepepperfarm.com/about"
+    "source_url": "https://www.bluepepperfarm.com/meat-eggs"
   },
   "dairy_products": [
     "yogurt"
@@ -59,7 +62,7 @@
   "ordering_url": "",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/new-york/jay/dairy-1/blue-pepper-farm/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published"
 }

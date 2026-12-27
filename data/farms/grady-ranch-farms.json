@@ -47,7 +47,7 @@
   "ordering_url": "https://www.rhomarket.com/",
   "data_source": "web-search",
   "source_url": "https://www.gpb.org/blogs/fork-in-the-road/2024/09/05/fork-in-the-road-podcast-grady-ranch-farms",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published"
 }

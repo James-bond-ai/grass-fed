@@ -1,0 +1,69 @@
+{
+  "id": "kauai-kunana-dairy",
+  "slug": "kauai-kunana-dairy",
+  "farm_name": "Kauai Kunana Dairy",
+  "city": "Kilauea",
+  "state": "HI",
+  "zip": "96754",
+  "address": "4552 Kapuna Rd, Kilauea, HI 96754",
+  "address_public": true,
+  "website": "https://www.kauaikunanadairy.com/",
+  "phone": "808-651-5046",
+  "social_urls": [
+    "https://instagram.com/kauaikunana",
+    "https://www.facebook.com/pages/Kauai-Kunana-Dairy/255154709408"
+  ],
+  "species": [
+    "dairy-goat"
+  ],
+  "products": [
+    "goat cheese"
+  ],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "From undeveloped grassland, we planted fruit orchards, fenced in pastures, built animal housing",
+    "source_url": "https://www.kauaikunanadairy.com/ourstory"
+  },
+  "certifications": [
+    {
+      "program": "awa",
+      "evidence_url": "https://agreenerworld.org/west/kauai-kunana-dairy-kilauea-hi/",
+      "verified_on": "2026-12-23"
+    }
+  ],
+  "sales_channels": [
+    "csa",
+    "farmers-market",
+    "farm-pickup",
+    "local-delivery",
+    "online-order",
+    "restaurants"
+  ],
+  "farmers_markets": [
+    "Kilauea Farmers Market at Anainahou (Saturdays, 9 am to 12 pm)",
+    "Princeville Community Center (Saturdays, 9:30 am to 12 pm)",
+    "Kilauea Namahana Farmers Market (Saturdays, 9 am to 12 pm)"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [
+      "Kauai"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "CSA pickup locations between Kalaheo and Hanalei"
+    ],
+    "source_url": "https://www.kauaikunanadairy.com/"
+  },
+  "dairy_products": [
+    "cheese"
+  ],
+  "ordering_url": "https://kauai-kunana-dairy.square.site/s/order",
+  "data_source": "web-search",
+  "source_url": "https://kauaifamilymagazine.com/eat-local-support-local-farmers/",
+  "notes": "Unpublished 2026-12-27: fit unclear. Own herd of over 80 goats (30 milking does) sold as goat cheese, but the farm's site (homepage, our story, about, CSA, find us) has no grazing or feeding wording; the only pasture words are 'fenced in pastures' on the story page, so category is unknown. Owner to decide whether the AWA certification is enough to list it, or recheck the site for grazing wording. CSA page says cheese and eggs can be bought at farm pickup, but no page says the farm keeps hens (AWA listing names pasture-raised hens); eggs left out. Site names 4 weekly markets but lists only these.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished"
+}

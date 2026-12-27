@@ -50,8 +50,8 @@
     "note": "The farm says it is out of beef and processor waitlists are long.",
     "checked_on": "2026-12-06"
   },
-  "notes": "Unpublished 2026-11-08: Site looks unmaintained (footer copyright 2017; beef, pork and sampler pages say out of stock with processors booked through 2022, and no later date appears). Contact the farm (text 479-790-4295) to check whether it still sells beef, pork or poultry. Site says free shipping to most US states and FedEx shipping by quote outside Northwest Arkansas, but names no states, so no shipping recorded. Order by form or text. 2026-11-15: site unreachable. 2026-12-06: beef page still says out of beef with processors booked to 2022, homepage still only shows a 2017 copyright and no shop or current date; farm looks inactive, still unresolved.",
+  "notes": "Checked 2026-12-27: beef page still says the farm is out of beef with processors booked until 2022 and the footer still shows 2017 (the fetch tool returned a stored copy of uncertain date); farm still looks inactive, still unresolved. Unpublished 2026-11-08: Site looks unmaintained (footer copyright 2017; beef, pork and sampler pages say out of stock with processors booked through 2022, and no later date appears). Contact the farm (text 479-790-4295) to check whether it still sells beef, pork or poultry. Site says free shipping to most US states and FedEx shipping by quote outside Northwest Arkansas, but names no states, so no shipping recorded. Order by form or text. 2026-11-15: site unreachable. 2026-12-06: beef page still says out of beef with processors booked to 2022, homepage still only shows a 2017 copyright and no shop or current date; farm looks inactive, still unresolved.",
   "listing_status": "unpublished",
-  "last_verified_at": "2026-12-06",
+  "last_verified_at": "2026-12-27",
   "verification_method": "auto"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "glenarvi-lamb-and-wool",
+  "slug": "glenarvi-lamb-and-wool",
+  "farm_name": "Glenarvi Lamb and Wool",
+  "city": "Fairbanks",
+  "state": "AK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://glenarvilambandwool.wordpress.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "lamb"
+  ],
+  "products": [
+    "lamb cuts",
+    "whole lamb",
+    "mutton"
+  ],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "These sheep thrive in Interior Alaska and are fed high-quality, locally produced feed to produce rich, flavorful meat.",
+    "source_url": "https://glenarvilambandwool.wordpress.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://glenarvilambandwool.wordpress.com/726-2/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://glenarvilambandwool.wordpress.com/726-2/",
+  "data_source": "web-search",
+  "source_url": "https://glenarvilambandwool.wordpress.com/",
+  "notes": "Unpublished 2026-12-27: open the Our Story page (https://glenarvilambandwool.wordpress.com/about/), which our fetch tool was refused, and confirm it has pasture wording (candidate summary said 'naturally occurring summer pasture, hay, and locally produced grains'); if so, quote the exact sentence and set category percentage, then publish. Homepage and Special Ordering pages read 2026-12-27 have no grass or pasture wording. Also confirm the seasonal retail outlet (The Roaming Root Cellar) on that page before adding the retail channel. Lamb and mutton are seasonal, ordered by email (cash or check), pickup only in Fairbanks; meat is not shipped.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

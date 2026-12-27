@@ -1,0 +1,67 @@
+{
+  "id": "the-seasonal-homestead-farm",
+  "slug": "the-seasonal-homestead-farm",
+  "farm_name": "The Seasonal Homestead Farm",
+  "city": "Benton County",
+  "state": "AR",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.theseasonalhomesteadfarm.com/",
+  "phone": "",
+  "social_urls": [
+    "https://www.instagram.com/theseasonalhomesteadfarm/",
+    "https://www.youtube.com/channel/UCp5ABXcBBekH9mUrUqTE8UA"
+  ],
+  "species": [
+    "beef",
+    "pork",
+    "eggs"
+  ],
+  "products": [
+    "quarter beef",
+    "ground beef bundle",
+    "quarter pork bundle",
+    "pork bundles",
+    "bacon",
+    "sausage",
+    "ham",
+    "pork chops",
+    "ribs",
+    "eggs",
+    "egg subscription"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "All animals on our farm are raised on pasture.",
+    "source_url": "https://www.theseasonalhomesteadfarm.com/shop"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "NW Arkansas area (Benton County, AR)"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.theseasonalhomesteadfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.theseasonalhomesteadfarm.com/shop",
+  "availability": {
+    "status": "sold-out",
+    "note": "All 16 shop items, including beef, pork and eggs, show Sold out.",
+    "checked_on": "2026-12-27"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.theseasonalhomesteadfarm.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-27: every shop item is sold out, our-story still says USDA inspected pork is expected December 2022, and no dated content was found, so it is unclear the farm still sells; check Instagram or a restock before publishing. No town, phone or address on the site (Benton County, AR). Beef is described as 100% grass fed and grass finished; pork and chickens get non-GMO feed, so category kept as pastured."
+}

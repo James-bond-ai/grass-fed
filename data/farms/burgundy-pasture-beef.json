@@ -18,7 +18,7 @@
   ],
   "feeding_claim": {
     "category": "grass-fed",
-    "verbatim": "We have produced 100% Grass Fed Beef since 1999.",
+    "verbatim": "We have produced 100% Grass Fed Beef since 1999",
     "source_url": "https://www.burgundypasturebeef.com/"
   },
   "certifications": [],
@@ -82,8 +82,8 @@
   "ordering_url": "https://www.burgundypasturebeef.com/shop-fullwidth",
   "data_source": "web-search",
   "source_url": "https://www.greensourcedfw.org/greenbusiness/burgundy-pasture-beef",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "resold_note": "Its stores also sell lamb (source not stated), pasture-raised pork from networked local family farms, plus chicken, rabbit, eggs and raw milk cheese from other producers."
 }

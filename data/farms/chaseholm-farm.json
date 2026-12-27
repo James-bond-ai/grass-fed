@@ -25,8 +25,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "100% GRASS-FED BEEF & DAIRY",
-    "source_url": "https://www.chaseholmfarm.com/"
+    "verbatim": "From this time on they are 100% Grass-Fed ... and we are grass farmers.",
+    "source_url": "https://www.chaseholmfarm.com/why-we-farm-this-way"
   },
   "certifications": [
     {
@@ -79,8 +79,8 @@
   "ordering_url": "",
   "data_source": "state-program",
   "source_url": "https://agriculture.ny.gov/dairy/raw-milk-permit-holders",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "address": "115 Chase Road, Pine Plains, NY"
 }

@@ -21,8 +21,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Grassfed • Grass-Finished • Made For Family Tables • Texas Flavor",
-    "source_url": "https://www.holycowbeef.com/"
+    "verbatim": "Our cattle are 100% grass-fed, grass-finished, and AGA-certified",
+    "source_url": "https://www.holycowbeef.com/products/whole-cow-butchered-100-grass-fed-west-texas-beef"
   },
   "certifications": [],
   "sales_channels": [
@@ -43,10 +43,11 @@
       "TX"
     ],
     "pickup_locations": [
-      "Lubbock hub (weekly)",
-      "Hill Country / Austin (scheduled dates)",
+      "Lubbock hub (scheduled dates)",
+      "Midland (scheduled dates)",
       "Amarillo (scheduled dates)",
-      "Midland (scheduled dates)"
+      "Austin (scheduled dates)",
+      "DFW (scheduled dates)"
     ],
     "source_url": "https://www.holycowbeef.com/home-delivery"
   },
@@ -54,8 +55,8 @@
   "ordering_url": "https://www.holycowbeef.com/products",
   "data_source": "web-search",
   "source_url": "https://kfyo.com/ixp/190/p/buying-grass-fed-beef-lubbock/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "resold_note": "The store also sells cheese from other makers, plus chicken and pork that the site does not say are raised by Holy Cow."
 }

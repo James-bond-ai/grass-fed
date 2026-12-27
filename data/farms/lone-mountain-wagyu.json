@@ -1,0 +1,56 @@
+{
+  "id": "lone-mountain-wagyu",
+  "slug": "lone-mountain-wagyu",
+  "farm_name": "Lone Mountain Wagyu",
+  "city": "Golden",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.lonemountainwagyu.com/",
+  "phone": "",
+  "social_urls": [
+    "https://twitter.com/LoneMtWagyu",
+    "https://www.facebook.com/LoneMountainWagyu",
+    "https://www.instagram.com/lonemountainwagyu"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "Fullblood Wagyu steaks",
+    "roasts",
+    "ground beef",
+    "sausage",
+    "jerky",
+    "Wagyu Club subscription boxes"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "At the ranch, our cattle are pasture-raised, supplemented with a traditional corn-free blend of grain.",
+    "source_url": "https://go.lonemountainwagyu.com/about"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-nationwide",
+    "retail",
+    "restaurants"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://www.lonemountainwagyu.com/pages/shipping-information"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.lonemountainwagyu.com/collections/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.ediblenm.com/?p=3464460",
+  "notes": "Unpublished 2026-12-27: fit unclear. Cattle are pasture-raised with a corn-free grain supplement on the Golden, NM ranch, then go to a partner feedlot for slow feeding over 500 to 600 days before processing in Nebraska; owner to decide whether feedlot-finished Wagyu belongs in the directory. Shipping page offers UPS/FedEx ground (not to AK or HI) and air to AK and HI but never says nationwide; set to nationwide provisionally, confirm. No phone on site.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished"
+}

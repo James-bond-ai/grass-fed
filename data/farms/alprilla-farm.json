@@ -1,0 +1,39 @@
+{
+  "id": "alprilla-farm",
+  "slug": "alprilla-farm",
+  "farm_name": "Alprilla Farm",
+  "city": "Warner",
+  "state": "NH",
+  "zip": "03278",
+  "address_public": true,
+  "address": "106 Connor's Mill Road, Warner, NH 03278",
+  "website": "https://www.alprillafarm.com/",
+  "phone": "(978) 273-9339",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["quarter steer", "box of beef", "sides of beef for restaurants"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is 100% grass fed and finished.",
+    "source_url": "https://www.alprillafarm.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.alprillafarm.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.alprillafarm.com/beef",
+  "data_source": "web-search",
+  "source_url": "https://www.alprillafarm.com/beef",
+  "notes": "Unpublished 2026-12-27: the farm now uses alprillafarm.com and is at 106 Connor's Mill Road, Warner, NH; the homepage describes only vegetables and grains (Winter CSA, bulk farm orders, Concord winter market) and mentions no meat. The beef page (only a stored copy loaded) still offers quarters and boxes picked up at the farm, but names Essex, MA as the farm and gives no year, so it may be left over from before the move; it also says some yearlings are bought from nearby grass-fed producers and finished on the farm. Check whether Alprilla still raises and sells its own beef in NH; meat on its bulk inventory is from Courser Meadows, another farm.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

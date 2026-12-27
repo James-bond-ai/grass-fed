@@ -1,0 +1,55 @@
+{
+  "id": "trossbach-family-meats",
+  "slug": "trossbach-family-meats",
+  "farm_name": "Trossbach Family Meats",
+  "city": "Dameron",
+  "state": "MD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.trossbachfamilymeats.farm/",
+  "phone": "240-808-9056",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "burger patties",
+    "pork",
+    "whole chicken",
+    "chicken cuts",
+    "holiday turkey (seasonal)",
+    "beef wholes, halves and quarters on request"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "have capabilities of grazing on grass/hay, along with ground feed",
+    "source_url": "https://www.trossbachfamilymeats.farm/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.trossbachfamilymeats.farm/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.trossbachfamilymeats.farm/",
+  "resold_note": "Also sells ice cream from Keyes Creamery and cheese from Clover Hill.",
+  "notes": "Unpublished 2026-12-27: owner to decide whether this mixed-diet farm fits the directory. Homepage says cattle graze grass/hay along with ground feed mixed from the farm crops, and hogs get ground grain feed; no grass-fed or pasture-raised claim, poultry feeding not described. Site news looks dated (2020), so also confirm the store (Fridays 4 to 6 pm, Saturdays 10 am to 12 pm, T and A Farm, Dameron) is still open. Eggs page not read, eggs not listed.",
+  "listing_status": "unpublished",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

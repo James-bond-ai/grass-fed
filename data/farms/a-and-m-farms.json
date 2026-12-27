@@ -56,9 +56,9 @@
   "ordering_url": "https://aandmfarmsbeef.com/our-beef/",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/virginia/hillsville/beef-1/southwest-virginia-farmers-market/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
-  "resold_note": "Some beef may come from neighboring producers that follow A&M's protocols; the shop also lists bulk pasture-raised pork without saying who raises it.",
-  "notes": "Site says orders ship Monday to Wednesday with a 3 lb minimum but does not name a shipping area, so no shipping channel is listed."
+  "resold_note": "The shop also lists bulk pasture-raised pork and poultry without saying who raises them.",
+  "notes": "Site gives a 3 lb shipping minimum and ships Monday to Wednesday but does not name a shipping area, so no shipping channel is listed. Local farm pickup and pickup at retail locations are offered."
 }

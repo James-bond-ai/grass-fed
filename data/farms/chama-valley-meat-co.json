@@ -1,0 +1,38 @@
+{
+  "id": "chama-valley-meat-co",
+  "slug": "chama-valley-meat-co",
+  "farm_name": "Chama Valley Meat Co",
+  "city": "Chama",
+  "state": "NM",
+  "zip": "",
+  "address_public": false,
+  "website": "https://chamavalleymeatco.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb"],
+  "products": ["steaks", "roasts", "ground beef", "stew meat", "kabob meat", "beef snack sticks", "jerky", "20 lb ground beef", "whole and half beef", "whole lamb", "yak meat", "half yak"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We carry Grass-Fed, finished, free roam beef cattle and Yak meat.",
+    "source_url": "https://chamavalleymeatco.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-nationwide", "farmers-market", "retail", "restaurants"],
+  "farmers_markets": ["Santa Fe Farmers Market (Saturday mornings)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": ["Santa Fe Farmers Market, Saturday mornings (by note to the farm; online orders cannot yet be picked up there)"],
+    "source_url": "https://chamavalleymeatco.com/pages/nationwide-shipping"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://chamavalleymeatco.com/collections/all-meat",
+  "data_source": "web-search",
+  "source_url": "https://chamavalleymeatco.com/pages/our-animals",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: cattle are bought as weaned calves from neighboring ranchers or local auctions and raised on Wolf Creek Ranch (summer, north of Chama) and El Barranco Farm (winter hay fields, south of Chama); yak are raised there too but yak is not an allowed species value. Most individual cuts showed Out of Season; whole and half beef, whole lamb and half yak listed. Shipping policy titled Nationwide (every other week, ground or UPS Next Day Air). Footer market page for Los Alamos looks out of date (gives a 2023 calendar date), so only Santa Fe, named on the shipping page, is listed. Site has a Restaurants / Stores page for northern New Mexico and southern Colorado."
+}

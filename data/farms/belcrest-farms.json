@@ -21,8 +21,8 @@
   ],
   "feeding_claim": {
     "category": "grain-finished",
-    "verbatim": "Grass-fed & Steam Rolled Barley-finished.",
-    "source_url": "https://www.belcrestfarms.com/"
+    "verbatim": "We offer \"Grain-Finish\" beef which means we add Steam Rolled Barley into their diet for 6 months before processing.",
+    "source_url": "https://www.belcrestfarms.com/faqs-4"
   },
   "certifications": [],
   "sales_channels": [
@@ -43,7 +43,8 @@
   "ordering_url": "https://belcrestfarms.shop",
   "data_source": "web-search",
   "source_url": "https://abundantmontana.com/amt-lister/belcrest-farms/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: online shop says it is currently selling only beef shares (contact by email); individual cuts not listed for sale."
 }

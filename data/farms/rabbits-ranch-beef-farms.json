@@ -1,0 +1,49 @@
+{
+  "id": "rabbits-ranch-beef-farms",
+  "slug": "rabbits-ranch-beef-farms",
+  "farm_name": "Rabbits' Ranch Beef Farms",
+  "city": "DeRidder",
+  "state": "LA",
+  "zip": "",
+  "address_public": false,
+  "website": "https://rabbitsranchbeef.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "ground beef",
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our pasture-raised, grass-fed, hormone-free beef is available at our small country store located directly on the farm.",
+    "source_url": "https://www.rabbitsranchbeef.com/get-the-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.rabbitsranchbeef.com/get-the-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/rabbitsranchbeef/all",
+  "data_source": "web-search",
+  "source_url": "https://rabbitsranchbeef.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "notes": "Verifier 2026-12-27: country store on the farm plus Barn2Door online shop; says it does not feed GMO crops but no grain or finishing wording found. No shipping or delivery stated; contact page not readable."
+}

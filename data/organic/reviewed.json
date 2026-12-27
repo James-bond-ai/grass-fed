@@ -12,6 +12,12 @@
    "snapshot": "2026-10-01",
    "usda_record": "2580002736"
   },
+  "alprilla-farm": {
+   "decision": "no",
+   "date": "2026-12-27",
+   "snapshot": "2026-11-01",
+   "usda_record": "7142077912"
+  },
   "apple-valley-creamery": {
    "decision": "no",
    "date": "2026-10-26",
@@ -212,6 +218,11 @@
    "decision": "no",
    "date": "2026-10-26",
    "snapshot": "2026-10-01"
+  },
+  "kauai-kunana-dairy": {
+   "decision": "no",
+   "date": "2026-12-27",
+   "snapshot": "2026-11-01"
   },
   "kelley-country-creamery": {
    "decision": "no",

@@ -22,7 +22,9 @@
     "whole beef",
     "steaks",
     "ground beef",
-    "tallow"
+    "tallow",
+    "soup bones",
+    "organ meats"
   ],
   "feeding_claim": {
     "category": "grass-finished",
@@ -49,7 +51,12 @@
   "ordering_url": "https://mailchi.mp/08847379c181/bulk-beef-waitlist",
   "data_source": "web-search",
   "source_url": "https://www.baltzlycattle.com/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
-  "listing_status": "published"
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published",
+  "availability": {
+    "status": "waitlist",
+    "note": "Bulk beef is sold by waitlist and processed in late summer and fall; retail cuts by appointment.",
+    "checked_on": "2026-12-27"
+  }
 }

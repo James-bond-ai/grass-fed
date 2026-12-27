@@ -19,13 +19,11 @@
     "roasts",
     "beef jerky",
     "beef sausages",
-    "hot dogs",
-    "case sales",
-    "quarter sides"
+    "ground beef cases"
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Each week, our grass-finished steers are processed at a USDA-inspected facility.",
+    "verbatim": "no grain, just nutrient-rich grass.",
     "source_url": "https://www.baldwinbeef.com/about"
   },
   "certifications": [
@@ -41,12 +39,12 @@
     "online-order"
   ],
   "farmers_markets": [],
-  "bulk_shares": true,
+  "bulk_shares": false,
   "ordering_url": "https://www.baldwinbeef.com/beef-products-1",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/north-carolina/yanceyville/beef-1/baldwin-family-farms/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "resold_note": "The farm store also sells local pork and chicken from other producers, and dog food made for Seven Hills Food Co. and partner farms.",
   "delivery": {
@@ -56,5 +54,5 @@
     "pickup_locations": [],
     "source_url": "https://www.baldwinbeef.com/"
   },
-  "notes": "Site says meat is also shipped but does not name a shipping area, and names no farmers markets."
+  "notes": "Site says meat is sold in-store, shipped, and at farmers markets but names no shipping area or markets. Farm store open Monday to Saturday 9am to 5pm."
 }

@@ -1,0 +1,67 @@
+{
+  "id": "magnolia-meadows-farm",
+  "slug": "magnolia-meadows-farm",
+  "farm_name": "Magnolia Meadows Farm",
+  "city": "De Queen",
+  "state": "AR",
+  "zip": "71832",
+  "address_public": true,
+  "address": "859 East Red Bridge Road, De Queen, AR 71832",
+  "website": "https://magnoliameadowsfarm.com/",
+  "phone": "870-642-8937",
+  "social_urls": [
+    "https://www.facebook.com/MagnoliaMeadowsFarm",
+    "https://www.instagram.com/magnolia_meadows_farm"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef bundles",
+    "ground beef",
+    "quarter beef",
+    "half beef",
+    "whole beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed, grass-finished, pasture-raised beef",
+    "source_url": "https://magnoliameadowsfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "all of Arkansas",
+      "Dallas",
+      "Shreveport",
+      "Oklahoma City",
+      "Memphis area"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [
+      "AR",
+      "TX",
+      "LA",
+      "OK",
+      "TN"
+    ],
+    "pickup_locations": [
+      "Stilwell's Restaurant, 301 West Stilwell Avenue, De Queen (scheduled pickup date and time)"
+    ],
+    "source_url": "https://magnoliameadowsfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://magnoliameadowsfarm.com/store",
+  "data_source": "web-search",
+  "source_url": "https://magnoliameadowsfarm.com/",
+  "notes": "Red Devon cattle raised in Sevier County, AR. Site says 'Now shipping to all of Arkansas, Dallas, Shreveport, Oklahoma City, and the Memphis area' with scheduled pickups; ships_to lists the states of those areas.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

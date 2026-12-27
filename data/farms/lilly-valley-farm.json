@@ -1,0 +1,72 @@
+{
+  "id": "lilly-valley-farm",
+  "slug": "lilly-valley-farm",
+  "farm_name": "Lilly Valley Farm",
+  "city": "Vail",
+  "state": "AZ",
+  "zip": "85641",
+  "address": "1912 W Baylee Drew Ln, Vail, AZ 85641",
+  "address_public": true,
+  "website": "https://lillyvalleyfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "poultry",
+    "eggs",
+    "lamb"
+  ],
+  "products": [
+    "whole chicken",
+    "chicken thighs",
+    "chicken drumsticks",
+    "chicken wings",
+    "chicken tenderloin",
+    "turkey (seasonal pre-order)",
+    "eggs",
+    "lamb shares",
+    "bone broth"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Whole Chicken, 100% Pasture-Raised in Vail, AZ.",
+    "source_url": "https://lillyvalleyfarm.com/product/pastured-chicken/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "on-farm-store",
+    "farm-pickup",
+    "farmers-market",
+    "local-delivery",
+    "online-order",
+    "ships-regional"
+  ],
+  "farmers_markets": [
+    "Rincon Valley Heirloom Farmers Market (Saturdays, 9 am to 1 pm)",
+    "Rillito Heirloom Farmers Market, Rillito Park (Sundays, 9 am to 1 pm)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "greater Tucson area"
+    ],
+    "local_radius_miles": 25,
+    "ships_to": [
+      "AZ"
+    ],
+    "pickup_locations": [
+      "Self-serve farm stand at the farm, Monday to Saturday 9:30 am to 6:30 pm",
+      "Rincon Valley market pickup, Saturdays",
+      "Rillito market pickup, Sundays"
+    ],
+    "source_url": "https://lillyvalleyfarm.com/delivery/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://lillyvalleyfarm.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://lillyvalleyfarm.com/about-lilly-valley-farm/",
+  "resold_note": "Also sells raw milk from Fond du Lac Farms plus coffee, bakery items, wild caught fish and other pantry goods it does not raise.",
+  "notes": "Lamb shares (half or whole) say the lambs are pasture-raised and grass-fed on a grain-free diet; chickens get feed plus forage from daily-moved coops, so category is pastured. Shop has a Heritage Pork item but no page says the farm raises pigs, so pork is left out. Local delivery within 25 miles, 25 to 60 miles, and flat-rate shipping within Arizona.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

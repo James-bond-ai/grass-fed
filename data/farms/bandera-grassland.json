@@ -40,13 +40,13 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://theshelbyreport.com/tag/bandera-grassland/",
-  "last_verified_at": "2026-10-27",
-  "verification_method": "manual",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
   "listing_status": "published",
   "availability": {
     "status": "sold-out",
-    "note": "All 2026 beef is reserved; reservations by email are open for spring/summer 2027 delivery.",
-    "checked_on": "2026-10-27",
+    "note": "All beef for 2026 delivery is reserved; the next steers reach processing weight in spring 2027, and reservations are taken by email.",
+    "checked_on": "2026-12-27",
     "source_url": "https://www.banderagrassland.com/retail.html"
   }
 }

@@ -1,0 +1,54 @@
+{
+  "id": "j-j-higgins-farms",
+  "slug": "j-j-higgins-farms",
+  "farm_name": "J.J. Higgins Farms",
+  "city": "Washington",
+  "state": "WV",
+  "zip": "26181",
+  "address": "1605 Wadesville Rd., Washington, WV 26181",
+  "address_public": true,
+  "website": "https://higginsfarmswv.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": [
+    "beef",
+    "pork",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "beef cuts (ribeye, sirloin, tenderloin, striploin)",
+    "pork chops",
+    "chicken drumsticks",
+    "chicken breasts",
+    "chicken wings",
+    "chicken thighs",
+    "eggs"
+  ],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our cows only eat grass, hay, pasture, etc.",
+    "source_url": "https://higginsfarmswv.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://higginsfarmswv.com/products/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/higginsfarmswv/all",
+  "data_source": "web-search",
+  "source_url": "https://higginsfarmswv.com/",
+  "notes": "Verifier 2026-12-27: products page says cows only eat grass, hay and pasture and beef is born, raised and finished on the farms; category kept at grass-fed because of the open-ended wording. Pork and meat birds get non-GMO feed; layers on pasture in an egg mobile in summer. Orders go through the Barn2Door store, which our fetch tool was refused, so pickup, delivery, shipping and bulk options are unchecked.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

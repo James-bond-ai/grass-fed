@@ -49,8 +49,8 @@
     "note": "The farm's online store lists no meat; the beef share deposit page only names 2024 and following-year seasons. No current season confirmed.",
     "checked_on": "2026-11-02"
   },
-  "last_verified_at": "2026-12-06",
+  "last_verified_at": "2026-12-27",
   "verification_method": "auto",
   "listing_status": "unpublished",
-  "notes": "Unpublished 2026-11-01: The Homestead page says meat is sold only from time to time and the store shows no meat; share deposit pages on store.hardisonmill.com could not be opened. Check whether beef, hog or chicken deposits are offered for a current season, and confirm the finishing wording. 2026-11-08 and 2026-11-15: unresolved (deposit pages refused or site unreachable). 2026-12-06: homepage still links beef share, hog share and whole chicken deposits (now lists a June 4-5, 2027 festival) but the beef share store page fetch was refused, so no current season or price confirmed; The Homestead page still says meat is sold from time to time and only says the cows can be finished entirely on grass."
+  "notes": "Checked 2026-12-27: homepage and store pages could not be fetched (tools refused); the site's FAQ page covers only the Homestead Hall venue and links a store at store.joeyandrory.com, with nothing on meat shares, seasons or prices; still unresolved. Unpublished 2026-11-01: The Homestead page says meat is sold only from time to time and the store shows no meat; share deposit pages on store.hardisonmill.com could not be opened. Check whether beef, hog or chicken deposits are offered for a current season, and confirm the finishing wording. 2026-11-08 and 2026-11-15: unresolved (deposit pages refused or site unreachable). 2026-12-06: homepage still links beef share, hog share and whole chicken deposits (now lists a June 4-5, 2027 festival) but the beef share store page fetch was refused, so no current season or price confirmed; The Homestead page still says meat is sold from time to time and only says the cows can be finished entirely on grass."
 }

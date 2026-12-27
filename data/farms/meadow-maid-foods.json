@@ -1,0 +1,47 @@
+{
+  "id": "meadow-maid-foods",
+  "slug": "meadow-maid-foods",
+  "farm_name": "Meadow Maid Foods",
+  "city": "Yoder",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.meadowmaidfoods.com/",
+  "phone": "307-534-2289",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "beef cuts",
+    "beef shares"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We mean it when we say 100% Grass Fed and Grass Finished.",
+    "source_url": "https://www.meadowmaidfoods.com/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Colorado Custom Meat Company"
+    ],
+    "source_url": "https://www.meadowmaidfoods.com/custom-grass-fed-beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.meadowmaidfoods.com/custom-grass-fed-beef",
+  "data_source": "web-search",
+  "source_url": "https://www.meadowmaidfoods.com/",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "unpublished",
+  "notes": "Unpublished 2026-12-27: share page still says \"Now Accepting Orders for 2022 Shares\" with an October 18, 2022 harvest date, and the homepage is a near-empty stub with no current news; confirm the ranch still sells beef (shares or by the cut) before publishing. Raised on Ridenour Ranch; shares picked up at Colorado Custom Meat Company."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "harding-ranch",
+  "slug": "harding-ranch",
+  "farm_name": "Harding Ranch",
+  "city": "Meriden",
+  "state": "WY",
+  "zip": "82081",
+  "address_public": true,
+  "address": "4408 RD 232, Meriden, WY 82081",
+  "website": "https://hardingranchcattle.com/",
+  "phone": "307-256-6825",
+  "social_urls": [
+    "https://www.facebook.com/hardingranch/",
+    "https://www.instagram.com/harding_ranch/"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "steaks",
+    "roasts",
+    "ground beef",
+    "patties",
+    "snack sticks",
+    "quarter, half and whole beef",
+    "bones",
+    "beef fat"
+  ],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "We care about selling quality, grain-finished beef that is free of hormones and antibiotics.",
+    "source_url": "https://hardingranchcattle.com/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "local-delivery"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [
+      "Wyoming",
+      "Northern Colorado"
+    ],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://hardingranchcattle.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://hardingranchcattle.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://hardingranchcattle.com/",
+  "notes": "Verifier 2026-12-27: homepage sells grain-finished beef; About page says cattle graze native pasture and that grass-fed cattle finish on the ranch while grain-finished cattle go to feedlot partners, but no grass-finished retail product is offered, so category is grain-finished. Bulk beef $7/lb processed and locally delivered; delivery across Wyoming and Northern Colorado.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto"
+}

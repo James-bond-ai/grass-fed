@@ -1,0 +1,65 @@
+{
+  "id": "lovell-grassfed-cattle-company",
+  "slug": "lovell-grassfed-cattle-company",
+  "farm_name": "Lovell Grassfed Cattle Company",
+  "city": "New Windsor",
+  "state": "MD",
+  "zip": "21776",
+  "address_public": true,
+  "address": "232 S. Springdale Road, New Windsor, MD 21776",
+  "website": "https://www.lovellgrassfedcattlecompany.com/",
+  "phone": "410-635-6161",
+  "social_urls": [
+    "https://www.facebook.com/LovellBeef",
+    "http://instagram.com/lovellgrassfedcattle"
+  ],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "whole beef",
+    "half beef"
+  ],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are NEVER fed any grain or given any growth hormones or steroids.",
+    "source_url": "https://www.lovellgrassfedcattlecompany.com/whylovell"
+  },
+  "certifications": [
+    {
+      "body": "Maryland Department of Agriculture",
+      "program": "usda-organic-pasture",
+      "cert_id": "6780000015",
+      "evidence_url": "https://organic.ams.usda.gov/integrity/Reports/DataHistory",
+      "evidence_note": "Matched to USDA record \"Lovell Grass Fed Cattle Co., LLC\" (New Windsor, MD), pasture or hay certified; livestock not certified, in the Organic Integrity snapshot of 2026-11-01.",
+      "verified_on": "2026-12-27"
+    }
+  ],
+  "sales_channels": [
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Wagner's Meats (butcher)"
+    ],
+    "source_url": "https://www.lovellgrassfedcattlecompany.com/whylovell"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.lovellgrassfedcattlecompany.com/whylovell",
+  "data_source": "web-search",
+  "source_url": "https://marylandsbest.maryland.gov/producers/lovell-grass-fed-cattle-company/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Site says it is currently sold out and not taking orders.",
+    "checked_on": "2026-12-27"
+  },
+  "notes": "Whole or half beef only, priced on live weight with processing paid to the butcher; pickup at Wagner's Meats; no shipping. Site claims AGA certification but the AGA listing was not checked, so not added. Contact page meta description says grain fed, but the visible text on every page says 100% grass fed and never fed grain.",
+  "last_verified_at": "2026-12-27",
+  "verification_method": "auto",
+  "listing_status": "published"
+}

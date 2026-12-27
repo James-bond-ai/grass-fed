@@ -20,8 +20,8 @@
   ],
   "feeding_claim": {
     "category": "grass-finished",
-    "verbatim": "Our Bison happily roam around our ranch in the Colorado Rocky Mountains, near the Continental Divide, munching on the legendary North Park hay – they don’t finish on grain and they don't receive hormones or antibiotics.",
-    "source_url": "https://www.eagleswingnaturalbison.com/"
+    "verbatim": "naturally grass fed & finished, with no antibiotics or growth hormones.",
+    "source_url": "https://www.eagleswingnaturalbison.com/pages/the-ranch"
   },
   "certifications": [],
   "sales_channels": [
@@ -42,13 +42,13 @@
   "ordering_url": "https://www.eagleswingnaturalbison.com/collections/cuts",
   "data_source": "web-search",
   "source_url": "https://coloradocountrylife.coop/?p=28378",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-27",
   "verification_method": "manual",
   "listing_status": "published",
   "availability": {
     "status": "sold-out",
-    "note": "Sold out of everything except liver until the fall harvest; half and whole bison reservations open in January for the Fall 2026 harvest.",
-    "checked_on": "2026-10-27",
+    "note": "Site says sold out of everything except liver; half and whole bison reservations for the fall harvest were to open in January. Text not updated since last check.",
+    "checked_on": "2026-12-27",
     "source_url": "https://www.eagleswingnaturalbison.com/"
   }
 }
