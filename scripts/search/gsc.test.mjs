@@ -104,6 +104,8 @@ test('pull signs with the Search Console scope and asks for the right ranges', a
   const qr = requests.find((q) => q.dimensions[0] === 'query');
   assert.deepEqual([qr.startDate, qr.endDate], ['2026-11-22', '2026-12-19']);
   assert.equal(data.queryRows.length, 4);
+  const pd = requests.find((q) => q.dimensions.length === 2);
+  assert.deepEqual([pd.dimensions, pd.startDate, pd.rowLimit, pd.startRow], [['date', 'page'], '2025-09-01', 25000, 0]);
 });
 
 test('pull explains a permission error', async () => {
