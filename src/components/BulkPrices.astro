@@ -25,12 +25,12 @@ const FINISH: Record<string, string> = { 'grass-finished': 'Grass-finished', 'gr
           {cols.map((c) => {
             const s = prices.shares[c];
             return s ? (
-              <td data-label={LABEL[c]}><a href={s.source_url} rel="nofollow">{priceText(s)}</a>{priceDetail(s) && <span class="bp-sub">{priceDetail(s)}</span>}</td>
+              <td data-label={LABEL[c]}><a href={s.source_url} rel="nofollow">{priceText(s)}</a>{' '}{priceDetail(s) && <span class="bp-sub">{priceDetail(s)}</span>}</td>
             ) : <td data-label={LABEL[c]} class="bp-none">Not posted</td>;
           })}
           <td data-label="Getting it" class="bp-get">
-            {prices.get}{prices.terms && <> {prices.terms}</>}
-            {(prices.note || prices.shares.eighth) && <span class="bp-sub">{prices.shares.eighth && <>An eighth is <a href={prices.shares.eighth.source_url} rel="nofollow">{priceText(prices.shares.eighth)}</a>{priceDetail(prices.shares.eighth) && ` (${priceDetail(prices.shares.eighth)})`}. </>}{prices.note}</span>}
+            {[prices.get, prices.terms].filter(Boolean).join(' ')}{' '}
+            {(prices.note || prices.shares.eighth) && <span class="bp-sub">{prices.shares.eighth && <>An eighth is <a href={prices.shares.eighth.source_url} rel="nofollow">{priceText(prices.shares.eighth)}</a>{priceDetail(prices.shares.eighth) && ` (${priceDetail(prices.shares.eighth)})`}.{' '}</>}{prices.note}</span>}
           </td>
         </tr>
       ))}
