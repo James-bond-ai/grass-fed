@@ -106,3 +106,5 @@ None yet.
 ## Log
 
 - 2026-12-28: log opened; T1, T2 and T3 set up. If a test's pull request merges after December 28, set its `start` in `src/data/tests.mjs` to the day after it goes live.
+- 2026-12-28: daily numbers (pull request 26), this log and the new guide order (27), T1 (28) and T2 (29) all merged on Harry's word. A T1 farm page and the T2 Florida and Texas pages were checked live the same day. Both tests count from December 29.
+- 2026-12-28: starting rankings, Google data for December 22 to 25. T1 new pages: 255 impressions, 3 clicks, position 9.5. T1 old pages: 268 impressions, 4 clicks, position 9.4. T1 shared names: 101 impressions, 0 clicks, position 8.4. T2 Florida: 10 impressions, position 55.5. T2 Texas: 12 impressions, position 41.1. T2 other states: 13 impressions, 2 clicks, position 20.0.
