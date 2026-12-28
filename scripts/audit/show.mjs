@@ -23,5 +23,5 @@ for (const p of pages) {
   console.log(`\n==== ${p} (${Math.round(html.length / 1024)} KB)`);
   console.log(`title: ${decode(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? '')}`);
   console.log(`description: ${decode(html.match(/<meta[^>]*name="description"[^>]*content="([^"]*)"/i)?.[1] ?? '')}`);
-  console.log(text.slice(0, 12000));
+  console.log(text.slice(0, 40000));
 }
