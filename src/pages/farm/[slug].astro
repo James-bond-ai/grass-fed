@@ -13,6 +13,8 @@ import GoogleRating from '../../components/GoogleRating.astro';
 import { BROWSE } from '../../data/browse.mjs';
 import FarmOrderPanel from '../../components/FarmOrderPanel.astro';
 import { farmCoords, milesBetween } from '../../data/geo.mjs';
+import { newFarmPage } from '../../data/tests.mjs';
+import { farmTitle, farmDescription, farmIntro } from '../../data/farm-page.mjs';
 
 export function getStaticPaths() {
   const all = loadPublishedFarms();
@@ -72,10 +74,15 @@ const photos = (farm.photos ?? []).filter((p) => p.permission);
 const src = isSourced(farm) ? farm.animal_source : null;
 const own = src ? ownSpecies(farm) : '';
 const icons = BROWSE.filter((b) => (farm.species ?? []).some((x) => b.species.includes(x)));
-const description = src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells ${sourcedSpecies(farm)} sourced from other farms. See where the animals come from, feeding claims and how to buy.`
+// Traffic test T1 (ops/traffic-tests.md): half the farm pages get a title,
+// description, opening paragraph and feeding heading that say what the farm
+// sells. Farms in the "Sourced from other farms" category keep their own text.
+const fresh = !src && newFarmPage(farm.slug);
+const title = fresh ? farmTitle(farm) : `${farm.farm_name}, ${farm.city}, ${st.abbr}`;
+const description = fresh ? farmDescription(farm) : src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells ${sourcedSpecies(farm)} sourced from other farms. See where the animals come from, feeding claims and how to buy.`
   : `${farm.farm_name} in ${farm.city}, ${st.name}${species.length ? ` sells ${species.slice(0, 3).join(', ').toLowerCase()}` : ''}. Feeding claims, certifications and how to buy, last checked ${fmtDate(farm.last_verified_at)}.`;
 ---
-<Base title={`${farm.farm_name}, ${farm.city}, ${st.abbr}`} description={description.slice(0, 165)} jsonLd={jsonLd} ogImage={`/og/farm/${farm.slug}.png`}>
+<Base title={title} description={description.slice(0, 165)} jsonLd={jsonLd} ogImage={`/og/farm/${farm.slug}.png`}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/farms/">Farms</a> / <a href={`/farms/${st.slug}/`}>{st.name}</a> / {farm.farm_name}</nav>
   <div class="head">
     <div>
@@ -88,6 +95,8 @@ const description = src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells $
     </div>
     <Stamp date={farm.last_verified_at} />
   </div>
+
+  {fresh && <p class="farm-intro">{farmIntro(farm)}</p>}
 
   <FarmOrderPanel farm={farm} r={r} shipsList={shipsList} shipsUnstated={shipsUnstated} certs={certs} tel={farm.phone ? telDigits(farm.phone) : null} host={host} />
 
@@ -111,11 +120,12 @@ const description = src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells $
         <p class="small muted">In the farm's own words on <a href={src.source_url} rel="nofollow">{host(src.source_url)}</a>, checked {fmtDate(src.checked_on)}. We list farms like this one <a href={SOURCED_PATH}>in their own category</a>, apart from farms that raise their own animals.</p>
       </>
     )}
-    <h2>How the farm describes its feeding</h2>
+    <h2>{fresh ? `Is ${farm.farm_name} grass-fed?` : 'How the farm describes its feeding'}</h2>
+    {fresh && claim.verbatim && <p>Our summary of the farm's own claim: <strong>{FEEDING[claim.category] ?? FEEDING.unknown}</strong>. In its words:</p>}
     {claim.verbatim ? (
       <>
         <p class="claim">{claim.verbatim}</p>
-        <p class="small muted">How the farm describes it on {claim.source_url ? <a href={claim.source_url} rel="nofollow">{host(claim.source_url)}</a> : 'its website'}, as of {fmtDate(farm.last_verified_at)}. Our summary: {FEEDING[claim.category] ?? FEEDING.unknown}. {certs.length ? '' : 'Farm-reported; not independently certified.'}</p>
+        <p class="small muted">How the farm describes it on {claim.source_url ? <a href={claim.source_url} rel="nofollow">{host(claim.source_url)}</a> : 'its website'}, as of {fmtDate(farm.last_verified_at)}. {!fresh && <>Our summary: {FEEDING[claim.category] ?? FEEDING.unknown}. </>}{certs.length ? '' : 'Farm-reported; not independently certified.'}</p>
       </>
     ) : (
       <p>The farm's website doesn't describe its feeding in detail. Ask the farm directly how animals are fed and finished.</p>
@@ -180,6 +190,7 @@ const description = src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells $
 <style>
   .head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; }
   .head .stamp { font-size: 1.1rem; margin-top: 0.5rem; }
+  .farm-intro { max-width: 68ch; margin: 1.25rem 0 0; }
   .farm-icons { list-style: none; display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 0; margin: 0.5rem 0 0; }
   .farm-icons li { display: flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: var(--ink-soft); }
 </style>

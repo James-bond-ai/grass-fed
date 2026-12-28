@@ -9,6 +9,7 @@ import { parse as parseYaml } from 'yaml';
 import { STATES, sellsDairy } from './states.mjs';
 import { loadPublishedFarms, loadListedFarms, loadSourcedFarms } from './farms.mjs';
 import { nearPages } from './near.mjs';
+import { TESTS, newFarmPage } from './tests.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const ARTICLES = path.join(ROOT, 'src', 'content', 'articles');
@@ -20,6 +21,9 @@ export function lastmodByPath() {
   const out = new Map();
   const farms = loadPublishedFarms();
   for (const f of loadListedFarms()) if (DATE.test(f.last_verified_at ?? '')) out.set(`/farm/${f.slug}/`, f.last_verified_at);
+  // Farm pages rewritten for test T1 changed on the day it went live.
+  const t1 = TESTS.find((t) => t.id === 'T1')?.start;
+  for (const f of farms) if (t1 && newFarmPage(f.slug)) out.set(`/farm/${f.slug}/`, newest([f.last_verified_at, t1]));
   for (const s of STATES) {
     const here = farms.filter((f) => f.state === s.abbr);
     const all = newest(here.map((f) => f.last_verified_at));
