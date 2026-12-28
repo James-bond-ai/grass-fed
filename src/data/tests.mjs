@@ -8,7 +8,8 @@
 //     ops/traffic-tests-results.md
 //
 // The reasons, success measures and decisions are in ops/traffic-tests.md.
-// Plain Node, no imports, so scripts and pages can both load it.
+// Plain Node, so scripts and pages can both load it.
+import { loadSourcedFarms } from './farms.mjs';
 
 // Splits pages into two halves by their address. The same address always lands
 // in the same half, and farms added later are split the same way.
@@ -28,7 +29,11 @@ export const FARM_PAGE_SALT = 't1-57';
 // them want a different farm. They get the new page but are counted apart,
 // because they bring many impressions that no title could turn into clicks.
 export const SHARED_NAME_FARMS = ['freedom-farm-sc', 'hidden-creek-farm'];
-export const newFarmPage = (slug) => SHARED_NAME_FARMS.includes(slug) || half(slug, FARM_PAGE_SALT) === 1;
+// Farms in the "Sourced from other farms" category have their own page text, so
+// they are left out of the test and of both groups.
+const sourced = new Set(loadSourcedFarms().map((f) => f.slug));
+export const newFarmPage = (slug) => !sourced.has(slug) && (SHARED_NAME_FARMS.includes(slug) || half(slug, FARM_PAGE_SALT) === 1);
+const inFarmTest = (slug) => !!slug && !sourced.has(slug) && !SHARED_NAME_FARMS.includes(slug);
 
 // ---- T2: posted prices on bulk beef state pages ----------------------------
 export const PRICED_STATES = ['florida', 'texas'];
@@ -43,8 +48,8 @@ export const TESTS = [
     judge: '2027-02-01',
     compare: 'ctr',
     groups: [
-      { name: 'New farm page', role: 'changed', match: (p) => { const s = farmSlug(p); return !!s && !SHARED_NAME_FARMS.includes(s) && newFarmPage(s); } },
-      { name: 'Old farm page', role: 'comparison', match: (p) => { const s = farmSlug(p); return !!s && !SHARED_NAME_FARMS.includes(s) && !newFarmPage(s); } },
+      { name: 'New farm page', role: 'changed', match: (p) => inFarmTest(farmSlug(p)) && newFarmPage(farmSlug(p)) },
+      { name: 'Old farm page', role: 'comparison', match: (p) => inFarmTest(farmSlug(p)) && !newFarmPage(farmSlug(p)) },
       { name: 'Farms with a widely shared name (new page)', role: 'apart', match: (p) => SHARED_NAME_FARMS.includes(farmSlug(p)) },
     ],
   },

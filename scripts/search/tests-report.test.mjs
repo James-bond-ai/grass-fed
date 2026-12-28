@@ -3,15 +3,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { groupTotals, ctrGap, renderTests } from './tests-report.mjs';
 import { TESTS, half, newFarmPage, SHARED_NAME_FARMS } from '../../src/data/tests.mjs';
-import { loadListedFarms } from '../../src/data/farms.mjs';
+import { loadPublishedFarms, loadSourcedFarms } from '../../src/data/farms.mjs';
 
 const r = (date, path, clicks, impressions, position) => ({ keys: [date, `https://grassfed.food${path}`], clicks, impressions, position });
 const [T1, T2] = TESTS;
-const slugs = loadListedFarms().map((f) => f.slug);
+const slugs = loadPublishedFarms().map((f) => f.slug);
 const on = slugs.find((s) => newFarmPage(s) && !SHARED_NAME_FARMS.includes(s));
 const off = slugs.find((s) => !newFarmPage(s));
 
-test('the split is even, stable and covers every farm once', () => {
+test('the split is even, stable and covers every farm that raises its own animals', () => {
+  for (const f of loadSourcedFarms()) assert.equal(T1.groups.filter((g) => g.match(`/farm/${f.slug}/`)).length, 0, f.slug);
   const n = slugs.filter(newFarmPage).length;
   assert.ok(n > slugs.length * 0.44 && n < slugs.length * 0.56, `${n} of ${slugs.length}`);
   assert.equal(half('bartl-farms', 'x'), half('bartl-farms', 'x'));
