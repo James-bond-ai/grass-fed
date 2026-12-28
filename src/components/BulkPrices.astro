@@ -20,7 +20,7 @@ const FINISH: Record<string, string> = { 'grass-finished': 'Grass-finished', 'gr
             <a href={`/farm/${farm.slug}/`}>{farm.farm_name}</a>
             <span class="bp-sub">{farm.city}. {FINISH[prices.finish]}</span>
             {prices.dated && <span class="bp-flag">Price list from {prices.dated}</span>}
-            {prices.closed && <span class="bp-flag">Not selling shares now</span>}
+            {prices.closed && <span class="bp-flag">{prices.closed}</span>}
           </th>
           {cols.map((c) => {
             const s = prices.shares[c];

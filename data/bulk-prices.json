@@ -359,7 +359,7 @@
   "get": "Delivery around Austin and San Antonio.",
   "terms": "Sold out for 2026; taking 2027 orders by email.",
   "note": "The page prices beef on \"product weight\" and doesn't say whether that means packaged.",
-  "closed": true
+  "closed": "Sold out for 2026"
  },
  "buck-creek-meats": {
   "checked_on": "2026-12-28",
@@ -520,7 +520,7 @@
   },
   "get": "Pickup from the processor in Hondo.",
   "terms": "Not taking orders because of drought. You pay the processor separately.",
-  "closed": true
+  "closed": "Not taking orders now"
  },
  "canyon-valley-provisions": {
   "checked_on": "2026-12-28",

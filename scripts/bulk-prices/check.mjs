@@ -25,6 +25,7 @@ export function checkBulkPrices(all, farms, today) {
     }
     if (!FINISH.includes(p.finish)) e(`finish must be one of ${FINISH.join(', ')}`);
     if (/\u2014/.test(JSON.stringify(p))) e('contains an em dash');
+    if (p.closed != null && (typeof p.closed !== 'string' || !p.closed.trim() || p.closed.length > 40)) e('closed should be a few words saying why, 40 characters or fewer');
     const shares = Object.entries(p.shares ?? {});
     if (!shares.length) e('no shares');
     for (const [name, s] of shares) {

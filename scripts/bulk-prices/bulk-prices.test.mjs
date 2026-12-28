@@ -28,7 +28,7 @@ test('prices read the way the farm gives them', () => {
 
 test('the range skips closed farms, dated lists and per-pound prices with no total', () => {
   const r = (half, more = {}) => ({ prices: { shares: { half }, ...more } });
-  const rows = [r({ price: 2500, basis: 'flat' }), r({ price: 9, basis: 'hanging', total: [2750, 2900] }), r({ price: 7, basis: 'hanging' }), r({ price: 900, basis: 'flat' }, { closed: true }), r({ price: 9000, basis: 'flat' }, { dated: '2022' })];
+  const rows = [r({ price: 2500, basis: 'flat' }), r({ price: 9, basis: 'hanging', total: [2750, 2900] }), r({ price: 7, basis: 'hanging' }), r({ price: 900, basis: 'flat' }, { closed: 'Sold out' }), r({ price: 9000, basis: 'flat' }, { dated: '2022' })];
   assert.deepEqual(totalRange(rows, 'half'), { farms: 2, low: 2500, high: 2900 });
 });
 
