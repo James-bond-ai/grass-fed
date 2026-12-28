@@ -1,0 +1,40 @@
+{
+  "id": "keephills-farm",
+  "slug": "keephills-farm",
+  "farm_name": "Keephills Farm",
+  "city": "Springfield",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.keephillsfarm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry", "eggs", "dairy-cow"],
+  "products": ["100% grassfed beef", "half beef", "pasture-raised pork", "half hog", "pastured chicken", "Thanksgiving turkeys", "pastured eggs", "raw milk"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We do not plant dense annual crops for grazing, feed silages or grains, mix anything into their water.",
+    "source_url": "https://www.keephillsfarm.com/about-9"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.keephillsfarm.com/about-3"
+  },
+  "dairy_products": ["raw-milk"],
+  "ordering_url": "https://www.keephillsfarm.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://www.keephillsfarm.com/",
+  "availability": {
+    "status": "sold-out",
+    "note": "2027 half beef and 2026 half hog listed as out of stock.",
+    "checked_on": "2026-12-28"
+  },
+  "notes": "Scout helper 2026-12-28: read homepage, /about-9 (beef) and /about-3 (raw milk) via web-fetch helper; Verifier should recheck exact quote wording. Town is Springfield, MO from the homepage title only; no address or phone seen. Homepage also says beef is 'Never fed grains or silage'; about-9 calls it 100% grassfed, grassfinished. Raw milk page: 'We offer raw milk from our farm store' and 'Orders can be placed on our website and added to your pre-arranged weekly drop'; species of milk not named but page refers to testing their own cattle, so dairy-cow is an inference to recheck. Raw milk is legal only in some states. Site claims organic and organic feed: not added; run scripts/organic/match.mjs. Pastured poultry (/general-8), eggs (/about-5) and shop pages not read; drop or pickup location for the weekly drop unknown. Availability set because the two bulk products shown were out of stock; other items may be available."
+}

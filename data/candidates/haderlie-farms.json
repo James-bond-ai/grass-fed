@@ -1,0 +1,36 @@
+{
+  "id": "haderlie-farms",
+  "slug": "haderlie-farms",
+  "farm_name": "Haderlie Farms",
+  "city": "Thayne",
+  "state": "WY",
+  "zip": "83127",
+  "address": "981 North Main St, Thayne, WY 83127",
+  "address_public": true,
+  "website": "https://www.haderliefarms.com/",
+  "phone": "307-883-7070",
+  "social_urls": [],
+  "species": ["beef", "pork", "dairy-cow"],
+  "products": ["beef", "pork", "raw milk", "vegetables", "cut flowers", "herbs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We grow various vegetables, cut flowers and herbs as well as raise grass fed and finished beef and pork.",
+    "source_url": "https://www.haderliefarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["Star Valley", "Alpine", "Jackson", "Pinedale"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.haderliefarms.com/"
+  },
+  "dairy_products": ["raw-milk"],
+  "ordering_url": "https://farmmatch.com/haderliefarms",
+  "data_source": "web-search",
+  "source_url": "https://www.haderliefarms.com/",
+  "notes": "Scout helper 2026-12-28: read only the homepage (www.haderliefarms.com, found via an extended web search; the site is a single page plus a blog archive ending 2013). Quotes come from a fetch helper and should be rechecked word for word. Homepage says: 'We also offer raw milk from our herd of Jersey cows.' and an on-farm store open 8:30 am to 12:30 pm Thursday, Friday and Saturday, 1/2 mile north of Thayne on Highway 89; weekly delivery or pickup for Star Valley, Alpine, Jackson and Pinedale customers via farmmatch.com/haderliefarms (ordering page not opened). Raw milk sales are legal in Wyoming under its food freedom law. Pork described as grass fed and finished on the site; Verifier may prefer to treat the pork as pastured. Newest dated media on the page is from 2022, so check the farmmatch store is still active. Farm also lists composting (WyoFarm Composting) and farm tours. A Jackson Hole Farmers Market vendor page exists (jacksonholefarmersmarket.org/vendors/haderlie-farms) but the farm site does not mention markets, so none recorded. Not on the June 2025 USDA SVS grass-fed beef list."
+}

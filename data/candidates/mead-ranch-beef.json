@@ -1,0 +1,36 @@
+{
+  "id": "mead-ranch-beef",
+  "slug": "mead-ranch-beef",
+  "farm_name": "Mead Ranch Beef",
+  "city": "Jackson",
+  "state": "WY",
+  "zip": "83001",
+  "address": "1200 Spring Gulch Road, Jackson Hole, WY 83001",
+  "address_public": true,
+  "website": "https://www.meadranchbeef.com/",
+  "phone": "307-296-0690",
+  "social_urls": ["https://www.instagram.com/meadranchbeefjh/"],
+  "species": ["beef"],
+  "products": ["steaks", "ground beef", "brisket", "short rib"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our beef is grass-fed and grain-finished, creating a balance of responsible ranching, rich flavor, and premium quality.",
+    "source_url": "https://www.meadranchbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "farmers-market", "online-order", "restaurants"],
+  "farmers_markets": ["Jackson Hole Farmers Market"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.meadranchbeef.com/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.meadranchbeef.com/beef",
+  "data_source": "web-search",
+  "source_url": "https://tetonslowfood.localfoodmarketplace.com/Producer/fd49a7f1-a1fe-4666-a961-40d58e044f87",
+  "notes": "Scout helper 2026-12-28: read homepage, /beef and /events via fetch helper (found via extended web search); quotes should be rechecked word for word. Leads file called it Mead Ranch Natural Beef; the site now brands it Mead Ranch Beef. Cattle graze pasture in summer and eat the ranch's own hay in winter, plus spent grain from Snake River Brew Pub year round; /beef says each cow gets about one bucket of grain daily, roughly one-eighth of the diet, and 'The grain finishing process enhances the flavor', so category grain-finished. Buying per /beef: email for ranch pick-up, Teton Slow Food Online Marketplace, Jackson Hole Farmers Market; homepage also mentions pop-up farmers markets, says 'Online sales coming soon', and that the Brew Pub carries the beef (restaurants). No shipping: 'Right now, our operation only allows us to serve the local community.' Not opened: /family, /contact. The older domain meadranch.net failed to load."
+}

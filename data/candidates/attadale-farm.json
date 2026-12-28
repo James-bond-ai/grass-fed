@@ -1,0 +1,35 @@
+{
+  "id": "attadale-farm",
+  "slug": "attadale-farm",
+  "farm_name": "Attadale Farm",
+  "city": "La Plata",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://attadalefarm.squarespace.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb", "pork", "eggs"],
+  "products": ["grass-fed beef", "quarter, half and whole beef", "grass-fed lamb (whole lamb)", "pastured pork (half or whole hog)", "pork snack sticks", "pasture-raised eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They never receive grain or grain byproducts.",
+    "source_url": "https://attadalefarm.squarespace.com/practices"
+  },
+  "certifications": [],
+  "sales_channels": ["local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Kirksville", "Columbia", "Kansas City", "St. Louis", "Western Illinois"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://attadalefarm.squarespace.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://attadalefarm.squarespace.com/products",
+  "data_source": "web-search",
+  "source_url": "https://attadalefarm.squarespace.com/",
+  "notes": "Scout helper 2026-12-28: read homepage, /about, /practices and /products via web-fetch helper (quotes returned verbatim by the helper; Verifier should recheck exact wording). About page: near the little town of La Plata in Northeast Missouri, run by Steve and Sandy Fahsbender. Practices page says cattle eat only pasture or alfalfa bales and never grain; lambs spend their life on pasture; hogs get non-GMO supplemental feed. Products page: beef by the quarter, half and whole, hogs by the half or whole, lamb by the whole; deliveries to Kirksville, Columbia, Kansas City, St. Louis and Western Illinois areas 'and in between'. Shop pages, delivery schedule, phone and any custom domain (only the squarespace.com address was found) not seen; Verifier should check whether a custom domain exists and read the shop. Eggs listed as 'Send us a note to inquire'. Also sells raw honey (not a listed species). Found via web search."
+}

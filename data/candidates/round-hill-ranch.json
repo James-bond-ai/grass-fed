@@ -1,0 +1,41 @@
+{
+  "id": "round-hill-ranch",
+  "slug": "round-hill-ranch",
+  "farm_name": "Round Hill Ranch",
+  "city": "Foster",
+  "state": "RI",
+  "zip": "",
+  "address_public": false,
+  "website": "https://roundhillranch.com/",
+  "phone": "401-227-4447",
+  "social_urls": ["https://www.facebook.com/roundhillranchRI/"],
+  "species": ["beef", "pork", "poultry"],
+  "products": ["beef", "pork", "bacon", "sausage", "chicken", "meat bundle boxes", "whole, half and quarter cow deposits", "pig deposits"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "They are raised on pasture and hay, and they are finished on a sweet grain mixture.",
+    "source_url": "https://roundhillranch.com/collections/cow-deposits"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "farmers-market", "local-delivery", "online-order"],
+  "farmers_markets": [
+    "Tiverton Farmers' Market (Sundays)",
+    "Coventry Market (Sundays)",
+    "Hope Street Market, Providence (Saturdays)",
+    "Pawtuxet Village market (Saturdays)",
+    "Attleboro Market, MA (Saturdays)"
+  ],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Foster Farm Stand"],
+    "source_url": "https://roundhillranch.com/products/10-pound-bundle-box"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://roundhillranch.com/collections/meat-boxes",
+  "data_source": "web-search",
+  "source_url": "https://discoverrhodeisland.com/cities-and-towns/foster/round-hill-ranch/",
+  "notes": "Scout helper 2026-12-28 read /collections/cow-deposits, /collections/pork, /products/10-pound-bundle-box, /pages/our-services, /pages/contact and /blogs/ourjourney. Town Foster: discoverrhodeisland.com lists 55 Howard Hill Road, Foster, RI 02825 with the same phone, and the farm's own pickup list names 'Foster Farm Stand'. One directory (fieldandcattle.com) says Glocester; not used. Farm's own site gives no address, so address not public. Pigs: 'raised in the woods with foraging access as well as finished on grain and corn'. Bundle page: 'Meat Boxes cannot be shipped' and 'Local delivery can be arranged if needed' (no area named). Farm visits by appointment only. Cow deposits dated November 2026; recheck whether current. Retail stores not confirmed, so retail left out. Pickup market days from the bundle box form; verify market names."
+}

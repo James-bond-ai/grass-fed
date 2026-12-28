@@ -1,0 +1,55 @@
+{
+  "id": "carson-valley-meats",
+  "slug": "carson-valley-meats",
+  "farm_name": "Carson Valley Meats",
+  "city": "Gardnerville",
+  "state": "NV",
+  "zip": "89460",
+  "address_public": true,
+  "address": "876 Centerville Lane, Unit C, Gardnerville, NV 89460",
+  "website": "https://www.carsonvalleymeats.com/",
+  "phone": "916-803-1777",
+  "social_urls": [],
+  "species": [
+    "beef"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "bones",
+    "ranch boxes"
+  ],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "We feed about a coffee can of grain per day once the calves are weaned from their mothers.",
+    "source_url": "https://www.carsonvalleymeats.com/two-years-to-raise-a-steak-why-we-take-our-time/"
+  },
+  "certifications": [],
+  "sales_channels": [
+    "online-order",
+    "farm-pickup"
+  ],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [
+      "Monthly Ranch Box pickup locations in Reno, Carson City and Gardnerville",
+      "Truckee Raley's",
+      "Lake Tahoe Wellness Center, Kings Beach",
+      "Incline Village Raley's",
+      "Benson's Feed",
+      "High Sierra Fellowship parking lot"
+    ],
+    "source_url": "https://shop.carsonvalleymeats.com/category/beef"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://shop.carsonvalleymeats.com/category/beef",
+  "data_source": "state-program",
+  "source_url": "https://madeinnevada.org/places/carson-valley-meats/",
+  "resold_note": "Also sells beer, coffee, jams, honey and artisan goods from other local producers, and its shop lists lamb, pork, chicken and rabbit under the producer name Sinclair Family Farm.",
+  "notes": "Found via Made In Nevada profile (state program). Read homepage (calls itself an online farmers' market for local ranchers, based at the historic Storke Dairy, Gardnerville; Ranch Boxes delivered monthly to pickup locations in Reno, Carson City and Gardnerville; phone and address), blog 'Two Years to Raise a Steak' (says they cut their own hay and raise livestock at Storke Dairy, rotational grazing, winter feeding at a Newcastle, California ranch, 'We do feed grain, but not a lot', no feedlot), blog 'Grass-Finished vs. Grain-Finished Products' (says everything is raised on pasture and supplemented with hay and some grains; mentions raising their first grass-finished beef on the Gardnerville property), shop beef category and Sinclair Family Farm producer page. Category percentage because the beef gets pasture plus a small daily grain ration. Verifier should recheck: the exact verbatim (fetch tool returned it as a quote in one pass and a shorter excerpt in another); whether Sinclair Family Farm is the same family operation (most CVM beef items are labelled Sinclair Family Farm, so lamb, pork and chicken may be their own); whether a grass-finished line is now sold separately (which would make it 'both'); fit as a part reseller. No shipping mentioned; no quarter or half shares in the shop."
+}

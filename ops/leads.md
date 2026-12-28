@@ -40,6 +40,8 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Yule Farm, Palmer (yulefarm.squarespace.com): Alaska Grown lists fiber, lamb, sheep and wool, no grass or pasture wording; fetch refused, probably mostly fiber 2026-12-27
 - Alaska Grown profiles, Facebook only, no grass or pasture wording: 3 Barn Farm, Wasilla; Lazy Mountain Farm, Palmer; Grateful Farms of Alaska, Kasilof; Crooked Creek Farm Alaska, Kasilof (quail eggs); Kenai Feed & Supply (beef, pork, chicken per Peninsula Clarion), no website 2026-12-27
 - Skip sites.google.com/view/dashhfarms in AK results: 913 (Kansas) phone, no state on site 2026-12-27
+- Scout 2026-12-28: Lunachick Farm and The Last Small Farm own sites still not surfaced by search; fresh Fairbanks, Homer, Mat-Su and Delta Junction searches found only listed or rejected farms 2026-12-28
+
 ## AZ
 - Arizona Grass Raised Beef Co, Prescott Valley or Scottsdale (azgrassraisedbeef.com): sells own beef plus beef from partner AGA ranchers, products from the two sources not told apart, no town on site 2026-11-11
 - Lazy L Beef Co, Chino Valley (lazylbeef.com): no way to buy found on homepage, other pages unchecked 2026-11-07
@@ -134,6 +136,8 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Dash H Farms (sites.google.com/view/dashhfarms): beef, chicken, chicken and duck eggs, farm pickup and paid delivery; home, poultry and how-to-buy pages name no town or state and have no grass or pasture wording (only "Locally raised livestock"); beef, FAQ and contact pages unread 2026-12-24
 - Arnold Family Farms (sites.google.com/view/arnoldfamilyfarms) is in Delaware, Ontario, Canada, not DE 2026-12-24
 - Delaware Nature Society release reread and UDel and WHYY raw milk articles name no new DE meat, egg or dairy farms with websites; open-web DE coverage looks close to exhausted 2026-12-24
+- Scout 2026-12-28: Dittmar site: search returned only directory pages; Dash H Farms refused and has a Kansas phone, probably not DE, drop; Daddy's Money Market Goats, Milton (pet goats) not a fit 2026-12-28
+
 ## FL
 - Ferguson Farms, Central Florida (fergusonfarms.farm): grass-finished beef and pastured chicken but says it raises and sources from partner farms, also bison, elk, venison and seafood; no town; likely mostly resold 2026-12-01
 - E & C Cattle Ranch; JS2 Cattle; Our Ancestor's Food
@@ -164,6 +168,12 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Unchecked: David's Pasture (davidspasture.com, may be a multi-farm broker); Ozarks Fresh, Mansfield (ozarksfresh.com, may be a co-op); Grass-Fed Beef Kansas City (grassfedkc.com, check it is not the same as kcgrassfedbeef.com)
 
 - Bulmanski Farms, Washburn (bulmanskifarms.com, 870-613-2789): "100% Grassfed, Grass-finished BEEF", pasture-raised pork, poultry and eggs, pork and beef shares, farm pickup, Thursday home delivery to Rogers, Lowell, Bella Vista, Pea Ridge, Bentonville, Springdale and Fayetteville AR, Downtown Rogers and Bentonville Saturday markets; homepage read by Scout 2026-12-24 (AR search), not written because MO is at 15+
+- Scout 2026-12-28 added Attadale Farm, La Plata; Keephills Farm, Springfield; Blue Silo Beef, Ash Grove; Helsley Farms, Hartville (candidates). Every named lead above was refused again (PROVENANCE_REQUIRED) 2026-12-28: Bulmanski Farms (not surfaced by search; littlefarmstore.grazecart.com is a reseller), Diamond I Cattle Co (diamondicattlecompany.grazecart.com/our-story redirects to the refused own domain), Price Family Farms, Pleasant Ridge Farms, Hickory Hill Pastures (Marketspread vendor page: organic non-GMO feed plus grass, bugs, acorns; likely pastured). Pierce Creek not retried.
+- Spring Creek Farms, Salem: springcreek.farm ("Grass-Fed & Pasture-Raised Meats") surfaced in a MO search; not fetched 2026-12-28
+- MO Farm Bureau Missouri Meat Producer Directory (mofb.org/?p=7360, fetch works) names, own sites refused or not surfaced: Circle F Beef, Stoutland (circlefbeef.com, grass fed, grain finished); Back Yonder Farms, Cole Camp (backyonderfarms.com, pastured pork, chicken, turkey); Riverview Farms LC, Long Lane (millersriverviewfarms.com); Kueckelhan Farms, Boonville (kueckelhanfarms.com); Shelburne Hill's Farm, Trenton (shelburnehillsfarm.com); Brush Creek Valley Farms, Cuba (brushcreekvalley.com); Legacy Farms, Robertsville (legacyfarms.us) 2026-12-28
+- Not yet searched (MO Farm Bureau): Sweiger Farms LLC, Weatherby (sweigerfarmsllc.com); Brush Creek Ranch, Drury (brushcreekranch.us, "grass feed"); Idle Wind Farm, New Haven (idlewindfarmsmo.com); Jones Hill Ranch, Drury (joneshillranch.com); also Clover Meadows Beef (clovermeadowsbeef.com, town unknown) 2026-12-28
+- Source tip: the MO Farm Bureau directory is about 500k characters sorted by county; read up to Harrison County only, Henry County onward unread and the best next source 2026-12-28
+
 ## MT
 - XX Bar Farm & Ranch, Helena (doublexbar.com): homepage says pasture-raised beef, pork and eggs, but no feeding detail or way to buy returned 2026-11-03
 - Spring Valley Ranch, Roberts (springvalleyranchmt.com): Highland beef "grass fed and finished", but shop lists only t-shirts and no way to buy beef (2026-11-03)
@@ -400,7 +410,15 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Probably poor fits, unchecked: Shaka Moa Eggs / Maili Moa, Waianae (cage-free, not free-range per Honolulu Magazine 2025); Kalopa Fields Farmstead, Hamakua (no pasture wording, no site); Hale Malu Farms, Oahu (halemalufarms.com, hatchery); Toohey's Butchery, Haiku (likely a butcher) 2026-12-27
 - Petersons' Upland Farm closed in 2024 per Honolulu Magazine; OK Poultry not in that 2025 article 2026-12-27
 - localmeatmilkeggs.org/HI.php lists about 40 Big Island ranches by name only, no websites (e.g. 4 Boys Ranch, Volcano; Five O Cattle Company and FR Cattle Company, Kamuela; Paniolo Cattle Company, Waimea; Kukuipahu Ranch, North Kohala) 2026-12-27
-
+- Scout 2026-12-28: no HI farm verified; every own site refused (PROVENANCE_REQUIRED) and site: searches never surfaced farm domains.
+- Rancher's Daughter's Reserve (Andrade Cattle Company), Lawai, Kauai (ranchersdaughtersreserve.com): Kauai Grown says grass fed and grass finished, dry aged beef, Kauai Culinary Market Wednesdays at Shops at Kukuiula, Poipu; strongest Kauai lead, own site refused 2026-12-28
+- Princeville Ranch, Princeville, Kauai (princevilleranch.com): Kauai Grown says calves raised on grass, beef and jerky sold through Kauai shops only (direct sales unclear, main site is tours); own site refused 2026-12-28
+- Makaweli Meat Company: Kauai Grown lists only retail and restaurant outlets and its own slaughter plant, no grass or direct-sale wording; probably a processor or brand 2026-12-28
+- Sweet Land Farm, Waialua, Oahu (sweetlandfarmhawaii.com): goat dairy, on-farm store, no pasture wording seen; refused 2026-12-28
+- No website or retail only: A'akukui Ranch, Kauai (grass-fed Angus, restaurant only); Kauai Farms, Omao (free-range eggs, retail only); Hawaii Island Goat Dairy, Ahualoa (no own site found); Darrell Distribution, Kauai (darrelldistribution.com, likely a distributor) 2026-12-28
+- Makana Provisions: Hawaii Made gives makanaprovisions.com with no feeding wording; Times Supermarkets carries it as a brand 2026-12-28
+- Ho'omana Farms: Hawaii Made confirms pastured Duroc, Yorkshire and Hampshire hogs (hoomanafarmsllc.com), own site still refused; Gunstock Ranch still refused; J. Ludovico Farm is in Waialua and sells to restaurants only per Star-Advertiser, probably no direct sales 2026-12-28
+- Source tip: the Kauai Grown member directory (kauaigrown.org/{slug}) fetches and gives websites and outlets; KLK Farm and the Kohala Food Hub directory not reached 2026-12-28
 
 ## LA
 - Bayou Farm, south Louisiana (Freetown Farmers Market, Lafayette): Eat Well Guide lists pastured poultry, eggs, pork, sheep, turkey; no website found 2026-11-25
@@ -435,6 +453,11 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - No websites found: Sinagra Family Dairy, Amite City; Jarrell Bros. Dairy, Kentwood; The Postmaster's General Store, Branch; Our Family Farm and T&R Dairy Farm (Crescent City market vendors, no town); C6 Farms, Logansport (now listed as 100% grass fed including finishing) 2026-12-27
 - organised.co LA names, towns unknown: Fisher Farms, Magnolia Hill Farm, Opel Farms, Pin Oak Homestead 2026-12-27
 - Not LA: White Sand Homestead and Pearl River Pastures / Sunset Oaks Farm (MS), Pasture View Farm (PA), Little Way Farm (NC). Skip bonvivre.us, texasgrassfedfarms.com, organised.co, shoppok.com 2026-12-27
+- Scout 2026-12-28: no LA farm verified; K Bar Farms, Smith Family Farms of Louisiana and Patrick's Cattle Ranch refused again (PROVENANCE_REQUIRED); Muse 3 Farm, Fourbar Ranch, Sweet Jones Farms and LHR Meats not surfaced by domain searches; "grazecart Louisiana" now returns only listed farms 2026-12-28
+- LA Farm to School 2023 contact sheet names (parish, no website): Harris Cattle Company (Evangeline, beef); Red Breast Farm (Lafayette, chicken, eggs, goats); Coastal Plains Meat Company and Fontenot's Green Acres (St. Landry, beef, pork); Swamp Fox Farms and Soeller Farms (Richland); Crossed K Cattle, Smith Angus, Seal's Family Farm (Washington, beef); Hard Times Land and Cattle (West Baton Rouge); Crescent Bar F LLC (Vermilion); Tallawah Farm (Natchitoches, goat, sheep, pork, chicken, eggs) 2026-12-28
+- Names with domains from a free-range chicken list, unchecked: Credo Farms, Amite (credofarms.com); Oak Alley Farms, Oil City (oakalleyfarms.com); GrayWalk Farms, Alexandria (graywalkfarms.com); James Farms, Ville Platte (jamesfarmslouisiana.com); Field of Blessings Farm, Abita Springs (fieldofblessingsfarm.net); T. Moise Farms, Sunset (tmoisefarms.com) 2026-12-28
+- No website: Old Dairy Farm, Zachary (free-range chicken, eggs); Briarhill Farms, Ruston (Facebook only); Choctaw Cattle Company (LSU AgCenter model farm, town unknown) 2026-12-28
+- Not LA: Mullin Farms (mullinfarms.squarespace.com) is in Texas, grass-finished quarter beef, a TX lead; Erbe Ranch Mercantile (Cat Spring TX) and Shady Grove Ranch (Jefferson TX) 2026-12-28
 
 ## ME
 - Intervale Farm, New Gloucester (intervalefarm.com): homepage and about page still robots.txt errors 2026-11-26; beef FAQ mentions grass-fed beef, quarter, half and whole shares cut by West Gardiner Beef; town, phone and pickup unconfirmed from own site
@@ -572,11 +595,10 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Kennedy Ranch Home-Grown Meats, Lamoille (kennedyranch.net): Shop Made in Nevada page mentions finishing on Lamoille Valley grass; own site refused (permission) 2026-12-03
 - Hasting Heritage Farm, Fernley: Made In Nevada profile, pasture-raised heritage pork, some lamb, goat and turkey, fed alfalfa, grass, grain and produce; Instagram and Facebook only, no own website 2026-12-03
 - Eagle Valley Livestock (Eagle Valley Farm), Carson City: article says grass-fed and grass-finished; own website not found 2026-12-03
-- Not checked 2026-12-03: Bently Ranch, Minden (beef; own site not found by search); CountryLiving FRESH (grass-fed beef, Made In Nevada profile, town unknown); rLm Ranch, Winnemucca (Made In Nevada, pasture and hay); Mountain Lake Cattle Co, Reno; Carson Valley Meats (Made In Nevada grass-fed tag page)
+- Not checked 2026-12-03: Bently Ranch, Minden (beef; own site not found by search); CountryLiving FRESH (grass-fed beef, Made In Nevada profile, town unknown); rLm Ranch, Winnemucca (Made In Nevada, pasture and hay); Mountain Lake Cattle Co, Reno
 - Skip aggregator look-alikes in Nevada results: grassfedsource.com, beefnear.me, bestgroundbeef.com, findfoodforhumans.com, halfacowclub.com, fieldandcattle.com, grassfedjunction.com, bhumifarms.co 2026-12-03
 - Scout 2026-12-23 added Beef-Nevada (Eureka) and Shining K Meats (Fernley) as candidates. New unchecked:
 - High Desert Harvest Farm, Washoe Valley (hdhfarms.com): pasture-raised eggs mentioned but not in its shop, mostly vegetables 2026-12-23
-- Sinclair Family Farm (page on carsonvalleymeats.com), town unknown: not opened 2026-12-23
 - Also skip aggregators pastureraisedbeef.com and beefmaps.com 2026-12-23
 - Scout 2026-12-25 added Venturacci Schuler Partners (Reno), Smiley Beef Ranch (Lamoille) and Big Dipper Sunrise Ranch (Smith, town from Made in Nevada) as candidates 2026-12-25
 - Kennedy Ranch Home-Grown Meats, Lamoille (kennedyranch.net): domain search found no pages; Made in Nevada vendor page (shop.madeinnevada.org/vendor/kennedyranch) offers a grass-finished Angus box deposit; own site still unread 2026-12-25
@@ -588,8 +610,14 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - First Fruits Sustainable Farms, Fallon (firstfruitssustainablefarms.com): eggs, pork, beef; grazecart pages redirect to refused own domain; no grass wording seen yet 2026-12-26
 - VT Bar Craft Beef, Battle Mountain (vtbarcraftbeef.com): Wagyu shares, no pages found by search 2026-12-26
 - No own website: Zoot Poultry Company, Spring Creek; Hillbilly Farms, Fallon; Trimmer Outpost & Ranch One, Genoa (grass-fed per Made In Nevada); Harmon Ranch, Unionville; SP Broken Arrow Ranch, Fallon (likely grain-finished) 2026-12-26
-- Made In Nevada beef tag pages 2 to 4 not yet read 2026-12-26
-
+- Scout 2026-12-28 added Carson Valley Meats, Gardnerville (candidate; Sinclair Family Farm beef in its shop, fit as partial reseller needs review). Made In Nevada beef tag pages 2 to 4 read.
+- Albaugh Ranch, Fallon (albaughranch.com, 775-423-3361): Made In Nevada says Shorthorn cattle raised and finished on grass, no grain ever; own site refused 2026-12-28
+- SK Meats & Produce, Winnemucca (skmeats.com): homepage now loads (ranch-raised beef, chicken, Barn2Door shop, delivery or pickup, regenerative wording, no grass or pasture wording); other pages server errors 2026-12-28
+- rLm Ranch, Winnemucca (gleanwinnemucca.com, 775-686-8391): always on pasture or local hay per Made In Nevada, beefalo, beef, pork, poultry, eggs, CSA; own domain not surfaced 2026-12-28
+- Primetime Farms, Pahrump (primetimefarm.com, 775-751-8788): full access to grass pastures per Made In Nevada, CSA and farm stand; own domain not surfaced 2026-12-28
+- Girlfarm, Reno (girlfarm.org): no grass wording in Made In Nevada tags; Wadsworth Ranching Co., Panaca: no feeding wording, no website 2026-12-28
+- Made In Nevada names not followed up: Snyder Livestock, Yerington; Redd Barney Ranch, near Reno; Andelin Family Farm; Corkscrew Land & Cattle Co.; Steninger Ranching (alfalfa and corn finish, likely grain-finished) 2026-12-28
+- Kennedy Ranch (second profile madeinnevada.org/places/kennedy-ranch-home-grown-beef/), First Fruits Sustainable Farms, Foothill Poultry and VT Bar Craft Beef: still refused or not surfaced 2026-12-28
 
 ## NH
 - Miles Smith Farm, Loudon (milessmithfarm.com): Highland cattle, grass-fed beef collection empty and no way to buy beef shown; site is mostly farm visits; recheck later 2026-12-04
@@ -662,7 +690,6 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Northstar Bison (northstarbison.com): state unconfirmed, may be Wisconsin; North 44 Farm: Facebook only 2026-12-23
 - Scout 2026-12-25 added The Bison Ranch, Pingree (candidate; meat only through hunt packages, fit needs review) 2026-12-25
 - Esther's Acres, Glenburn (esthersacresnd.com): Pride of Dakota gives 7210 142nd Ave. NE, Glenburn 58740; own-site fetch refused (PROVENANCE_REQUIRED) and domain search found no pages 2026-12-25
-- South 40 Beef LLC, Mott (south40beef.com, 701-209-0204): Pride of Dakota lists cuts and 1/8 and 1/4 shares, "grass-fed" only in product URLs; own site refused 2026-12-25
 - Pearson's Green Acre Meats, Wilton (pearsonsgreenacremeats.com): Pride of Dakota says born and raised on farm, farmers markets, no feeding wording; own site refused 2026-12-25
 - Ruso Ranch and Wholemade Farm: domain searches returned no own-site pages, still blocked; Prairie Hills Ranch Meats not retried 2026-12-25
 - Likely not a fit per Pride of Dakota, own sites unread: JC Country Store / JC Farms, Hettinger ("corn finished"); Dakota Cattle Company, South Heart (grain finished, Facebook only); E & E Beef Company, Stanley (no feeding claim, wholesale) 2026-12-25
@@ -675,7 +702,11 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - No own website: E & L Ranch, Golden Valley; Badlands Beef Company, Manning; Leone Valley Ranch (town unknown) 2026-12-26
 - Likely not a fit per Pride of Dakota: Valley Country Produce, Blanchard; Egg-Cellent Hen House, Leeds; Hilltop Farm AW, Des Lacs 2026-12-26
 - Skip localmeatmilkeggs.org ND pages (processors only); finnsranch.grazecart.com probably MI 2026-12-26
-
+- Scout 2026-12-28 rejected South 40 Beef, Mott (processor buying cattle, closed per news). No ND farm verified: own sites refused unless surfaced by search, and ND farm domains never surface.
+- Legendary Steaks LLC, Napoleon (Barn2Door store app.barn2door.com/legendarysteaksnd, 701-516-4117): "rancher-raised beef ... pasture to plate", direct shipping and local delivery, no feeding wording or town on store 2026-12-28
+- White Heart Ranch / Sterling Cuts, Sterling: Farm Progress mentions grain finished beef, site still in maintenance, probably not a fit 2026-12-28
+- Esther's Acres, Pearson's Green Acre Meats, Iron Curtain Meats, Ruso Ranch, Wholemade Farm, Paul Ranch / Wild Prairie Beef: still unread 2026-12-28
+- Not a fit per Pride of Dakota: Cross on a Bench Meats, New Salem (no feeding wording, no website); Dawson Faith Farms, Dawson (no meat) 2026-12-28
 
 ## OK
 - R&E Ranch Beef LLC, Holdenville (randeranchbeef.com): Square Online site returned only metadata ("pasture raised Grass-finshed and Grain-finished Beef", so likely both); no town, channels or shares readable 2026-12-10
@@ -697,7 +728,6 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Other names seen in searches, not opened: KMK Cattle Company, Bartlesville area; BF Farms grass-fed beef and lamb (Facebook only); Black Cat Barnyard; The Homestead at 'Possum Junction, Strang; Leafgren Farm (Facebook only); Payne County Beef Co. (marketspread listing); Real Milk directory Oklahoma pages for raw milk dairies 2026-12-10
 
 ## RI
-- Sanford Farm, Exeter (sanfordfarmri.com, also sanfordfarm.com): grass-fed beef per a directory; sanfordfarmri.com client error, sanfordfarm.com robots blocked 2026-12-12
 - Hopkins Southdowns, North Scituate (hopkinssouthdowns.com): lamb; https to http redirect loop 2026-12-12
 - Gray Rock Farm, Tiverton (grayrockfarm.com): beef per a directory; fetch refused and not surfaced by search 2026-12-12
 - Watson Farm, Jamestown: Red Devon beef and Romney lamb, third-party listing says grass finished, retail store and quarter pre-orders; no own website found 2026-12-12
@@ -718,11 +748,13 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Watson Farm, Jamestown: Historic New England page says grass-fed and finished lamb and beef for local markets, no direct sales described; not listed 2026-12-25
 - Wright's Dairy Farm: news says the farm is ending on-site milking, own-herd dairy doubtful 2026-12-25
 - Hyde's Christmas Tree Farm, Smithfield and North Rd Tree Farm, Foster (eggs): no websites 2026-12-25
-- Round Hill Ranch, possibly Foster (roundhillranch.com): checked 2026-12-26 and qualifies (grain-finished beef after pasture and hay, pastured pork, free-range chicken, online order, farm pickup, retail, whole and half deposits, phone 401-227-4447), but the site names no town ("several locations across Rhode Island, Connecticut, and Massachusetts"), so not written; write it once a town is confirmed 2026-12-26
 - Greene Pasture Ranch (greenepastureranch.com, gpr.eatfromfarms.com redirects there) and Greene Farm LLC: refused again 2026-12-26
 - Egg sellers on a sourced.farm RI list, unchecked: Zephyr Farm, Cranston; Wishing Stone Farm, Little Compton; Hidden Brook Acres, Richmond; Maple Valley Farms, West Greenwich; Casey Farm, Saunderstown; Stamp Egg Farms, Johnston 2026-12-26
 - Source: Coastal Foodshed marketplace (coastalfoodshed.localfoodmarketplace.com), unchecked 2026-12-26
-
+- Scout 2026-12-28 added Sanford Farm, Exeter; Round Hill Ranch, Foster (town from discoverrhodeisland.com, same phone); Bluestone Gardens & Farmstead, Tiverton (candidates). Extended-mode searches surfaced farm domains best.
+- Silk Tree Farm, Exeter (2552 Ten Rod Rd per MapQuest): own site refused again; Greene Pasture Ranch refused again; Greene Farm LLC homepage metadata only ("beef, pork, lamb and farm-fresh eggs", local pickup), subpages unread 2026-12-28
+- Wishing Stone Farm, Little Compton (wishingstonefarm.com): own site refused 2026-12-28
+- Coastal Foodshed RI producers, products not shown: Arruda's Farms and Up the Hill Farm, Tiverton; Pete's Farm, Skinny Dip Farm and Young Family Farm, Little Compton; Narragansett Creamery, Providence (likely buys milk) 2026-12-28
 
 ## SC
 - Maypop Farm (freerangechicken.com): fetch returned a redirect loop to itself, town unknown 2026-12-14
@@ -768,6 +800,9 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Blair Bros. Angus Ranch, near Vale: sells 20 to 25 head a year informally, no brand or website, not a fit for now 2026-12-27
 - No websites found: Scheetz Mercantile, near Mount Vernon (micro-dairy yogurt, raw milk delivery in Mitchell); Farm Life Creamery, Ethan (Holstein dairy, store, ships); Rosin Organics, Selby (raw Jersey and goat milk, Angus beef, email only); Royal Tom Turkeys, Mansfield; Hicks Farm and Ranch, near Yankton (pasture-raised, grain-finished); Bear Butte Gardens, Sturgis 2026-12-27
 - Scout 2026-12-27: SD looks close to exhausted for farms with own websites; localmeatmilkeggs.org SD pages list only Ufford Hills 2026-12-27
+- Scout 2026-12-28 added Haun Ranch Beef, Miller (confirm ranch is in SD, 402 phone) and Dakota Prime Meats, Bonesteel (candidates).
+- Evergreen Ranching & Livestock: marketspread vendor page says based in Custer, "We raise grass-fed, grass-finished beef"; own domain still not surfaced 2026-12-28. Premium Dakota Beef still maintenance pages; Berrybrook Organics own site not surfaced 2026-12-28
+
 ## UT
 - Scout 2026-12-17 checked Grassy Flat Ranch, Wild West Cattle Ranch, Lewis Livestock, Bennion Beef, Argyle Acres, Utah Natural Meat, Gilgen Farm, 44 Magnum Farm & Ranch, Mineral Springs Beef and Clear Mountain Meat Co. (now candidates) and rejected Rosehill Dairy. Unchecked or blocked:
 - Hoggan Ranch (hogganranch.com): grass-finished or grain-finished Angus shares, pickup in Saratoga Springs and Smithfield UT; about page says the ranch is near Lava Hot Springs, Idaho, so state unclear. 2026-12-17
@@ -830,13 +865,18 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Scout 2026-12-26 added The Pitchfork Ranch, Meeteetse and Lockhart Cattle Company, Jackson (candidates).
 - Cross E Dairy & Beef, Sheridan (crossedairyandbeef.com): beef, lamb, pork, chicken, A2 raw milk per UW Extension; domain search found nothing 2026-12-26
 - Box Cross Road Farms, Sheridan: free-range eggs, Facebook only 2026-12-26. Other UW Extension county pages (22 counties) not yet read.
-- Haderlie Farms, Thayne (haderliefarms.com) and Killpecker Creek Cattle Co, Daniel (killpeckercreekcattleco.com): grass-finished per Teton Slow Food marketplace; own sites refused 2026-12-26
 - Teton Slow Food marketplace names not checked: Bovine & Swine Meats, Jackson 2026-12-26
 - Scout 2026-12-27 added G&G Meat Co, Burns (candidate); rejected Noble Farm Bakery, Gillette.
-- Mead Ranch Natural Beef, Jackson (meadranchbeef.com): Teton Slow Food says grass-fed but finished on spent grains (likely both or grain-finished); fetch refused (PROVENANCE_REQUIRED) 2026-12-27
 - Shumway Farms, Afton (shumwayfarms.com): dairy farm store with raw milk, skyr, ice cream per Cowboy State Daily, no grass wording; fetch refused 2026-12-27
 - Shiloh Valley Family Farm, Sheridan (shilohvalleyfamilyfarm.com): UW Extension directory says pasture-raised pigs, grass-finished goats, sheep, pastured eggs; fetch refused 2026-12-27
 - Wild Winds Sheep, Carpenter: grass-fed lamb per UW Extension, no website; The Family Farm Wyoming (thefamilyfarmwy.com): robots unreachable, town unknown; Our Wyoming Life Ranch & Farm Store, Gillette: Facebook only 2026-12-27
+- Scout 2026-12-28 added Haderlie Farms, Thayne; Killpecker Creek Cattle Co, Daniel; Mead Ranch Beef, Jackson (candidates). Tip: WebSearch extended mode on farm name plus town surfaced own domains that then fetched.
+- Cross E Dairy & Beef, Sheridan: no own website found by extended search, Facebook and raw-milk directories only 2026-12-28
+- Shiloh Valley Family Farm, Sheridan (shilohvalleyfamilyfarm.com, 307-429-8636): Landon's Saturday market and on-farm sales per UW Extension; fetch refused twice 2026-12-28
+- Diamond S Ranch and Raw Milk Dairy, Hyattville (wyomingrawmilk.com, 307-469-2204): raw milk, kefir, cheese, eggs, grass-fed beef per UW Extension, ranch store and Ten Sleep and Worland pickup; fetch refused 2026-12-28
+- Dorsey Creek Organics, Otto (307-762-3271): organic raw milk, grass-fed beef and pork per UW Extension, no website 2026-12-28
+- Bovine & Swine Meats, Jackson: looks like a meat brand and processor (sold in Whole Foods), probably not a fit 2026-12-28
+- UW Extension county pages read: Park p1 of 5, Fremont p1 of 8, Laramie p1 of 6; all others unread 2026-12-28
 
 ## DC
 - Only place in the directory with no published farm (Monitor 2026-12-21). No named leads. A farm based inside the District is unlikely, so farms in MD, VA, WV, PA and DE that deliver to DC or sell at DC farmers markets matter more: record DC in `delivery` when their own site says so. 2026-12-21

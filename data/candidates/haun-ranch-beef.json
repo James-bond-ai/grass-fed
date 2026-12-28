@@ -1,0 +1,35 @@
+{
+  "id": "haun-ranch-beef",
+  "slug": "haun-ranch-beef",
+  "farm_name": "Haun Ranch Beef",
+  "city": "Miller",
+  "state": "SD",
+  "zip": "",
+  "address_public": false,
+  "website": "https://haunranchbeef.com/",
+  "phone": "402-340-5395",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["steaks", "burger patties", "beef sticks", "beef snack strips", "beef jerky", "bundle boxes", "beef subscription", "eighth, quarter, half and whole beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are Angus bred, grass-fed most of their lives then finished on a corn-based diet",
+    "source_url": "https://haunranchbeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "ships-nationwide", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": ["Blevior Floral, 501 E 3rd Ave, Miller, SD"],
+    "source_url": "https://haunranchbeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://haunranchbeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://haunranchbeef.com/",
+  "notes": "Scout helper 2026-12-28: read homepage, /pages/contact and /collections/bundles (quotes from WebFetch summaries; Verifier should recheck exact wording). Homepage: ships anywhere in the continental U.S. or pick up in Miller, SD. Contact page: located inside Blevior Floral, 501 E 3rd Ave, Miller, SD 57362; phone listed as Call Tyler 402-340-5395 (a Nebraska area code). The site never says where the ranch itself is, only the Miller pickup point; Verifier should confirm the cattle are raised in SD. Bundles page lists 1/8 Beef Bundle and Quarter, Half (sold out) and Whole Beef deposits. Product pages, /collections/cuts and the blog unread. Found via a web search (result list included aggregator links, not used)."
+}

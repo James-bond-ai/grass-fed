@@ -1,0 +1,35 @@
+{
+  "id": "blue-silo-beef",
+  "slug": "blue-silo-beef",
+  "farm_name": "Blue Silo Beef, Pork & Chicken",
+  "city": "Ash Grove",
+  "state": "MO",
+  "zip": "65604",
+  "address_public": false,
+  "website": "https://bluesilobeef.com/",
+  "phone": "417-323-2659",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry"],
+  "products": ["beef cuts", "quarter and half beef", "pork cuts", "half hog", "chicken", "turkey", "meat subscriptions"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Family farm growing grass-fed & grain finished beef, heritage pork and cage-free chicken since 2017.",
+    "source_url": "https://bluesilobeef.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "local-delivery", "online-order", "retail"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["the Ozarks around Springfield, MO", "Southwest Missouri"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bluesilobeef.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bluesilobeef.com/store-homepage",
+  "data_source": "web-search",
+  "source_url": "https://bluesilobeef.com/",
+  "notes": "Scout helper 2026-12-28: read homepage and /faq via web-fetch helper; Verifier should recheck exact quote wording. Site gives farm address 7226 Highway O, Ash Grove, MO 65604 (curbside farm pickup; farm store open Saturdays 10 am to 2 pm) and says Springfield, MO in its meta. FAQ: all cattle are grass fed with a limited grain diet; cow-calf herd of about 80 cows; does not ship, only serves Southwest Missouri customers close enough to drive to the farm; bulk orders include home delivery; books 1/4 and 1/2 beef and 1/2 hogs as pre-orders. Pigs are bought as piglets from 2 local farmers and finished on the farm; chicks come from a local hatchery and are raised on the farm, and the FAQ says the chickens are not pastured. Also sold at two Price Cutter stores in Springfield (retail). Weekly local home delivery per meta, towns not named. Turkey appears in a heading only; about-us and side (bulk) pages not read."
+}

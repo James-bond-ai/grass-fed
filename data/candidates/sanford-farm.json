@@ -1,0 +1,36 @@
+{
+  "id": "sanford-farm",
+  "slug": "sanford-farm",
+  "farm_name": "Sanford Farm",
+  "city": "Exeter",
+  "state": "RI",
+  "zip": "02822",
+  "address": "10 Sanford Farm Rd, Exeter, RI 02822",
+  "address_public": true,
+  "website": "https://sanfordfarmri.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/profile.php?id=61564129796148", "https://www.instagram.com/sanfordfarmri"],
+  "species": ["beef"],
+  "products": ["steaks", "ground beef", "beef frankfurters", "beef tallow", "brisket", "roasts", "whole, half and quarter beef shares"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "The farm he built from wooded acres still raises 100% grass-fed and finished beef, one season at a time.",
+    "source_url": "https://sanfordfarmri.com/pages/about"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://sanfordfarmri.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sanfordfarmri.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://sanfordfarmri.com/",
+  "notes": "Scout helper 2026-12-28 read the homepage, /pages/about, /pages/contact and /collections/beef-shares. Homepage also says cattle are never fed grain, soy, or corn, and that the farm offers on-farm pickups only and does not ship or deliver. Orders placed online, payment at pickup. Whole $5,500, half $2,750, quarter $1,900. Address is from the homepage; no phone on the site. Several steaks marked sold out but the farm is selling. Verifier: confirm the address line is on the farm's own page as written."
+}
