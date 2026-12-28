@@ -47,19 +47,21 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": [],
+    "pickup_locations": [
+      "Farm pickup by appointment, 1558 Old River Road, Marietta (call or text to schedule)"
+    ],
     "source_url": "https://dragerfarms.com/news/"
   },
   "ordering_url": "https://dragerfarms.com/contact/",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/pennsylvania/marietta-1/beef-1/drager-farms/",
-  "last_verified_at": "2026-12-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "manual",
   "listing_status": "published",
   "availability": {
     "status": "sold-out",
     "note": "Site still says beef is sold out for 2024; the latest posted inventory (January 2025) was only bones, suet and marrow in a self-serve freezer. Call ahead to check.",
-    "checked_on": "2026-12-27",
+    "checked_on": "2026-12-28",
     "source_url": "https://dragerfarms.com/news/"
   }
 }

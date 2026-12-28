@@ -20,8 +20,8 @@
   ],
   "feeding_claim": {
     "category": "grain-finished",
-    "verbatim": "Our grass-fed, grain-finished approach not only enhances the flavor, texture, and marbling of our beef.",
-    "source_url": "https://littlespringscattleco.com/pages/about"
+    "verbatim": "Our cows are grass-fed and grain-finished.",
+    "source_url": "https://littlespringscattleco.com/pages/frequently-asked-questions"
   },
   "certifications": [],
   "sales_channels": [
@@ -58,13 +58,20 @@
       "WV",
       "DC"
     ],
-    "pickup_locations": [],
+    "pickup_locations": [
+      "Farm store, 1186 Clark St. SW, Covington (Monday to Saturday 10am to 5:30pm)"
+    ],
     "source_url": "https://littlespringscattleco.com/pages/frequently-asked-questions"
+  },
+  "availability": {
+    "status": "available",
+    "note": "Site says shipping is unavailable December 8, 2026 to January 5, 2027; online orders for local pickup remain available.",
+    "checked_on": "2026-12-28"
   },
   "ordering_url": "https://littlespringscattleco.com/collections/all",
   "data_source": "web-search",
   "source_url": "https://www.georgiacattlemen.org/programs-and-resources/buy-local-beef",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "manual",
   "listing_status": "published",
   "resold_note": "The farm store also sells pork, lamb, chicken and eggs it describes as coming from its farm and local neighbors, plus goods from other brands."

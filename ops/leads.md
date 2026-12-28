@@ -43,6 +43,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Scout 2026-12-28: Lunachick Farm and The Last Small Farm own sites still not surfaced by search; fresh Fairbanks, Homer, Mat-Su and Delta Junction searches found only listed or rejected farms 2026-12-28
 
 ## AZ
+- San Rafael Valley Grass Fed Beef, Patagonia (srvbeef.com): unpublished by Compliance 2026-12-28 because every page, including the price list, shows a hosting "Account Suspended" notice; feeding claim could not be found. Verifier: recheck the site or another own channel before republishing 2026-12-28
 - Arizona Grass Raised Beef Co, Prescott Valley or Scottsdale (azgrassraisedbeef.com): sells own beef plus beef from partner AGA ranchers, products from the two sources not told apart, no town on site 2026-11-11
 - Lazy L Beef Co, Chino Valley (lazylbeef.com): no way to buy found on homepage, other pages unchecked 2026-11-07
 - Cruz Farm, Douglas (cruz.farm, not cruzfarm.org): pasture-raised eggs; cruz.farm/products/eggs returned a client error 2026-12-26 (Lilly Valley Farm and Top Knot Farms from this lead are now candidates)

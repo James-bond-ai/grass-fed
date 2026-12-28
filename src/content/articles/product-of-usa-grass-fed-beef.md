@@ -4,7 +4,7 @@ seo_title: "\"Product of USA\" grass-fed beef: what the label means"
 description: "What the 2026 Product of USA rule requires on beef, why much grass-fed beef sold in the US is imported, and how to tell where yours was raised."
 kind: guide
 published: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-28
 sources:
   - title: "USDA FSIS: Voluntary Labeling of FSIS-Regulated Products With U.S.-Origin Claims (final rule, published March 18, 2024, PDF)"
     url: "https://public-inspection.federalregister.gov/2024-05479.pdf"
@@ -18,6 +18,16 @@ sources:
     url: "https://www.federalregister.gov/documents/2026/09/10/2026-18571/supporting-americas-ranchers"
   - title: "Feedstuffs: House passes negotiated farm bill (December 11, 2026)"
     url: "https://www.feedstuffs.com/policy/house-passes-negotiated-farm-bill"
+  - title: "DTN: R-CALF: Farm Bill Label Isn't COOL (December 7, 2026)"
+    url: "https://www.dtnpf.com/agriculture/web/ag/livestock/article/2026/12/07/farm-bill-revives-beef-cool-2008"
+  - title: "Farm Progress: Senate passes farm bill 88-9 (December 18, 2026)"
+    url: "https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9"
+  - title: "Meat+Poultry: Farm bill clears Congress, meat industry responds (December 21, 2026)"
+    url: "https://www.meatpoultry.com/articles/34475-farm-bill-clears-congress-meat-industry-responds"
+  - title: "DTN: Trump Signs 2026 Farm Bill (December 23, 2026)"
+    url: "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/23/trump-signs-5-year-farm-bill-issues"
+  - title: "The White House: Fact Sheet: President Donald J. Trump Signs the Farm Bill into Law (December 23, 2026)"
+    url: "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
   - title: "AgFunderNews: Report on the US grass-fed beef market (May 8, 2017)"
     url: "https://agfundernews.com/grass-fed-beef-survey-story"
   - title: "South Dakota State University Extension: Grass-Fed Beef, Market Share of Grass-Fed Beef (updated June 28, 2021)"
@@ -99,12 +109,20 @@ Imported grass-fed beef is not a lesser product by definition. Several of the de
 
 ## What may change next
 
-Mandatory beef COOL may be coming back, and this could change quickly:
+Mandatory origin labeling for imported beef is coming back, but it has not started yet:
 
 - On September 4, 2026, the President signed an executive order, "Supporting America's Ranchers." It tells the Secretary of Agriculture, in consultation with the US Trade Representative, to review within 90 days the legal authorities that may permit mandatory origin labeling for beef.
-- In December 2026, House and Senate negotiators released a compromise farm bill. Feedstuffs reported on December 11 that the House passed it 376 to 43, and that it would bring back mandatory origin labeling for imported beef sold in retail stores.
+- In December 2026, House and Senate negotiators released a compromise farm bill. Feedstuffs reported on December 11 that the House passed it 376 to 43. Farm Progress reported on December 18 that the Senate passed it 88 to 9 and sent it to the President.
+- DTN and a White House fact sheet, both dated December 23, 2026, say the President signed the farm bill into law that day.
 
-At the time of that report, the bill still needed to pass the Senate and be signed by the President. We have not confirmed what happened after December 11, and the report did not say when a labeling requirement would start. Check for newer news before you rely on this section. The "Product of USA" rule described above covers a different question: when a company may choose to make a US-origin claim.
+What the beef labeling part does, based on DTN's December 7 summary of the bill text:
+
+- Beef from cattle not born, raised and slaughtered in the US must carry a country-of-origin label at retail.
+- Ground beef that contains imported beef must list all reasonably possible countries of origin.
+- Beef from cattle slaughtered in Canada or Mexico must name that country, even if the animals were born or raised in the US.
+- Beef from US-born, US-raised, US-slaughtered cattle is not covered. The voluntary "Product of USA" claim described above stays in place for that beef.
+
+When will you see the new labels? No source we found gives a start date. DTN reported on December 7 that the bill directs USDA to write rules within one year. Meat+Poultry reported on December 21 that USDA will develop a rule to put the program in place. Until that rule is final, stores are not yet required to show these labels, so check for newer news before you rely on this section.
 
 ## Price: does origin change what you pay?
 
@@ -114,6 +132,6 @@ AgFunderNews reported in 2017 that imported grass-fed beef was cheaper than US g
 
 - Since January 1, 2026, "Product of USA" and "Made in the USA" on beef mean born, raised, slaughtered and processed in the US.
 - Before 2026, imported beef could carry those words if it was only processed in a US plant.
-- The claim is voluntary, and mandatory country-of-origin labeling for beef ended in 2015, though Congress was considering bringing it back in December 2026.
+- The claim is voluntary, and mandatory country-of-origin labeling for beef ended in 2015, and a farm bill signed December 23, 2026 brings it back for imported beef once USDA writes the rules.
 - SDSU Extension says imports can make up 75 to 80 percent of labeled grass-fed beef sales in the US, a figure from 2021 or earlier.
 - Origin and feeding are separate questions, so check both.

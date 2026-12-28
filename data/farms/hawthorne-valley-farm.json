@@ -72,6 +72,7 @@
     "ships_to": [],
     "pickup_locations": [
       "CSA pickup: Hawthorne Valley Farm, 327 County Route 21C, Ghent (Thursday)",
+      "CSA pickup: Half Moon, 48 S Front St, Hudson (Thursday)",
       "CSA pickup: Inwood (Isham Park)",
       "CSA pickup: Riverdale Neighborhood House",
       "CSA pickup: Garden City (Cathedral of Incarnation)",
@@ -88,7 +89,7 @@
   "ordering_url": "https://store.hawthornevalley.org",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/new-york/ghent/beef-1/hawthorne-valley-farm-store/",
-  "last_verified_at": "2026-12-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
   "listing_status": "published",
   "address": "327 County Route 21C, Ghent, NY 12075",

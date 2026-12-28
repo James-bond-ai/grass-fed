@@ -25,14 +25,14 @@
     "local_areas": ["Burns", "Cheyenne", "Pine Bluffs"],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": ["Fort Collins area drop-off (location to be determined)"],
+    "pickup_locations": ["On-farm pickup, 4720 Road 217, Burns (weekdays 5 to 8 pm, Saturdays 8 am to noon)", "Fort Collins area drop-off (location to be determined)"],
     "source_url": "https://ggmeat.com/contact-us/"
   },
   "dairy_products": [],
   "ordering_url": "https://ggmeat.com/shop/",
   "data_source": "web-search",
   "source_url": "https://ggmeat.com/",
-  "last_verified_at": "2026-12-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
   "listing_status": "published",
   "notes": "Verifier 2026-12-27: veteran and family owned; pages say our cows and our pigs and no buying in is mentioned, though jerky uses beef from other Wyoming ranchers and is left out. Beef is pasture raised with grain for the last 6 weeks; bison rotationally grazed. Half and quarter beef boxes marked limited for the foreseeable future; half pork by deposit for fall or early winter delivery. On-farm pickup weekdays 5 to 8 pm and Saturdays 8 am to noon. Lamb appears only in page titles, so it is left out. No shipping stated."

@@ -40,7 +40,8 @@
   ],
   "sales_channels": [
     "on-farm-store",
-    "farm-pickup"
+    "farm-pickup",
+    "online-order"
   ],
   "farmers_markets": [],
   "bulk_shares": false,

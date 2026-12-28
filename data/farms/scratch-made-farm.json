@@ -24,7 +24,7 @@
     "chicken organs",
     "bone broth kits",
     "eggs",
-    "Thanksgiving turkey"
+    "pasture-raised turkey"
   ],
   "feeding_claim": {
     "category": "pastured",
@@ -38,24 +38,26 @@
   ],
   "delivery": {
     "local_areas": [
-      "greater Birmingham area"
+      "greater Birmingham area",
+      "free delivery to zip codes 35173 and 35146 on orders over $75"
     ],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [
-      "Community drops, greater Birmingham area"
+      "Community drop, 2737 US-280 S, Mountain Brook (Saturday mornings 9:00 to 9:30)",
+      "On-farm pickup by scheduled visit, Trussville"
     ],
-    "source_url": "https://scratchmadefarm.com/shop/"
+    "source_url": "https://scratchmadefarm.com/community-drop/"
   },
   "ordering_url": "https://scratchmadefarm.com/shop/",
   "source_url": "https://scratchmadefarm.com/",
   "availability": {
     "status": "available",
-    "note": "Eggs listed out of stock on 2026-11-09.",
-    "checked_on": "2026-11-09"
+    "note": "Site says \"Final Restock of 2026 is Live! Estimated Next Restock May 2027.\" Eggs, chicken tenders, chicken feet and the bone broth kit listed out of stock on 2026-12-28; other chicken cuts and turkey in stock.",
+    "checked_on": "2026-12-28"
   },
   "notes": "Checked homepage, shop and egg product page on 2026-11-15. Birds are moved daily to fresh pasture and fed a certified organic, soy-free ration from Kentucky Organic Farm & Feed; the chicken and eggs are not themselves certified organic. Sold online for local pickup in Trussville, community drops around Birmingham, or delivery. Eggs, breasts and tenders were out of stock and Thanksgiving turkeys sold out (waitlist by text); other chicken cuts were available. Phone is text only. Site still has template placeholder text.",
   "listing_status": "published",
-  "last_verified_at": "2026-11-15",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto"
 }

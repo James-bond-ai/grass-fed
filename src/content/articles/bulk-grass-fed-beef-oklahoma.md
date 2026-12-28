@@ -3,8 +3,8 @@ title: "Buying grass-fed beef in bulk in Oklahoma: farms, processors and what to
 seo_title: "Bulk grass-fed beef in Oklahoma: farms and processors"
 description: "How quarter and half beef sales work in Oklahoma, what custom exempt and state inspection mean, how much beef to expect, and which farms sell grass-fed shares."
 kind: guide
-published: 2026-12-25
-updated: 2026-12-25
+published: 2026-12-28
+updated: 2026-12-28
 sources:
   - title: "OSU Extension AGEC-284: Helping Consumers Understand Custom-Exempt Meat Sales, September 2026"
     url: "https://extension.okstate.edu/fact-sheets/helping-consumers-understand-custom-exempt-beef"
@@ -32,7 +32,7 @@ This guide covers what is specific to Oklahoma. For cut sheets, share sizes and 
 
 ## Three kinds of processing in Oklahoma
 
-Oklahoma State University Extension (OSU Extension) describes three main ways a farm can have cattle processed. Oklahoma runs its own state inspection program through the Oklahoma Department of Agriculture, Food and Forestry (ODAFF), so you may hear all three terms.
+Oklahoma State University Extension (OSU Extension) fact sheets describe several ways a farm can have cattle processed. These three matter most for bulk buyers. Oklahoma runs its own state inspection program through the Oklahoma Department of Agriculture, Food and Forestry (ODAFF), so you may hear all three terms.
 
 | | USDA-inspected | Oklahoma state-inspected | Custom exempt |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Oklahoma State University Extension (OSU Extension) describes three main ways a 
 
 **Oklahoma state-inspected** beef follows rules in Title 35, Chapter 37 of the Oklahoma Administrative Code. OSU Extension's 2022 fact sheet says it may be sold only inside Oklahoma, and online sales shipped out of state are not allowed. If a farm ships boxes nationwide, its beef has to come from a USDA plant.
 
-**Custom exempt** plants slaughter and process an animal for the person who owns it. Oklahoma law (Title 2, Section 2-6-195) exempts this work from inspection when the animal is delivered by its owner and the meat is used only in the owner's household. OSU Extension's 2026 fact sheet says these plants are registered and approved by ODAFF. OSU's 2023 marketing guide and an ODAFF official quoted by OSU in 2023 both describe quarterly sanitation checks with no inspection of the livestock. An older, undated OSU fact sheet says monthly, so the schedule may have changed over time.
+**Custom exempt** plants slaughter and process an animal for the person who owns it. Oklahoma law (Title 2, Section 2-6-195) exempts this work from inspection when the animal is delivered by its owner and the meat is used only in the owner's household. OSU Extension's 2026 fact sheet says these plants are registered and approved by ODAFF. OSU's 2023 marketing guide describes quarterly sanitation checks by ODAFF with no inspection of the livestock, and a 2023 OSU article also says these plants need only quarterly inspections.
 
 Inspection is about food safety and sanitation, not quality or feeding. A USDA or state mark tells you nothing about whether the animal ate grass.
 
@@ -73,15 +73,15 @@ Your share is priced on one weight and you take home another.
 
 OSU Extension's 2026 fact sheet puts the dressing percentage (hanging weight as a share of live weight) at 60 to 64 percent on average, and uses 63 percent in its calculator. It adds that the carcass loses another 2 to 5 percent as it chills and ages.
 
-OSU's 2016 fact sheet on buying beef for home freezers uses an average carcass of about 600 pounds. It says cutting and trimming remove about 25 percent, leaving about 450 pounds of beef, or about 225 pounds from a half. A quarter of that carcass would be roughly 110 pounds of beef (our math). The same fact sheet says losses can range from 24 to 45 percent depending on how lean the carcass is and whether cuts are boned.
+OSU's 2016 fact sheet on buying beef for home freezers uses an average carcass of about 600 pounds. It says cutting and trimming remove about 25 percent, leaving about 450 pounds of beef, or about 225 pounds from a half. A quarter of that carcass would be roughly 110 pounds of beef (our math). The same fact sheet says losses can range from 24 to 45 percent, depending on the carcass's yield grade and how much fat and bone is removed.
 
 Neither source gives figures for grass-fed cattle. Ask your farm what its last few animals weighed on the rail and how much beef buyers took home.
 
-OSU suggests 1 cubic foot of freezer space for every 35 to 40 pounds of wrapped beef, so a 110 pound quarter needs about 3 cubic feet. Its 2016 fact sheet says beef keeps 9 to 12 months in the freezer and ground beef 3 to 4 months, and suggests buying only what your family can eat within a year. See [how much freezer space a share needs](/guides/freezer-space-for-beef/) for freezer sizes.
+OSU suggests 1 cubic foot of freezer space for every 35 to 40 pounds of wrapped beef, so a 110 pound quarter needs about 3 cubic feet (our math). Its 2016 fact sheet says beef keeps 9 to 12 months in the freezer and ground beef 3 to 4 months, and suggests buying only what your family can eat within a year. See [how much freezer space a share needs](/guides/freezer-space-for-beef/) for freezer sizes.
 
 ## What a share can cost
 
-We found no current public survey of Oklahoma grass-fed share prices, and this guide does not quote individual farms. OSU Extension says to expect to pay more than you would for commodity beef. You can work out your real cost this way:
+We found no current public survey of Oklahoma grass-fed share prices, and this guide does not quote individual farms. OSU Extension's 2026 fact sheet says to expect to pay more than you would for commodity beef at retail. You can work out your real cost this way:
 
 - **Payment to the farm:** live or hanging weight times the price per pound, or a set price per animal.
 - **Payment to the plant:** the processing fee, plus extra charges for items such as sausage, jerky or longer dry aging.
@@ -98,28 +98,28 @@ Our [Oklahoma bulk beef page](/bulk-beef/oklahoma/) lists 17 farms that sell bee
 | Farm | Town | Feeding claim (as we classify it) | How you get it |
 |---|---|---|---|
 | [Bachman Family Farms](/farm/bachman-family-farms/) | Deer Creek | Grass-finished (Wagyu) | Farm store, farm pickup by appointment, online order, ships nationwide |
-| [Drummond Ranch](/farm/drummond-ranch/) | Hominy | Grass-finished and grain-finished options | Online order, ships nationwide, share pickup at its Hominy processor |
+| [Drummond Ranch](/farm/drummond-ranch/) | Hominy | Grass-finished and grain-finished options | Online order, ships nationwide, share pickup at its Hominy processor (sold out in December 2026) |
 | [Dry Creek Meats](/farm/dry-creek-meats/) | Leedey | Grass-finished | Farm pickup, Oklahoma City area delivery, ships nationwide |
 | [M4 Ranch & Premium Meats](/farm/m4-ranch-and-premium-meats/) | Adair | Grass-fed | Farm store, delivery around Tulsa and Grand Lake, ships nationwide |
-| [Osage Orange Farms Grassfed Beef](/farm/osage-orange-farms/) | Arapaho | Grass-finished | Online reservation |
+| [Osage Orange Farms Grassfed Beef](/farm/osage-orange-farms/) | Arapaho | Grass-finished | Online reservation (orders not yet open in December 2026) |
 | [Outwest Farms](/farm/outwest-farms/) | Cleveland | Grass-finished | Online order, delivery in the Oklahoma City and Tulsa areas |
 | [Prairie Creek Farms](/farm/prairie-creek-farms/) | Kellyville | Grass-finished | Online order, home delivery |
 | [Rocking V Ranch](/farm/rocking-v-ranch/) | Crescent | Grass-finished (Texas Longhorn) | Ranch pickup, meetup sites, delivery to two ZIP codes |
 
 A few things to know before you call:
 
-- **Most Oklahoma bulk beef is grain-finished.** Eight other farms on our state page say they finish cattle on grain, several of them for 100 to 120 days, and Rocking Heart Ranch in Beaver feeds alfalfa and cattle cubes on pasture. We don't count those as grass-fed here. If grass-only feeding matters to you, ask before you pay a deposit.
-- **Drummond Ranch sells two kinds.** Its main line gets a finishing ration in the last few months, and it has a separate grass-fed and grass-finished line. Say which one you want.
+- **Most Oklahoma bulk beef is grain-finished.** Eight other farms on our state page say they finish cattle on grain, two of them for 100 days or more, and Rocking Heart Ranch in Beaver feeds alfalfa and cattle cubes on pasture. We don't count those as grass-fed here. If grass-only feeding matters to you, ask before you pay a deposit.
+- **Drummond Ranch sells two kinds.** Its main line gets a finishing ration in the last few months, and it has a separate grass-fed and grass-finished line. Say which one you want. Its shares showed sold out online when we checked in December 2026.
 - **"Grass-fed" alone leaves a question open.** M4 Ranch describes rotational grazing and high-quality grass but does not say "finished." Ask what the cattle eat in the last months before harvest.
 - **Check what "quarter" means.** Outwest Farms lists quarter and half beef packages in its store. Ask whether that is a share of a live animal or a set box of cuts, because the rules and the price basis differ.
-- **Book early.** Prairie Creek Farms takes deposits for spring 2027 half and whole beef through its Cattle Club. Osage Orange Farms takes reservations online, with pickup or delivery chosen at checkout when available.
+- **Book early.** Prairie Creek Farms takes deposits for spring 2027 half and whole beef through its Cattle Club. Osage Orange Farms takes reservations online, but in December 2026 its order page said beef was coming soon and invited buyers to join its email list.
 - **No certifications on record.** None of these farms has a grass-fed or organic certification on record with us, which is common for small farms that sell direct. See [certifications](/certifications/) if you want to know what the labels cover.
 
 ## Finding a processor and getting a date
 
-Usually the farm books the plant. If you need one yourself, ODAFF publishes 2025 lists of custom plants and state-inspected plants, with each plant's town and phone number. For USDA plants, OSU Extension points to the FSIS directory of establishments. OSU's 2016 fact sheet suggests visiting a plant first to see that it is clean.
+Usually the farm books the plant. If you need one yourself, ODAFF publishes 2025 lists of custom plants and state-inspected plants, with each plant's town and phone number. For USDA plants, OSU Extension points to the FSIS directory of establishments. OSU's 2016 fact sheet suggests checking that the plant is clean.
 
-Plan ahead. In OSU's 2023 article, an ODAFF official said the state had roughly 20 inspected plants in 2019 and over 30 by 2023, and an OSU specialist said processors were booked well into 2021 and 2022 during the pandemic rush. Once the animal is harvested, OSU's 2026 fact sheet says cutting and packaging may take 1 to 3 weeks, longer with dry aging or extras like sausage. Custom plants often have little freezer space, so pick up promptly.
+Plan ahead. In OSU's 2023 article, an ODAFF official said the state had roughly 20 inspected plants in 2019 and over 30 by 2023, and the article says processors were booked into 2021 and even 2022 during the pandemic rush. Once the animal is harvested, OSU's 2026 fact sheet says cutting and packaging may take 1 to 3 weeks, longer with dry aging or extras like sausage. Custom plants often have little freezer space, so pick up promptly.
 
 ## Questions to ask before you pay a deposit
 

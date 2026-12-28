@@ -59,9 +59,9 @@ This guide is based on each store's own product pages, published label records a
 | Store | Grass-fed beef we found listed | Grass-fed wording on the store's page | Certification shown | Country of origin on the store's page |
 |---|---|---|---|---|
 | Costco | Kirkland Signature Grass-Fed Beef Patties, 80/20, 15 x 1/3 lb | "Grass-Fed" in the name; a user-edited label record lists "100% grass fed beef" | None shown | Not stated |
-| Walmart | Marketside Grass-Fed Ground Beef 80/20; Marketside Organic Grass-Fed 85/15 and 93/7; Marketside Grass-Fed Chuck Roast | "100% grass-fed" on the ground beef | USDA Organic on the 85/15 and 93/7 | Not stated |
-| Trader Joe's | Organic Grass Fed ribeye, NY strip and tenderloin steaks | "Organic Grass Fed" in the names | Organic (per the names) | Not readable on the store's pages |
-| Aldi | Simply Nature Organic 100% Grass Fed 85/15 and 93/7 ground beef; Grass Fed Ribeye and Strip steaks | "100% Grass Fed" on the ground beef name | USDA Organic on the Simply Nature line | Not stated on the store's page; a 2024 label read "Uruguay and/or the U.S." |
+| Walmart | Marketside Grass-Fed Ground Beef 80/20; Marketside Organic Grass-Fed 85/15 and 93/7; Marketside Grass-Fed Chuck Roast | "100% grass-fed" on the ground beef; the chuck roast details say 100 percent grass-fed and grass-finished | USDA Organic on the 85/15 and 93/7 | Not stated |
+| Trader Joe's | Organic Grass Fed ribeye and tenderloin steaks (news coverage also names NY strip and top sirloin) | "Organic Grass Fed" in the names | Organic (per the names) | Not readable on the store's pages |
+| Aldi | Organic 100% Grass Fed 85/15 ground beef (Simply Nature); news coverage also describes a 93/7 | "100% Grass Fed" in the name | "Organic" in the name; a 2024 label transcription showed USDA Organic | Not stated on the store's page; a 2024 label transcription gave Uruguay and/or the U.S. |
 
 ## What "grass-fed" on a store package is supposed to mean
 
@@ -71,7 +71,7 @@ In August 2024, USDA released an updated guideline asking companies for stronger
 
 We cover the details of the definition, including what counts as forage and how partial claims like "fed grass and corn" work, in [grass-fed vs grass-finished](/guides/grass-fed-vs-grass-finished/). Two points matter most in a grocery aisle:
 
-- **Extra words remove doubt.** That guide explains how USDA treats "grass-fed," "100% grass-fed" and "grass-finished." Wording like "100% grass-fed" or "grass-fed and grass-finished" leaves less room for a mixed diet than "grass-fed" alone.
+- **Extra words remove doubt.** Under current FSIS guidance, "grass-fed" and "100% grass-fed" are meant to say the same thing: forage only after weaning. But labels may also describe a partly grass diet, so in our view wording like "100% grass-fed" or "grass-fed and grass-finished" is easier to trust at a glance than "grass-fed" alone.
 - **Without a seal, you are relying on the company.** USDA's push for third-party certification exists because a label claim without one rests on the company's own documentation. That is the main gap between a store-brand label and a certified one.
 
 "Organic" is a separate claim with its own rules for feed and pasture. It is not the same as grass-fed, and organic beef that is not also labeled grass-fed may have eaten organic grain. See [certifications](/certifications/) and [pasture-raised vs grass-fed](/guides/pasture-raised-vs-grass-fed/) for how the seals differ.
@@ -82,7 +82,7 @@ Costco's grass-fed product on its own site is **Kirkland Signature Grass-Fed Bee
 
 An Open Food Facts record for the same patties (a crowd-sourced database that copies label details, and says the record is incomplete) lists the single ingredient as "100% grass fed beef." That suggests the package may say more than the website does, but we could not confirm it from Costco itself.
 
-Costco also sells **Kirkland Signature Organic Ground Beef**, 85% lean, in a 4 lb pack. Its listing says organic, with no added antibiotics or growth hormones, but it does not say grass-fed. Do not assume the organic ground beef is grass-fed unless the package says so.
+Costco also sells **Kirkland Signature Organic Ground Beef**, 85% lean, in a 4 lb pack. Its listing title says organic but not grass-fed. Do not assume the organic ground beef is grass-fed unless the package says so.
 
 What to check at Costco: whether the patty package carries "100% grass-fed" or only "grass-fed," and whether it states a country of origin.
 
@@ -90,27 +90,27 @@ What to check at Costco: whether the patty package carries "100% grass-fed" or o
 
 Walmart's store brand, Marketside, has the widest grass-fed range of the four on its own pages:
 
-| Product | Lean/fat | Listing wording | Listed price (undated, December 2026 read) |
+| Product | Lean/fat | Listing wording | Listed price (read December 28, 2026, one store) |
 |---|---|---|---|
 | Marketside Grass-Fed Ground Beef, 1 lb | 80/20 | "100% grass-fed cattle," no added hormones or antibiotics | $6.26 |
-| Marketside Organic Grass-Fed Ground Beef, 1 lb | 85/15 | USDA organic, 100% grass-fed | $6.57 |
-| Marketside Organic Grass-Fed Ground Beef, 1 lb | 93/7 | USDA organic, 100% grass-fed | $7.44 |
-| Marketside Grass-Fed Beef Chuck Roast, 1.5 to 2.5 lb | Not stated | "grass-fed beef," no added hormones or antibiotics | $10.34 per lb (page copy from October 2026) |
+| Marketside Organic Grass-Fed Ground Beef, 1 lb | 85/15 | USDA organic, 100% grass-fed | $6.57 (sale; regular $7.47) |
+| Marketside Organic Grass-Fed Ground Beef, 1 lb | 93/7 | USDA organic, 100% grass-fed | $7.44 (sale; regular $8.27) |
+| Marketside Grass-Fed Beef Chuck Roast, 1.5 to 2.5 lb | Not stated | Grass-fed in the features; details say 100 percent grass-fed and grass-finished; no added hormones or antibiotics | $10.34 per lb |
 
-The listings mention Marketside working with farmers and ranchers but name none and give no country of origin. The chuck roast page does not say "100%" or organic.
+The listings mention Marketside working with farmers and ranchers but name none and give no country of origin. The chuck roast is not organic. Its key features say only grass-fed, but the details section says Marketside beef is 100 percent grass-fed and grass-finished. Walmart's prices are for one store and change often, so check your own store's app.
 
-Coverage differs on two points. A Food & Wine piece from December 2025 said all four Marketside ground beef options were labeled "100% grass-fed and finished" (it counted a 90/10 option we did not find listed). A May 2026 article in The Takeout said Walmart sources from ranches in Texas, Nebraska and the Midwest, but that is the writer's statement, not a Walmart one, and it names no farm. Prices in the two articles also differ from the listings ($6.26 and $6.96 per pound for the 80/20), which is a reminder that prices vary by store and date.
+Coverage differs on two points. A Food & Wine piece from December 2025 said all four Marketside ground beef options were labeled "100% grass-fed and finished" (it counted a 90/10 option we did not find listed). A May 2026 article in The Takeout said Walmart sources from ranches in Texas, Nebraska and the Midwest, but that is the writer's statement, not a Walmart one, and it names no farm. Prices also move around: Food & Wine gave about $6.26 per pound for the 80/20, the same as the listing we read, while The Takeout gave $6.96 five months later.
 
-What to check at Walmart: the origin statement on the package, and whether the chuck roast or other cuts say "100% grass-fed" like the ground beef does.
+What to check at Walmart: the origin statement on the package, and whether the chuck roast or other cuts carry the 100% grass-fed wording on the package itself.
 
 ## Trader Joe's
 
-Trader Joe's product pages list **Organic Grass Fed Ribeye Steak Boneless**, **Organic Grass Fed NY Strip Steak Boneless** and **Organic Grass Fed Tenderloin Steak**. The store's pages load their details with JavaScript, so we could read only the product names, not the label text, price or origin. Treat anything beyond the names as unconfirmed.
+Trader Joe's product pages list **Organic Grass Fed Ribeye Steak Boneless** and **Organic Grass Fed Tenderloin Steak**. The store's pages load their details with JavaScript, so we could read only the product names, not the label text, price or origin. Treat anything beyond the names as unconfirmed.
 
-Coverage of these steaks disagrees with Trader Joe's ground beef in an important way:
+News coverage fills in some gaps, and shows that the steaks and the ground beef are labeled differently:
 
-- A Daily Meal article from August 2025 described the steaks as organic grass-fed Angus beef and repeated a Trader Joe's statement that it sources from about 2,000 small US farms. It priced a 10 oz ribeye at about $14.99, which is now more than a year old.
-- Trader Joe's **Organic Ground Beef 85/15** does not have "grass fed" in its product name. Food Republic (February 2026) said the organic 85/15 carries only a "Processed in USA" statement. Chowhound (April 2026) said the store's 80/20 ground beef page lists beef from Australia, New Zealand and the US.
+- A Daily Meal article from August 2025 described the line as organic grass-fed Angus beef (ribeye, NY strip, tenderloin and top sirloin) and said Trader Joe's advertises it as coming from a group of 2,000 small US farms. It priced a 10 oz ribeye at about $14.99, a figure now more than a year old.
+- Trader Joe's **Organic Ground Beef 85/15** does not have "grass fed" in its product name, although a Chowhound article (April 2026) called it grass-fed. Sources disagree, so go by the package. Food Republic (February 2026) said the organic 85/15 carries only a "Processed in USA" statement. Chowhound said the store's 80/20 ground beef page lists beef from Australia, New Zealand and the US.
 
 The 80/20 is not sold as grass-fed, but the point carries over: "Processed in USA" tells you where the beef was cut and packed, not where the animal was raised. Our [Product of USA guide](/guides/product-of-usa-grass-fed-beef/) explains what each origin claim means since the 2026 rule change.
 
@@ -118,22 +118,20 @@ What to check at Trader Joe's: whether a package says "grass fed" at all (the or
 
 ## Aldi: Simply Nature
 
-Aldi's beef list includes two **Simply Nature** organic grass-fed ground beefs, 85/15 and 93/7 in 1 lb packs, plus **Grass Fed Ribeye** and **Grass Fed Strip** steaks. The store's page shows no prices, origin or certification details. Its FAQ describes grass-fed beef as coming from cows that "primarily eat grass," which is looser wording than the forage-only standard FSIS applies to label claims.
+When we read Aldi's beef page in December 2026, the one grass-fed item it named was **Organic 100% Grass Fed 85/15 Ground Beef**, sold under the **Simply Nature** brand. A leaner 93/7 version appears in the 2024 and 2026 coverage below, and Aldi's delivery site lists a grass-fed ribeye steak in search results, but we could not open those pages. The store's page shows no prices, origin or certification details. Its FAQ describes grass-fed beef as coming from cows that "primarily eat grass," which is looser wording than the forage-only standard FSIS applies to label claims.
 
 An Aldi Reviewer post from January 2024 transcribed more of the ground beef label:
 
 - USDA certified organic, certified by Control Union Certifications
 - Processed by National Beef Packing Co. in Dodge City, Kansas
-- Origin given as a product of Uruguay and/or the U.S.
+- Origin described as a product of Uruguay and/or the U.S. (the blogger's reading of the label)
 - No farms named
 
-That label predates the 2026 rule that tightened "Product of USA" wording, so the current package may read differently. Prices also vary: the 2024 post listed $4.99 per pound for the 85/15, while Chowhound in May 2026 said about $6.59, depending on location, and noted the product is often out of stock.
+That label predates the 2026 rule that tightened "Product of USA" wording, so the current package may read differently. Prices also vary: the 2024 post listed $4.99 per pound for the 85/15 and $6.19 for the 93/7, while Chowhound in May 2026 said about $6.59 and about $8, depending on location, and noted the product is often out of stock.
 
 The Cornucopia Institute, which scores organic beef brands on how they raise cattle, gave Simply Nature 0 of 1,100 points in its 2022 scorecard, mainly because the brand did not take part in the survey and little information was available. A low score here reflects missing information, not a finding about the cattle.
 
-Aldi's separate **Never Any!** line is about antibiotics, added hormones and animal by-products in feed. It makes no grass-fed claim on Aldi's page, so do not read it as one.
-
-What to check at Aldi: the origin line on the Simply Nature package, and the wording on the Grass Fed steaks, which the store page does not describe.
+What to check at Aldi: the origin line on the Simply Nature package, and the exact wording on any grass-fed steaks, which we could not read online.
 
 ## How to read a grass-fed label in any store
 

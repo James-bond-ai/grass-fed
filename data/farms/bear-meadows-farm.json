@@ -19,7 +19,8 @@
     "raw milk",
     "cheese",
     "eggs",
-    "ground beef"
+    "ground beef",
+    "maple syrup"
   ],
   "feeding_claim": {
     "category": "grass-fed",
@@ -52,7 +53,7 @@
   "ordering_url": "",
   "data_source": "certifier",
   "source_url": "https://agreenerworld.org/agw-listings/united-states/pennsylvania/boalsburg/dairy-1/bear-meadows-farm/",
-  "last_verified_at": "2026-12-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
   "listing_status": "published"
 }

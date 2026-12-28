@@ -24,7 +24,7 @@
   ],
   "feeding_claim": {
     "category": "grass-fed",
-    "verbatim": "100% Grass-fed Beef, pasture raised chicken and eggs with no hormones or antibiotics produced using regenerative farming.",
+    "verbatim": "100% Grass-fed Beef, pasture raised chicken and eggs with no hormones or antibiotics produced using regenerative farming",
     "source_url": "https://millingrittermeat.com/"
   },
   "certifications": [],
@@ -34,9 +34,11 @@
     "local-delivery"
   ],
   "farmers_markets": [],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
-    "local_areas": [],
+    "local_areas": [
+      "Southern Maryland area"
+    ],
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [],
@@ -49,5 +51,5 @@
   "last_verified_at": "2026-12-27",
   "verification_method": "auto",
   "listing_status": "published",
-  "notes": "Verifier 2026-12-27: site offers delivery to your home or a preferred pickup location but names no area; farm visits Monday to Saturday by appointment. Square store not readable."
+  "notes": "Verifier 2026-12-27: site offers delivery to your home or a preferred pickup location but names no area; farm visits Monday to Saturday by appointment. Square store not readable. Compliance 2026-12-28: homepage says \"Sign up for notifications of available shares\", so bulk_shares set true (no share currently listed); homepage meta says \"Offering grassfed beef and free range eggs to the Southern Maryland area.\""
 }

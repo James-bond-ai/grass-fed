@@ -55,7 +55,13 @@
   "ordering_url": "https://www.squaremileranch.com/main-shop",
   "data_source": "web-search",
   "source_url": "https://www.squaremileranch.com/main-shop/grass-fed-finished-beef",
-  "last_verified_at": "2026-10-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "manual",
-  "listing_status": "published"
+  "listing_status": "published",
+  "availability": {
+    "status": "available",
+    "note": "Beef, pork and chicken shares are available; Grass Fed and Finished Lamb, Pasture Raised Pekin Duck and The Farmers Feast & Whole Harvest Share show sold out",
+    "checked_on": "2026-12-28",
+    "source_url": "https://www.squaremileranch.com/main-shop"
+  }
 }
