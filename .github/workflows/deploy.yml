@@ -37,15 +37,11 @@ jobs:
         # Fails only on errors (missing title, description or canonical, broken
         # internal links, a noindex page in the sitemap). Warnings are printed.
         run: node scripts/audit/seo.mjs dist
-      - name: Keep the built site for review
-        # Pull requests only: download it from the run page to see the pages
-        # before merging. Nothing is published.
+      - name: Show the pages under test
+        # Pull requests only: prints their title, description and text to the
+        # log, so the wording can be read before merging.
         if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
-        with:
-          name: preview
-          path: dist
-          retention-days: 3
+        run: node scripts/audit/show.mjs dist /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
