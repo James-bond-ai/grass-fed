@@ -102,8 +102,6 @@ async function main() {
   }
   fs.writeFileSync(FILE, render({ site, generated: iso(new Date()), ...data }));
   fs.writeFileSync(TESTS_FILE, renderTests({ tests: TESTS, rows: data.pageDayRows, throughDate: data.throughDate, generated: iso(new Date()) }));
-  for (const r of data.pageRows) console.log(`PAGE\t${r.keys[0]}\t${r.clicks}\t${r.impressions}\t${r.position.toFixed(1)}`);
-  for (const r of data.queryRows) console.log(`QUERY\t${r.keys[0]}\t${r.clicks}\t${r.impressions}\t${r.position.toFixed(1)}`);
   const clicks = data.dateRows.reduce((n, r) => n + r.clicks, 0);
   const impressions = data.dateRows.reduce((n, r) => n + r.impressions, 0);
   console.log(`Updated ${FILE}: ${data.dateRows.length} days through ${data.throughDate}, ${clicks} clicks, ${impressions} impressions, ${data.queryRows.length} searches and ${data.pageRows.length} pages in the last 28 days.`);

@@ -19,11 +19,11 @@ export function half(slug, salt) {
   return (Math.imul(h, 2246822507) >>> 0) % 2;
 }
 
-const farmSlug = (path) => path.match(/^\/farm\/([^/]+)\/$/)?.[1] ?? null;
-const bulkState = (path) => path.match(/^\/bulk-beef\/([^/]+)\/$/)?.[1] ?? null;
+const farmSlug = (path) => path.match(/^\/farm\/([^/]+)\/?$/)?.[1] ?? null;
+const bulkState = (path) => path.match(/^\/bulk-beef\/([^/]+)\/?$/)?.[1] ?? null;
 
 // ---- T1: farm pages people find by name ------------------------------------
-export const FARM_PAGE_SALT = 't1';
+export const FARM_PAGE_SALT = 't1-57';
 // Many farms across the country share these two names, so most people searching
 // them want a different farm. They get the new page but are counted apart,
 // because they bring many impressions that no title could turn into clicks.
