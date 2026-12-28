@@ -1,4 +1,4 @@
-// Weekly count of clicks from grassfed.food to each farm's own website, run by
+// Daily count of clicks from grassfed.food to each farm's own website, run by
 // .github/workflows/traffic.yml right after the traffic pull.
 //
 // Reads Google Analytics 4 outbound clicks (the "click" event that enhanced

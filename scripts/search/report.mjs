@@ -53,6 +53,18 @@ export function windows(dateRows, throughDate) {
   };
 }
 
+// Two windows of the same length side by side: the last days days of data
+// and the same number before them.
+export function lastDays(dateRows, throughDate, days = 7) {
+  const from = addDays(throughDate, 1 - days);
+  const prevFrom = addDays(throughDate, 1 - 2 * days);
+  const inRange = (a, b) => (dateRows ?? []).filter((r) => r.keys[0] >= a && r.keys[0] <= b);
+  return {
+    current: { from, to: throughDate, ...total(inRange(from, throughDate)) },
+    previous: { from: prevFrom, to: addDays(from, -1), ...total(inRange(prevFrom, addDays(from, -1))) },
+  };
+}
+
 // Queries just off page one, most seen first: the cheapest wins.
 export function nearMisses(queryRows, limit = TOP_N) {
   return (queryRows ?? [])
@@ -99,9 +111,16 @@ export function render({ site, throughDate, dateRows, queryRows, pageRows, gener
   const c = w.current;
   const p = w.previous;
   const months = byMonth(dateRows);
+  const wk = lastDays(dateRows, throughDate);
+  const byDate = new Map((dateRows ?? []).map((r) => [r.keys[0], r]));
+  const firstDay = [...byDate.keys()].sort()[0];
+  const days = Array.from({ length: 14 }, (_, i) => addDays(throughDate, -i)).filter((d) => firstDay && d >= firstDay);
+  // A window that starts before Google's first day of data isn't a full week,
+  // so its totals can't be compared with a later one.
+  const partial = firstDay && firstDay > wk.previous.from;
   return `# Search watch
 
-Written by the weekly "Search data from Google Search Console" job (\`.github/workflows/search.yml\`). The job rewrites this whole file each run, so don't edit it by hand. Monitor reads it for the Monday report; Writer and Builder read the near misses to pick what to improve.
+Written by the daily "Search data from Google Search Console" job (\`.github/workflows/search.yml\`). The job rewrites this whole file each run, so don't edit it by hand. Monitor reads it for the Monday report; Writer and Builder read the near misses to pick what to improve.
 
 Property: \`${site}\`. Data through ${short(throughDate)}, ${throughDate.slice(0, 4)} (Search Console runs about three days behind). Generated ${generated}.
 
@@ -115,6 +134,19 @@ Clicks are visits from Google Search. Impressions are times a grassfed.food page
 | Impressions | ${fmt(c.impressions)} | ${fmt(p.impressions)} | ${change(c.impressions, p.impressions)} |
 | CTR | ${pct(c.clicks, c.impressions)} | ${pct(p.clicks, p.impressions)} | |
 | Avg position | ${pos(c.posSum, c.impressions)} | ${pos(p.posSum, p.impressions)} | |
+
+## Last 7 days
+
+| Measure | ${short(wk.current.from)} to ${short(wk.current.to)} | ${short(wk.previous.from)} to ${short(wk.previous.to)} | Change |
+|---|---|---|---|
+| Clicks | ${fmt(wk.current.clicks)} | ${fmt(wk.previous.clicks)} | ${partial ? 'not comparable' : change(wk.current.clicks, wk.previous.clicks)} |
+| Impressions | ${fmt(wk.current.impressions)} | ${fmt(wk.previous.impressions)} | ${partial ? 'not comparable' : change(wk.current.impressions, wk.previous.impressions)} |
+| CTR | ${pct(wk.current.clicks, wk.current.impressions)} | ${pct(wk.previous.clicks, wk.previous.impressions)} | |
+| Avg position | ${pos(wk.current.posSum, wk.current.impressions)} | ${pos(wk.previous.posSum, wk.previous.impressions)} | |
+${partial ? `\nGoogle's data for this property starts ${short(firstDay)}, so these two weeks can't be compared yet.\n` : ''}
+## By day, last 14 days
+
+${days.length ? ['| Day | Clicks | Impressions | CTR | Avg position |', '|---|---|---|---|---|', ...days.map((d) => { const t = total(byDate.has(d) ? [byDate.get(d)] : []); return `| ${short(d)} | ${fmt(t.clicks)} | ${fmt(t.impressions)} | ${pct(t.clicks, t.impressions)} | ${pos(t.posSum, t.impressions)} |`; })].join('\n') : '_None yet._'}
 
 ## By month
 

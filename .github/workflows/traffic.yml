@@ -1,8 +1,9 @@
 name: Traffic from Google Analytics
 
-# Weekly, early Sunday Pacific time, so the Monday Monitor report reads fresh
-# figures. Writes monthly sessions, pageviews and the US/UK/CA/AU/NZ share to
-# ops/traffic.md. Needs the GA4_CREDENTIALS repository secret (a read-only
+# Daily, about 4:41 am Pacific (5:41 am in summer), so the daily update and the
+# Monday Monitor report read fresh figures. Writes monthly sessions, pageviews
+# and the US/UK/CA/AU/NZ share to ops/traffic.md, plus the last 7 days against
+# the 7 before, the last 14 days one by one, and where visits came from. Needs the GA4_CREDENTIALS repository secret (a read-only
 # service account key) and the GA4_PROPERTY_ID repository variable (numeric
 # property ID); without them the job logs why and changes nothing.
 #
@@ -13,7 +14,7 @@ name: Traffic from Google Analytics
 # property as a check and prints what it would write, but commits nothing.
 on:
   schedule:
-    - cron: '41 13 * * 0'
+    - cron: '41 12 * * *'
   workflow_dispatch:
   pull_request:
     paths:
@@ -44,7 +45,7 @@ jobs:
           GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
       - name: Show what would change
         if: github.event_name == 'pull_request'
-        run: git diff --stat; cat ops/farm-clicks.md
+        run: git diff --stat; cat ops/traffic.md ops/farm-clicks.md
       - name: Commit
         if: github.event_name != 'pull_request'
         run: |

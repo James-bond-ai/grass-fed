@@ -1,9 +1,11 @@
-// Weekly Google Analytics 4 traffic pull, run by .github/workflows/traffic.yml.
+// Daily Google Analytics 4 traffic pull, run by .github/workflows/traffic.yml.
 //
 // Reads monthly sessions, pageviews and the share of sessions from the US, UK,
 // Canada, Australia and New Zealand for the last 13 months, and writes them to
 // the table in ops/traffic.md, which the Monitor agent reads for the
-// Mediavine and Raptive check.
+// Mediavine and Raptive check. Below the table it writes the last 7 days
+// against the 7 before, the last 14 days one by one, and the channels visits
+// came from, which the daily update reads.
 //
 // Needs two things set on the repository:
 //   GA4_CREDENTIALS  secret: the JSON key of a read-only Google Cloud service
@@ -14,7 +16,7 @@
 // Uses only Node's built-in fetch and crypto, so there is nothing to install.
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import { summarize, mergeTable } from './table.mjs';
+import { summarize, mergeTable, daily, recentSection, mergeRecent } from './table.mjs';
 
 const FILE = 'ops/traffic.md';
 const SCOPE = 'https://www.googleapis.com/auth/analytics.readonly';
@@ -65,11 +67,21 @@ export async function pull({ key, property, today = new Date(), fetchImpl = fetc
   const from = new Date(Date.UTC(through.getUTCFullYear(), through.getUTCMonth() - 12, 1));
   const dateRanges = [{ startDate: iso(from), endDate: iso(through) }];
   const token = await accessToken(key, fetchImpl);
-  const [totals, byCountry] = await Promise.all([
+  const recentRanges = [{ startDate: iso(new Date(through.getTime() - 27 * 86400000)), endDate: iso(through) }];
+  const perDay = (dimension, metrics) => runReport(property, token, {
+    dateRanges: recentRanges,
+    dimensions: [{ name: 'date' }, ...(dimension ? [{ name: dimension }] : [])],
+    metrics: metrics.map((name) => ({ name })),
+    limit: 10000,
+  }, fetchImpl);
+  const [totals, byCountry, dayTotals, dayCountries, dayChannels] = await Promise.all([
     runReport(property, token, { dateRanges, dimensions: [{ name: 'yearMonth' }], metrics: [{ name: 'sessions' }, { name: 'screenPageViews' }], limit: 100 }, fetchImpl),
     runReport(property, token, { dateRanges, dimensions: [{ name: 'yearMonth' }, { name: 'countryId' }], metrics: [{ name: 'sessions' }], limit: 10000 }, fetchImpl),
+    perDay(null, ['sessions', 'screenPageViews']),
+    perDay('countryId', ['sessions']),
+    perDay('sessionDefaultChannelGroup', ['sessions']),
   ]);
-  return { summaries: summarize(totals, byCountry), throughDate: iso(through) };
+  return { summaries: summarize(totals, byCountry), days: daily(dayTotals, dayCountries, dayChannels), throughDate: iso(through) };
 }
 
 async function main() {
@@ -91,13 +103,13 @@ async function main() {
   }
   if (!key.client_email || !key.private_key) throw new Error('GA4_CREDENTIALS is missing client_email or private_key.');
 
-  const { summaries, throughDate } = await pull({ key, property });
+  const { summaries, days, throughDate } = await pull({ key, property });
   if (!summaries.length) {
     console.log(`GA4 returned no traffic for property ${property} in the last 13 months; ${FILE} left as is.`);
     return;
   }
   const before = fs.readFileSync(FILE, 'utf8');
-  const after = mergeTable(before, summaries, throughDate);
+  const after = mergeRecent(mergeTable(before, summaries, throughDate), recentSection(days, throughDate));
   for (const s of summaries) console.log(`${s.month}: ${s.sessions} sessions, ${s.pageviews} pageviews, ${s.target} sessions from US/UK/CA/AU/NZ`);
   if (after === before) {
     console.log(`${FILE} is already up to date.`);

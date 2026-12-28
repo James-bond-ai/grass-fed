@@ -1,6 +1,6 @@
 # Traffic watch
 
-The site runs no ads until traffic qualifies for a premium ad network. Monitor records traffic here weekly and flags in its report when a threshold is crossed. Harry applies; agents never apply to ad networks or change `src/data/site.mjs`.
+The site runs no ads until traffic qualifies for a premium ad network. The GA4 job records traffic here daily, and Monitor flags in its report when a threshold is crossed. Harry applies; agents never apply to ad networks or change `src/data/site.mjs`.
 
 ## Thresholds (as researched October 26, 2026; recheck before applying)
 
@@ -14,7 +14,7 @@ Both Mediavine and Raptive require Google Analytics and a privacy policy.
 
 ## Data source
 
-Google Analytics 4, read by the weekly "Traffic from Google Analytics" job (`.github/workflows/traffic.yml`, early Sunday Pacific time) through a read-only service account. It rewrites its own rows (Entered by "GA4 job") for the last 13 months each run. The current month is partial and labelled with the last day it covers. Share is the percentage of sessions from the US, UK, Canada, Australia and New Zealand. A row Harry enters by hand is never changed, and the job skips any month that already has one. If the table is empty, the job's GA4_CREDENTIALS secret or GA4_PROPERTY_ID variable is not set yet, or the last run failed.
+Google Analytics 4, read by the daily "Traffic from Google Analytics" job (`.github/workflows/traffic.yml`, about 4:41 am Pacific) through a read-only service account. It rewrites its own rows (Entered by "GA4 job") for the last 13 months each run. The current month is partial and labelled with the last day it covers. Share is the percentage of sessions from the US, UK, Canada, Australia and New Zealand. A row Harry enters by hand is never changed, and the job skips any month that already has one. If the table is empty, the job's GA4_CREDENTIALS secret or GA4_PROPERTY_ID variable is not set yet, or the last run failed.
 
 | Month | Sessions | Pageviews | Share from US/UK/CA/AU/NZ | Entered by |
 |---|---|---|---|---|
