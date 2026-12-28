@@ -18,6 +18,7 @@ on:
   pull_request:
     paths:
       - 'scripts/search/**'
+      - 'src/data/tests.mjs'
       - '.github/workflows/search.yml'
 
 permissions:
@@ -30,19 +31,19 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node --test scripts/search/gsc.test.mjs
+      - run: node --test scripts/search/gsc.test.mjs scripts/search/tests-report.test.mjs
       - run: node scripts/search/gsc.mjs
         env:
           GA4_CREDENTIALS: ${{ secrets.GA4_CREDENTIALS }}
           GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
       - name: Show what would change
         if: github.event_name == 'pull_request'
-        run: git diff --stat; cat ops/search.md
+        run: git diff --stat; cat ops/search.md ops/traffic-tests-results.md
       - name: Commit
         if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ops/search.md
+          git add ops/search.md ops/traffic-tests-results.md
           git diff --cached --quiet || git commit -m "Search data from Google Search Console $(date -u +%F)"
           git pull --rebase origin main && git push origin HEAD:main

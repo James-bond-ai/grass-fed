@@ -1,0 +1,108 @@
+# Traffic tests
+
+Every change made to win visits is logged here as a test: what changed, on which pages, where things stood before, what counts as success and the day to decide. The goal is Harry's, December 28, 2026: maximize traffic, and keep testing strategies.
+
+- **Live results:** `ops/traffic-tests-results.md`, rewritten every morning by the Search Console job.
+- **Which page is in which group:** `src/data/tests.mjs`. The site and the results read the same file.
+- **Who decides:** Monitor proposes a decision in its Monday report. Harry approves anything that changes the site.
+
+Harry's limit: no contact with farms, and no suggestion of it, until traffic is much higher.
+
+## Where things stood on December 28, 2026
+
+| Measure | Figure | Source |
+|---|---|---|
+| Visits, last 7 days (Dec 21 to 27) | 102, against 81 the week before | Google Analytics |
+| Visits from search engines, same 7 days | 36, against 18 | Google Analytics |
+| Visits from AI assistants, last 28 days | 46 | Google Analytics |
+| Google clicks, Dec 22 to 25 | 13 | Search Console |
+| Google impressions, Dec 22 to 25 | 979, about 245 a day | Search Console |
+| Pages Google showed at least once | 212 of about 970 | Search Console |
+| Average position | 16.0 | Search Console |
+
+Google's records for the site start on December 22, 2026, so every "before" figure below rests on four days. Treat them as a rough starting point.
+
+## How to judge a test
+
+- **Never before its decision date,** and never on fewer than 21 days of data.
+- **Click rate:** each group needs about 25 clicks, and the gap has to be bigger than luck would explain (1.64 standard errors). The results file works this out.
+- **Position:** each group needs at least 100 impressions.
+- **Not enough data on the day:** extend once by four weeks. If it still can't be judged, say so and decide on usefulness to readers, not on the numbers.
+- **One change per page at a time.** Don't edit the title, description or opening of a page in a running test. Fixing a factual error is always allowed; note it under the test.
+- **Won:** roll the change out to the comparison pages and log it as its own row. **Lost:** put the old version back.
+
+## Running
+
+### T1: Farm pages that say what the farm sells
+
+| | |
+|---|---|
+| Pages | Half of the farm pages, picked by a fixed rule from each page's address. The other half keep the old version. |
+| Change | The title adds what the farm sells ("Bartl Farms, Robertsdale, AL: beef and bulk shares"). The description leads with products and how to buy. A short opening paragraph and an "Is this farm grass-fed?" heading answer the common questions first. |
+| Why | Farm pages bring about two thirds of Google impressions and already sit near the bottom of page one, but few people click. |
+| Before (Dec 22 to 25) | New version: 85 pages shown, 255 impressions, 3 clicks, position 9.5. Old version: 85 pages shown, 268 impressions, 4 clicks, position 9.4. |
+| Success | The new version's click rate is higher by more than luck would explain. |
+| Decide | Monday, February 1, 2027 |
+
+**What this can and can't show.** At today's volume each half would get about 2,100 impressions and 25 to 30 clicks by the decision date. That is enough to spot a click rate about one and a half times higher, and too little to spot a small gain.
+
+**Counted apart:** Freedom Farm SC and Hidden Creek Farm. Many unrelated farms share those names, so most of their 101 impressions come from people looking for a different farm, and no title can win those. They have the new version but stay out of both groups. Farms in the "Sourced from other farms" category are not in the test.
+
+### T2: Posted share prices on the Florida and Texas bulk beef pages
+
+| | |
+|---|---|
+| Pages | `/bulk-beef/florida/` and `/bulk-beef/texas/`. The other states' bulk beef pages are the comparison. |
+| Change | A table of the quarter, half and whole cow prices each farm posts on its own site, with weight, deposit and pickup, each linked to its source. The title and opening use the words people search ("half cow for sale"). Notes on how shares work in each state. |
+| Why | On December 28, two pages that came up for these searches led with prices: one titled "Half a Cow in Florida: $1,885-3,435", and one listing 26 Texas farms' half cow prices. Ours had none. |
+| Before (Dec 22 to 25) | Florida: 10 impressions, position 55.5. Texas: 12 impressions, position 41.1. No clicks. Other states together: 13 impressions, 2 clicks, position 20.0. |
+| Success | Each page averages position 30 or better on at least 100 impressions, or the two together bring 5 clicks in 28 days, while the other states don't rise by as much. |
+| Decide | Monday, February 8, 2027 |
+
+**What this can and can't show.** Ten or twelve impressions is too small a base to trust, so judge the "after" figures against the goal more than against "before". Title, table and notes changed together, so the test shows whether the whole package works, not which part did. Texas also has its own guide; Florida doesn't.
+
+**Upkeep:** the Verifier rechecks prices older than 45 days. Prices older than 90 days leave the page by themselves, and with fewer than five fresh prices the page goes back to its old form.
+
+### T3: Guide order
+
+| | |
+|---|---|
+| Pages | Guides published from December 28, 2026, in the order set in `ops/editorial-queue.md`. |
+| Change | Guides are now picked by evidence from Search Console first. See "Why the guide order changed" below. |
+| Before (Dec 22 to 25) | Five label and rules guides: 157 impressions, positions 10 to 43. Five state bulk beef guides: 3 impressions between them. |
+| Success | A new guide reaches 50 impressions within 28 days of publishing. |
+| Decide | First Monday at least 35 days after each guide goes live. |
+
+Guides published at different times can't be compared fairly on totals, so count each one's first 28 days.
+
+## Next, in order of expected gain
+
+1. **A raw milk answer for each state (T4).** The raw milk guide is the page Google shows most: 67 impressions in four days, at position 43. At least 9 of the searches name one state ("is raw milk legal in Ohio"), and one 50-state page can't answer them well. Build one page per state that says what the law allows, cites the state's own source, and lists farms there that sell raw milk. Start with states people already search for (Ohio, Wisconsin, Colorado, Connecticut, Illinois, North Carolina, Oregon, California), and publish a state only when its own law or agency page has been read. Risk: this is legal information that changes, so each page needs a checked date and a recheck rule.
+2. **Tell Bing the same day a page changes (T5).** On December 22 to 25, Google Analytics counted 18 visits from search engines and Google counted 13 clicks, so roughly a quarter may come from Bing, DuckDuckGo and others. AI assistants sent 46 visits in 28 days. IndexNow is a free notice that Bing and several other engines accept: a key file on the site, and a list of changed page addresses sent after each deploy. No account is needed. Measure search visits other than Google's before and after.
+3. **Prices for more states, and one national price page (T6), if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A page of typical half cow prices by state, built from farms' own posted prices, is also the kind of figure that reporters and AI answers cite, so it can earn links without contacting anyone.
+
+Not recommended now: head terms such as "grass-fed", "grass fed vs grass finished" and "how to cook grass fed steak". The site sits at position 67 and 71 for the first two, and large publishers and national meat brands fill the third.
+
+## Why the guide order changed
+
+Search data (Dec 22 to 25) argues against moving every buying guide ahead of every label guide. Narrow label questions already sit near page one: "Product of USA" 32 impressions at 11.4, "Natural and no added hormones" 23 at 11.7, "Certifications compared" 19 at 10.2. Four of the five state bulk beef guides had no impressions; Pennsylvania had 3 at 9.0. Two of those five were published on December 28, so they have had no chance yet.
+
+| New order | Guide | Reason |
+|---|---|---|
+| 1 | Bone broth and collagen labels (new) | The best near miss on record: one question seen 5 times at 11.4, plus a collagen question at 9.0, and no guide answers either. |
+| 2 | What half a cow costs (new) | Searches for "how much is a side of beef", "how much is a cow in Florida" and "NC grass fed beef prices" find the site at 59 to 96. Rivals answer them with prices, and the site now holds prices from 21 farms. |
+| 3 | Georgia bulk beef | 14 bulk beef farms, the most of any state without a guide apart from Nebraska and Mississippi, which tie. Only one state guide until T2 shows whether prices on the state page work better. |
+| 4 | Organic vs grass-fed milk | A narrow label question, the kind that already ranks. |
+| 5 | USDA grades and grass-fed beef | Same. |
+| 6 | USDA Process Verified | Same, with less sign of demand. |
+| 7 | New York bulk beef | Moved down: only 3 New York farms in the directory sell bulk beef, and the state page is hidden from Google for being too thin. |
+| 8 | How to cook grass-fed beef | Moved down: high interest, but strong sites hold the results, and the site can't say it cooked anything. |
+| 9, 10 | Goat and sheep milk; ghee labels | No search evidence yet. |
+
+## Finished
+
+None yet.
+
+## Log
+
+- 2026-12-28: log opened; T1, T2 and T3 set up. If a test's pull request merges after December 28, set its `start` in `src/data/tests.mjs` to the day after it goes live.

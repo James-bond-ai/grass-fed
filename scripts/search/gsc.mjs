@@ -4,6 +4,10 @@
 // by day, plus the top pages and searches of the last 28 days, and rewrites
 // ops/search.md, which the daily update and the Monday Monitor report read.
 //
+// The same run adds up each group of pages in src/data/tests.mjs and rewrites
+// ops/traffic-tests-results.md, the scoreboard for the tests in
+// ops/traffic-tests.md.
+//
 // Needs two things set on the repository:
 //   GA4_CREDENTIALS  secret: the same read-only service account key the GA4
 //                    job uses. Its email must be added as a user (Restricted
@@ -19,8 +23,11 @@
 import fs from 'node:fs';
 import { accessToken } from '../traffic/ga4.mjs';
 import { render, iso, addDays } from './report.mjs';
+import { renderTests } from './tests-report.mjs';
+import { TESTS } from '../../src/data/tests.mjs';
 
 const FILE = 'ops/search.md';
+const TESTS_FILE = 'ops/traffic-tests-results.md';
 const SCOPE = 'https://www.googleapis.com/auth/webmasters.readonly';
 const LAG_DAYS = 3;
 
@@ -45,18 +52,30 @@ async function query(site, token, request, fetchImpl) {
   return body.rows ?? [];
 }
 
+// Google returns at most 25,000 rows a call, so ask again until one comes back short.
+const PAGE_SIZE = 25000;
+async function everyRow(site, token, request, fetchImpl) {
+  const rows = [];
+  for (;;) {
+    const page = await query(site, token, { ...request, rowLimit: PAGE_SIZE, startRow: rows.length }, fetchImpl);
+    rows.push(...page);
+    if (page.length < PAGE_SIZE) return rows;
+  }
+}
+
 export async function pull({ key, site, today = new Date(), fetchImpl = fetch }) {
   const through = iso(new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() - LAG_DAYS)));
   const [y, m] = through.split('-').map(Number);
   const from = iso(new Date(Date.UTC(y, m - 16, 1))); // Search Console keeps 16 months
   const recent = { startDate: addDays(through, -27), endDate: through };
   const token = await accessToken(key, fetchImpl, SCOPE);
-  const [dateRows, queryRows, pageRows] = await Promise.all([
+  const [dateRows, queryRows, pageRows, pageDayRows] = await Promise.all([
     query(site, token, { startDate: from, endDate: through, dimensions: ['date'], rowLimit: 1000 }, fetchImpl),
     query(site, token, { ...recent, dimensions: ['query'], rowLimit: 1000 }, fetchImpl),
     query(site, token, { ...recent, dimensions: ['page'], rowLimit: 1000 }, fetchImpl),
+    everyRow(site, token, { startDate: from, endDate: through, dimensions: ['date', 'page'] }, fetchImpl),
   ]);
-  return { throughDate: through, dateRows, queryRows, pageRows };
+  return { throughDate: through, dateRows, queryRows, pageRows, pageDayRows };
 }
 
 async function main() {
@@ -82,6 +101,7 @@ async function main() {
     return;
   }
   fs.writeFileSync(FILE, render({ site, generated: iso(new Date()), ...data }));
+  fs.writeFileSync(TESTS_FILE, renderTests({ tests: TESTS, rows: data.pageDayRows, throughDate: data.throughDate, generated: iso(new Date()) }));
   const clicks = data.dateRows.reduce((n, r) => n + r.clicks, 0);
   const impressions = data.dateRows.reduce((n, r) => n + r.impressions, 0);
   console.log(`Updated ${FILE}: ${data.dateRows.length} days through ${data.throughDate}, ${clicks} clicks, ${impressions} impressions, ${data.queryRows.length} searches and ${data.pageRows.length} pages in the last 28 days.`);
