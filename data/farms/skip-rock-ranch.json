@@ -45,10 +45,5 @@
   "last_verified_at": "2026-10-27",
   "verification_method": "manual",
   "listing_status": "published",
-  "availability": {
-    "status": "sold-out",
-    "note": "Reservations for October 2026 steers are closed; grass-fed ground beef is still for sale. Email the ranch to check availability before placing a deposit.",
-    "checked_on": "2026-10-27",
-    "source_url": "https://skiprockranch.com/"
-  }
+  "notes": "2026-12-28: sold-out note removed. The meat market page takes reservations for spring 2027 steers, and the home page said a quarter and a half steer were left for December as of December 10. The share prices sit under a \"2022 Price List\" heading."
 }

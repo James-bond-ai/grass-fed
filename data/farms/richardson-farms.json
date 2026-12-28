@@ -41,7 +41,7 @@
     "Barton Creek Farmers Market",
     "Wolf Ranch Farmers Market"
   ],
-  "bulk_shares": true,
+  "bulk_shares": false,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
@@ -61,5 +61,6 @@
   "source_url": "https://www.richardsonfarms.com/",
   "last_verified_at": "2026-10-27",
   "verification_method": "manual",
-  "listing_status": "published"
+  "listing_status": "published",
+  "notes": "2026-12-28: bulk_shares set to false. Home, order form, animals and about pages offer beef by the cut only and name no quarter, half or whole beef; the site does sell whole roaster pigs. Recheck for beef shares at the next visit."
 }

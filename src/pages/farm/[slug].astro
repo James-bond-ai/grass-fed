@@ -8,6 +8,8 @@ import { SOURCED_PATH, SOURCED_NAME, sourceType, sourcedSpecies, ownSpecies } fr
 import { fmtDate } from '../../data/format.mjs';
 import { getCollection } from 'astro:content';
 import Icon from '../../components/Icon.astro';
+import { pricedFarms } from '../../data/bulk-prices.mjs';
+import { sellsBulkBeef } from '../../data/bulk.mjs';
 import FeedingLabel from '../../components/FeedingLabel.astro';
 import GoogleRating from '../../components/GoogleRating.astro';
 import { BROWSE } from '../../data/browse.mjs';
@@ -30,6 +32,8 @@ const nearby = all
   .sort((a, b) => a.d - b.d)
   .slice(0, 5)
   .map(({ f }) => f);
+// Where this farm's state page compares posted share prices (test T2).
+const priced = sellsBulkBeef(farm) && pricedFarms(st.slug, all.filter((f) => f.state === farm.state && sellsBulkBeef(f)));
 const KEYPAD: Record<string, string> = { A:'2',B:'2',C:'2',D:'3',E:'3',F:'3',G:'4',H:'4',I:'4',J:'5',K:'5',L:'5',M:'6',N:'6',O:'6',P:'7',Q:'7',R:'7',S:'7',T:'8',U:'8',V:'8',W:'9',X:'9',Y:'9',Z:'9' };
 const telDigits = (p: string) => p.toUpperCase().replace(/[A-Z]/g, (c) => KEYPAD[c]).replace(/[^\d+]/g, '');
 const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
@@ -158,7 +162,7 @@ const description = src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells $
       {farm.products?.length > 0 && <><dt>Products</dt><dd>{farm.products.join(', ')}</dd></>}
       {farm.resold_note && <><dt>{src ? 'Also resells' : 'From other farms'}</dt><dd>{farm.resold_note}</dd></>}
       {farm.dairy_products?.length > 0 && <><dt>Dairy</dt><dd>{farm.dairy_products.map((d) => DAIRY_PRODUCTS[d] ?? d).join(', ')}{farm.dairy_products.includes('raw-milk') && <> (raw milk is legal to sell only in some states{rawGuide ? <>; <a href="/guides/raw-milk-laws-by-state/">see the rules</a></> : ''})</>}</dd></>}
-      <dt>Bulk shares</dt><dd>{farm.bulk_shares ? 'Sells quarter, half or whole animals' : 'Not offered or not stated'}</dd>
+      <dt>Bulk shares</dt><dd>{farm.bulk_shares ? 'Sells quarter, half or whole animals' : 'Not offered or not stated'}{priced && <>. <a href={`/bulk-beef/${st.slug}/#prices`}>Compare half cow prices in {st.name}</a></>}</dd>
       {farm.sales_channels?.length > 0 && <><dt>Ways to buy</dt><dd>{farm.sales_channels.map((c) => CHANNELS[c] ?? c).join(', ')}</dd></>}
       {farm.farmers_markets?.length > 0 && <><dt>Farmers markets</dt><dd>{farm.farmers_markets.join(', ')}</dd></>}
       <dt>Website</dt><dd><a href={farm.website} rel="nofollow">{host(farm.website)}</a></dd>
