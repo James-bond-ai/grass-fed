@@ -133,7 +133,7 @@ export function render({ ranked, totals, other, otherHosts = new Map(), months =
   const lines = [
     '# Clicks to farm websites',
     '',
-    'How many times visitors clicked through from grassfed.food to a farm\'s own website or ordering page. Rewritten every Sunday by the "Traffic from Google Analytics" job (`.github/workflows/traffic.yml`); edits here are overwritten.',
+    'How many times visitors clicked through from grassfed.food to a farm\'s own website or ordering page. Rewritten every morning by the "Traffic from Google Analytics" job (`.github/workflows/traffic.yml`); edits here are overwritten.',
     '',
     'A click is one press of a link that leaves grassfed.food for a farm\'s site, counted by Google Analytics\' outbound click tracking and matched to the farm by the link\'s address. It counts clicks, not people or sales: one visitor who clicks twice counts twice, and the site can\'t see what happens on the farm\'s site. Visitors who block Google Analytics are not counted.',
     '',

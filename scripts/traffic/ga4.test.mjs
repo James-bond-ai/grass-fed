@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
-import { summarize, mergeTable, monthKeyOf, monthLabel } from './table.mjs';
+import { summarize, mergeTable, monthKeyOf, monthLabel, daily, recentSection, mergeRecent, RECENT_START } from './table.mjs';
 import { pull } from './ga4.mjs';
 
 const row = (dims, mets) => ({ dimensionValues: dims.map((value) => ({ value })), metricValues: mets.map((value) => ({ value: String(value) })) });
@@ -58,6 +58,33 @@ test('mergeTable refuses a file without the table', () => {
   assert.throws(() => mergeTable('# nothing here\n', [], '2026-12-21'), /Could not find/);
 });
 
+test('recentSection compares two weeks and lists days and channels', () => {
+  const days = daily(
+    [row(['20261221'], [10, 15]), row(['20261215'], [5, 6]), row(['20261214'], [4, 8])],
+    [row(['20261221', 'US'], [6]), row(['20261221', 'DE'], [4])],
+    [row(['20261221', 'Organic Search'], [7]), row(['20261221', 'Direct'], [3]), row(['20261214', 'Direct'], [4])],
+  );
+  const out = recentSection(days, '2026-12-21');
+  assert.match(out, /\| Measure \| Dec 15 to Dec 21 \| Dec 8 to Dec 14 \| Change \|/);
+  assert.match(out, /\| Sessions \| 15 \| 4 \| \+275% \|/);
+  assert.match(out, /\| Sessions from search engines \(unpaid\) \| 7 \| 0 \| new \|/);
+  assert.match(out, /\| Dec 21 \| 10 \| 15 \| 7 \| 6 \|/);
+  assert.match(out, /\| Direct \| 3 \| 4 \| 7 \|/);
+  assert.equal((out.match(/^\| Dec \d+ \|/gm) || []).length, 14);
+  assert.doesNotMatch(out, /\u2014/);
+});
+
+test('mergeRecent adds the section once and then replaces it', () => {
+  const one = mergeRecent(DOC, recentSection(new Map(), '2026-12-20'));
+  const two = mergeRecent(one, recentSection(new Map(), '2026-12-21'));
+  assert.equal(two.split(RECENT_START).length, 2);
+  assert.match(two, /through Dec 21/);
+  assert.doesNotMatch(two, /through Dec 20/);
+  assert.ok(two.startsWith(DOC.trimEnd()));
+  // The monthly table still merges with the section below it.
+  assert.match(mergeTable(two, summarize(TOTALS, COUNTRY), '2026-12-21'), /GA4 job \|\n\n## After/);
+});
+
 test('pull signs a valid assertion and asks for the right reports', async () => {
   const { privateKey, publicKey } = crypto.generateKeyPairSync('rsa', { modulusLength: 2048 });
   const key = { client_email: 'reader@example.iam.gserviceaccount.com', private_key: privateKey.export({ type: 'pkcs8', format: 'pem' }) };
@@ -76,12 +103,16 @@ test('pull signs a valid assertion and asks for the right reports', async () => 
     assert.match(url, /properties\/123456789:runReport$/);
     const body = JSON.parse(opts.body);
     requests.push(body);
+    if (body.dimensions[0].name === 'date') return new Response(JSON.stringify({ rows: [] }));
     return new Response(JSON.stringify({ rows: body.dimensions.length === 1 ? TOTALS : COUNTRY }));
   };
   const { summaries, throughDate } = await pull({ key, property: '123456789', today: new Date('2026-12-22T15:00:00Z'), fetchImpl: fakeFetch });
   assert.equal(throughDate, '2026-12-21');
   assert.deepEqual(requests[0].dateRanges, [{ startDate: '2025-12-01', endDate: '2026-12-21' }]);
   assert.equal(summaries.length, 2);
+  const byDay = requests.filter((q) => q.dimensions[0].name === 'date');
+  assert.deepEqual(byDay.map((q) => q.dimensions[1]?.name ?? null), [null, 'countryId', 'sessionDefaultChannelGroup']);
+  assert.deepEqual(byDay[0].dateRanges, [{ startDate: '2026-11-24', endDate: '2026-12-21' }]);
 });
 
 test('pull explains a permission error', async () => {

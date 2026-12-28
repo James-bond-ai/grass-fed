@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
-import { byMonth, windows, nearMisses, render, pathOf } from './report.mjs';
+import { byMonth, windows, lastDays, nearMisses, render, pathOf } from './report.mjs';
 import { pull, checkSite } from './gsc.mjs';
 
 const r = (key, clicks, impressions, position) => ({ keys: [key], clicks, impressions, ctr: impressions ? clicks / impressions : 0, position });
@@ -35,13 +35,27 @@ test('windows splits the last 28 days from the 28 before', () => {
   assert.equal(w.previous.clicks, 28);
 });
 
+test('lastDays compares equal windows', () => {
+  const w = lastDays(DATES, '2026-12-19');
+  assert.deepEqual([w.current.from, w.current.to, w.previous.from, w.previous.to], ['2026-12-13', '2026-12-19', '2026-12-06', '2026-12-12']);
+  assert.deepEqual([w.current.clicks, w.previous.clicks], [21, 21]);
+});
+
+test('render says when the week before has no full data', () => {
+  const some = DATES.filter((d) => d.keys[0] >= '2026-12-16');
+  const out = render({ site: 'sc-domain:grassfed.food', throughDate: '2026-12-19', dateRows: some, queryRows: [], pageRows: [], generated: '2026-12-22' });
+  assert.match(out, /\| Clicks \| 12 \| 0 \| not comparable \|/);
+  assert.match(out, /starts Dec 16/);
+  assert.equal((out.split('## By day, last 14 days')[1].split('## By month')[0].match(/\| Dec \d+ \|/g) || []).length, 4);
+});
+
 test('nearMisses keeps positions 8 to 20, most seen first', () => {
   assert.deepEqual(nearMisses(QUERIES).map((q) => q.keys[0]), ['grass fed beef near me', 'raw milk | oregon']);
 });
 
 test('render writes every section and escapes table pipes', () => {
   const out = render({ site: 'sc-domain:grassfed.food', throughDate: '2026-12-19', dateRows: DATES, queryRows: QUERIES, pageRows: PAGES, generated: '2026-12-22' });
-  for (const h of ['## Last 28 days', '## By month', '## Top pages, last 28 days', '## Top searches, last 28 days', '## Near misses, last 28 days']) assert.ok(out.includes(h), h);
+  for (const h of ['## Last 28 days', '## Last 7 days', '## By day, last 14 days', '## By month', '## Top pages, last 28 days', '## Top searches, last 28 days', '## Near misses, last 28 days']) assert.ok(out.includes(h), h);
   assert.match(out, /\| Clicks \| 84 \| 28 \| \+200% \|/);
   assert.match(out, /\| 2026-12 \(through Dec 19\) \| 57 \| 380 \|/);
   assert.match(out, /\| \/states\/texas\/ \| 7 \| 200 \| 3\.5% \| 9\.0 \|/);

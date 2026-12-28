@@ -88,3 +88,113 @@ export function mergeTable(markdown, summaries, throughDate) {
   rows.sort((a, b) => a.key.localeCompare(b.key));
   return [...lines.slice(0, start + 2), ...rows.map((r) => r.line), ...lines.slice(end)].join('\n');
 }
+
+// ---- Recent days -----------------------------------------------------------
+// Month totals hide what happened this week, so the job also writes a section
+// between these two markers. Everything between them is the job's own.
+export const RECENT_START = '<!-- recent:start (written by the GA4 job, edits are overwritten) -->';
+export const RECENT_END = '<!-- recent:end -->';
+
+const addDays = (isoDate, n) => {
+  const d = new Date(`${isoDate}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+};
+const short = (isoDate) => `${SHORT[Number(isoDate.slice(5, 7)) - 1]} ${Number(isoDate.slice(8, 10))}`;
+// GA4 "date" is "20261221".
+const fromGaDate = (v) => `${v.slice(0, 4)}-${v.slice(4, 6)}-${v.slice(6, 8)}`;
+const change = (now, before) => {
+  if (before === 0) return now === 0 ? 'no change' : 'new';
+  const p = Math.round(((now - before) / before) * 100);
+  return `${p >= 0 ? '+' : ''}${p}%`;
+};
+export const SEARCH_CHANNEL = 'Organic Search'; // GA4's name for unpaid search visits
+
+// byDate: rows with dimension date and metrics sessions, screenPageViews.
+// byCountry: date, countryId and sessions. byChannel: date,
+// sessionDefaultChannelGroup and sessions.
+export function daily(byDate, byCountry, byChannel) {
+  const days = new Map();
+  const day = (v) => {
+    const d = fromGaDate(v);
+    if (!days.has(d)) days.set(d, { sessions: 0, pageviews: 0, target: 0, channels: new Map() });
+    return days.get(d);
+  };
+  for (const r of byDate ?? []) {
+    const d = day(r.dimensionValues[0].value);
+    d.sessions += num(r.metricValues[0].value);
+    d.pageviews += num(r.metricValues[1].value);
+  }
+  for (const r of byCountry ?? []) {
+    if (TARGET_COUNTRIES.includes(r.dimensionValues[1].value)) day(r.dimensionValues[0].value).target += num(r.metricValues[0].value);
+  }
+  for (const r of byChannel ?? []) {
+    const c = day(r.dimensionValues[0].value).channels;
+    const name = r.dimensionValues[1].value;
+    c.set(name, (c.get(name) ?? 0) + num(r.metricValues[0].value));
+  }
+  return days;
+}
+
+function sum(days, from, to) {
+  const t = { from, to, sessions: 0, pageviews: 0, target: 0, channels: new Map() };
+  for (let d = from; d <= to; d = addDays(d, 1)) {
+    const x = days.get(d);
+    if (!x) continue;
+    t.sessions += x.sessions;
+    t.pageviews += x.pageviews;
+    t.target += x.target;
+    for (const [k, v] of x.channels) t.channels.set(k, (t.channels.get(k) ?? 0) + v);
+  }
+  return t;
+}
+
+export function recentSection(days, throughDate) {
+  const now = sum(days, addDays(throughDate, -6), throughDate);
+  const before = sum(days, addDays(throughDate, -13), addDays(throughDate, -7));
+  const month = sum(days, addDays(throughDate, -27), throughDate);
+  const search = (t) => t.channels.get(SEARCH_CHANNEL) ?? 0;
+  const channels = [...month.channels].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const cell = (v) => String(v).replace(/\|/g, '\\|');
+  return [
+    RECENT_START,
+    '## Last 7 days',
+    '',
+    `Data through ${short(throughDate)}, ${throughDate.slice(0, 4)}. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.`,
+    '',
+    `| Measure | ${short(now.from)} to ${short(now.to)} | ${short(before.from)} to ${short(before.to)} | Change |`,
+    '|---|---|---|---|',
+    `| Sessions | ${fmt(now.sessions)} | ${fmt(before.sessions)} | ${change(now.sessions, before.sessions)} |`,
+    `| Pageviews | ${fmt(now.pageviews)} | ${fmt(before.pageviews)} | ${change(now.pageviews, before.pageviews)} |`,
+    `| Sessions from search engines (unpaid) | ${fmt(search(now))} | ${fmt(search(before))} | ${change(search(now), search(before))} |`,
+    `| Sessions from US/UK/CA/AU/NZ | ${fmt(now.target)} | ${fmt(before.target)} | ${change(now.target, before.target)} |`,
+    '',
+    '### By day, last 14 days',
+    '',
+    '| Day | Sessions | Pageviews | From search engines | From US/UK/CA/AU/NZ |',
+    '|---|---|---|---|---|',
+    ...Array.from({ length: 14 }, (_, i) => {
+      const d = addDays(throughDate, -i);
+      const t = sum(days, d, d);
+      return `| ${short(d)} | ${fmt(t.sessions)} | ${fmt(t.pageviews)} | ${fmt(search(t))} | ${fmt(t.target)} |`;
+    }),
+    '',
+    '### Where visits came from',
+    '',
+    "Google Analytics' own channel names. Direct means no source was recorded, which covers typed addresses, some apps and automated visits.",
+    '',
+    `| Channel | ${short(now.from)} to ${short(now.to)} | ${short(before.from)} to ${short(before.to)} | Last 28 days |`,
+    '|---|---|---|---|',
+    ...channels.map(([k, v]) => `| ${cell(k)} | ${fmt(now.channels.get(k) ?? 0)} | ${fmt(before.channels.get(k) ?? 0)} | ${fmt(v)} |`),
+    RECENT_END,
+  ].join('\n');
+}
+
+// Puts the section between its markers, or at the end of the file the first time.
+export function mergeRecent(markdown, section) {
+  const a = markdown.indexOf(RECENT_START);
+  const b = markdown.indexOf(RECENT_END);
+  if (a < 0 && b < 0) return `${markdown.replace(/\s+$/, '')}\n\n${section}\n`;
+  if (a < 0 || b < a) throw new Error('The recent-days markers in ops/traffic.md are damaged. Delete both and rerun the job.');
+  return markdown.slice(0, a) + section + markdown.slice(b + RECENT_END.length);
+}

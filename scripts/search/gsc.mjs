@@ -1,8 +1,8 @@
-// Weekly Google Search Console pull, run by .github/workflows/search.yml.
+// Daily Google Search Console pull, run by .github/workflows/search.yml.
 //
 // Reads clicks, impressions, CTR and average position for the last 16 months
 // by day, plus the top pages and searches of the last 28 days, and rewrites
-// ops/search.md, which the Monitor agent reads for the Monday report.
+// ops/search.md, which the daily update and the Monday Monitor report read.
 //
 // Needs two things set on the repository:
 //   GA4_CREDENTIALS  secret: the same read-only service account key the GA4
