@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadPublishedFarms } from './farms.mjs';
+import { loadPublishedFarms, loadSourcedFarms } from './farms.mjs';
 import { farmCoords, milesBetween } from './geo.mjs';
 import { STATE_BY_ABBR } from './states.mjs';
 
@@ -63,6 +63,16 @@ export function nearPages() {
     cache = choosePlaces(loadPlaces(), located);
   }
   return cache;
+}
+
+// Beef farms in the "Sourced from other farms" category within the radius, nearest
+// first. Listed apart on the city page and never counted towards MIN_FARMS.
+export function sourcedNear(page, radius = RADIUS_MILES) {
+  return loadSourcedFarms()
+    .filter(sellsBeef)
+    .map((farm) => { const c = farmCoords(farm); return { farm, miles: c ? milesBetween(page, c) : Infinity }; })
+    .filter((x) => x.miles <= radius)
+    .sort((a, b) => a.miles - b.miles);
 }
 
 // Pages for cities in a state, largest first.

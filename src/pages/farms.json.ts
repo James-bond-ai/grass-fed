@@ -1,5 +1,6 @@
-import { loadPublishedFarms } from '../data/farms.mjs';
-import { CERTIFICATIONS, CHANNELS, reach, feedingLabel, isOrganic, hasOrganicPasture } from '../data/states.mjs';
+import { loadListedFarms } from '../data/farms.mjs';
+import { CERTIFICATIONS, CHANNELS, reach, feedingLabel, isOrganic, hasOrganicPasture, isSourced } from '../data/states.mjs';
+import { sourceType } from '../data/sourced.mjs';
 
 // Certification labels exactly as a farm row shows them.
 function certLabels(f) {
@@ -7,7 +8,7 @@ function certLabels(f) {
   const out = [];
   if (isOrganic(f)) {
     const dairyOnly = !all.some((c) => c.program === 'usda-organic') && all.some((c) => c.program === 'usda-organic-dairy');
-    out.push(dairyOnly ? 'Organic dairy products' : 'USDA Organic');
+    out.push(dairyOnly ? 'Organic dairy products' : isSourced(f) ? 'USDA Organic (own animals)' : 'USDA Organic');
   }
   if (hasOrganicPasture(f)) out.push('Organic pasture');
   for (const c of all) if (CERTIFICATIONS[c.program] && !c.program.startsWith('usda-organic')) out.push(CERTIFICATIONS[c.program].short);
@@ -26,7 +27,7 @@ function localDelivery(f, r) {
 }
 
 export function GET() {
-  const farms = loadPublishedFarms().map((f) => {
+  const farms = loadListedFarms().map((f) => {
     const r = reach(f);
     const ch = f.sales_channels ?? [];
     const l = feedingLabel(f);
@@ -44,6 +45,8 @@ export function GET() {
       feed: { level: l.level, parts: l.parts.map((p) => ({ text: p.text, ok: p.ok })) },
       cert_labels: certLabels(f),
       ways,
+      // Set only for the "Sourced from other farms" category.
+      sourced: isSourced(f) ? { type: f.animal_source.type, label: sourceType(f).label, species: f.animal_source.species, summary: f.animal_source.summary } : null,
       ships: { nationwide: r.nationwide, states: [...r.shipsTo], regional: !r.nationwide && r.shipsTo.size === 0 && ch.includes('ships-regional') },
       local_delivery: delivery,
       availability: f.availability && f.availability.status !== 'available' ? f.availability.note ?? '' : '',

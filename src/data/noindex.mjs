@@ -1,7 +1,7 @@
 // Paths that must stay out of the sitemap and carry a noindex tag:
-// state, dairy, bulk beef and certification pages below the farm threshold.
+// state, dairy, bulk beef, certification and sourced pages below the farm threshold.
 import { STATES, INDEX_THRESHOLD, sellsDairy } from './states.mjs';
-import { loadPublishedFarms, farmsByState } from './farms.mjs';
+import { loadPublishedFarms, loadSourcedFarms, farmsByState } from './farms.mjs';
 import { topRated } from './ratings.mjs';
 import { loadBulkBeefFarms, bulkBeefStates } from './bulk.mjs';
 import { certPrograms, certIndexable } from './certs.mjs';
@@ -13,6 +13,7 @@ export function noindexPaths() {
   );
   paths.push('/shortlist/'); // a visitor's own saved farms, never indexed
   paths.push('/listed-badge/'); // for listed farms, not for searchers
+  if (loadSourcedFarms().length < INDEX_THRESHOLD) paths.push('/sourced/');
   const dairy = farmsByState(loadPublishedFarms().filter(sellsDairy));
   for (const s of STATES) {
     const k = dairy[s.abbr]?.length ?? 0;

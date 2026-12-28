@@ -397,3 +397,10 @@ main { padding-top: clamp(24px, 3.5vw, 44px); }
 
 /* Long farm lists: the browser skips laying out and painting rows that are off screen until you scroll near them. Rows stay in the page, so search, filters, links and find-in-page all still work. */
 .farm-list > .farm-row { content-visibility: auto; contain-intrinsic-size: auto 150px; }
+
+/* "Sourced from other farms": where the animals come from, on list rows, filters and farm pages. */
+.src-row { margin: 0.4rem 0 0; font-size: 0.92rem; line-height: 1.45; max-width: 68ch; padding-left: 0.7rem; border-left: 3px solid var(--sky); color: var(--ink-soft); }
+.src-row strong { color: var(--ink); }
+.src-jump { flex-basis: 100%; grid-column: 1 / -1; margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+.sourced-section { margin-top: 2.5rem; padding-top: 0.5rem; border-top: 3px solid var(--sky); scroll-margin-top: calc(var(--header-h) + 12px); }
+.src-lg { font-size: 1rem; margin-top: 0.8rem; }

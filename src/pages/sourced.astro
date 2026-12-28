@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import FarmRow from '../components/FarmRow.astro';
+import Filters from '../components/Filters.astro';
+import { INDEX_THRESHOLD } from '../data/states.mjs';
+import { loadSourcedFarms } from '../data/farms.mjs';
+import { SOURCED_NAME, SOURCE_TYPES } from '../data/sourced.mjs';
+
+const farms = loadSourcedFarms();
+const n = farms.length;
+const nStates = new Set(farms.map((f) => f.state)).size;
+const counts = Object.fromEntries(Object.keys(SOURCE_TYPES).map((k) => [k, farms.filter((f) => f.animal_source.type === k).length]));
+const title = 'Farms that source animals from other farms';
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://grassfed.food/' },
+      { '@type': 'ListItem', position: 2, name: SOURCED_NAME, item: 'https://grassfed.food/sourced/' },
+    ],
+  },
+  ...(n ? [{
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: title,
+    itemListElement: farms.map((f, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://grassfed.food/farm/${f.slug}/`, name: f.farm_name })),
+  }] : []),
+];
+---
+<Base title={title} description={`${n} US farms that buy in young animals or sell pasture-raised meat and dairy from partner farms, each with a plain note on where the animals come from.`} noindex={n < INDEX_THRESHOLD} jsonLd={jsonLd}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / {SOURCED_NAME}</nav>
+  <h1>{SOURCED_NAME}</h1>
+  <p class="lede">{n} {n === 1 ? 'farm' : 'farms'} in {nStates} {nStates === 1 ? 'state' : 'states'} whose meat or dairy comes, in part or in full, from animals they didn't raise from birth. We list them apart from farms that raise their own, so you know what you're buying.</p>
+  <dl class="source-key" aria-label="How these farms source their animals">
+    {Object.entries(SOURCE_TYPES).map(([k, v]) => <div><dt>{v.label} <span class="muted">({counts[k]})</span></dt><dd>{v.help}</dd></div>)}
+  </dl>
+  <p>Each farm's page names the animals that come from elsewhere and links to where the farm says so. Before you buy, ask where your order was raised and what the animals ate before they arrived. <a href="/methodology/#sourced">How we decide</a> · <a href="/guides/grass-fed-vs-grass-finished/">What grass-fed and grass-finished mean</a></p>
+  {n > 0
+    ? <><Filters listId="sourced-list" total={n} mode="sourced" />
+        <ul class="farm-list" id="sourced-list">{farms.map((f) => <FarmRow farm={f} />)}</ul></>
+    : <p class="empty">No farms are listed in this category right now.</p>}
+  <p style="margin-top:2rem"><a href="/farms/">Farms that raise their own animals, by state</a></p>
+</Base>
+<style>
+  .source-key { display: grid; gap: 0.85rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); margin: 1.25rem 0; }
+  .source-key div { border-top: 3px solid var(--sky); padding-top: 0.5rem; }
+  .source-key dt { font-weight: 600; color: var(--pasture-deep); }
+  .source-key dd { margin: 0.2rem 0 0; color: var(--ink-soft); font-size: 0.97rem; }
+</style>

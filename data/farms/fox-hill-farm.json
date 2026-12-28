@@ -9,17 +9,40 @@
   "address": "8343 Russell Topton Rd, Meridian, MS 39305",
   "website": "https://foxhillfarmms.com/",
   "phone": "",
-  "social_urls": ["https://www.instagram.com/foxhillfarmms/"],
-  "species": ["beef", "eggs"],
-  "products": ["pasture-finished beef", "pasture-raised eggs"],
+  "social_urls": [
+    "https://www.instagram.com/foxhillfarmms/"
+  ],
+  "species": [
+    "beef",
+    "eggs"
+  ],
+  "products": [
+    "pasture-finished beef",
+    "pasture-raised eggs"
+  ],
   "feeding_claim": {
-    "category": "pastured",
-    "verbatim": "turned out on lush spring pasture as soon as the growing season begins.",
-    "source_url": "https://foxhillfarmms.com/beef"
+    "category": "grass-finished",
+    "verbatim": "Pasture-finished beef is from animals finished entirely on pasture that are not fed supplemental grain as part of the finishing ration.",
+    "source_url": "https://foxhillfarmms.com/faq"
+  },
+  "animal_source": {
+    "type": "bought-in",
+    "species": [
+      "beef"
+    ],
+    "summary": "Fox Hill Farm brings in its beef cattle as young cows and heifers, then grazes them on its own pasture in Meridian from spring until harvest in early fall. The farm does not say who it gets them from.",
+    "verbatim": "Our animals are sourced as young cows and heifers and are turned out on lush spring pasture as soon as the growing season begins.",
+    "source_url": "https://foxhillfarmms.com/beef",
+    "checked_on": "2026-12-28"
   },
   "certifications": [],
-  "sales_channels": ["farm-pickup", "farmers-market"],
-  "farmers_markets": ["Earth's Bounty, downtown Meridian next to Union Station (first Saturday of each month)"],
+  "sales_channels": [
+    "farm-pickup",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Earth's Bounty, downtown Meridian next to Union Station (first Saturday of each month)"
+  ],
   "bulk_shares": false,
   "delivery": {
     "local_areas": [],
@@ -32,8 +55,8 @@
   "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://foxhillfarmms.com/beef",
-  "last_verified_at": "2026-12-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
-  "listing_status": "unpublished",
-  "notes": "Unpublished 2026-12-27: owner to decide whether the beef counts as raised here; the beef page says the animals are sourced as young cows and heifers and then grazed through the season, so cattle appear to be bought in and finished on pasture. Also recheck the FAQ (https://foxhillfarmms.com/faq, fetch refused this run) for the no-supplemental-grain finishing wording; if confirmed, change category to grass-finished with that quote. Homepage says buy directly from the farm and at Earth's Bounty market (meta description names Meridian Farmers Market). Email foxhillfarmms@gmail.com; no prices or bulk shares stated."
+  "listing_status": "published",
+  "notes": "The FAQ says pasture-finished beef gets no supplemental grain in finishing, so grass-finished. The site does not say who the young cattle come from. Homepage says buy directly from the farm and at Earth's Bounty market. No prices or bulk shares stated."
 }

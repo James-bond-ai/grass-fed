@@ -7,7 +7,7 @@ import FeedingKey from '../components/FeedingKey.astro';
 import { BROWSE } from '../data/browse.mjs';
 import { getCollection } from 'astro:content';
 import { STATES } from '../data/states.mjs';
-import { loadPublishedFarms, farmsByState } from '../data/farms.mjs';
+import { loadPublishedFarms, loadSourcedFarms, farmsByState } from '../data/farms.mjs';
 import { topRated, TOP_MIN_REVIEWS } from '../data/ratings.mjs';
 import GoogleRating from '../components/GoogleRating.astro';
 import ProofBand from '../components/home/ProofBand.astro';
@@ -23,6 +23,7 @@ const articles = (await getCollection('articles'))
   .sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime())
   .slice(0, 6);
 
+const sourcedN = loadSourcedFarms().length;
 const top3 = topRated(farms, 3);
 
 const jsonLd = [
@@ -82,6 +83,11 @@ const jsonLd = [
       {BROWSE.map((b) => (
         <li><a href={b.slug === 'dairy' ? '/dairy/' : `/browse/${b.slug}/`}><Icon name={b.icon} size={44} />{b.label}<small>{browseCounts[b.slug]} {browseCounts[b.slug] === 1 ? 'farm' : 'farms'}</small></a></li>
       ))}
+      {sourcedN > 0 && (
+        <li><a href="/sourced/" style="text-align:center">
+          <svg class="icon" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path d="M4 21l8-7 8 7v13H4zM24 21l8-7 8 7v13H24z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 9h15m-4-4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Sourced from other farms<small>{sourcedN} {sourcedN === 1 ? 'farm' : 'farms'}</small></a></li>
+      )}
     </ul>
   </section>
 

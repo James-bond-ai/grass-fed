@@ -16,14 +16,25 @@
     "dairy-cow"
   ],
   "products": [
-    "butter",
     "meadow butter",
-    "bakers butter"
+    "cultured meadow butter",
+    "bakers butter",
+    "creme fraiche"
   ],
   "feeding_claim": {
-    "category": "grass-fed",
-    "verbatim": "Using high quality milk from these grass fed cattle, our products are made in small batches daily.",
-    "source_url": "https://www.kriemhilddairy.com/about-us.html"
+    "category": "percentage",
+    "verbatim": "The cows have a diet that consists of a minimum of 40% fresh pasture during the grazing season, and their diet is supplemented first with hay, then Non-GMO grain or Non-GMO corn silage (a grain ferment).",
+    "source_url": "https://www.kriemhilddairy.com/faqs.html"
+  },
+  "animal_source": {
+    "type": "mixed",
+    "species": [
+      "dairy-cow"
+    ],
+    "summary": "Kriemhild Dairy makes its butter with milk from its owner's Red Gate Farm in Hamilton and from other family farms in Central New York, including four partner dairies in Norwich.",
+    "verbatim": "Meadow Butter is made with 100% grass-fed milk from our own Red Gate Farm as well as other local family and Amish farms in Central New York.",
+    "source_url": "https://www.kriemhilddairy.com/meadow-butter.html",
+    "checked_on": "2026-12-28"
   },
   "certifications": [
     {
@@ -42,12 +53,11 @@
   "sales_channels": [
     "on-farm-store",
     "farmers-market",
-    "online-order",
     "retail"
   ],
   "farmers_markets": [
     "Hamilton Farmers Market",
-    "Pleasantville Summer Market"
+    "Pleasantville Farmers Market"
   ],
   "bulk_shares": false,
   "delivery": {
@@ -55,17 +65,18 @@
     "local_radius_miles": null,
     "ships_to": [],
     "pickup_locations": [],
-    "source_url": "https://www.kriemhilddairy.com/"
+    "source_url": "https://www.kriemhilddairy.com/online-store.html"
   },
   "dairy_products": [
     "butter"
   ],
-  "ordering_url": "https://www.kriemhilddairy.com/online-store.html",
+  "ordering_url": "",
   "data_source": "web-search",
   "source_url": "https://www.kriemhilddairy.com/",
-  "last_verified_at": "2026-12-13",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
-  "listing_status": "unpublished",
+  "listing_status": "published",
   "address": "1093 State Route 12B, Hamilton, NY 13346",
-  "notes": "Unpublished 2026-10-26: creamery may buy milk from more than one farm; confirm it milks its own herd. Rechecks 2026-11-01 to 2026-11-15: About page names Red Gate Farm as one of its grass fed milk suppliers and the Our Farm Partners page lists five partner dairies; no herd of its own is described. 2026-12-13: Our Farm Partners page unchanged, listing Red Gate Farm (Hamilton) and Herschberger's, Mullett, Yoder and Miller family dairies (Norwich) as partner farms; no herd of its own described; likely a creamery buying milk, still needs manual review."
+  "notes": "Meadow Butter is described as 100% grass-fed; the FAQ says other herds also get non-GMO grain or corn silage, so percentage. Online product pages read as unavailable on 2026-12-28, so online ordering is not recorded. The farm store is open daily.",
+  "resold_note": "Its farm store also sells goods from other New York farms and food makers."
 }

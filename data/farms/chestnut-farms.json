@@ -4,7 +4,7 @@
   "farm_name": "Chestnut Farms",
   "city": "Hardwick",
   "state": "MA",
-  "zip": "",
+  "zip": "01037",
   "address_public": false,
   "website": "https://www.chestnutfarm.org/",
   "phone": "",
@@ -23,17 +23,30 @@
     "goat",
     "chicken",
     "turkey",
-    "monthly meat CSA shares (10 to 50 lbs)"
+    "monthly meat CSA shares (10 to 25+ lbs)"
   ],
   "feeding_claim": {
-    "category": "grass-fed",
-    "verbatim": "We raise grass-fed beef, pastured pork, lamb, goat and poultry as nature intended",
-    "source_url": "https://sites.google.com/chestnutfarm.org/chestnutfarms/our-story"
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed and finished on open pasture, delivering rich, clean natural flavor.",
+    "source_url": "https://chestnutfarm.org/store"
+  },
+  "animal_source": {
+    "type": "mixed",
+    "species": [
+      "beef",
+      "pork",
+      "lamb",
+      "goat",
+      "poultry"
+    ],
+    "summary": "Chestnut Farms sells meat raised on its own farm in Hardwick and at partner farms that it says are held to its standards.",
+    "verbatim": "All of it is raised on our farm in Hardwick and trusted partner farms held to our strict standards.",
+    "source_url": "https://chestnutfarm.org/csa",
+    "checked_on": "2026-12-28"
   },
   "certifications": [],
   "sales_channels": [
     "csa",
-    "farmers-market",
     "online-order"
   ],
   "farmers_markets": [],
@@ -42,15 +55,33 @@
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": [],
-    "source_url": "https://sites.google.com/chestnutfarm.org/chestnutfarms/csa-faq"
+    "pickup_locations": [
+      "Hardwick",
+      "Brookfield",
+      "Amherst",
+      "Northampton",
+      "Harvard",
+      "Millis",
+      "Hopkinton",
+      "Natick",
+      "Framingham",
+      "Arlington",
+      "Newton",
+      "Waltham"
+    ],
+    "source_url": "https://chestnutfarm.org/visit"
   },
   "dairy_products": [],
-  "ordering_url": "https://store.chestnutfarm.org/s/order",
+  "ordering_url": "https://chestnutfarm.org/csa",
   "data_source": "web-search",
   "source_url": "https://www.chestnutfarm.org/",
-  "notes": "Unpublished 2026-11-29: site and Square store rendered only meta text, so the quote and products could not be confirmed. 2026-12-13: the Google Sites pages (Our Story, Our Practices, CSA, CSA FAQ) now read; quote replaced with the Our Story sentence, poultry (chickens, turkeys) confirmed raised on the farm. Still held: the CSA FAQ says the farm works with several other partner farms that raise animals to its specifications, a partner-farm network that is a policy question for the owner. Eggs appear only as occasional pickup extras of unstated origin, so eggs were removed; Natick market could not be confirmed (site says a few farmers markets, none named), so it was removed. CSA has 13 pickup locations across the state (towns only on a map embed), no home delivery, no bulk shares or phone stated; town Hardwick is not stated on the site (it says Central MA).",
-  "listing_status": "unpublished",
-  "last_verified_at": "2026-12-13",
-  "verification_method": "auto"
+  "notes": "The site does not say which meats come from partner farms, so all are marked. The new site (chestnutfarm.org) needs a browser to load. It says shares ship to homes but names no states, so shipping is not recorded.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-28",
+  "verification_method": "auto",
+  "availability": {
+    "status": "waitlist",
+    "note": "CSA shares usually have a waitlist; new shares open as animals allow.",
+    "checked_on": "2026-12-28"
+  }
 }

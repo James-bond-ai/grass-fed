@@ -16,13 +16,25 @@
     "steaks",
     "ground beef",
     "slow-cooker cuts",
+    "organ meats",
+    "small beef bundles",
     "half cow subscription box",
-    "half and whole beef shares"
+    "quarter, half and whole beef shares"
   ],
   "feeding_claim": {
     "category": "grass-finished",
     "verbatim": "Our beef is 100% grass-fed and finished",
     "source_url": "https://trucfarm.com/"
+  },
+  "animal_source": {
+    "type": "mixed",
+    "species": [
+      "beef"
+    ],
+    "summary": "TRUC Farm sells beef from cattle raised on its family farm near Culloden, Georgia, including some cattle it buys to add to the herd, and from other family farms it evaluates.",
+    "verbatim": "All of our beef comes from cattle that we raise or from family farms we evaluate and trust how they are raising their cattle.",
+    "source_url": "https://trucfarm.com/pages/about-us",
+    "checked_on": "2026-12-28"
   },
   "certifications": [],
   "sales_channels": [
@@ -58,9 +70,8 @@
   "ordering_url": "https://trucfarm.com/collections",
   "data_source": "web-search",
   "source_url": "https://grassfed-beef-site.pages.dev/suppliers/truc-farm/",
-  "resold_note": "Some beef comes from partner family farms the company evaluates.",
-  "notes": "Unpublished 2026-11-08: check what share of the beef is raised by the Simms family on the leased Culloden land versus bought in or supplied by partner farms; the site says all beef comes from cattle they raise or from family farms they evaluate, and that they buy cattle to add to the herd, but gives no share. Not shipping. 2026-12-06: still unresolved; FAQ says beef is raised on the family farm in Culloden but that bought cattle come from grass-fed farms with similar practices and other partner farms may be added, with no share given. Homepage quote confirmed. A November 22, 2026 notice reopens deliveries with limited supply on some cuts, so the paused availability was removed. FAQ still says not shipping.",
-  "listing_status": "unpublished",
-  "last_verified_at": "2026-12-06",
+  "notes": "No split between own, bought-in and partner cattle is given. Bulk orders take at least 4 weeks. Not shipping.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto"
 }

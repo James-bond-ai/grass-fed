@@ -5,9 +5,12 @@ import Filters from '../../components/Filters.astro';
 import Icon from '../../components/Icon.astro';
 import FeedingKey from '../../components/FeedingKey.astro';
 import BulkPlanner from '../../components/BulkPlanner.astro';
-import { loadBulkBeefFarms, bulkBeefStates, bulkIndexable, BULK_GUIDE } from '../../data/bulk.mjs';
+import SourcedSection from '../../components/SourcedSection.astro';
+import { sourcedSelling } from '../../data/sourced.mjs';
+import { sellsBulkBeef, loadBulkBeefFarms, bulkBeefStates, bulkIndexable, BULK_GUIDE } from '../../data/bulk.mjs';
 
 const farms = loadBulkBeefFarms();
+const sourced = sourcedSelling(['beef']).filter(sellsBulkBeef);
 const states = bulkBeefStates(farms).sort((a, b) => a.st.name.localeCompare(b.st.name));
 ---
 <Base title="Buy a quarter or half cow: bulk grass-fed beef by state" description={`${farms.length} verified US farms selling grass-fed beef by the quarter, half or whole animal, listed by state with feeding claims, pickup and delivery.`} noindex={!bulkIndexable(farms.length)}>
@@ -22,13 +25,14 @@ const states = bulkBeefStates(farms).sort((a, b) => a.st.name.localeCompare(b.st
     <>
       <FeedingKey />
       <div id="bulk-farms" class="bulk-farms">
-        <Filters listId="bulk" total={farms.length} mode="bulk" />
+        <Filters listId="bulk" total={farms.length} mode="bulk" sourced={sourced.length} />
         <ul class="farm-list" id="bulk">{farms.map((f) => <FarmRow farm={f} />)}</ul>
       </div>
     </>
   ) : (
     <p class="empty">We're verifying farms that sell bulk beef now.</p>
   )}
+  <SourcedSection farms={sourced} />
 </Base>
 <style>
   .bulk-head { display: flex; align-items: center; gap: 1rem; }

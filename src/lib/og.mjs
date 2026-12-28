@@ -6,7 +6,7 @@
 import sharp from 'sharp';
 import os from 'node:os';
 import { fmtDate, daysSince, FRESH_DAYS } from '../data/format.mjs';
-import { FEEDING, SPECIES, feedingLabel } from '../data/states.mjs';
+import { FEEDING, SPECIES, feedingLabel, isSourced } from '../data/states.mjs';
 
 export const OG_WIDTH = 1200;
 export const OG_HEIGHT = 630;
@@ -271,7 +271,7 @@ export async function farmCard({ farm, stateName }) {
   where = await clip(where, CONTENT_W, placeStyle);
   const placeBlock = { lines: [where], size: 32, lh: 40, style: placeStyle };
   const feed = feedingText(farm);
-  const body = stack([titleItem(name), lineItem(placeBlock), await pillItem(feed.text, feed.level)], 22);
+  const body = stack([...(isSourced(farm) ? [kickerItem('Sourced from other farms')] : []), titleItem(name), lineItem(placeBlock), await pillItem(feed.text, feed.level)], 22);
   return toPng(svgDoc(`${stampSvg}${body}`));
 }
 

@@ -4,7 +4,7 @@ Rules: `ops/agents/_common.md`. You report and file work; you don't fix content 
 
 Each Monday:
 
-1. **Data health:** run `npm run validate` and summarize warnings. Count published, unpublished, candidate and rejected farms by state and update the table in `ops/coverage.md`. Count farms by delivery coverage (ships nationwide, ships regionally, local only, unknown) and dairy farms.
+1. **Data health:** run `npm run validate` and summarize warnings. Count published, unpublished, candidate and rejected farms by state and update the table in `ops/coverage.md`. Count published farms with `animal_source` separately (the "Sourced from other farms" category): the live site's farm totals and state counts leave them out. Count farms by delivery coverage (ships nationwide, ships regionally, local only, unknown) and dairy farms.
 2. **Freshness:** list published farms verified more than 90 days ago.
 3. **Links:** WebFetch the websites of the 15 published farms verified longest ago. Any that fail go into the report for the Verifier; don't edit the files.
 4. **Live site:** WebFetch https://grassfed.food/, one state page and one guide; confirm they load and show current counts. Confirm the latest "Validate and deploy", "Organic data refresh", "Traffic from Google Analytics" and "Search data from Google Search Console" workflow runs succeeded (`gh run list -R James-bond-ai/grass-fed -L 10`).

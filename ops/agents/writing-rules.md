@@ -20,6 +20,7 @@ US shoppers who want to buy grass-fed meat or dairy and don't know the jargon. P
 - Unqualified environmental claims: sustainable, climate-friendly, eco-friendly, better for the planet. Describe a specific practice and attribute it instead.
 - Any claim that the site tested, tasted, cooked, ordered or bought a product. Comparisons are based on published information only.
 - Calling a farm or product certified without evidence, or calling grain-finished products grass-fed.
+- That a farm raises its own animals, unless its listing supports it. Farms with `animal_source` in `data/farms/` are in the "Sourced from other farms" category: if a guide names one, say where its animals come from, and don't put it in a list described as farms that raise their own.
 - Legal advice. For raw milk or herdshare content, state each state's status with a dated citation and include: "This is a summary, not legal advice. Laws change; check with your state agriculture department."
 
 ## Format

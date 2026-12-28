@@ -3,6 +3,8 @@ import GoogleRating from './GoogleRating.astro';
 import Stamp from './Stamp.astro';
 import FeedingLabel from './FeedingLabel.astro';
 import { STATE_BY_ABBR, SPECIES, CERTIFICATIONS, DAIRY_PRODUCTS, isOrganic, hasOrganicPasture, sellsDairy, reach, feedingLabel } from '../data/states.mjs';
+import { isSourced } from '../data/states.mjs';
+import { sourceType, sourcedSpecies } from '../data/sourced.mjs';
 interface Props { farm: any; showState?: boolean; shipsFrom?: boolean; miles?: number }
 const { farm, showState = true, shipsFrom = false, miles } = Astro.props;
 const st = STATE_BY_ABBR[farm.state];
@@ -12,6 +14,7 @@ const organicPasture = hasOrganicPasture(farm);
 const organic = isOrganic(farm);
 const dairy = sellsDairy(farm);
 const r = reach(farm);
+const sourced = isSourced(farm);
 const ch = farm.sales_channels ?? [];
 const delivers = ch.includes('local-delivery') || r.localAreas.length > 0 || !!r.radius;
 const ships = r.nationwide || r.shipsTo.size > 0 || ch.includes('ships-regional');
@@ -29,15 +32,17 @@ const shipLabel = r.nationwide ? 'Ships nationwide' : r.shipsTo.size ? `Ships to
   data-bulk={farm.bulk_shares ? '1' : '0'}
   data-ships={ships ? '1' : '0'}
   data-delivers={delivers || ships ? '1' : '0'}
-  data-pickup={pickup ? '1' : '0'}>
+  data-pickup={pickup ? '1' : '0'}
+  data-source={sourced ? farm.animal_source.type : undefined}>
   <div>
     <h3><a href={`/farm/${farm.slug}/`}>{farm.farm_name}</a></h3>
     <p class="where">{shipsFrom ? <><span class="from">Ships from {st?.name}</span> ({farm.city})</> : <>{farm.city}{showState && st ? `, ${st.name}` : ''}</>}{miles !== undefined && `, about ${Math.max(1, Math.round(miles))} ${Math.round(miles) <= 1 ? 'mile' : 'miles'} away`}</p>
     <FeedingLabel farm={farm} />
+    {sourced && <p class="src-row"><strong>{sourceType(farm).label} ({sourcedSpecies(farm)}).</strong> {farm.animal_source.summary}</p>}
     <GoogleRating slug={farm.slug} />
     {farm.availability && farm.availability.status !== 'available' && <p class="avail">{farm.availability.note}</p>}
     <ul class="tags">
-      {organic && <li class="tag organic" title={organicDairyOnly ? 'Dairy products certified organic' : 'Livestock certified organic'}>{organicDairyOnly ? 'Organic dairy products' : 'USDA Organic'}</li>}
+      {organic && <li class="tag organic" title={organicDairyOnly ? 'Dairy products certified organic' : sourced ? "The farm's own livestock is certified organic; animals from other farms may not be" : 'Livestock certified organic'}>{organicDairyOnly ? 'Organic dairy products' : sourced ? 'USDA Organic (own animals)' : 'USDA Organic'}</li>}
       {organicPasture && <li class="tag pasture" title="The farm's pasture is certified organic; its animals are not">Organic pasture</li>}
       {certs.map((c) => <li class="tag cert">{CERTIFICATIONS[c.program].short}</li>)}
       {(farm.species ?? []).filter((s) => !s.startsWith('dairy-')).slice(0, 4).map((s) => <li class="tag">{SPECIES[s] ?? s}</li>)}

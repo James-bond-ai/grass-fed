@@ -73,6 +73,7 @@ const stateNames = Object.fromEntries(STATES.map((s) => [s.abbr, s.name]));
     cert_labels: string[]; ways: string[];
     ships: { nationwide: boolean; states: string[]; regional: boolean };
     local_delivery: string; availability: string;
+    sourced: { label: string; summary: string } | null;
   };
 
   const app = document.getElementById('sl-app');
@@ -113,6 +114,9 @@ const stateNames = Object.fromEntries(STATES.map((s) => [s.abbr, s.name]));
       };
       return `<div class="feed feed-sm"><span class="feed-pill lvl-${esc(f.feed.level)}">${f.feed.parts.map(part).join('')}</span></div>`;
     };
+    const source = (f: Farm) => f.sourced
+      ? `<strong>${esc(f.sourced.label)}</strong><br><span class="sl-sub">${esc(f.sourced.summary)}</span>`
+      : '<span class="sl-none">Not in our sourced category</span>';
     const certs = (f: Farm) => f.cert_labels.length
       ? `<ul class="tags">${f.cert_labels.map((c) => `<li class="tag cert">${esc(c)}</li>`).join('')}</ul>`
       : '<span class="sl-none">None listed</span>';
@@ -153,6 +157,7 @@ const stateNames = Object.fromEntries(STATES.map((s) => [s.abbr, s.name]));
 
     const ROWS: [string, (f: Farm) => string][] = [
       ['Feeding', feedPill],
+      ['Where the animals come from', source],
       ['Certifications', certs],
       ['Ways to buy', ways],
       ['Shipping and delivery', shipping],
