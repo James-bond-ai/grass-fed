@@ -2,8 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import Stamp from '../../components/Stamp.astro';
 import FarmRow from '../../components/FarmRow.astro';
-import { STATE_BY_ABBR, SPECIES, FEEDING, CHANNELS, CERTIFICATIONS, DAIRY_PRODUCTS, reach } from '../../data/states.mjs';
-import { loadPublishedFarms } from '../../data/farms.mjs';
+import { STATE_BY_ABBR, SPECIES, FEEDING, CHANNELS, CERTIFICATIONS, DAIRY_PRODUCTS, reach, isSourced } from '../../data/states.mjs';
+import { loadPublishedFarms, loadListedFarms } from '../../data/farms.mjs';
+import { SOURCED_PATH, SOURCED_NAME, sourceType, sourcedSpecies, ownSpecies } from '../../data/sourced.mjs';
 import { fmtDate } from '../../data/format.mjs';
 import { getCollection } from 'astro:content';
 import Icon from '../../components/Icon.astro';
@@ -15,7 +16,7 @@ import { farmCoords, milesBetween } from '../../data/geo.mjs';
 
 export function getStaticPaths() {
   const all = loadPublishedFarms();
-  return all.map((f) => ({ params: { slug: f.slug }, props: { farm: f, all } }));
+  return loadListedFarms().map((f) => ({ params: { slug: f.slug }, props: { farm: f, all } }));
 }
 const { farm, all } = Astro.props;
 const st = STATE_BY_ABBR[farm.state];
@@ -68,8 +69,11 @@ const shipsList = [...r.shipsTo].map((a) => STATE_BY_ABBR[a]?.name ?? a);
 const shipsUnstated = !r.nationwide && !shipsList.length && (farm.sales_channels ?? []).includes('ships-regional');
 const hasReach = r.nationwide || shipsList.length || shipsUnstated || r.localAreas.length || r.radius || r.pickup.length;
 const photos = (farm.photos ?? []).filter((p) => p.permission);
+const src = isSourced(farm) ? farm.animal_source : null;
+const own = src ? ownSpecies(farm) : '';
 const icons = BROWSE.filter((b) => (farm.species ?? []).some((x) => b.species.includes(x)));
-const description = `${farm.farm_name} in ${farm.city}, ${st.name}${species.length ? ` sells ${species.slice(0, 3).join(', ').toLowerCase()}` : ''}. Feeding claims, certifications and how to buy, last checked ${fmtDate(farm.last_verified_at)}.`;
+const description = src ? `${farm.farm_name} in ${farm.city}, ${st.name} sells ${sourcedSpecies(farm)} sourced from other farms. See where the animals come from, feeding claims and how to buy.`
+  : `${farm.farm_name} in ${farm.city}, ${st.name}${species.length ? ` sells ${species.slice(0, 3).join(', ').toLowerCase()}` : ''}. Feeding claims, certifications and how to buy, last checked ${fmtDate(farm.last_verified_at)}.`;
 ---
 <Base title={`${farm.farm_name}, ${farm.city}, ${st.abbr}`} description={description.slice(0, 165)} jsonLd={jsonLd} ogImage={`/og/farm/${farm.slug}.png`}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/farms/">Farms</a> / <a href={`/farms/${st.slug}/`}>{st.name}</a> / {farm.farm_name}</nav>
@@ -78,6 +82,7 @@ const description = `${farm.farm_name} in ${farm.city}, ${st.name}${species.leng
       <h1>{farm.farm_name}</h1>
       <p class="lede">{farm.city}, {st.name}</p>
       <FeedingLabel farm={farm} size="lg" showNote />
+      {src && <p class="src-row src-lg"><strong><a href={SOURCED_PATH}>{SOURCED_NAME}</a>: {sourceType(farm).label.charAt(0).toLowerCase() + sourceType(farm).label.slice(1)} ({sourcedSpecies(farm)}).</strong> {src.summary}</p>}
       <GoogleRating slug={farm.slug} size="lg" />
       {icons.length > 0 && <ul class="farm-icons" aria-label="Sells">{icons.map((b) => <li title={b.label}><Icon name={b.icon} size={34} /><span>{b.label}</span></li>)}</ul>}
     </div>
@@ -94,6 +99,18 @@ const description = `${farm.farm_name} in ${farm.city}, ${st.name}${species.leng
     </div>
   )}
   <section class="prose">
+    {src && (
+      <>
+        <h2 id="source">Where the animals come from</h2>
+        <p>{src.summary}</p>
+        <dl class="facts">
+          <dt>From other farms</dt><dd>{sourcedSpecies(farm).replace(/^./, (c) => c.toUpperCase())}{src.type === 'mixed' && ' (in part)'}. {sourceType(farm).help}</dd>
+          {own && <><dt>Raised by this farm</dt><dd>{own.replace(/^./, (c) => c.toUpperCase())}</dd></>}
+        </dl>
+        <p class="claim">{src.verbatim}</p>
+        <p class="small muted">In the farm's own words on <a href={src.source_url} rel="nofollow">{host(src.source_url)}</a>, checked {fmtDate(src.checked_on)}. We list farms like this one <a href={SOURCED_PATH}>in their own category</a>, apart from farms that raise their own animals.</p>
+      </>
+    )}
     <h2>How the farm describes its feeding</h2>
     {claim.verbatim ? (
       <>
@@ -109,7 +126,7 @@ const description = `${farm.farm_name} in ${farm.city}, ${st.name}${species.leng
       <ul>
         {certs.map((c) => (
           <li><strong>{CERTIFICATIONS[c.program].name}</strong>{
-            c.program === 'usda-organic' ? <>, certified by {c.body}. The farm's animals are certified organic, so its meat, eggs or milk can be sold as organic. Confirmed in the <a href={c.evidence_url} rel="nofollow">USDA Organic Integrity Database</a> on {fmtDate(c.verified_on)}.</>
+            c.program === 'usda-organic' ? <>, certified by {c.body}. {src ? "This covers the farm's own animals only. It doesn't cover animals from other farms, so ask which products are organic." : "The farm's animals are certified organic, so its meat, eggs or milk can be sold as organic."} Confirmed in the <a href={c.evidence_url} rel="nofollow">USDA Organic Integrity Database</a> on {fmtDate(c.verified_on)}.</>
             : c.program === 'usda-organic-dairy' ? <>, certified by {c.body}. These dairy products are certified organic: {(c.products ?? []).map((p) => DAIRY_PRODUCTS[p] ?? p).join(', ')}. The farm's animals are not certified. Confirmed in the <a href={c.evidence_url} rel="nofollow">USDA Organic Integrity Database</a> on {fmtDate(c.verified_on)}.</>
             : c.program === 'usda-organic-pasture' ? <>, certified by {c.body}. The farm's pasture or hay is certified organic, but its animals are not, so its meat and milk can't be sold as organic. Confirmed in the <a href={c.evidence_url} rel="nofollow">USDA Organic Integrity Database</a> on {fmtDate(c.verified_on)}.</>
             : c.program === 'usda-svs-grass-fed' ? <>. Confirmed in <a href={c.evidence_url} rel="nofollow">USDA's list of approved operations</a> on {fmtDate(c.verified_on)}{c.expires_on ? <>; approval runs to {fmtDate(c.expires_on)}</> : null}.</>
@@ -139,7 +156,7 @@ const description = `${farm.farm_name} in ${farm.city}, ${st.name}${species.leng
     <dl class="facts">
       {species.length > 0 && <><dt>Animals</dt><dd>{species.join(', ')}</dd></>}
       {farm.products?.length > 0 && <><dt>Products</dt><dd>{farm.products.join(', ')}</dd></>}
-      {farm.resold_note && <><dt>From other farms</dt><dd>{farm.resold_note}</dd></>}
+      {farm.resold_note && <><dt>{src ? 'Also resells' : 'From other farms'}</dt><dd>{farm.resold_note}</dd></>}
       {farm.dairy_products?.length > 0 && <><dt>Dairy</dt><dd>{farm.dairy_products.map((d) => DAIRY_PRODUCTS[d] ?? d).join(', ')}{farm.dairy_products.includes('raw-milk') && <> (raw milk is legal to sell only in some states{rawGuide ? <>; <a href="/guides/raw-milk-laws-by-state/">see the rules</a></> : ''})</>}</dd></>}
       <dt>Bulk shares</dt><dd>{farm.bulk_shares ? 'Sells quarter, half or whole animals' : 'Not offered or not stated'}</dd>
       {farm.sales_channels?.length > 0 && <><dt>Ways to buy</dt><dd>{farm.sales_channels.map((c) => CHANNELS[c] ?? c).join(', ')}</dd></>}

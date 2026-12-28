@@ -7,12 +7,15 @@ import FeedingKey from '../../components/FeedingKey.astro';
 import { BROWSE } from '../../data/browse.mjs';
 import { STATES } from '../../data/states.mjs';
 import { loadPublishedFarms } from '../../data/farms.mjs';
+import SourcedSection from '../../components/SourcedSection.astro';
+import { sourcedSelling } from '../../data/sourced.mjs';
 
 export function getStaticPaths() {
   return BROWSE.filter((b) => b.slug !== 'dairy').map((b) => ({ params: { species: b.slug }, props: { b } }));
 }
 const { b } = Astro.props;
 const farms = loadPublishedFarms().filter((f) => (f.species ?? []).some((s) => b.species.includes(s)));
+const sourced = sourcedSelling(b.species);
 const nStates = new Set(farms.map((f) => f.state)).size;
 ---
 <Base title={b.title} description={`${farms.length} verified US farms selling ${b.noun} raised on pasture. Filter by grass-finished, organic, delivery and shipping.`} noindex={farms.length < 5}>
@@ -21,8 +24,9 @@ const nStates = new Set(farms.map((f) => f.state)).size;
   <p class="lede">{farms.length} verified {farms.length === 1 ? 'farm' : 'farms'} in {nStates} {nStates === 1 ? 'state' : 'states'} selling {b.noun}. {b.note}</p>
   {b.slug === 'beef' && <p><a href="/bulk-beef/">Buying a quarter or half cow? See bulk beef farms by state</a></p>}
   {b.slug !== 'pork' && b.slug !== 'poultry' && <FeedingKey />}
-  <Filters listId="browse" total={farms.length} />
+  <Filters listId="browse" total={farms.length} sourced={sourced.length} />
   <ul class="farm-list" id="browse">{farms.map((f) => <FarmRow farm={f} />)}</ul>
+  <SourcedSection farms={sourced} />
 </Base>
 <style>
   .browse-head { display: flex; align-items: center; gap: 1rem; }

@@ -123,6 +123,10 @@ export const isOrganic = (f) => (f.certifications ?? []).some((c) => ['usda-orga
 export const hasOrganicPasture = (f) => !isOrganic(f) && (f.certifications ?? []).some((c) => c.program === 'usda-organic-pasture');
 export const sellsDairy = (f) => (f.species ?? []).some((s) => s.startsWith('dairy-'));
 
+// A farm whose meat or dairy comes, in part or in full, from animals it did not raise from
+// birth. The listing's `animal_source` says which animals and where they come from.
+export const isSourced = (f) => !!f.animal_source;
+
 // Where a farm's products can reach. Returns { nationwide, shipsTo:Set, localAreas[], radius, pickup[] }.
 export function reach(f) {
   const d = f.delivery ?? {};
@@ -140,6 +144,12 @@ export function servesState(f, abbr) {
 // Plain-language feeding label for a farm, split into what it says about grass feeding and
 // about finishing (the last months before harvest). Dairy-only farms have no finishing stage.
 export function feedingLabel(f) {
+  const l = baseFeedingLabel(f);
+  // Bought-in and partner animals lived somewhere else first, so don't say "their whole lives".
+  if (isSourced(f) && l.level === 'gff') return { ...l, note: 'The farm says its meat is grass-fed and grass-finished. Some or all of the animals came from other farms, so ask how they were fed before they arrived.' };
+  return l;
+}
+function baseFeedingLabel(f) {
   const cat = f.feeding_claim?.category ?? 'unknown';
   const dairyOnly = (f.species ?? []).length > 0 && (f.species ?? []).every((s) => s.startsWith('dairy-'));
   if (dairyOnly) {

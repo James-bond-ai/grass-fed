@@ -4,7 +4,7 @@ Shared by every agent that finds, verifies or edits farm listings. The validator
 
 ## Who qualifies
 
-A US farm or ranch that raises the animals itself and sells grass-fed or pasture-raised meat, eggs or dairy directly to the public (from the farm, at farmers markets, through a CSA or meat share, by local delivery, or by shipping). Exclude: brokers and marketplaces that don't raise animals, restaurants, grocery stores, national brands sold only through retailers, and farms whose own website doesn't mention grass, grass-fed or pasture at all.
+A US farm or ranch that raises animals itself and sells grass-fed or pasture-raised meat, eggs or dairy directly to the public (from the farm, at farmers markets, through a CSA or meat share, by local delivery, or by shipping). If some or all of the animals were not raised from birth by the farm, it still qualifies, but in its own category: see "Farms that source animals" below. Exclude: brokers, marketplaces and producer networks that have no farm of their own, restaurants, grocery stores, national brands sold only through retailers, and farms whose own website doesn't mention grass, grass-fed or pasture at all.
 
 ## Where to find farms
 
@@ -35,12 +35,54 @@ Open the farm's own website with WebFetch. Every listing must be confirmed again
 
 If a farm fails (site down, no direct sales, no grass or pasture language, not in the US), do not list it. Write `data/rejected/{slug}.json` containing `{ "slug", "farm_name", "state", "website", "reason", "checked_on" }` so nobody re-adds it.
 
+## Farms that source animals (Harry's decision, 2026-12-28)
+
+Harry: "Let's just be clear about the source and list them in their own category." These farms are published under **Sourced from other farms** (`/sourced/`), apart from farms that raise their own. The site does this from one field, `animal_source`. Don't hold a farm just because its animals are bought in or partner-raised: apply this rule.
+
+**A farm belongs in the category when its own website says any of these:**
+1. It buys young cattle, bison, sheep, goats, pigs or dairy animals from elsewhere and raises or finishes them on its own land (`type: "bought-in"`).
+2. Another farm raises the beef, bison, lamb or goat it sells, and it has no beef, bison, lamb or goat herd of its own (`"partner-raised"`). A dairy, pork or poultry farm that sells a partner ranch's beef is the usual case. The same goes for a creamery selling milk or cheese from herds that aren't its own.
+3. Its own animals and bought-in or partner animals are sold together, so a buyer can't tell which they get (`"mixed"`).
+
+`type` describes the species in `animal_source.species` only. A farm with its own hens and a partner's beef is `partner-raised` with `species: ["beef"]`.
+
+**Stays in the main lists (no `animal_source`):**
+- Poultry farms that buy hatchery chicks or pullets, and any farm that buys breeding stock.
+- Farms that raise their own main livestock and also resell clearly separate items: use `resold_note`, as before.
+- Farms that say they buy in only occasionally, or for about 1 in 100 animals: use `resold_note`.
+
+**Hold it (`listing_status: "unpublished"`, with a note) when:**
+- The site doesn't say plainly where the animals come from, or contradicts itself. Clear sourcing is the condition for being in this category.
+- It is a network, broker or brand with no farm of its own.
+- The animals are finished at a feedlot. Harry has not decided on these; note the feedlot wording and leave them held.
+- Any other listing rule fails. This category is not a way around them.
+
+**How to write it:**
+
+```json
+"animal_source": {
+  "type": "bought-in",
+  "species": ["beef"],
+  "summary": "Example Farm buys weaned calves from neighboring ranches and raises them on its own pasture near Town.",
+  "verbatim": "The farm's exact sentence about where the animals come from.",
+  "source_url": "https://example.com/about",
+  "checked_on": "YYYY-MM-DD"
+}
+```
+
+- `species` in the listing covers everything on its page, its own and sourced; `animal_source.species` names the ones that come from elsewhere, in part or in full.
+- `summary` is shown on the farm's page and in every list: one or two plain sentences, 240 characters or fewer, in your own words, saying who raises the animals. If the farm doesn't name the source, say so.
+- `verbatim` is copied exactly from the farm's own site (300 characters or fewer), with the page in `source_url`.
+- Never write anywhere (listing, guide, report) that a farm in this category raises all its own animals.
+
+**Published farms that turn out to source animals:** don't move them yourself. Add them to `ops/sourced-review.md` and keep the listing as it is until Harry decides; that file says where his decision stands.
+
 ## Accuracy rules (added after the October 2026 audit)
 
 The audit found that most errors came from reading one page. Before writing or rechecking any listing:
 - Read the homepage, about or story page, every shop, order or product page, the FAQ, and any shipping, delivery or pickup page. Product names often carry the finishing claim ("Grass-Fed & Finished Beef", "Grain-Finished Half").
 - Pick the feeding category from the whole site. If the farm sells both a grass-finished and a grain-finished product, the category is `both`. Quote the sentence that supports the category, not a sentence about a side product.
-- Only list animals and products the farm raises itself. Things it buys in from other farms go in `resold_note` as one plain sentence, for example "Also sells pork from Golden Bear Farm and cheese from other creameries."
+- Only list animals and products the farm raises itself, except in the "Sourced from other farms" category above. Side items it buys in from other farms go in `resold_note` as one plain sentence, for example "Also sells pork from Golden Bear Farm and cheese from other creameries."
 - If the farm is sold out, waitlisted or paused, keep it listed and set `availability` (status `sold-out`, `waitlist` or `paused`, a plain `note`, `checked_on`). If it no longer sells to the public at all, unpublish it.
 - Record bulk shares, farmers markets, pickup points, shipping states and the phone number whenever the site gives them.
 

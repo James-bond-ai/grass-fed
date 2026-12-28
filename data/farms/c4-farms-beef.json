@@ -23,6 +23,16 @@
     "verbatim": "We are committed to sustainable practices, which is why we continue to pasture-raise all of our cattle.",
     "source_url": "https://c4farmsbeef.com/"
   },
+  "animal_source": {
+    "type": "mixed",
+    "species": [
+      "beef"
+    ],
+    "summary": "C4 Farms sells packaged beef from its own cattle and from cattle raised by family members, neighbors and friends who are also beef producers.",
+    "verbatim": "Every cut of packaged beef comes from cattle grown by either C4 or one of several family members, neighbors, and friends who are also dedicated beef producers.",
+    "source_url": "https://c4farmsbeef.com/",
+    "checked_on": "2026-12-28"
+  },
   "certifications": [],
   "sales_channels": [
     "local-delivery",
@@ -33,14 +43,14 @@
   "bulk_shares": true,
   "delivery": {
     "local_areas": [],
-    "local_radius_miles": 170,
+    "local_radius_miles": 150,
     "ships_to": [],
     "pickup_locations": [
       "Smart freezer kiosk, The Block, Plaza at Enchanted Hills, Rio Rancho",
       "Smart freezer kiosk, Elite Physique Gym, Rio Rancho",
       "Smart freezer kiosk, The Open Gym, Albuquerque"
     ],
-    "source_url": "https://c4farmsbeef.com/store/p/whole-beef-package"
+    "source_url": "https://c4farmsbeef.com/bulk-beef-packages"
   },
   "dairy_products": [],
   "ordering_url": "https://c4farmsbeef.com/store",
@@ -48,12 +58,11 @@
   "source_url": "https://nmbeef.com/local-beef-directory",
   "availability": {
     "status": "sold-out",
-    "note": "Whole, half and quarter beef deposits sold out; butchering and delivery start in September.",
-    "checked_on": "2026-12-20"
+    "note": "Whole, half and quarter beef deposits are sold out. Deposits open in April, with butchering and delivery from September into December.",
+    "checked_on": "2026-12-28"
   },
-  "resold_note": "Some beef comes from cattle raised by family members, neighbors and friends rather than C4 itself.",
-  "listing_status": "unpublished",
-  "last_verified_at": "2026-12-20",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
-  "notes": "Unpublished 2026-12-20: homepage says packaged beef comes from cattle grown by either C4 or one of several family members, neighbors and friends who are also producers. Owner to decide whether this producer network qualifies, or whether C4 raises most of the beef it sells."
+  "notes": "The site does not say what share of the beef is its own or how cattle are finished. Delivery radius is 150 miles on one page and 170 on another; the smaller is used. The site shows no dated content."
 }

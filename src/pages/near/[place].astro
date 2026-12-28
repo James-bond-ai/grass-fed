@@ -6,7 +6,8 @@ import FeedingKey from '../../components/FeedingKey.astro';
 import { STATE_BY_ABBR, INDEX_THRESHOLD, servesState } from '../../data/states.mjs';
 import { loadPublishedFarms } from '../../data/farms.mjs';
 import { sellsBulkBeef } from '../../data/bulk.mjs';
-import { nearPages, nearbyPlaces, RADIUS_MILES } from '../../data/near.mjs';
+import SourcedSection from '../../components/SourcedSection.astro';
+import { nearPages, nearbyPlaces, sourcedNear, RADIUS_MILES } from '../../data/near.mjs';
 
 export function getStaticPaths() {
   return nearPages().map((page) => ({ params: { place: page.slug }, props: { page } }));
@@ -23,6 +24,7 @@ const all = loadPublishedFarms();
 const shipIn = all.filter((f) => f.state !== page.st && servesState(f, page.st)).length;
 const bulkStateN = all.filter((f) => f.state === page.st && sellsBulkBeef(f)).length;
 const others = nearbyPlaces(page);
+const sourced = sourcedNear(page);
 const crossState = beef.some((x: any) => x.farm.state !== page.st);
 const title = `Grass-fed beef near ${place}`;
 const description = `${n} beef farms within ${RADIUS_MILES} miles of ${place}, ${finished} grass-finished and ${bulk} selling quarter or half cows. Each listing is checked against the farm's own website.`;
@@ -58,9 +60,10 @@ const jsonLd = [
   <section id="near-list">
     <h2>Beef farms within {RADIUS_MILES} miles of {page.name}<span class="section-count">{n}</span></h2>
     <p class="muted">Nearest first.{crossState && ' Some are across the state line; each row says where the farm is.'}</p>
-    <Filters listId="near" total={n} />
+    <Filters listId="near" total={n} sourced={sourced.length} />
     <ul class="farm-list" id="near">{beef.map((x: any) => <FarmRow farm={x.farm} miles={x.miles} />)}</ul>
   </section>
+  <SourcedSection farms={sourced.map((x) => x.farm)} where={`near ${page.name}`} miles={Object.fromEntries(sourced.map((x) => [x.farm.slug, x.miles]))} />
   {page.other.length > 0 && (
     <section>
       <h2>Other farms near {page.name}</h2>

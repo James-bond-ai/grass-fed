@@ -22,6 +22,17 @@
     "verbatim": "Our 100% grass-fed beef is grass-finished, tender, juicy, and healthy.",
     "source_url": "https://snugvalleyfarm.com/"
   },
+  "animal_source": {
+    "type": "bought-in",
+    "species": [
+      "beef",
+      "pork"
+    ],
+    "summary": "Snug Valley Farm gets its animals from other family-run farms. Its beef cattle spend 12 to 16 months on its own pasture and hay, and it works with partner farms for its pigs.",
+    "verbatim": "Hence, Snug Valley Farm uses family-run farms for sourcing animals, local farm supply stores, graphic designers, printers and hardware stores.",
+    "source_url": "https://snugvalleyfarm.com/",
+    "checked_on": "2026-12-13"
+  },
   "certifications": [],
   "sales_channels": [
     "on-farm-store",
@@ -46,9 +57,9 @@
   "ordering_url": "https://snugvalleyfarm.grazecart.com/",
   "data_source": "web-search",
   "source_url": "https://snugvalleyfarm.com/",
-  "notes": "Unpublished 2026-11-15: confirm whether Snug Valley raises its own beef and pigs or buys them in from other farms. The homepage says the farm uses family-run farms for sourcing animals, the beef page describes 12 to 16 months at Snug Valley on grass and its own hay without saying where calves are born, and the pork page says partner farms supply heritage breed pigs. Beef is grass-finished; pigs get non-GMO grain and hay. Farm store open daily 8am to 6pm at 824 Pumpkin Lane, East Hardwick; online store and Vermont stores and restaurants. 2026-12-13: homepage still says the farm uses family-run farms for sourcing animals; beef page still says only 12 to 16 months at Snug Valley without saying where calves are born; products page says nothing about where pigs come from. Still a bought-in animals question for the owner.",
-  "listing_status": "unpublished",
+  "notes": "The homepage and beef page were read as copies dated 2026-12-13. The site does not name the supplying farms. Pigs get non-GMO grain and hay, so the grass-finished claim covers beef only. An older beef page says calves come from dairies; the current page does not.",
+  "listing_status": "published",
   "last_verified_at": "2026-12-13",
   "verification_method": "auto",
-  "resold_note": "Also sells pork from partner farms, Sweet Rowen Farmstead milk and cheese, and maple products from Gebbie's Maplehurst Farm."
+  "resold_note": "Also sells milk and cheese from Sweet Rowen Farmstead and maple products from Gebbie's Maplehurst Farm."
 }

@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { STATES, servesState } from './states.mjs';
+import { STATES, servesState, isSourced } from './states.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const FARMS_DIR = path.join(ROOT, 'data', 'farms');
@@ -17,8 +17,21 @@ export function loadAllFarms() {
     .sort((a, b) => a.farm_name.localeCompare(b.farm_name));
 }
 
-export function loadPublishedFarms() {
+// Every farm with a page on the site: the two groups below together.
+export function loadListedFarms() {
   return loadAllFarms().filter((f) => f.listing_status === 'published');
+}
+
+// Farms that raise their own animals. This is what every list, count and
+// "own animals" statement on the site is built from, so farms in the "Sourced
+// from other farms" category are never counted or described as raising their own.
+export function loadPublishedFarms() {
+  return loadListedFarms().filter((f) => !isSourced(f));
+}
+
+// The "Sourced from other farms" category (see src/data/sourced.mjs).
+export function loadSourcedFarms() {
+  return loadListedFarms().filter(isSourced);
 }
 
 export function farmsByState(farms) {

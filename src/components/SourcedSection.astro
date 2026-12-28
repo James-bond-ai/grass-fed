@@ -1,0 +1,16 @@
+---
+// A separate list of farms in the "Sourced from other farms" category, shown
+// below the main list on browse, state, city, bulk beef and dairy pages.
+import FarmRow from './FarmRow.astro';
+import { SOURCED_PATH, SOURCED_NAME } from '../data/sourced.mjs';
+interface Props { farms: any[]; where?: string; homeState?: string; miles?: Record<string, number> }
+const { farms, where = '', homeState, miles } = Astro.props;
+const n = farms.length;
+---
+{n > 0 && (
+  <section id="sourced" class="sourced-section">
+    <h2>{SOURCED_NAME}{where && ` ${where}`}<span class="section-count">{n}</span></h2>
+    <p class="muted">{n === 1 ? 'This farm buys' : 'These farms buy'} in young animals, or {n === 1 ? 'sells' : 'sell'} meat or dairy from animals another farm raised, so we list {n === 1 ? 'it' : 'them'} apart from the farms above. Each one says where its animals come from. <a href={SOURCED_PATH}>What this category means</a></p>
+    <ul class="farm-list">{farms.map((f) => <FarmRow farm={f} shipsFrom={!!homeState && f.state !== homeState} miles={miles?.[f.slug]} />)}</ul>
+  </section>
+)}

@@ -3,8 +3,10 @@ import { SPECIES, DAIRY_PRODUCTS, isOrganic } from '../data/states.mjs';
 import { loadPublishedFarms } from '../data/farms.mjs';
 // Show the organic filter only once at least one farm has a confirmed organic certification.
 const anyOrganic = loadPublishedFarms().some(isOrganic);
-interface Props { listId: string; total: number; mode?: 'all' | 'dairy' | 'bulk' }
-const { listId, total, mode = 'all' } = Astro.props;
+import { SOURCE_TYPES, SOURCED_NAME } from '../data/sourced.mjs';
+// `sourced` is how many farms in the "Sourced from other farms" category sit in their own list further down the page.
+interface Props { listId: string; total: number; mode?: 'all' | 'dairy' | 'bulk' | 'sourced'; sourced?: number }
+const { listId, total, mode = 'all', sourced = 0 } = Astro.props;
 ---
 <form class="filters" data-filter-for={listId} aria-label="Filter farms">
   {mode === 'dairy' ? (
@@ -24,6 +26,15 @@ const { listId, total, mode = 'all' } = Astro.props;
       </select>
     </div>
   )}
+  {mode === 'sourced' && (
+    <div class="field">
+      <label for={`${listId}-source`}>Where the animals come from</label>
+      <select id={`${listId}-source`} name="source">
+        <option value="">Any source</option>
+        {Object.entries(SOURCE_TYPES).map(([k, v]) => <option value={k}>{v.label}</option>)}
+      </select>
+    </div>
+  )}
   <div class="field">
     <label for={`${listId}-feed`}>{mode === 'dairy' ? 'Herd feeding' : 'Feeding'}</label>
     <select id={`${listId}-feed`} name="feed">
@@ -36,11 +47,12 @@ const { listId, total, mode = 'all' } = Astro.props;
   <div class="checks">
     {anyOrganic && <label><input type="checkbox" name="organic" /> USDA Organic</label>}
     <label><input type="checkbox" name="certified" /> Grass-fed or welfare certified</label>
-    {mode === 'all' && <label><input type="checkbox" name="dairy" /> Sells dairy</label>}
-    {mode === 'all' && <label><input type="checkbox" name="bulk" /> Quarter or half shares</label>}
+    {(mode === 'all' || mode === 'sourced') && <label><input type="checkbox" name="dairy" /> Sells dairy</label>}
+    {(mode === 'all' || mode === 'sourced') && <label><input type="checkbox" name="bulk" /> Quarter or half shares</label>}
     <label><input type="checkbox" name="delivers" /> Delivers or ships</label>
     <label><input type="checkbox" name="pickup" /> Farm pickup or store</label>
   </div>
+  {sourced > 0 && <p class="src-jump"><a href="#sourced">{SOURCED_NAME} ({sourced})</a> {sourced === 1 ? 'is' : 'are'} listed separately below.</p>}
 </form>
 <p class="result-count" aria-live="polite" data-count-for={listId}>{total} {total === 1 ? 'farm' : 'farms'}</p>
 <script>
@@ -60,6 +72,7 @@ const { listId, total, mode = 'all' } = Astro.props;
           (!species || (d.species ?? '').split(' ').includes(species)) &&
           (!product || (d.dairyProducts ?? '').split(' ').includes(product)) &&
           (!f.get('feed') || (f.get('feed') === 'gff' ? ['gff', 'both'].includes(d.feed ?? '') : f.get('feed') === 'gf' ? ['gf', 'gff'].includes(d.feed ?? '') : ['gff', 'both', 'gf', 'grain'].includes(d.feed ?? ''))) &&
+          (!f.get('source') || d.source === f.get('source')) &&
           (!f.get('organic') || d.organic === '1') &&
           (!f.get('certified') || d.certified === '1') &&
           (!f.get('dairy') || d.dairy === '1') &&

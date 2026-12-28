@@ -5,6 +5,8 @@ import Filters from '../../components/Filters.astro';
 import RawMilkStatus from '../../components/RawMilkStatus.astro';
 import { STATES, INDEX_THRESHOLD, sellsDairy, servesState } from '../../data/states.mjs';
 import { loadPublishedFarms } from '../../data/farms.mjs';
+import SourcedSection from '../../components/SourcedSection.astro';
+import { sourcedForState, sourcedSelling } from '../../data/sourced.mjs';
 
 export function getStaticPaths() {
   const all = loadPublishedFarms().filter(sellsDairy);
@@ -13,6 +15,7 @@ export function getStaticPaths() {
 const { st, all } = Astro.props;
 const farms = all.filter((f) => f.state === st.abbr);
 const shipIn = all.filter((f) => f.state !== st.abbr && servesState(f, st.abbr));
+const sourced = sourcedForState(st.abbr, sourcedSelling(['dairy-cow', 'dairy-goat', 'dairy-sheep']));
 const title = `Grass-fed dairy farms in ${st.name}`;
 const jsonLd = [
   {
@@ -37,7 +40,7 @@ const jsonLd = [
   <h1>{title}</h1>
   <p class="lede">{farms.length} verified {farms.length === 1 ? 'farm' : 'farms'} in {st.name} selling dairy from their own herds. <a href={`/farms/${st.slug}/`}>All {st.name} farms</a></p>
   <RawMilkStatus abbr={st.abbr} name={st.name} />
-  <Filters listId="dairy" total={farms.length} mode="dairy" />
+  <Filters listId="dairy" total={farms.length} mode="dairy" sourced={sourced.length} />
   <ul class="farm-list" id="dairy">{farms.map((f) => <FarmRow farm={f} showState={false} />)}</ul>
   {shipIn.length > 0 && (
     <>
@@ -45,4 +48,5 @@ const jsonLd = [
       <ul class="farm-list">{shipIn.map((f) => <FarmRow farm={f} shipsFrom />)}</ul>
     </>
   )}
+  <SourcedSection farms={sourced} where={`for ${st.name}`} homeState={st.abbr} />
 </Base>

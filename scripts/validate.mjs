@@ -14,6 +14,7 @@ import { AFFILIATES_ENABLED } from '../src/data/site.mjs';
 import { STATES, STATE_BY_ABBR, SPECIES, FEEDING, CHANNELS, CERTIFICATIONS, DAIRY_PRODUCTS } from '../src/data/states.mjs';
 import { RAW_MILK, RAW_MILK_SOURCES, RAW_MILK_CHECKED } from '../src/data/raw-milk.mjs';
 import { GEO_DIR, farmCoords } from '../src/data/geo.mjs';
+import { SOURCE_TYPES } from '../src/data/sourced.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const args = process.argv.slice(2);
@@ -121,6 +122,26 @@ function checkFarm(file, f, { candidate = false } = {}) {
     if (av?.checked_on && !DATE.test(av.checked_on)) err(file, 'availability.checked_on must be YYYY-MM-DD');
   }
   if (f.resold_note !== undefined && (typeof f.resold_note !== 'string' || f.resold_note.length > 240)) err(file, 'resold_note must be a short sentence (240 characters or fewer)');
+
+  // Animals from other farms: puts the listing in the "Sourced from other farms" category
+  // (ops/agents/listing-rules.md, "Farms that source animals"). Leave the field out for farms that raise their own.
+  if (f.animal_source !== undefined) {
+    const as = f.animal_source;
+    if (typeof as !== 'object' || as === null || Array.isArray(as)) err(file, 'animal_source must be an object; leave it out if the farm raises its own animals');
+    else {
+      if (!Object.hasOwn(SOURCE_TYPES, as.type ?? '')) err(file, `animal_source.type must be one of ${Object.keys(SOURCE_TYPES).join(', ')}`);
+      if (!Array.isArray(as.species) || !as.species.length) err(file, 'animal_source.species must list the species that come from other farms');
+      else as.species.forEach((s) => { if (!(f.species ?? []).includes(s)) err(file, `animal_source.species has "${s}", which is not in species`); });
+      if (typeof as.summary !== 'string' || as.summary.length < 40 || as.summary.length > 240) err(file, 'animal_source.summary must say in 40 to 240 characters where the animals come from');
+      if (!as.verbatim || as.verbatim.length > 300) err(file, "animal_source.verbatim must quote the farm's own sentence about its source, 300 characters or fewer");
+      if (!isUrl(as.source_url)) err(file, 'animal_source.source_url must be the page the quote came from');
+      else if (hostOf(f.website) && hostOf(as.source_url) !== hostOf(f.website)) warn(file, "animal_source.source_url is not on the farm's own website");
+      if (!DATE.test(as.checked_on ?? '')) err(file, 'animal_source.checked_on must be YYYY-MM-DD');
+      else if (as.checked_on > today) err(file, 'animal_source.checked_on is in the future');
+    }
+  } else if (f.listing_status === 'published' && /(bought[- ]in|partner-raised).{0,80}(owner|policy)|(owner|policy).{0,80}(bought[- ]in|partner-raised)/i.test(f.notes ?? '')) {
+    warn(file, 'notes mention an open question about bought-in or partner-raised animals; apply the sourcing rule (animal_source) or clear the note');
+  }
 
   // Dairy
   if (f.dairy_products !== undefined) {

@@ -9,31 +9,70 @@
   "address": "12200 West Range View Road, Skull Valley, AZ 86338",
   "website": "https://bornandgrazedaz.com/",
   "phone": "928-235-2334",
-  "social_urls": ["https://www.facebook.com/profile.php?id=61555203868734"],
-  "species": ["beef", "poultry"],
-  "products": ["ground beef", "steaks", "roasts", "brisket", "short ribs", "soup bones", "organ meats", "beef ranch packs", "quarter, half and whole beef", "pasture-raised chicken"],
+  "social_urls": [
+    "https://www.facebook.com/profile.php?id=61555203868734"
+  ],
+  "species": [
+    "beef",
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "ground beef",
+    "steaks",
+    "roasts",
+    "brisket",
+    "short ribs",
+    "soup bones",
+    "organ meats",
+    "beef ranch packs",
+    "quarter, half and whole beef",
+    "pasture-raised chicken",
+    "pasture-raised turkey",
+    "poultry sausage",
+    "eggs"
+  ],
   "feeding_claim": {
     "category": "grass-finished",
     "verbatim": "Our cattle are 100% grass-fed and grass-finished, but more importantly, they're a cornerstone of our regenerative system.",
     "source_url": "https://bornandgrazedaz.com/store/regenerative-grass-finished-beef"
   },
+  "animal_source": {
+    "type": "partner-raised",
+    "species": [
+      "beef"
+    ],
+    "summary": "Born & Grazed raises its own poultry in Skull Valley; the beef it sells is born, raised and finished by Iron Springs Ranch, a separate business on the same ranch.",
+    "verbatim": "This share comes directly from Iron Springs Ranch, where cattle are born, raised, and finished on native pasture in Skull Valley.",
+    "source_url": "https://bornandgrazedaz.com/store/product/1-4-beef-deposit",
+    "checked_on": "2026-12-28"
+  },
   "certifications": [],
-  "sales_channels": ["online-order", "local-delivery"],
-  "farmers_markets": [],
+  "sales_channels": [
+    "online-order",
+    "local-delivery",
+    "farmers-market"
+  ],
+  "farmers_markets": [
+    "Prescott Farmers Market"
+  ],
   "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
     "ships_to": [],
-    "pickup_locations": [],
-    "source_url": "https://bornandgrazedaz.com/"
+    "pickup_locations": [
+      "Prescott Farmers Market, 900 Iron Springs Rd, Prescott (Saturdays)",
+      "The Forge at Skull Valley, 2999 Iron Springs Rd, Skull Valley"
+    ],
+    "source_url": "https://bornandgrazedaz.com/locations"
   },
   "dairy_products": [],
   "ordering_url": "https://bornandgrazedaz.com/store",
   "data_source": "web-search",
   "source_url": "https://bornandgrazedaz.com/store/regenerative-grass-finished-beef",
-  "last_verified_at": "2026-12-27",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
-  "listing_status": "unpublished",
-  "notes": "Unpublished 2026-12-27: owner to decide whether the beef counts as raised by this farm. Homepage and Our Story say Born & Grazed (John Ross) raises the pasture-raised poultry, while the grass-finished beef comes from Iron Springs Ranch, a separate business on the same Skull Valley ranch, co-owned by Claire and Troy Eckard, with Katie Ross managing its cattle. Also check pickup points and markets: the locations and market-locations pages load no listings for our tools; homepage mentions online ordering with pickup, scheduled delivery routes chosen at checkout, and shipping only by special arrangement. Poultry gets Certified Organic supplemental feed. Quarter, half and whole beef taken by deposit with ETA 3/30/27; several cuts sold out."
+  "listing_status": "published",
+  "notes": "Beef is from Iron Springs Ranch, a separate business on the same ranch in Skull Valley. Poultry gets Certified Organic supplemental feed; the grass-finished claim covers beef only. Delivery routes are chosen at checkout with no areas named; shipping only by special arrangement. Most chicken cuts were waitlisted until spring 2027."
 }

@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { STATES, sellsDairy } from './states.mjs';
-import { loadPublishedFarms } from './farms.mjs';
+import { loadPublishedFarms, loadListedFarms, loadSourcedFarms } from './farms.mjs';
 import { nearPages } from './near.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -19,7 +19,7 @@ const newest = (dates) => dates.filter((d) => DATE.test(d ?? '')).sort().at(-1);
 export function lastmodByPath() {
   const out = new Map();
   const farms = loadPublishedFarms();
-  for (const f of farms) if (DATE.test(f.last_verified_at ?? '')) out.set(`/farm/${f.slug}/`, f.last_verified_at);
+  for (const f of loadListedFarms()) if (DATE.test(f.last_verified_at ?? '')) out.set(`/farm/${f.slug}/`, f.last_verified_at);
   for (const s of STATES) {
     const here = farms.filter((f) => f.state === s.abbr);
     const all = newest(here.map((f) => f.last_verified_at));
@@ -27,6 +27,8 @@ export function lastmodByPath() {
     const dairy = newest(here.filter(sellsDairy).map((f) => f.last_verified_at));
     if (dairy) out.set(`/dairy/${s.slug}/`, dairy);
   }
+  const sourced = newest(loadSourcedFarms().map((f) => f.last_verified_at));
+  if (sourced) out.set('/sourced/', sourced);
   for (const p of nearPages()) {
     const d = newest([...p.beef, ...p.other].map((x) => x.farm.last_verified_at));
     if (d) out.set(`/near/${p.slug}/`, d);

@@ -1,20 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
-import { loadPublishedFarms } from '../data/farms.mjs';
+import { loadListedFarms } from '../data/farms.mjs';
 import { STATE_BY_ABBR } from '../data/states.mjs';
 
 // A free badge a listed farm can put on its own website, linking to its
 // listing. Kept out of search results and the sitemap (src/data/noindex.mjs),
 // and linked from nowhere on the site. No sign-up and no way to contact us:
 // the code is built in the visitor's browser from the farm they pick.
-const farms = loadPublishedFarms().map((f) => ({ slug: f.slug, label: `${f.farm_name}, ${f.city}, ${STATE_BY_ABBR[f.state]?.abbr ?? f.state}` }));
+const farms = loadListedFarms().map((f) => ({ slug: f.slug, label: `${f.farm_name}, ${f.city}, ${STATE_BY_ABBR[f.state]?.abbr ?? f.state}` }));
 const BADGE = 'https://grassfed.food/badge/listed-on-grassfed-food.svg';
 ---
 <Base title="A free badge for farms listed on grassfed.food" description="If your farm is listed on grassfed.food, you can add a free badge to your website that links customers to your listing." noindex>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Listing badge</nav>
   <article class="prose">
     <h1>A free badge for farms listed on grassfed.food</h1>
-    <p>If your farm is listed here, you can put this badge on your own website. It links to your listing, so customers can see how you raise your animals, how to buy and when the listing was last checked. It's free and optional, and there is nothing to sign up for.</p>
+    <p>If your farm is listed here, you can put this badge on your own website. It links to your listing, so customers can see how your animals are raised, how to buy and when the listing was last checked. It's free and optional, and there is nothing to sign up for.</p>
     <p><img src="/badge/listed-on-grassfed-food.svg" alt="Listed on grassfed.food" width="200" height="64" /></p>
 
     <h2>Get the code for your farm</h2>

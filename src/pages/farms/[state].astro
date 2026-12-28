@@ -11,6 +11,8 @@ import { loadPublishedFarms, farmsByState } from '../../data/farms.mjs';
 import { fmtDate } from '../../data/format.mjs';
 import { sellsBulkBeef } from '../../data/bulk.mjs';
 import { nearPagesInState } from '../../data/near.mjs';
+import SourcedSection from '../../components/SourcedSection.astro';
+import { sourcedForState } from '../../data/sourced.mjs';
 
 export function getStaticPaths() {
   return STATES.map((s) => ({ params: { state: s.slug }, props: { st: s } }));
@@ -30,6 +32,7 @@ const bulk = farms.filter((f) => f.bulk_shares).length;
 const bulkBeefN = farms.filter(sellsBulkBeef).length;
 const latest = farms.map((f) => f.last_verified_at).sort().at(-1);
 const cityPages = nearPagesInState(st.abbr);
+const sourced = sourcedForState(st.abbr);
 const speciesCount: Record<string, number> = {};
 for (const f of farms) for (const s of f.species ?? []) speciesCount[s] = (speciesCount[s] ?? 0) + 1;
 const topSpecies = Object.entries(speciesCount).sort((a, b) => b[1] - a[1]).slice(0, 4);
@@ -108,7 +111,7 @@ const jsonLd = [
         {organicN > 0 && <div><dt>USDA Organic</dt><dd>{organicN}</dd></div>}
       </dl>
       <SpeciesCounts farms={farms} listId="farms" anchor="based" label={`What farms based in ${st.name} sell`} />
-      <Filters listId="farms" total={n} />
+      <Filters listId="farms" total={n} sourced={sourced.length} />
       <div class="sort-bar" data-sort-for="farms" data-state={st.abbr} hidden>
         <label for="farms-sort">Sort by</label>
         <select id="farms-sort">
@@ -133,6 +136,7 @@ const jsonLd = [
       <ul class="farm-list" id="ship-in">{shipIn.map((f) => <FarmRow farm={f} shipsFrom />)}</ul>
     </section>
   )}
+  <SourcedSection farms={sourced} where={`for ${st.name}`} homeState={st.abbr} />
   {n === 0 && (
     <p class="empty" style="margin-top:2rem">We add farms every week.</p>
   )}

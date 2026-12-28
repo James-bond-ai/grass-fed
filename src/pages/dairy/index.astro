@@ -5,8 +5,11 @@ import Filters from '../../components/Filters.astro';
 import Icon from '../../components/Icon.astro';
 import { STATES, sellsDairy, DAIRY_PRODUCTS } from '../../data/states.mjs';
 import { loadPublishedFarms } from '../../data/farms.mjs';
+import SourcedSection from '../../components/SourcedSection.astro';
+import { sourcedSelling } from '../../data/sourced.mjs';
 
 const dairy = loadPublishedFarms().filter(sellsDairy);
+const sourced = sourcedSelling(['dairy-cow', 'dairy-goat', 'dairy-sheep']);
 const byState: Record<string, number> = {};
 for (const f of dairy) byState[f.state] = (byState[f.state] ?? 0) + 1;
 const states = STATES.filter((s) => byState[s.abbr]).sort((a, b) => a.name.localeCompare(b.name));
@@ -26,12 +29,13 @@ for (const f of dairy) for (const p of f.dairy_products ?? []) productCount[p] =
   )}
   {dairy.length ? (
     <>
-      <Filters listId="dairy" total={dairy.length} mode="dairy" />
+      <Filters listId="dairy" total={dairy.length} mode="dairy" sourced={sourced.length} />
       <ul class="farm-list" id="dairy">{dairy.map((f) => <FarmRow farm={f} />)}</ul>
     </>
   ) : (
     <p class="empty">We're verifying our first grass-fed dairy farms now.</p>
   )}
+  <SourcedSection farms={sourced} />
 </Base>
 <style>
   .dairy-head { display: flex; align-items: center; gap: 1rem; }

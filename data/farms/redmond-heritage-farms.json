@@ -11,16 +11,36 @@
   "social_urls": [],
   "species": [
     "dairy-cow",
-    "eggs"
+    "eggs",
+    "beef",
+    "pork"
   ],
   "products": [
     "raw milk",
-    "pastured eggs"
+    "raw cream",
+    "butter",
+    "raw milk cheese",
+    "pastured eggs",
+    "ground beef",
+    "beef steaks and roasts",
+    "quarter and half beef",
+    "ground pork",
+    "half and whole pork"
   ],
   "feeding_claim": {
-    "category": "pastured",
-    "verbatim": "our raw, grass-fed dairy, meats, and free-range eggs sourced from our farm in Redmond, Utah",
-    "source_url": "https://www.redmondfarms.com/2023/04/25/the-story-of-redmond-heritage-farm/"
+    "category": "percentage",
+    "verbatim": "Our cows enjoy a natural, grass-based diet made up of organic hay, organic fodder, non-GMO rolled barley (from IFA with dried molasses), Redmond Real Salt, and Redmond volcanic clay as a conditioner.",
+    "source_url": "https://www.redmondfarms.com/faqs/"
+  },
+  "animal_source": {
+    "type": "partner-raised",
+    "species": [
+      "beef"
+    ],
+    "summary": "Redmond Heritage Farms raises its own dairy cows, hens and pigs, while its beef comes from a partner rancher in southern Utah who buys the calves at auction at about three months old.",
+    "verbatim": "We partner with a local rancher in southern Utah who raises our beef cows on BLM (Bureau of Land Management) land near Minersville Reservoir, next to Adamsville, Utah.",
+    "source_url": "https://www.redmondfarms.com/faqs/",
+    "checked_on": "2026-12-28"
   },
   "certifications": [],
   "sales_channels": [
@@ -29,7 +49,7 @@
     "online-order"
   ],
   "farmers_markets": [],
-  "bulk_shares": false,
+  "bulk_shares": true,
   "delivery": {
     "local_areas": [],
     "local_radius_miles": null,
@@ -43,17 +63,20 @@
       "Store, Western Clay (Aurora)",
       "Farm store, Redmond"
     ],
-    "source_url": "https://www.redmondfarms.com/meat/"
+    "source_url": "https://www.redmondfarms.com/find-a-store/"
   },
   "dairy_products": [
-    "raw-milk"
+    "raw-milk",
+    "cream",
+    "butter",
+    "cheese"
   ],
   "ordering_url": "https://www.redmondfarms.com/shop/",
   "data_source": "web-search",
   "source_url": "https://utahstories.com/?p=13615",
-  "resold_note": "Also sells grass-finished beef sourced from local ranchers, plus pork and goods from other local vendors in its stores.",
-  "listing_status": "unpublished",
-  "last_verified_at": "2026-12-20",
+  "resold_note": "Its stores also sell goods from other local vendors.",
+  "listing_status": "published",
+  "last_verified_at": "2026-12-28",
   "verification_method": "auto",
-  "notes": "Unpublished 2026-12-20: meat page says beef is sourced from local ranchers, and the story page says much of the store stock comes from local vendors, so the farm is largely a retail chain; owner to decide whether its own raw milk and eggs qualify. Raw-milk page refused by the fetch tool, so the herd feeding sentence and whether raw cheese is made from the farm own milk were not confirmed (cheese removed). Pork origin not stated (pigs get organic feed). Raw milk is legal to sell only in some states."
+  "notes": "Beef is raised by a partner rancher near Minersville Reservoir and called grass finished, which the farm defines as no grain for the last 3 months; the farm says it is not certified grass-fed, so do not label the beef grass-fed for life. The feeding quote is about the dairy cows. Raw milk is legal to sell only in some states."
 }
