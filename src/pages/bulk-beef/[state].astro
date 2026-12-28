@@ -61,7 +61,7 @@ const jsonLd = [
   {priced && (
     <section id="prices">
       <h2>What quarter, half and whole cows cost in {st.name}</h2>
-      {priced.half && <p>A half cow runs <strong>{range(priced.half)}</strong> at the {priced.half.farms} {st.name} farms that post or estimate a full price{priced.quarter && <>, and a quarter runs <strong>{range(priced.quarter)}</strong> at {priced.quarter.farms}</>}. How much beef you get for that varies a lot, and some of these farms finish on grain, so check the weight and the finishing on each row.</p>}
+      {priced.half && <p>A half cow runs <strong>{range(priced.half)}</strong> at the {priced.half.farms} {st.name} farms that post or estimate a full price{priced.quarter && <>, and a quarter runs <strong>{range(priced.quarter)}</strong> at {priced.quarter.farms}</>}. How much beef you get for that varies a lot, and some of these farms finish on grain, so check the weight and the finishing on each row.{priced.rows.some((r: any) => r.prices.closed || r.prices.dated) && ' These ranges leave out farms that are sold out or not taking orders, and price lists with an old date.'}</p>}
       <BulkPrices priced={priced} stateName={st.name} />
     </section>
   )}
