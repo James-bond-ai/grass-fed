@@ -7,6 +7,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { STATES, sellsDairy } from './states.mjs';
+import { sellsBulkBeef } from './bulk.mjs';
+import { pricedFarms } from './bulk-prices.mjs';
 import { loadPublishedFarms, loadListedFarms, loadSourcedFarms } from './farms.mjs';
 import { nearPages } from './near.mjs';
 import { TESTS, newFarmPage } from './tests.mjs';
@@ -28,6 +30,8 @@ export function lastmodByPath() {
     const here = farms.filter((f) => f.state === s.abbr);
     const all = newest(here.map((f) => f.last_verified_at));
     if (all) out.set(`/farms/${s.slug}/`, all);
+    const priced = pricedFarms(s.slug, here.filter(sellsBulkBeef));
+    if (priced) out.set(`/bulk-beef/${s.slug}/`, newest([priced.checked, ...priced.rows.map((r) => r.farm.last_verified_at)]));
     const dairy = newest(here.filter(sellsDairy).map((f) => f.last_verified_at));
     if (dairy) out.set(`/dairy/${s.slug}/`, dairy);
   }

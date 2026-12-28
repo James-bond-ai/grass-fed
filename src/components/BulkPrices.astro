@@ -1,0 +1,65 @@
+---
+// Table of the share prices each farm posts on its own website, for one state.
+import { SHARES, priceText, priceDetail } from '../data/bulk-prices.mjs';
+import { fmtDate } from '../data/format.mjs';
+interface Props { priced: any; stateName: string }
+const { priced, stateName } = Astro.props;
+const { rows, unpriced, checked } = priced;
+const cols = SHARES.filter((s) => s !== 'eighth');
+const LABEL: Record<string, string> = { quarter: 'Quarter', half: 'Half', whole: 'Whole' };
+const FINISH: Record<string, string> = { 'grass-finished': 'Grass-finished', 'grain-finished': 'Grain-finished', 'not-stated': 'Finishing not stated' };
+---
+<div class="bp-wrap">
+  <table class="bp">
+    <caption class="visually-hidden">Posted prices for beef shares at {stateName} farms</caption>
+    <thead><tr><th scope="col">Farm</th>{cols.map((c) => <th scope="col">{LABEL[c]}</th>)}<th scope="col">Getting it</th></tr></thead>
+    <tbody>
+      {rows.map(({ farm, prices }: any) => (
+        <tr>
+          <th scope="row">
+            <a href={`/farm/${farm.slug}/`}>{farm.farm_name}</a>
+            <span class="bp-sub">{farm.city}. {FINISH[prices.finish]}</span>
+            {prices.dated && <span class="bp-flag">Price list from {prices.dated}</span>}
+            {prices.closed && <span class="bp-flag">{prices.closed}</span>}
+          </th>
+          {cols.map((c) => {
+            const s = prices.shares[c];
+            return s ? (
+              <td data-label={LABEL[c]}><a href={s.source_url} rel="nofollow">{priceText(s)}</a>{' '}{priceDetail(s) && <span class="bp-sub">{priceDetail(s)}</span>}</td>
+            ) : <td data-label={LABEL[c]} class="bp-none">Not posted</td>;
+          })}
+          <td data-label="Getting it" class="bp-get">
+            {[prices.get, prices.terms].filter(Boolean).join(' ')}{' '}
+            {(prices.note || prices.shares.eighth) && <span class="bp-sub">{prices.shares.eighth && <>An eighth is <a href={prices.shares.eighth.source_url} rel="nofollow">{priceText(prices.shares.eighth)}</a>{priceDetail(prices.shares.eighth) && ` (${priceDetail(prices.shares.eighth)})`}.{' '}</>}{prices.note}</span>}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="small muted">Each price links to the farm's page we read it on, checked {fmtDate(checked)}. Farms with the lowest posted total for a half come first. "Works out to" is our arithmetic from the farm's price and stated weight. We leave out sales tax and card fees. Prices and stock change, so confirm both before you send a deposit.</p>
+{unpriced.length > 0 && (
+  <p>{unpriced.length === 1 ? 'One more farm sells' : `${unpriced.length} more farms sell`} shares in {stateName} without a total we could read on {unpriced.length === 1 ? 'its' : 'their'} own site: {unpriced.map((f: any, i: number) => <>{i > 0 && (i === unpriced.length - 1 ? ' and ' : ', ')}<a href={`/farm/${f.slug}/`}>{f.farm_name}</a></>)}. Ask them for a quote.</p>
+)}
+<style>
+  .bp-wrap { overflow-x: auto; margin: 1rem 0; }
+  .bp { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  .bp th, .bp td { text-align: left; vertical-align: top; padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--rule); }
+  .bp thead th { font-size: 0.85rem; color: var(--ink-soft); font-weight: 600; border-bottom-width: 2px; }
+  .bp tbody th { min-width: 11rem; font-weight: 600; }
+  .bp td { min-width: 8.5rem; }
+  .bp td > a { font-weight: 600; }
+  .bp .bp-get { min-width: 17rem; }
+  .bp-sub { display: block; font-size: 0.85rem; font-weight: 400; color: var(--ink-soft); margin-top: 0.15rem; }
+  .bp-flag { display: inline-block; font-size: 0.78rem; font-weight: 500; margin-top: 0.3rem; padding: 0.1em 0.5em; background: var(--hay-tint); border-radius: var(--radius-sm); }
+  .bp-none { color: var(--ink-soft); font-size: 0.85rem; }
+  @media (max-width: 760px) {
+    .bp, .bp tbody, .bp tr, .bp th, .bp td { display: block; }
+    .bp thead { display: none; }
+    .bp tr { border-bottom: 1px solid var(--rule); padding: 0.9rem 0; }
+    .bp tbody th, .bp td { border: 0; padding: 0.2rem 0; min-width: 0; }
+    .bp .bp-get { min-width: 0; margin-top: 0.3rem; }
+    .bp td[data-label]:not(.bp-get)::before { content: attr(data-label) ': '; color: var(--ink-soft); font-size: 0.85rem; }
+    .bp-none { display: none !important; }
+  }
+</style>

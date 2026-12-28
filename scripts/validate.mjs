@@ -15,6 +15,9 @@ import { STATES, STATE_BY_ABBR, SPECIES, FEEDING, CHANNELS, CERTIFICATIONS, DAIR
 import { RAW_MILK, RAW_MILK_SOURCES, RAW_MILK_CHECKED } from '../src/data/raw-milk.mjs';
 import { GEO_DIR, farmCoords } from '../src/data/geo.mjs';
 import { SOURCE_TYPES } from '../src/data/sourced.mjs';
+import { loadBulkPrices } from '../src/data/bulk-prices.mjs';
+import { loadAllFarms } from '../src/data/farms.mjs';
+import { checkBulkPrices } from './bulk-prices/check.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const args = process.argv.slice(2);
@@ -318,6 +321,16 @@ if (explicit.length || explicitJson.length) {
       const r = RAW_MILK[byName[name]];
       if (r && (r.category !== category.trim() || r.note !== note.trim())) warn(rmFile, `${name} differs from the raw milk guide table; Builder should update this file and RAW_MILK_CHECKED`);
     }
+  }
+
+  // Share prices farms post on their own sites, shown on the bulk beef state pages.
+  const bp = path.join(ROOT, 'data/bulk-prices.json');
+  try {
+    const r = checkBulkPrices(loadBulkPrices(), loadAllFarms(), today);
+    r.errors.forEach((m) => err(bp, m));
+    r.warnings.forEach((m) => warn(bp, m));
+  } catch (e) {
+    err(bp, `can't be read: ${e.message}`);
   }
 
   // Google ratings: only the weekly job and the Compliance agent edit this file.
