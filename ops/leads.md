@@ -107,9 +107,13 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Llano Seco, Chico (llanoseco.com blocks fetching)
 - California Beef Council directory, grass-fed ranches not yet checked: Arbuckle Cattle Co., Mokelumne Hill; Family Friendly Farms, Grass Valley; Full Circle Ranches, Petaluma; Koopmann Family Beef, Sunol; Marin Coast Ranch, Tomales; McLane Family Farms, Yreka; Muelrath Ranch, Penngrove; Summerfield Cattle Company, Vacaville; Tara Firma Farms, Petaluma; Yolo Land and Cattle, Woodland; Hornitos Beef; Springville Beef; Avenales Ranch, Santa Margarita; Twisselman Ranch; Sloan Ranch Beef, Santa Paula; Reed Valley Ranch, Hemet; Diamond B Ranch, Santa Ysabel
 - Hole-In-One Ranch, Janesville (holeinoneranch.grazecart.com): grass-finished beef and lamb, pastured pork, quarter, half and whole beef deposits for spring 2027, delivers to Reno; found by the NV helper 2026-12-29, not written
+- Schoch Family Farmstead, Salinas (schochfamilyfarm.com): raw milk at farmers markets and grocery stores, on the state's licensed brand list; diet is alfalfa hay, salad greens and seasonal pasture with some grain, so check whether it can be listed as grass-fed (raw milk page research 2026-12-29)
 
 ## CO
 - Buck Up Buttercup Ranch; Lazy K's Ranch; Guthrie Cattle Company (Colorado Beef Council directory)
+- Larga Vista Ranch, Boone (largavistaranch.com): all-grass dairy, raw milk by herdshare with a bill of sale; a 2026 state staff memo ties it to a 2016 outbreak (raw milk page research 2026-12-29)
+- WiMo Farms, Berthoud (wimofarms.com): herdshare raw milk; meats described as grass-fed and finished, dairy diet not stated (raw milk page research 2026-12-29)
+- Cortez Creamery at Rocky Ridge Farm, Cortez (cortezcreamery.com): grass-fed Jersey herdshare; its site describes a lease, while the state law asks for a bill of sale (raw milk page research 2026-12-29)
 
 ## CT
 - Laurel Ridge Grass-Fed Beef, Litchfield (lrgfb.com): https to http redirect loop, fetch blocked twice 2026-11-11 and again 2026-11-12 (host did not resolve)
@@ -121,6 +125,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Field House Farm, Madison (fieldhousefarm.net): pastured chickens with grain supplement, sold by phone or email; other pages robots blocked, newest posts 2017 2026-11-16
 - Half Mile Acres, North Guilford: pasture-raised, grain-finished beef via Guilford Food Center; no website found 2026-11-16
 - Unchecked names from the 2020 CT Food and Farm meat guide: Cold Goats Farm, Haddam Neck (coldgoatsfarm.com); Before and After Farms, Woodbridge (beforeandafterfarms.com); Farmer Joe's Gardens, Wallingford (farmerjoesgardens.com); Latella Farm, Orange; Maple Breeze Farm, Westbrook (maplebreezefarm.com); Little Rascals Farm, Killingworth; Four Mile River Farm; Provider Farm; Terra Firma Farm; Scantic Valley Farm; Hidden Blossom Farm; New Boston Beef; Sub Edge Farm; Tulmeadow Farm; Whippoorwill Farm; Why Not Farm 2026-11-16
+- Raw milk farms not opened yet: Calf & Clover Creamery, Cornwall Bridge; Deerfield Farm, Durham; Buttercup Farm; Brush Hill Dairy, Bozrah; Rustling Wind Creamery, Falls Village; Meadow Stone Farm, Brooklyn (raw milk page research 2026-12-29)
 
 ## DE
 - Dittmar Family Farms, Felton (dittmarfamilyfarms.com): homepage returns only metadata, other pages client errors 2026-11-12 and again 2026-11-16; state CSA list and Lewes market page say grass-fed beef and lamb, year-round CSA with Felton, Lewes and Bethany Beach pickups
@@ -201,6 +206,9 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Braeburn Farm, Alamance County: no own website found 2026-10-30
 - Brasstown Beef (likely wholesale brand); Carolina Bison; Celebrity Dairy: no own website found yet
 - Unchecked: Terrace Ridge Farm (terraceridgefarm.com); Smithview Farm (smithviewfarm.com)
+- VenAya Farms, Wingate (venayafarms.com): Guernsey herdshare, pasture plus organic grain (raw milk page research 2026-12-29)
+- MY Meat Farm, Manson (mymeatfarm.eatfromfarms.com): herdshare, pasture, alfalfa and a little feed (raw milk page research 2026-12-29)
+- Little Way Farm, Siler City (littlewayfarmsilercity.com): herdshare Jerseys described as 100% grass-fed; check the herdshare is still open (raw milk page research 2026-12-29)
 
 ## NY
 - Kinderhook Farm, Valatie/Ghent (kinderhookfarm.com, shop kinderhookfarm.square.site): share pages say 100% grassfed and finished beef; price list dated 12/6/25 shows beef, lamb, mutton, pork, poultry, eggs, pickup orders by email; Square shop renders no text and main site not surfaced, town unconfirmed 2026-11-16
@@ -216,6 +224,8 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 ## OH
 - Twinview Wilson Family Farm (sites.google.com/view/twinviewfarm): raw milk shares, pastured chickens; no town on site, 937 phone, found while searching SD
 - Fred's Farm (fredsfarm.grazecart.com): grass-finished beef, site under maintenance 2026-10-31
+- Pure Moo Dairy, Moscow (puremoodairy.com): Guernsey herdshare, mostly grass with some feed at milking (raw milk page research 2026-12-29)
+- City Bird Farm, Hillsboro (citybirdcreamery.com): herdshare and raw pet milk from grass-grazed cows (raw milk page research 2026-12-29)
 
 ## OR
 - Cunningham Pastured Meats, eastern Oregon near the Idaho line: 100% grass-fed and finished beef and lamb, ships by UPS, Boise Valley delivery; surfaced in an ID search 2026-11-13
@@ -226,6 +236,7 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - Foley Peak Angus, Nehalem: grass-fed half and whole beef, but no pickup or delivery stated and site dated 2018; may be inactive
 - Uproot Meats, Ashland (uprootmeats.com blocks fetching, robots); may be mainly a butcher
 - Oregon Pasture Network directory (oregonpasturenetwork.org), unchecked: Chintimini Ranch, Philomath (chintiminiranch.com, fetch not permitted); Deck Family Farm, Junction City (deckfamilyfarm.com, fetch not permitted, has raw milk); Black River Cattle Co, Eagle Creek (maybe blackrivercc.com); Shimanek Bridge Farm, Scio (Facebook only); Weathered Oak Farm, Lebanon (weatheredoakfarm.com now shows Aspen View Farm); All Natural Meats; Birkeland Farm; 1890 Willamette Grass Fed Farm; Cast Iron Farm
+- Hope Springs Dairy, Bend (hopespringsdairy.com): raw milk herdshare, cows on pasture without grain (raw milk page research 2026-12-29)
 
 ## PA
 - Pasture View Farm LLC, Morgantown (pastureviewfarmllc.grazecart.com): grass-finished beef, pastured pork, chicken and eggs; surfaced in an IL search 2026-11-13
@@ -331,6 +342,9 @@ Named farms found but not yet checked, by state. Scout takes these first and rem
 - No website known 2026-11-14: Burnt Hill Cattle Company, Dahlgren; Main Street Pastures, St. Rose; Root and Sky Farms, Marengo (NRCS Illinois grazier profiles)
 - Illinois Beef Association Local Beef Directory (illinoisbeef.com/membership/local-beef-directory) not yet used as a source 2026-11-14
 - The Log Cabin Ranch candidate: own domain fetch blocked, so pastured chicken and shipping to 48 states not confirmed; Verifier may check 2026-11-13
+- Hoffman's Little Acres, Fairbury (hoffmanslittleacres.com): raw Jersey milk, close to 100% grass-fed by its own account, on the state permit list dated 2026-07-02 (raw milk page research 2026-12-29)
+- Flat Branch Farm, Taylorville (flatbranchfarm.com): raw milk by herdshare, pasture with hay and grain as needed, on the state permit list (raw milk page research 2026-12-29)
+- Joy of Illinois Farm, Champaign (joyofillinois.com): raw goat milk, pasture with a small grain mix; says it holds a permit (raw milk page research 2026-12-29)
 
 ## ID
 - Triple Slash Beef (tripleslashbeef.grazecart.com): store shows a maintenance notice on every page 2026-11-14

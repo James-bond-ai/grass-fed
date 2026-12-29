@@ -3,9 +3,13 @@
 // src/data/raw-milk.mjs, which mirrors the published raw milk guide.
 import { rawMilkFor, RAW_MILK_CHECKED, RAW_MILK_GUIDE, RAW_MILK_DISCLAIMER, RAW_MILK_INTERSTATE, RAW_MILK_SOURCES } from '../data/raw-milk.mjs';
 import { fmtDate } from '../data/format.mjs';
+import { hasRawMilkPage, rawMilkPath, loadRawMilkStates } from '../data/raw-milk-states.mjs';
+import { STATE_BY_ABBR } from '../data/states.mjs';
 interface Props { abbr: string; name: string }
 const { abbr, name } = Astro.props;
 const r = rawMilkFor(abbr);
+const page = hasRawMilkPage(abbr) ? STATE_BY_ABBR[abbr] : null;
+const pageChecked = page ? loadRawMilkStates()[page.slug].checked : '';
 const sources = r ? [...r.sources, RAW_MILK_SOURCES['ecfr-1240-61']] : [];
 ---
 {r ? (
@@ -14,6 +18,7 @@ const sources = r ? [...r.sources, RAW_MILK_SOURCES['ecfr-1240-61']] : [];
     <h2 id="raw-milk-h">Raw milk in {name}: <span class="cat">{r.category}</span></h2>
     {r.note && <p class="note">{r.note.replace(/\.?$/, '.')}</p>}
     <p class="small">{RAW_MILK_INTERSTATE}{' '}A farm listed here may not sell raw milk at all; ask the farm.</p>
+    {page && <p><a href={rawMilkPath(page.slug)}>Is raw milk legal in {name}?</a> Our full answer, with the state's own sources, was checked {fmtDate(pageChecked)}.</p>}
     <p class="small"><strong>Checked {fmtDate(RAW_MILK_CHECKED)}.</strong>{' '}{RAW_MILK_DISCLAIMER}{' '}<a href={RAW_MILK_GUIDE}>Raw milk laws in all 50 states, and how herdshares work</a></p>
     <details class="small">
       <summary>Sources</summary>

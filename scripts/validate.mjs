@@ -18,6 +18,8 @@ import { SOURCE_TYPES } from '../src/data/sourced.mjs';
 import { loadBulkPrices } from '../src/data/bulk-prices.mjs';
 import { loadAllFarms } from '../src/data/farms.mjs';
 import { checkBulkPrices } from './bulk-prices/check.mjs';
+import { loadRawMilkStates } from '../src/data/raw-milk-states.mjs';
+import { checkRawMilkStates } from './raw-milk/check.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const args = process.argv.slice(2);
@@ -331,6 +333,16 @@ if (explicit.length || explicitJson.length) {
     r.warnings.forEach((m) => warn(bp, m));
   } catch (e) {
     err(bp, `can't be read: ${e.message}`);
+  }
+
+  // Raw milk answers for single states (/raw-milk/{state}/).
+  const rs = path.join(ROOT, 'data/raw-milk-states.json');
+  try {
+    const r = checkRawMilkStates(loadRawMilkStates(), today);
+    r.errors.forEach((m) => err(rs, m));
+    r.warnings.forEach((m) => warn(rs, m));
+  } catch (e) {
+    err(rs, `can't be read: ${e.message}`);
   }
 
   // Google ratings: only the weekly job and the Compliance agent edit this file.

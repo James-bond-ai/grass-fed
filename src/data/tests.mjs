@@ -38,6 +38,8 @@ const inFarmTest = (slug) => !!slug && !sourced.has(slug) && !SHARED_NAME_FARMS.
 // ---- T2: posted prices on bulk beef state pages ----------------------------
 export const PRICED_STATES = ['florida', 'texas'];
 
+// ---- T4: raw milk state pages are listed in data/raw-milk-states.json --------
+
 // start: the first full day the change was live. Everything Google recorded
 // before it is the "before" period. judge: the first day to decide on.
 export const TESTS = [
@@ -63,6 +65,17 @@ export const TESTS = [
       { name: 'Florida, with prices', role: 'changed', match: (p) => bulkState(p) === 'florida' },
       { name: 'Texas, with prices', role: 'changed', match: (p) => bulkState(p) === 'texas' },
       { name: 'Other states, no prices', role: 'comparison', match: (p) => { const s = bulkState(p); return !!s && !PRICED_STATES.includes(s); } },
+    ],
+  },
+  {
+    id: 'T4',
+    name: 'A raw milk answer page for each of eight states',
+    start: '2026-12-30',
+    judge: '2027-02-15',
+    compare: 'position',
+    groups: [
+      { name: 'Raw milk state pages', role: 'changed', match: (p) => /^\/raw-milk\/[^/]+\/?$/.test(p) },
+      { name: 'The 50-state raw milk guide', role: 'comparison', match: (p) => /^\/guides\/raw-milk-laws-by-state\/?$/.test(p) },
     ],
   },
 ];

@@ -1,0 +1,360 @@
+{
+  "ohio": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-01-04",
+    "verdict": "Not for sale",
+    "answer": "No. No farm or store in Ohio can legally sell you raw milk to drink today. The legislature's research office says owning a cow, or part of one through a herdshare, appears to be the only legal way to get it.",
+    "description": "No, raw milk can't be sold to drink in Ohio. See what state law says, where herdshares stand after the 2006 case, and the bill that would change it.",
+    "ways": [
+      { "way": "From a store, farm, market or by delivery", "ok": "no", "text": "Only a licensed retailer that was already selling raw milk before October 31, 1965 may sell it. The research office says none is left.", "src": ["lsc", "orc"] },
+      { "way": "Through a herdshare", "ok": "limited", "text": "No Ohio statute covers herdshares. The research office says the courts have upheld them and cites a 2006 case.", "src": ["lsc"] },
+      { "way": "As animal feed or pet food", "ok": "yes", "text": "It can be sold under Ohio's feed law. The seller has to file labels and nutrition details with the state.", "src": ["lsc"] }
+    ],
+    "sections": [
+      { "h": "What Ohio law says", "p": [
+        { "text": "Ohio Revised Code 917.04 closed raw milk sales to newcomers. It allows sales to consumers only by a retailer that was continuously in that business before October 31, 1965, holds a raw milk retailer license and follows the state's rules. The law doesn't treat a farm stand differently from a store, because the test is who is selling, not where.", "src": ["orc"] },
+        { "text": "In a September 2025 analysis, the Legislative Service Commission, which advises Ohio lawmakers, wrote that selling raw milk is \"technically illegal\" and that no retailer in the state meets the 1965 test.", "src": ["lsc"] }
+      ] },
+      { "h": "Herdshares in Ohio", "p": [
+        { "text": "A herdshare is a contract to buy part of a cow or herd and pay the farmer to board and milk it. The milk then comes from an animal you partly own. The same analysis says herdshare agreements \"have been upheld in Ohio's courts\" and cites Schmitmeyer v. Ohio Department of Agriculture (2006). The dairy chapter of Ohio law doesn't mention them, so they rest on that case and not on a law.", "src": ["lsc", "orc917"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "House Bill 406, introduced August 5, 2025, would let licensed sellers offer raw milk at the farm where it's produced or at a farm market. It isn't law. The legislature's page shows its last action as a referral to the House Agriculture Committee on September 15, 2025. Ohio's two-year session ends December 31, 2026, and a bill that hasn't passed by then has to be introduced again.", "src": ["hb406", "lsc"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "The Ohio Department of Agriculture's own view of herdshares. Its dairy pages wouldn't open when we checked.",
+      "The 2006 ruling itself. We rely on the research office's description of it.",
+      "Whether a herdshare can also give you raw cream, butter, yogurt or kefir. We found no state source on this."
+    ],
+    "ask": { "text": "Ohio Department of Agriculture", "url": "https://agri.ohio.gov/help-center/questions" },
+    "farm_note": "Both supply raw milk through a herdshare, not over the counter. On December 29, 2026, Canal Junction Farm's website said its herdshare was full.",
+    "sources": {
+      "lsc": { "label": "Ohio research office analysis", "title": "Ohio Legislative Service Commission: bill analysis of H.B. 406, September 29, 2025", "url": "https://www.legislature.ohio.gov/download?key=25934" },
+      "orc": { "label": "ORC 917.04", "title": "Ohio Revised Code 917.04", "url": "https://codes.ohio.gov/ohio-revised-code/section-917.04" },
+      "orc917": { "label": "ORC chapter 917", "title": "Ohio Revised Code chapter 917, dairies", "url": "https://codes.ohio.gov/ohio-revised-code/chapter-917" },
+      "hb406": { "label": "H.B. 406 status", "title": "Ohio Legislature: H.B. 406 status, 136th General Assembly", "url": "https://www.legislature.ohio.gov/legislation/136/hb406/status" }
+    }
+  },
+  "wisconsin": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-02-22",
+    "verdict": "Illegal, with one narrow exception",
+    "answer": "No, with one narrow exception. Wisconsin's agriculture department says selling raw milk is illegal, apart from an incidental sale made straight to a consumer at the farm that produced the milk.",
+    "description": "No, raw milk sales are illegal in Wisconsin, apart from incidental sales at the farm. See what counts, why herdshares don't, and the rules on cheese.",
+    "ways": [
+      { "way": "From a store or restaurant", "ok": "no", "text": "State law bars selling milk that isn't grade A to stores and restaurants, and grade A milk has to be pasteurized.", "src": ["stat"] },
+      { "way": "At the farm that produced it", "ok": "limited", "text": "Only as an incidental sale. It stops being incidental if it's part of regular business or advertised in any way.", "src": ["datcp", "stat"] },
+      { "way": "At a farmers market or by delivery", "ok": "no", "text": "The exception covers only the farm where the milk was produced.", "src": ["stat"] },
+      { "way": "Through a herdshare or cow share", "ok": "no", "text": "The department says a share doesn't count as real ownership of the animal.", "src": ["datcp"] },
+      { "way": "As animal feed", "ok": "yes", "text": "Licensed commercial feed businesses can sell it for animals.", "src": ["datcp"] },
+      { "way": "Raw milk cheese", "ok": "yes", "text": "Allowed if it's properly aged for at least 60 days. Yogurt, butter and cream have to be made from pasteurized milk.", "src": ["datcp"] }
+    ],
+    "sections": [
+      { "h": "What counts as an incidental sale", "p": [
+        { "text": "Wisconsin Statute 97.24 doesn't prohibit \"incidental sales of milk directly to consumers at the dairy farm where the milk is produced.\" The department's page adds the limits. The milk has to be for the buyer, the buyer's family or guests who don't pay. A sale made in the regular course of business isn't incidental, and neither is one that follows advertising or an offer to the public.", "src": ["stat", "datcp"] },
+        { "text": "The state doesn't say how many sales would be too many.", "src": [] }
+      ] },
+      { "h": "Why herdshares don't work in Wisconsin", "p": [
+        { "text": "People who really own a farm can drink its raw milk. The department's answer on whether owning a cow share or herd share counts as that kind of ownership is one word: \"No.\" It says a person who makes a sham investment to get raw milk isn't a true owner.", "src": ["datcp"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "We found no raw milk bill in the 2025 to 2026 session. The last one we found, Senate Bill 781, failed in April 2024. In September 2025 the department's dairy rules committee recorded that raw milk sales are \"still not permitted\" and that the rule wouldn't open for changes for at least two years.", "src": ["sb781", "drac"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "How many sales it takes to become regular business. We found no official number.",
+      "The penalty for an illegal sale. The state's code site wouldn't open for that section.",
+      "That no raw milk bill was introduced in 2025 or 2026. We found none, which isn't proof."
+    ],
+    "ask": { "text": "Wisconsin DATCP: Raw milk", "url": "https://datcp.wi.gov/Pages/Programs_Services/RawMilk.aspx" },
+    "farm_note": "",
+    "no_farm_note": "We don't list any Wisconsin farm as a raw milk seller. A sale that's advertised isn't exempt, so a farm that promotes raw milk to the public may be outside the law.",
+    "sources": {
+      "datcp": { "label": "Wisconsin DATCP", "title": "Wisconsin Department of Agriculture, Trade and Consumer Protection: Raw milk", "url": "https://datcp.wi.gov/Pages/Programs_Services/RawMilk.aspx" },
+      "stat": { "label": "Wis. Stat. 97.24", "title": "Wisconsin Statutes 97.24, milk and milk products", "url": "https://docs.legis.wisconsin.gov/statutes/statutes/97/ii/24" },
+      "drac": { "label": "Committee minutes", "title": "Wisconsin DATCP: Dairy Rules Advisory Committee minutes, September 9, 2025", "url": "https://datcp.wi.gov/Documents2/20250909DRACMinutes.pdf" },
+      "sb781": { "label": "2023 S.B. 781", "title": "Wisconsin Legislature: 2023 Senate Bill 781", "url": "https://docs.legis.wisconsin.gov/2023/proposals/sb781" }
+    }
+  },
+  "colorado": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-02-22",
+    "verdict": "Herdshares only",
+    "answer": "No, it can't be sold. State law does let you drink raw milk from a cow or goat you own, or own a share of, at a farm that's registered with the state health department.",
+    "description": "Raw milk can't be sold in Colorado, but cow and goat shares are legal under state law. See what a share contract needs and what the farm must give you.",
+    "ways": [
+      { "way": "From a store, restaurant or farmers market", "ok": "no", "text": "The law bans retail sales and names farmers markets and food establishments among the places it can't be sold.", "src": ["crs"] },
+      { "way": "Over the counter at a farm", "ok": "no", "text": "A retail sale is banned wherever it happens. The state health department says selling raw cow, goat or sheep milk to drink is illegal.", "src": ["crs", "cdphe"] },
+      { "way": "Through a cow share or goat share", "ok": "yes", "text": "Legal if the farm is registered with the state and the contract meets the law's conditions.", "src": ["crs", "memo"] },
+      { "way": "Picked up by someone else", "ok": "limited", "text": "Another owner in the same herd can collect your milk. Someone who isn't an owner can't.", "src": ["crs"] }
+    ],
+    "sections": [
+      { "h": "What a legal cow or goat share needs", "p": [
+        { "text": "Colorado Revised Statutes 25-5.5-117 says getting raw milk this way isn't a sale, as long as every condition is met:", "src": ["crs"], "list": [
+          "The farm is registered with the state health department.",
+          "You have a written contract with a bill of sale for your interest in the animal or herd, and a boarding contract that pays the farmer to look after it.",
+          "You get a clear warning, with the milk or on the container, that it isn't pasteurized.",
+          "The farmer gives you the herd's health standards, plus the results of tests on the animals and the milk, with an explanation."
+        ] },
+        { "text": "You can't resell the milk or pass it on, and a farm can't suggest that the state approves of its raw milk. The law covers cows and goats, not sheep.", "src": ["crs"] }
+      ] },
+      { "h": "How common shares are", "p": [
+        { "text": "Legislative staff counted 288 cow or goat share operations registered since the program began in 2005. That's a running total, not the number open today.", "src": ["memo"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "A 2024 bill, SB24-043, would have let registered farms sell raw milk straight to consumers. It was deemed lost in the Senate on May 9, 2024. We found no raw milk bill in 2025 or 2026.", "src": ["sb43"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "An older state dairy rule, 6 CCR 1010-3, describes selling shares in a herd as selling raw milk. The statute above says otherwise, and we couldn't confirm whether the older rule is still in force.",
+      "Whether a farm can deliver to share owners or use drop-off points. The law says owners receive milk directly from the farm.",
+      "Raw milk sold as pet food, and raw cream, butter or yogurt from a share. We found no state source on these."
+    ],
+    "ask": { "text": "Colorado Department of Public Health and Environment: milk program", "url": "https://cdphe.colorado.gov/dehs/milk/about" },
+    "farm_note": "",
+    "no_farm_note": "We don't yet list a Colorado farm that offers raw milk shares.",
+    "sources": {
+      "crs": { "label": "C.R.S. 25-5.5-117", "title": "Colorado Revised Statutes 2026, title 25, section 25-5.5-117, raw milk", "url": "https://olls.info/crs/crs2026-title-25.htm" },
+      "cdphe": { "label": "Colorado health department", "title": "Colorado Department of Public Health and Environment: About the milk program", "url": "https://cdphe.colorado.gov/dehs/milk/about" },
+      "memo": { "label": "Legislative staff memo", "title": "Colorado Legislative Council Staff: Raw milk and public health, February 27, 2026", "url": "https://content.leg.colorado.gov/sites/default/files/R26-127_Raw%20Milk%20and%20Public%20Health_0.pdf" },
+      "sb43": { "label": "SB24-043", "title": "Colorado General Assembly: SB24-043, final fiscal note", "url": "https://content.leg.colorado.gov/sites/default/files/documents/2024A/bills/fn/2024a_sb043_f1.pdf" }
+    }
+  },
+  "connecticut": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-02-22",
+    "verdict": "Legal, in stores too",
+    "answer": "Yes. A farm with Connecticut's Retail Raw Milk Producer Permit can sell raw cow, goat or sheep milk for people to drink, and it's sold in farm stores and grocery stores.",
+    "description": "Yes, raw milk is legal in Connecticut from permitted farms, stores included. See how to check a farm's license, what the label must say, and the limits.",
+    "ways": [
+      { "way": "From a store", "ok": "yes", "text": "A 2024 state recall notice lists farm stores, natural food stores and grocers among the places raw milk was on sale.", "src": ["recall"] },
+      { "way": "At the farm", "ok": "yes", "text": "The farm needs an active state license.", "src": ["advisory", "ch430"] },
+      { "way": "In a restaurant, school or hospital", "ok": "no", "text": "Only pasteurized milk can be served in public eating places.", "src": ["ch430"] },
+      { "way": "Through a herdshare", "ok": "yes", "text": "The law exempts milk shared between people in the same animal ownership agreement.", "src": ["ch430"] },
+      { "way": "Raw milk cheese", "ok": "yes", "text": "Has to be aged for at least 60 days and made by a permitted producer.", "src": ["regs", "ch430"] }
+    ],
+    "sections": [
+      { "h": "How to check a farm's license", "p": [
+        { "text": "The state advises checking before you buy. On the state's eLicense site, choose Generate Roster(s), open Agriculture, select Raw Milk Producers and download the list. Permits are renewed each year by June 30.", "src": ["advisory", "ch430"] }
+      ] },
+      { "h": "What the label has to say", "p": [
+        { "text": "Every container needs:", "src": ["advisory"], "list": [
+          "\"Raw Cow's Milk\", \"Raw Goat's Milk\" or \"Raw Sheep Milk\".",
+          "The name, address and zip code of the farm that produced it.",
+          "The amount of milk.",
+          "A statement that raw milk isn't pasteurized and that pasteurization destroys organisms that may be harmful to human health.",
+          "A last sale date no more than seven days after bottling."
+        ] },
+        { "text": "It has to be sold as it came from the animal, with nothing added or removed. The state says its staff inspect raw milk farms and test the milk every quarter.", "src": ["ch430", "advisory"] }
+      ] },
+      { "h": "Herdshares in Connecticut", "p": [
+        { "text": "Since 2015, General Statutes 22-129 has exempted a shared animal ownership agreement. You need an ownership interest in the animal, you pay toward its care and boarding, and you're entitled to a share of its milk.", "src": ["ch430"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "We found no change to the raw milk law in 2025 or 2026, and no raw milk bill.", "src": [] }
+      ] }
+    ],
+    "unconfirmed": [
+      "A section of law that says in so many words that stores may sell raw milk. We rely on the permit law and the state's own recall notice.",
+      "Sales at farmers markets and home delivery. We found no state source that settles either.",
+      "Whether a farm that sells only on its own land needs the permit. The law can be read two ways, but the state says producers need a license.",
+      "Raw cream, butter, yogurt and kefir, and raw milk sold as pet food."
+    ],
+    "ask": { "text": "Connecticut Department of Agriculture: raw milk advisory", "url": "https://portal.ct.gov/doag/press-room/press-releases/2024/november/consumer-advisory-on-raw-milk" },
+    "farm_note": "Check that the farm is on the state's current roster before you buy.",
+    "sources": {
+      "advisory": { "label": "State advisory, 2024", "title": "Connecticut Departments of Agriculture and Public Health: Consumer advisory on raw milk, November 19, 2024", "url": "https://portal.ct.gov/doag/press-room/press-releases/2024/november/consumer-advisory-on-raw-milk" },
+      "ch430": { "label": "General Statutes, ch. 430", "title": "Connecticut General Statutes chapter 430, sections 22-129, 22-173a and 22-193", "url": "https://cga.ct.gov/Current/pub/chap_430.htm" },
+      "recall": { "label": "State recall notice, 2024", "title": "Connecticut Department of Agriculture: recall of raw milk, October 8, 2024", "url": "https://portal.ct.gov/doag/press-room/press-releases/2024/october/ct-doag-issues-recall-of-raw-milk-from-nature-view-dairy" },
+      "regs": { "label": "State regulations", "title": "Connecticut Department of Agriculture regulations, sections 22-133-124 to 22-133-132 (state compilation dated December 2009)", "url": "https://business.ct.gov/-/media/doag/inspection_regulation/regulationsofconnecticutdepartmentofagriculturepdf.pdf" }
+    }
+  },
+  "illinois": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-01-18",
+    "verdict": "Legal at the farm only",
+    "answer": "Yes, but only at the farm. A farm with a state raw milk permit can sell raw milk to you on its own premises. It can't be sold in stores or at farmers markets, or handed over anywhere else.",
+    "description": "Yes, raw milk is legal in Illinois, but only at a farm with a state permit. See who holds one, how herdshares fit in, and what the farm has to do.",
+    "ways": [
+      { "way": "At the farm", "ok": "yes", "text": "The farm needs a raw milk permit from the state health department.", "src": ["code"] },
+      { "way": "From a store or restaurant", "ok": "no", "text": "Raw milk has to be sold on the farm's premises and can't be resold.", "src": ["code"] },
+      { "way": "At a farmers market", "ok": "no", "text": "The state's farmers market guide says raw milk is prohibited.", "src": ["market"] },
+      { "way": "By delivery", "ok": "no", "text": "The rule allows sale or distribution only on the farm's premises.", "src": ["code"] },
+      { "way": "Through a herdshare", "ok": "limited", "text": "Allowed, but the same permit and pickup at the farm apply.", "src": ["code", "defs"] },
+      { "way": "Raw milk cheese or yogurt", "ok": "limited", "text": "A raw milk farm can't make them from raw milk to sell. Raw cheese aged more than 60 days can be sold if a licensed dairy plant made it.", "src": ["code", "market"] }
+    ],
+    "sections": [
+      { "h": "How to check a farm's permit", "p": [
+        { "text": "The Illinois Department of Public Health publishes the list of farms with a raw milk permit, searchable by county. It showed 26 entries, dated July 2, 2026, when we opened it on December 29.", "src": ["list"] }
+      ] },
+      { "h": "What to expect when you buy", "p": [
+        { "text": "State rule 775.55 has been in force since January 29, 2016. For a buyer it means:", "src": ["code"], "list": [
+          "You can bring your own container.",
+          "The milk has to be offered for sale within five days of milking.",
+          "The farm writes down your name, address and phone number with the date, and keeps the record for six months.",
+          "A warning sign has to be posted where the milk is sold, and new customers get a state-approved information sheet."
+        ] },
+        { "text": "The rule sets no limit on herd size or gallons that we could find.", "src": ["code"] }
+      ] },
+      { "h": "Herdshares in Illinois", "p": [
+        { "text": "Illinois writes herdshares into its rules instead of leaving them out. A herdshare is one kind of \"distribution agreement\", and raw milk can be distributed only on the farm's premises with or without one. A share doesn't get around the permit.", "src": ["code", "defs"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "Senate Bill 2702, filed October 14, 2025, would let permitted farms sell away from the farm and deliver. It isn't law. It was still in the Senate Assignments Committee, with a co-sponsor added on March 24, 2026 as the latest entry on the copy we read. That two-year session ends in January 2027.", "src": ["sb2702"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "Raw milk sold as pet food. We found no state source on it.",
+      "Raw cream and butter. The rule names cheese and yogurt but leaves room for others.",
+      "Any action on Senate Bill 2702 after March 2026. The state's page carried no date of its own."
+    ],
+    "ask": { "text": "Illinois Department of Public Health: raw milk permit holders", "url": "https://dph.illinois.gov/topics-services/food-safety/dairy-program/producers-issued-a-raw-dairy-farm-and-distribution-point-permit.html" },
+    "farm_note": "All Grass Farms was on the state's permit list dated July 2, 2026.",
+    "sources": {
+      "code": { "label": "77 Ill. Adm. Code 775.55", "title": "Illinois Administrative Code, title 77, section 775.55, raw milk", "url": "https://ilga.gov/ftp/JCAR/AdminCode/077/077007750000550R.html" },
+      "defs": { "label": "Section 775.10", "title": "Illinois Administrative Code, title 77, section 775.10, definitions", "url": "https://www.ilga.gov/ftp/JCAR/AdminCode/077/077007750000100R.html" },
+      "list": { "label": "State permit list", "title": "Illinois Department of Public Health: producers issued a raw dairy farm permit and distribution point permit", "url": "https://dph.illinois.gov/topics-services/food-safety/dairy-program/producers-issued-a-raw-dairy-farm-and-distribution-point-permit.html" },
+      "market": { "label": "State farmers market guide", "title": "Illinois Farmers Market Food Safety Guide, May 2023", "url": "https://agr.illinois.gov/content/dam/soi/en/web/agr/animals/meat-inspection/documents/Illinois%20Farmers%20Market%20Guide.pdf" },
+      "sb2702": { "label": "S.B. 2702 status", "title": "Illinois General Assembly: S.B. 2702 status, 104th General Assembly", "url": "https://ilga.gov/ftp/legislation/104/BillStatus/HTML/10400SB2702.html" }
+    }
+  },
+  "north-carolina": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-02-22",
+    "verdict": "Owners only",
+    "answer": "No, raw milk can't be sold to people to drink in North Carolina. If you own the cow or goat, or part of it, you can have its raw milk for your own use.",
+    "description": "No, raw milk can't be sold to drink in North Carolina, but part owners of a cow or goat can have its milk. See the statute, pet milk rules and 2026 bills.",
+    "ways": [
+      { "way": "From a store, farm, market or by delivery", "ok": "no", "text": "Only grade A pasteurized milk can be sold to consumers to drink. Raw milk can go only to a permitted hauler or a regulated plant.", "src": ["gs"] },
+      { "way": "By owning all or part of the animal", "ok": "yes", "text": "Raw milk given to an \"independent or partial owner\" for personal use isn't a sale. This is what herdshares rely on.", "src": ["gs"] },
+      { "way": "As animal feed", "ok": "limited", "text": "The law provides for it, with two set statements on the label.", "src": ["gs"] }
+    ],
+    "sections": [
+      { "h": "What North Carolina law says about herdshares", "p": [
+        { "text": "General Statute 106-266.35 doesn't use the word herdshare. It says nothing in the section stops an independent or partial owner of a cow, goat or other lactating animal from getting its raw milk, or products made from it, for personal use. The change came with the 2018 Farm Act and took effect October 1, 2018.", "src": ["gs", "sl2018"] },
+        { "text": "The law doesn't say how large a share has to be, or whether a small share of a whole herd is enough. Get a written agreement that shows what you own.", "src": [] }
+      ] },
+      { "h": "Pet milk labels", "p": [
+        { "text": "Raw milk sold for animals has to say \"NOT FOR HUMAN CONSUMPTION\" in letters at least half an inch high. It also has to say \"IT IS NOT LEGAL TO SELL RAW MILK FOR HUMAN CONSUMPTION IN NORTH CAROLINA.\"", "src": ["gs"] }
+      ] },
+      { "h": "What happened in the 2025 to 2026 session", "p": [
+        { "text": "Nothing about raw milk changed. The Farm Act signed on June 22, 2026 (Senate Bill 401) doesn't mention it.", "src": ["s401"] },
+        { "text": "House Bill 609 would have licensed raw milk sales at the farm. Its last listed action was a move to the House Rules Committee on April 1, 2025. An early version of Senate Bill 639 would have ended the exception for part owners, but that wording was gone before the Senate passed the bill in June 2025, and the bill then stopped in the House.", "src": ["h609", "s639"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "How much ownership is enough. We found no rule or court ruling.",
+      "Whether a farm needs a state permit to sell raw milk as pet food.",
+      "Raw cheese, butter and cream. The law speaks of raw milk products without naming them."
+    ],
+    "ask": { "text": "North Carolina Department of Agriculture: Grade A dairy program", "url": "https://www.ncagr.gov/divisions/food-drug-protection/grade-dairy-program" },
+    "farm_note": "",
+    "no_farm_note": "We don't yet list a North Carolina farm that offers a herdshare.",
+    "sources": {
+      "gs": { "label": "G.S. 106-266.35", "title": "North Carolina General Statutes 106-266.35, sale or dispensing of milk", "url": "https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_106/GS_106-266.35.html" },
+      "sl2018": { "label": "2018 Farm Act", "title": "North Carolina Session Law 2018-113, section 15.2, as posted by the state agriculture department", "url": "https://ncagr.gov/marketing/handlers-act-law/download?attachment=" },
+      "s401": { "label": "S.B. 401", "title": "North Carolina General Assembly: Senate Bill 401, Session Law 2026-11", "url": "https://www.ncleg.gov/BillLookUp/2025/S401" },
+      "h609": { "label": "H.B. 609", "title": "North Carolina General Assembly: House Bill 609", "url": "https://ncleg.gov/BillLookUp/2025/H609" },
+      "s639": { "label": "S.B. 639", "title": "North Carolina General Assembly: Senate Bill 639", "url": "https://www.ncleg.gov/BillLookup/2025/S639" }
+    }
+  },
+  "oregon": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-02-22",
+    "verdict": "Legal from very small farms",
+    "answer": "Yes, from very small farms. A farm with no more than three cows, nine sheep or nine goats can sell you raw milk at the farm without a dairy license. Raw cow milk can't be sold in stores.",
+    "description": "Yes, raw milk is legal in Oregon from farms with up to 3 cows, 9 sheep or 9 goats, sold at the farm. See the rules for stores, goat milk and herdshares.",
+    "ways": [
+      { "way": "At a very small farm", "ok": "yes", "text": "Up to three cows with no more than two in milk, or nine sheep, or nine goats. You have to buy it directly, where it's produced.", "src": ["ors", "oda"] },
+      { "way": "Raw cow milk from a store", "ok": "no", "text": "The state agriculture department says retail sale is prohibited outside the small farm exception.", "src": ["oda", "ors"] },
+      { "way": "Raw goat or sheep milk from a licensed dairy", "ok": "limited", "text": "Licensed sellers can sell it if it comes from a disease-free herd.", "src": ["oda", "ors"] },
+      { "way": "At a farmers market or by delivery", "ok": "no", "text": "A small farm's milk has to be sold on the premises where it's produced.", "src": ["ors"] },
+      { "way": "Through a herdshare", "ok": "limited", "text": "The department says a herdshare needs no dairy license, but none of its milk can be sold or given to the public.", "src": ["share"] },
+      { "way": "Raw milk cheese", "ok": "yes", "text": "Cheese aged for at least 60 days is exempt from the pasteurization rule. Cottage cheese isn't.", "src": ["ors"] }
+    ],
+    "sections": [
+      { "h": "The small farm exception", "p": [
+        { "text": "Oregon Revised Statute 621.012 frees very small farms from the dairy license and from pasteurization, if they sell the milk directly to the consumer on the premises. It covers milk only. The department says making and selling cheese, butter or ice cream takes a license.", "src": ["ors", "nolicense"] },
+        { "text": "These farms can advertise. The old ban on advertising raw milk was repealed in 2015, so advice that still mentions it is out of date.", "src": ["hb2446"] }
+      ] },
+      { "h": "Herdshares in Oregon", "p": [
+        { "text": "Herdshares rest on a 2022 notice from the agriculture department, not on a statute. It says people have to become members before they get milk. A farmers market or licensed shop can serve as a drop-off point for members, but nothing can be sold or promoted there, and that includes samples and sign-ups.", "src": ["share"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "We found no raw milk bill in 2025 or 2026. A 2023 bill, House Bill 2616, would have allowed delivery and farmers market sales. It didn't pass. In March 2024 the department also dropped a policy that had pushed small dairies to get a water quality permit for milking animals in a barn or washing equipment.", "src": ["hb2616", "cafo"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "Whether any Oregon store sells raw goat or sheep milk. The rules allow for it, but no state page says so plainly.",
+      "Whether one farm can keep the full number of cows, sheep and goats together.",
+      "That no raw milk bill was introduced in 2025 or 2026. We couldn't read the full list of House bills.",
+      "Raw milk sold as pet food."
+    ],
+    "ask": { "text": "Oregon Department of Agriculture: dairy licensing", "url": "https://www.oregon.gov/oda/food-safety/fs-licensing/pages/dairy.aspx" },
+    "farm_note": "",
+    "no_farm_note": "We don't yet list an Oregon farm that sells raw milk.",
+    "sources": {
+      "ors": { "label": "ORS chapter 621", "title": "Oregon Revised Statutes chapter 621, 2025 edition, sections 621.012, 621.116, 621.117 and 621.122", "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors621.html" },
+      "oda": { "label": "Oregon agriculture department", "title": "Oregon Department of Agriculture: Dairy licensing", "url": "https://www.oregon.gov/oda/food-safety/fs-licensing/pages/dairy.aspx" },
+      "nolicense": { "label": "What needs a license", "title": "Oregon Department of Agriculture: What can I do without a license?", "url": "https://www.oregon.gov/oda/food-safety/fs-licensing/pages/without-license.aspx" },
+      "share": { "label": "Herdshare notice, 2022", "title": "Oregon Department of Agriculture: Herdshare dairy products, updated August 2022", "url": "https://www.oregon.gov/oha/PH/HEALTHYENVIRONMENTS/FOODSAFETY/REGULATORS/Documents/odaherdshare.pdf" },
+      "hb2446": { "label": "2015 H.B. 2446", "title": "Oregon Legislature: enrolled House Bill 2446 (2015)", "url": "https://olis.oregonlegislature.gov/liz/2015R1/Downloads/MeasureDocument/HB2446" },
+      "hb2616": { "label": "2023 H.B. 2616", "title": "Oregon Legislature: House Bill 2616 (2023)", "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2616" },
+      "cafo": { "label": "2024 permit policy", "title": "Oregon Department of Agriculture: water quality policies for small livestock farms, March 21, 2024", "url": "https://content.govdelivery.com/accounts/ORODA/bulletins/391d52a" }
+    }
+  },
+  "california": {
+    "checked": "2026-12-29",
+    "recheck_on": "2027-02-22",
+    "checked_against": "California's own agency pages",
+    "verdict": "Legal, in stores too",
+    "answer": "Yes. Raw cow, goat and sheep milk can be sold in California, stores included, if the farm and the bottling plant meet state licensing rules and the label carries the state warning.",
+    "description": "Yes, raw milk is legal in California, stores included. See the brands the state has licensed, the warning label, and why herdshares follow the same rules.",
+    "ways": [
+      { "way": "From a store", "ok": "yes", "text": "The state licenses bottled raw milk brands for sale, and a 2025 recall notice told retailers to pull one from their shelves.", "src": ["brands", "recall"] },
+      { "way": "From a farm, farmers market or by delivery", "ok": "unclear", "text": "We found no state source that covers each one by name. The same permits and standards apply wherever the milk is sold.", "src": ["summary"] },
+      { "way": "From another state", "ok": "no", "text": "Raw milk produced outside California can't be sold in the state.", "src": ["cdph"] },
+      { "way": "Through a herdshare", "ok": "limited", "text": "The state says milk offered as shares has to meet the same standards as milk that's sold.", "src": ["summary"] },
+      { "way": "Raw milk cheese", "ok": "yes", "text": "Cheese aged at least 60 days can be sold in stores, at farms and at farmers markets.", "src": ["cdph"] }
+    ],
+    "sections": [
+      { "h": "Which brands are licensed", "p": [
+        { "text": "The Department of Food and Agriculture publishes the bottled raw milk brands it has licensed. The copy we read, saved in November 2026, named 12: Claravale Farms, Desi Milk, Duivenvoorden Farms, Farmer Joe's, Leche Bronca, New Haven Dairy, Perennial Pastures, Raw Farm, Real Food, San Martin Milk Company, Schoch Family Farmstead and Valley Milk Simply Bottled. Check the state's list for changes, because licenses come and go.", "src": ["brands"] }
+      ] },
+      { "h": "What the farm has to do", "p": [
+        { "text": "The rules a producer has to meet include:", "src": ["summary", "cdfa", "cdph"], "list": [
+          "A market milk permit for the farm, from the state or an approved county inspection service.",
+          "A bottling plant that meets state standards.",
+          "No more than 15,000 bacteria and 10 coliform bacteria per milliliter.",
+          "Animals tested for brucellosis and tuberculosis.",
+          "Milk tested by the state for disease-causing germs every month."
+        ] },
+        { "text": "The label has to carry a warning that raw milk \"may contain disease-causing micro-organisms\" and list the groups at highest risk, including infants, the elderly and pregnant women.", "src": ["summary"] }
+      ] },
+      { "h": "Herdshares in California", "p": [
+        { "text": "We found no California law that names herdshares. The Department of Food and Agriculture's position, in a 2021 summary, is that the state's standards cover raw milk that's sold, given away or \"offered to consumers in the form of shares.\" So a share doesn't replace the permits.", "src": ["summary"] }
+      ] },
+      { "h": "What could change", "p": [
+        { "text": "We found no change to California's raw milk law in 2025 or 2026. Counties can add their own rules. Santa Cruz County, for one, requires a warning sign next to raw milk products.", "src": ["santacruz"] }
+      ] }
+    ],
+    "unconfirmed": [
+      "Rules for very small herds. We found nothing from the state that says a farm with one or two cows can sell without a permit.",
+      "Whether every county allows sales. We didn't check county codes one by one.",
+      "Raw milk sold as pet food, and raw yogurt.",
+      "The wording of the state code itself. The state's code site refused our request, so this page rests on the agencies' own summaries."
+    ],
+    "ask": { "text": "California Department of Food and Agriculture: raw milk", "url": "https://www.cdfa.ca.gov/ahfss/Milk_and_Dairy_Food_Safety/rawmilk.html" },
+    "farm_note": "",
+    "no_farm_note": "We don't yet list a California farm that sells raw milk. The state's list of licensed brands is the place to start.",
+    "sources": {
+      "cdph": { "label": "California health department", "title": "California Department of Public Health: Raw milk and raw dairy products, updated April 3, 2026", "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/RawMilkandRawDairyProducts.aspx" },
+      "cdfa": { "label": "California agriculture department", "title": "California Department of Food and Agriculture: Raw milk", "url": "https://www.cdfa.ca.gov/ahfss/Milk_and_Dairy_Food_Safety/rawmilk.html" },
+      "summary": { "label": "State requirements summary", "title": "California Department of Food and Agriculture: Raw milk requirements summary, December 2021", "url": "https://www.cdfa.ca.gov/ahfss/Milk_and_Dairy_Food_Safety/pdfs/RawMilkRequirementsSummary.pdf" },
+      "brands": { "label": "Licensed brands", "title": "California Department of Food and Agriculture: licensed raw milk brands", "url": "https://www.cdfa.ca.gov/AHFSS/Milk_and_Dairy_Food_Safety/pdfs/RawMilk_brands.pdf" },
+      "recall": { "label": "State recall notice, 2025", "title": "California Department of Food and Agriculture: press release 25-004, January 22, 2025", "url": "https://pressreleases.cdfa.ca.gov/Home/PressRelease/63846398" },
+      "santacruz": { "label": "Santa Cruz County Code 7.08.055", "title": "Santa Cruz County Code 7.08.055, raw milk warning sign", "url": "https://ecode360.com/47524687" }
+    }
+  }
+}

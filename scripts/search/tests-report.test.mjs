@@ -25,6 +25,13 @@ test('state pages fall in one T2 group and other pages in none', () => {
   assert.equal([...T1.groups, ...T2.groups].filter((g) => g.match('/bulk-beef/') || g.match('/guides/x/') || g.match('/farms/ohio/')).length, 0);
 });
 
+test('raw milk state pages and the guide fall in one T4 group each', () => {
+  const T4 = TESTS.find((t) => t.id === 'T4');
+  assert.equal(T4.groups.find((g) => g.match('/raw-milk/ohio/')).role, 'changed');
+  assert.equal(T4.groups.find((g) => g.match('/guides/raw-milk-laws-by-state/')).role, 'comparison');
+  assert.equal(T4.groups.filter((g) => g.match('/dairy/ohio/') || g.match('/raw-milk/')).length, 0);
+});
+
 test('groupTotals weights position by impressions and counts days', () => {
   const t = groupTotals([r('2026-12-22', `/farm/${on}/`, 1, 10, 10), r('2026-12-23', `/farm/${on}/`, 0, 30, 6), r('2026-12-23', `/farm/${off}/`, 9, 9, 1)], T1.groups[0], '2026-12-22', '2026-12-25');
   assert.deepEqual([t.clicks, t.impressions, t.pages, t.days, t.perDay, t.position], [1, 40, 1, 4, 10, 7]);

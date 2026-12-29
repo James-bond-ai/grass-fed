@@ -41,7 +41,7 @@ jobs:
         # Pull requests only: prints their title, description and text to the
         # log, so the wording can be read before merging.
         if: github.event_name == 'pull_request'
-        run: node scripts/audit/show.mjs dist /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/
+        run: node scripts/audit/show.mjs dist /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/ /raw-milk/ohio/ /raw-milk/wisconsin/ /raw-milk/colorado/ /raw-milk/connecticut/ /raw-milk/illinois/ /raw-milk/north-carolina/ /raw-milk/oregon/ /raw-milk/california/
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
