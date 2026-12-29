@@ -28,24 +28,25 @@ Google Analytics 4, read by the daily "Traffic from Google Analytics" job (`.git
 | 2026-09 | 5 | 7 | 100% | GA4 job |
 | 2026-10 | 45 | 164 | 93% | GA4 job |
 | 2026-11 | 258 | 428 | 75% | GA4 job |
-| 2026-12 (through Dec 27) | 414 | 535 | 59% | GA4 job |
+| 2026-12 (through Dec 28) | 427 | 554 | 59% | GA4 job |
 
 <!-- recent:start (written by the GA4 job, edits are overwritten) -->
 ## Last 7 days
 
-Data through Dec 27, 2026. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.
+Data through Dec 28, 2026. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.
 
-| Measure | Dec 21 to Dec 27 | Dec 14 to Dec 20 | Change |
+| Measure | Dec 22 to Dec 28 | Dec 15 to Dec 21 | Change |
 |---|---|---|---|
-| Sessions | 102 | 81 | +26% |
-| Pageviews | 137 | 96 | +43% |
-| Sessions from search engines (unpaid) | 36 | 18 | +100% |
-| Sessions from US/UK/CA/AU/NZ | 76 | 58 | +31% |
+| Sessions | 93 | 90 | +3% |
+| Pageviews | 122 | 116 | +5% |
+| Sessions from search engines (unpaid) | 30 | 22 | +36% |
+| Sessions from US/UK/CA/AU/NZ | 71 | 63 | +13% |
 
 ### By day, last 14 days
 
 | Day | Sessions | Pageviews | From search engines | From US/UK/CA/AU/NZ |
 |---|---|---|---|---|
+| Dec 28 | 13 | 19 | 2 | 10 |
 | Dec 27 | 22 | 27 | 7 | 17 |
 | Dec 26 | 12 | 12 | 3 | 9 |
 | Dec 25 | 14 | 16 | 5 | 11 |
@@ -59,16 +60,15 @@ Data through Dec 27, 2026. Google Analytics can take a day or two to finish coun
 | Dec 17 | 8 | 9 | 4 | 7 |
 | Dec 16 | 8 | 13 | 1 | 6 |
 | Dec 15 | 15 | 20 | 3 | 8 |
-| Dec 14 | 13 | 14 | 4 | 10 |
 
 ### Where visits came from
 
 Google Analytics' own channel names. Direct means no source was recorded, which covers typed addresses, some apps and automated visits.
 
-| Channel | Dec 21 to Dec 27 | Dec 14 to Dec 20 | Last 28 days |
+| Channel | Dec 22 to Dec 28 | Dec 15 to Dec 21 | Last 28 days |
 |---|---|---|---|
-| Direct | 64 | 53 | 269 |
-| Organic Search | 36 | 18 | 109 |
-| AI Assistant | 1 | 9 | 46 |
+| Direct | 59 | 60 | 272 |
+| Organic Search | 30 | 22 | 108 |
+| AI Assistant | 3 | 7 | 41 |
 | Unassigned | 1 | 1 | 5 |
 <!-- recent:end -->
