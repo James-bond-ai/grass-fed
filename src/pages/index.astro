@@ -20,7 +20,7 @@ const statesWithFarms = STATES.filter((s) => counts[s.abbr]).length;
 const browseCounts = Object.fromEntries(BROWSE.map((b) => [b.slug, farms.filter((f) => (f.species ?? []).some((s) => b.species.includes(s))).length]));
 const latestCheck = farms.map((f) => f.last_verified_at).sort().at(-1);
 const articles = (await getCollection('articles'))
-  .sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime())
+  .sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime() || a.id.localeCompare(b.id))
   .slice(0, 6);
 
 const sourcedN = loadSourcedFarms().length;
