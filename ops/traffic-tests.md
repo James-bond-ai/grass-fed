@@ -90,10 +90,25 @@ Guides published at different times can't be compared fairly on totals, so count
 
 **If it works:** add the next states by the searches in `ops/search.md`, and only after reading each state's own law or agency page. **Upkeep:** the Compliance agent rereads each state's sources by its `recheck_on` date in `data/raw-milk-states.json`, 60 days at most. After 120 days without a check, the page tells readers it is due.
 
+### T5: Bing hears about page changes the same day
+
+| | |
+|---|---|
+| Pages | Every page in the sitemap. |
+| Change | After each deploy the site sends Bing the addresses of pages that are new, changed or gone, through IndexNow. It is free, needs no account and sends public page addresses only. IndexNow passes each notice on to the other search engines that take part, such as Yandex, Naver, Seznam and Yep. |
+| Why | On December 22 to 25, Google Analytics counted 18 visits from search engines and Google counted 13 clicks, so roughly a quarter may come from other engines. Bing otherwise finds a change only when it next visits. |
+| Before | "Search visits by search engine" in `ops/traffic.md`, last 28 days through December 28, 2026. |
+| Success | More visits from Bing and the engines that use its results (such as DuckDuckGo and Yahoo) in the 28 days before the decision than in the 28 days before the start, by at least half and by at least 10 visits. There is no comparison group, so a rise that Google shows too doesn't count as a win. |
+| Start | December 30, 2026 |
+| Decide | Monday, February 15, 2027 |
+
+**How it works:** `scripts/indexnow/indexnow.mjs`, run by the "tell-bing" job in "Validate and deploy". It compares the words on each page with the record from the last accepted notice, so menu and style edits don't count. A page missed one day goes out after the next deploy. The job's log lists every address sent and Bing's answer: 200 means accepted, 202 means received while Bing checks the site's key file.
+
+**What it can't do:** a notice doesn't promise that Bing lists a page or ranks it higher, and it doesn't reach Google.
+
 ## Next, in order of expected gain
 
-1. **Tell Bing the same day a page changes (T5).** On December 22 to 25, Google Analytics counted 18 visits from search engines and Google counted 13 clicks, so roughly a quarter may come from Bing, DuckDuckGo and others. AI assistants sent 46 visits in 28 days. IndexNow is a free notice that Bing and several other engines accept: a key file on the site, and a list of changed page addresses sent after each deploy. No account is needed. Measure search visits other than Google's before and after.
-2. **Prices for more states, and one national price page (T6), if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A page of typical half cow prices by state, built from farms' own posted prices, is also the kind of figure that reporters and AI answers cite, so it can earn links without contacting anyone.
+1. **Prices for more states, and one national price page (T6), if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A page of typical half cow prices by state, built from farms' own posted prices, is also the kind of figure that reporters and AI answers cite, so it can earn links without contacting anyone.
 
 Not recommended now: head terms such as "grass-fed", "grass fed vs grass finished" and "how to cook grass fed steak". The site sits at position 67 and 71 for the first two, and large publishers and national meat brands fill the third.
 
@@ -125,3 +140,4 @@ None yet.
 - 2026-12-29: Harry approved T4 ("Build raw milk pages"). Eight states built from their own law and agency pages. Not confirmed, and said on the pages: the text of California's code (the state site refused; the page rests on agency summaries), Ohio's agriculture department's view of herdshares, and whether an older Colorado rule on shares is still in force. Five of the eight states have no raw milk farm in the directory yet; leads added.
 - 2026-12-29: the daily numbers had not started by 8:43 am Pacific, because GitHub runs scheduled jobs here about six hours late. Run by hand, and moved four hours earlier (pull request 30).
 - 2026-12-29: T4 merged (pull request 31) and live the same day. All eight pages opened live on desktop, Illinois and Connecticut at phone width too, and the links from the Ohio dairy page and the 50-state guide work. The test counts from December 30. The law recheck dates are in `data/raw-milk-states.json`: Ohio January 4, Illinois January 18, the other six February 22.
+- 2026-12-29: Harry approved T5 ("Yes, tell Bing"). The first notice holds the eight raw milk pages; later ones hold whatever changed.
