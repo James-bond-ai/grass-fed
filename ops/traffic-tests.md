@@ -141,3 +141,4 @@ None yet.
 - 2026-12-29: the daily numbers had not started by 8:43 am Pacific, because GitHub runs scheduled jobs here about six hours late. Run by hand, and moved four hours earlier (pull request 30).
 - 2026-12-29: T4 merged (pull request 31) and live the same day. All eight pages opened live on desktop, Illinois and Connecticut at phone width too, and the links from the Ohio dairy page and the 50-state guide work. The test counts from December 30. The law recheck dates are in `data/raw-milk-states.json`: Ohio January 4, Illinois January 18, the other six February 22.
 - 2026-12-29: Harry approved T5 ("Yes, tell Bing"). The first notice holds the eight raw milk pages; later ones hold whatever changed.
+- 2026-12-29: T5 live (pull requests 32 and 33). Bing answered 202 (received, key still to be checked) to the eight raw milk pages at 10:54 am Pacific and 200 (accepted) when they went out again at 11:06 am. The test counts from December 30.
