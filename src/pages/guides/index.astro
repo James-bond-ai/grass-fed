@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 
-const articles = (await getCollection('articles')).sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime());
+const articles = (await getCollection('articles')).sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime() || a.id.localeCompare(b.id));
 const groups = [
   { kind: 'guide', label: 'Buying guides' },
   { kind: 'best', label: 'Best of' },
