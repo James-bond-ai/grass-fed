@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { KEY, KEY_URL, ENDPOINT, fingerprint, recordPages, changedPages, sendNotice, keyFileLive } from './indexnow.mjs';
+import { KEY, KEY_URL, ENDPOINT, fingerprint, recordPages, changedPages, nextRecord, sendNotice, keyFileLive } from './indexnow.mjs';
 
 const page = (main, { title = 'T', head = '', footer = 'f' } = {}) => `<html><head><title>${title}</title><meta name="description" content="d">${head}</head><body><nav>menu</nav><main>${main}</main><footer>${footer}</footer></body></html>`;
 
@@ -54,4 +54,14 @@ test('nothing is sent before the key file is live', async () => {
   assert.equal(await keyFileLive(async () => new Response('no', { status: 404 }), 2, 0), false);
   let n = 0;
   assert.equal(await keyFileLive(async () => (n++ ? new Response(`${KEY}\n`) : new Response('', { status: 404 })), 3, 0), true);
+});
+
+test('pages sent before the key was checked go out once more, not twice', () => {
+  const now = { '/a/': '1', '/b/': '2' };
+  const first = nextRecord(now, { '/b/': '2', '/old/': '3' }, ['/a/', '/old/'], false);
+  assert.deepEqual(first, { '/a/': '1?', '/b/': '2', '/old/': 'gone?' });
+  const again = changedPages(now, first);
+  assert.deepEqual(again, { added: [], changed: ['/a/'], gone: ['/old/'] });
+  assert.deepEqual(nextRecord(now, first, ['/a/', '/old/'], false), now);
+  assert.deepEqual(nextRecord(now, first, ['/a/', '/old/'], true), now);
 });

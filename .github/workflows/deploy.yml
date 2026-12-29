@@ -51,8 +51,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: sent-record
-          key: page-record-none
-          restore-keys: page-record-
+          key: sent-pages-none
+          restore-keys: sent-pages-
       - name: Show which pages Bing would be told about
         if: github.event_name == 'pull_request'
         run: node scripts/indexnow/indexnow.mjs send page-record.json sent-record/pages.json --dry-run
@@ -99,12 +99,12 @@ jobs:
       - uses: actions/cache/restore@v4
         with:
           path: sent-record
-          key: page-record-none
-          restore-keys: page-record-
+          key: sent-pages-none
+          restore-keys: sent-pages-
       - id: send
         run: node scripts/indexnow/indexnow.mjs send page-record.json sent-record/pages.json
       - uses: actions/cache/save@v4
         if: steps.send.outputs.accepted == 'true'
         with:
           path: sent-record
-          key: page-record-${{ github.run_id }}-${{ github.run_attempt }}
+          key: sent-pages-${{ github.run_id }}-${{ github.run_attempt }}

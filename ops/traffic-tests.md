@@ -96,13 +96,13 @@ Guides published at different times can't be compared fairly on totals, so count
 |---|---|
 | Pages | Every page in the sitemap. |
 | Change | After each deploy the site sends Bing the addresses of pages that are new, changed or gone, through IndexNow. It is free, needs no account and sends public page addresses only. IndexNow passes each notice on to the other search engines that take part, such as Yandex, Naver, Seznam and Yep. |
-| Why | On December 22 to 25, Google Analytics counted 18 visits from search engines and Google counted 13 clicks, so roughly a quarter may come from other engines. Bing otherwise finds a change only when it next visits. |
-| Before | "Search visits by search engine" in `ops/traffic.md`, last 28 days through December 28, 2026. |
-| Success | More visits from Bing and the engines that use its results (such as DuckDuckGo and Yahoo) in the 28 days before the decision than in the 28 days before the start, by at least half and by at least 10 visits. There is no comparison group, so a rise that Google shows too doesn't count as a win. |
+| Why | In the 28 days to December 28, 39 of 108 search visits (36%) came from engines other than Google. Bing otherwise finds a change only when it next visits. |
+| Before | December 1 to 28, 2026, from Google Analytics: 108 search visits, of which Google 69, DuckDuckGo 17, Bing 14, Yahoo 5 and Ecosia 3. So Bing, DuckDuckGo and Yahoo together: 36. Current figures: "Search visits by search engine" in `ops/traffic.md`. |
+| Success | More visits from Bing and the engines that use its results (such as DuckDuckGo and Yahoo) in the 28 days before the decision than in the 28 days before the start, by at least half (36 to 54). There is no comparison group, so a rise that Google shows too doesn't count as a win. |
 | Start | December 30, 2026 |
 | Decide | Monday, February 15, 2027 |
 
-**How it works:** `scripts/indexnow/indexnow.mjs`, run by the "tell-bing" job in "Validate and deploy". It compares the words on each page with the record from the last accepted notice, so menu and style edits don't count. A page missed one day goes out after the next deploy. The job's log lists every address sent and Bing's answer: 200 means accepted, 202 means received while Bing checks the site's key file.
+**How it works:** `scripts/indexnow/indexnow.mjs`, run by the "tell-bing" job in "Validate and deploy". It compares the words on each page with the record from the last accepted notice, so menu and style edits don't count. A page missed one day goes out after the next deploy. The job's log lists every address sent and Bing's answer: 200 means accepted. 202 means received while the key file is still being checked, so those pages go out once more after the next deploy.
 
 **What it can't do:** a notice doesn't promise that Bing lists a page or ranks it higher, and it doesn't reach Google.
 
