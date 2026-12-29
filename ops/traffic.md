@@ -14,7 +14,7 @@ Both Mediavine and Raptive require Google Analytics and a privacy policy.
 
 ## Data source
 
-Google Analytics 4, read by the daily "Traffic from Google Analytics" job (`.github/workflows/traffic.yml`, about 4:41 am Pacific) through a read-only service account. It rewrites its own rows (Entered by "GA4 job") for the last 13 months each run. The current month is partial and labelled with the last day it covers. Share is the percentage of sessions from the US, UK, Canada, Australia and New Zealand. A row Harry enters by hand is never changed, and the job skips any month that already has one. If the table is empty, the job's GA4_CREDENTIALS secret or GA4_PROPERTY_ID variable is not set yet, or the last run failed.
+Google Analytics 4, read by the daily "Traffic from Google Analytics" job (`.github/workflows/traffic.yml`, set for 12:41 am Pacific; GitHub has been starting it about six hours late) through a read-only service account. It rewrites its own rows (Entered by "GA4 job") for the last 13 months each run. The current month is partial and labelled with the last day it covers. Share is the percentage of sessions from the US, UK, Canada, Australia and New Zealand. A row Harry enters by hand is never changed, and the job skips any month that already has one. If the table is empty, the job's GA4_CREDENTIALS secret or GA4_PROPERTY_ID variable is not set yet, or the last run failed.
 
 | Month | Sessions | Pageviews | Share from US/UK/CA/AU/NZ | Entered by |
 |---|---|---|---|---|
