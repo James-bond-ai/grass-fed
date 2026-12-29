@@ -1,0 +1,36 @@
+{
+  "id": "zephyr-farm",
+  "slug": "zephyr-farm",
+  "farm_name": "Zephyr Farm",
+  "city": "Cranston",
+  "state": "RI",
+  "zip": "",
+  "address": "30 Laten Knight Road, Cranston, RI",
+  "address_public": true,
+  "website": "https://www.zephyrfarmri.com",
+  "phone": "(570) 479-0126",
+  "social_urls": ["https://www.instagram.com/zephyrfarmri/"],
+  "species": ["eggs"],
+  "products": ["cage free pastured eggs (unsized, ungraded)"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our flock of 500 Rhode Island Red hens enjoy plenty of pasture to rummage for their favorite bugs.",
+    "source_url": "https://www.zephyrfarmri.com/blog/eggs"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "farmers-market", "online-order"],
+  "farmers_markets": ["Hope Street Farmers Market, Providence"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Hope Street Farmers Market, Providence"],
+    "source_url": "https://www.zephyrfarmri.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.zephyrfarmri.com/products",
+  "data_source": "web-search",
+  "source_url": "https://www.zephyrfarmri.com/",
+  "notes": "Scout helper 2026-12-29: read homepage, /our-story, /products, /blog/eggs and /find-us. Hens rotated through farm pastures, non-GMO vegetarian feed (so pastured, not grass-only). Online ordering weekly late April through December, pickup at the farm or at local farmers markets; homepage names Hope Street Market (May to October) and Farm Fresh RI Market Mobile (wholesale-style, not listed as a channel). Market town Providence is my inference for Hope Street Farmers Market; site gives no days or town. Phone has a 570 area code but is the one on the farm's own Find Us page. Zip not on site. The blog egg post has no year; recheck flock size wording. Also sells vegetables, fruit and plant starts (not listed species). Lead came from a sourced.farm RI egg list in ops/leads.md; verified on own site."
+}

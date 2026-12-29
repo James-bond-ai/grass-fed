@@ -1,0 +1,35 @@
+{
+  "id": "wholemade-farm",
+  "slug": "wholemade-farm",
+  "farm_name": "Wholemade Farm",
+  "city": "Lidgerwood",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://stegmanfamilyfarm.wixsite.com/wholemadefarm",
+  "phone": "(701) 538-9485",
+  "social_urls": ["https://www.facebook.com/WholemadeFarm/"],
+  "species": ["beef", "eggs"],
+  "products": ["grass-fed Dexter beef", "quarter, half and whole beef", "free-range eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We raise our dexters free of steroids, antibiotics, grains, hormones, and in as relaxed and stress-free as possible.",
+    "source_url": "https://stegmanfamilyfarm.wixsite.com/wholemadefarm/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://stegmanfamilyfarm.wixsite.com/wholemadefarm/order-online"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://stegmanfamilyfarm.wixsite.com/wholemadefarm/order-online",
+  "data_source": "web-search",
+  "source_url": "https://stegmanfamilyfarm.wixsite.com/wholemadefarm",
+  "notes": "Scout helper 2026-12-29: read homepage, /about, /beef, /eggs, /contact-us and /order-online on the Wix site (some answers came from the fetch helper's stored copies dated 2026-10 and 2026-11), plus the Square store wholemadefarm.square.site (metadata only). Contact page gives Lidgerwood, N.D., the phone and an email; no street address. Beef page: Dexter cattle rotationally grazed on alfalfa, grasses, clover and sainfoin, bale grazed in winter, raised free of grains; sold by the whole, half or quarter at a hanging-weight price plus butcher fees; butcher not named. Eggs page: free range hens on pasture and greens, also fed organic grains. Ordering is by email or Facebook message; order page says local pickup may be arranged depending on location and that they can ship orders anywhere in the U.S. It is unclear whether shipping covers beef or only the handmade soaps and crafts, so shipping was not recorded; Verifier should recheck. The farm also keeps pigs, milk cows and sheep, but the site does not offer pork, dairy or lamb for sale, so they are left out. Also sells honey and handmade bath products, mittens and rugs (not listed species). Homepage image name mentions a market but no market is named."
+}

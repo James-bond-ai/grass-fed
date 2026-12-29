@@ -1,0 +1,35 @@
+{
+  "id": "my-brothers-beef",
+  "slug": "my-brothers-beef",
+  "farm_name": "My Brother's Beef",
+  "city": "Sarcoxie",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://mybrothersbeef.myshopify.com/",
+  "phone": "417-356-5910",
+  "social_urls": ["https://www.facebook.com/MyBrothersBeef", "https://www.instagram.com/MyBrothersBeef"],
+  "species": ["beef"],
+  "products": ["beef cuts", "variety bundles and samplers", "1/8, quarter (split half), half and whole beef"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "our calves are raised solely on the variety of native grasses, forbs, and legumes that grow on our farm",
+    "source_url": "https://mybrothersbeef.myshopify.com/pages/faq"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-regional", "farm-pickup", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": ["AR", "IL", "IN", "IA", "KS", "KY", "MO", "NE", "OH", "OK", "TN"],
+    "pickup_locations": [],
+    "source_url": "https://mybrothersbeef.myshopify.com/pages/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://mybrothersbeef.myshopify.com/collections/all",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-29: found in the MO Farm Bureau Missouri Meat Producer Directory (Sarcoxie, Jasper County; directory lists mybrothersbeef.com, only the myshopify.com store was fetched). Read the whole-beef product page, /pages/faq, /pages/about-us, /pages/contact and /collections/all. Town comes from the MOFB directory; the site says only southwestern Missouri, Missouri Ozarks. Product page: 100% Grass-fed, Grass-finished Beef, No Grain; free third-party delivery of bulk beef, local delivery by the farm or pickup at the farm's Beef Market. FAQ: closed herd, every animal born on the farm; ships to AR, IL, IN, IA, KS, KY, MO, NE, OH, OK, TN, and says it would begin shipping anywhere in the continental US in January 2022 (dated, so ships_to kept to the named states; Verifier may switch to nationwide); $49 shipping under $200. Shop still shows FALL 2022 deposit items next to current GET IT NOW deposits, so the site is partly stale; Verifier should confirm the farm is still selling and whether mybrothersbeef.com is the main domain. Phone (417) 356-5910 from contact and FAQ pages."
+}

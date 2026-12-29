@@ -1,0 +1,37 @@
+{
+  "id": "shumway-farms",
+  "slug": "shumway-farms",
+  "farm_name": "Shumway Farms",
+  "city": "Afton",
+  "state": "WY",
+  "zip": "83110",
+  "address": "2325 Hwy 241, Afton, WY 83110",
+  "address_public": true,
+  "website": "https://www.shumwayfarms.com/",
+  "phone": "307-885-0110",
+  "social_urls": [],
+  "species": ["beef", "dairy-cow", "eggs"],
+  "products": ["grass-fed beef (ground beef, roasts, steaks, brisket, short ribs, broth bones)", "raw whole milk", "cream top whole milk", "chocolate milk", "Icelandic skyr", "ice cream", "free-range eggs"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Our beef is home-grown raised on our lush Star Valley pastures.",
+    "source_url": "https://www.shumwayfarms.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "retail"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Etna Trading Company, Etna", "Chevron Alpine Standard, Alpine", "Silo Floral, Thayne", "Aspen Market, Jackson", "Pearl Street Market, Jackson", "Slow Foods Market, Jackson", "Opera House, Kemmerer", "Wild Wyoming, Lyman", "Figgies, Driggs ID", "Raw Town Grocers, Rawlins", "Wild Flower & Company, Rock Springs", "Little America Fuel Center and Travel Center, Little America"],
+    "source_url": "https://www.shumwayfarms.com/general-7"
+  },
+  "dairy_products": ["raw-milk", "milk", "yogurt", "ice-cream"],
+  "resold_note": "Farm store also sells Gossner cheese and butter made in Cache Valley, Utah.",
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.shumwayfarms.com/",
+  "notes": "Scout helper 2026-12-29: read homepage, /beef, /raw-whole-milk, /our-farm-store, /contact and /general-7 (stocked locations) via web-fetch helper (quotes returned by the helper; Verifier should recheck exact wording). Family dairy and creamery in Star Valley; homepage lists ice cream, milk, yogurt, eggs, grass-fed beef and pastured chicken. Beef page meta description says grass-fed, organically raised beef; body says home-grown on their Star Valley pastures; no finishing wording, no bulk shares. Raw milk page: cows fed grass and alfalfa hay (dry and silage), all feed grown on the farm, rotational grazing, mostly fresh grass in season; raw whole milk sold at the farm store or through a Drop Point service. UNCERTAIN: the farm store product list shows 'Cream Top Whole Milk' and pasteurized chocolate milk without saying raw, so confirm raw milk is still offered. Pastured chicken appears only in the homepage tagline, not in the store list, so poultry left out. Stocked locations page lists stores but not which products each carries; listed them as pickup_locations and added the retail channel. Homepage says site is being renovated and ordering/shipping options will come later. Organic wording ('organically raised', 'More Than ORGANIC') is the farm's own claim, not added. Farm store winter hours Mon to Sat 8am to 9pm, self checkout. Not read: Ice Cream, Skyr, Eggs, Special Orders and About pages."
+}

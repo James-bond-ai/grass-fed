@@ -1,0 +1,36 @@
+{
+  "id": "idle-wind-farms",
+  "slug": "idle-wind-farms",
+  "farm_name": "Idle Wind Farms",
+  "city": "New Haven",
+  "state": "MO",
+  "zip": "63068",
+  "address": "4482 Schoeneberg RD, New Haven, MO 63068",
+  "address_public": true,
+  "website": "https://idlewindfarmsmo.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/Idlewindfarms", "https://www.instagram.com/idlewindfarms/"],
+  "species": ["beef", "pork"],
+  "products": ["Red Angus beef (whole, half, quarter)", "Heritage Berkshire pork (whole, half)", "beef and pork cuts"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our livestock is raised on rotationally grazed pastures and finished with a balanced diet of grain and hay.",
+    "source_url": "https://idlewindfarmsmo.com/products/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Lyon Country Meats", "Swiss Meats", "Williams Bros Meat Market"],
+    "source_url": "https://www.idlewindfarmsmo.com/contact"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/idlewindfarmsmo/all",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-29: listed in the MO Farm Bureau Missouri Meat Producer Directory. Read homepage, /about/, /products/ (stored copies dated Oct and Nov 2026) and /contact (live). Homepage heading reads Grass Fed & Grain Finished; registered Red Angus cattle and Heritage Berkshire hogs raised by a sixth-generation family west of Union. Pork is raised on dirt/pasture/range with locally sourced grain (no pork category needed beyond the beef claim). Contact page: no on-farm pickup currently; buyers pick a processor pickup in the online store (Lyon Country Meats, Swiss Meats, Williams Bros Meat Market; products page also names Oak Hill Processing). No delivery, shipping or phone on the site. Barn2Door shop fetch was refused; Verifier should read it for current products and prices. Also sells seed stock cattle."
+}

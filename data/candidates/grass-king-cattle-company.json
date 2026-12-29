@@ -1,0 +1,36 @@
+{
+  "id": "grass-king-cattle-company",
+  "slug": "grass-king-cattle-company",
+  "farm_name": "Grass King Cattle Company",
+  "city": "Buffalo",
+  "state": "WY",
+  "zip": "82834",
+  "address": "30 Zezas Road, Buffalo, WY 82834",
+  "address_public": true,
+  "website": "https://www.grasskingcattle.com/",
+  "phone": "307-620-0145",
+  "social_urls": [],
+  "species": ["beef", "lamb"],
+  "products": ["grass-finished beef", "grain-finished beef", "grass-finished beef bundles", "beef shares (eighth, quarter, half, whole)", "grass-finished lamb shares and bundles"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "Our beef is finished with the highest-quality grain to ensure that the best product reaches your family's dinner table.",
+    "source_url": "https://www.grasskingcattle.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Buffalo", "Sheridan", "Gillette", "Kaycee", "Casper"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.grasskingcattle.com/pages/local-meat-for-buffalo-sheridan-gillette-kaycee-and-casper"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.grasskingcattle.com/collections",
+  "data_source": "web-search",
+  "source_url": "https://www.grasskingcattle.com/collections/grass-finished-beef",
+  "notes": "Scout helper 2026-12-29: read homepage (with FAQ section), /pages/about-gkcc-buffalo-wy, /pages/local-meat-for-buffalo-sheridan-gillette-kaycee-and-casper, /collections/grass-finished-beef and /collections/grass-finished-lamb via web-fetch helper (quotes returned by the helper; Verifier should recheck exact wording). Jim and Karen Zezas, family ranch over a hundred years near Buffalo. Shop has separate 'Beef, Grass-Finished' and 'Beef, Grain-Finished' lines and 'Lamb, Grass-Finished', so category is both; the quoted homepage FAQ sentence is about the grain-finished beef, and the grass-finished claim rests on product and collection names. Homepage says cattle are raised out on open pasture on the family ranch; whether calves are all born on the ranch is not stated. Local delivery usually twice a month to Buffalo, Sheridan, Gillette, Kaycee and Casper; FAQ says they will arrange shipping logistics but names no states, so no shipping channel added. Site banner says drought has left them low on product and asks buyers to call or email first; all three lamb items were sold out. Verifier may want to set availability. Did not read /collections/grain-finished-beef or the contact page. Email jim@grasskingcattle.com on homepage."
+}

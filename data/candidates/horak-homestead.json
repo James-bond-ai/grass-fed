@@ -1,0 +1,36 @@
+{
+  "id": "horak-homestead",
+  "slug": "horak-homestead",
+  "farm_name": "Horak Homestead",
+  "city": "Virgil",
+  "state": "SD",
+  "zip": "57379",
+  "address_public": true,
+  "address": "38212 215th Street, Virgil, SD 57379",
+  "website": "https://www.horakhomestead.com/",
+  "phone": "320-905-3540",
+  "social_urls": ["https://www.facebook.com/profile.php?id=100090933645885"],
+  "species": ["beef", "lamb", "poultry"],
+  "products": ["beef bundles", "quarter beef", "whole lamb", "lamb bundles", "leg of lamb", "lamb chops", "ground lamb", "lamb bacon", "lamb brats", "lamb chislic", "whole and half chickens"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "supplemented with NON-GMO corn the last ~90 days to enhance marbling.",
+    "source_url": "https://www.horakhomestead.com/faqs-1"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery", "ships-regional", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Huron", "Brookings (during market season)", "Woonsocket", "Wolsey", "Wessington Springs", "Alpena", "Mitchell", "Pierre", "Sioux Falls"],
+    "local_radius_miles": null,
+    "ships_to": ["SD", "ND", "MN", "NE", "IA", "IL", "CO"],
+    "pickup_locations": [],
+    "source_url": "https://www.horakhomestead.com/faqs-1"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.horakhomestead.com/products-2-vcaiT",
+  "data_source": "state-program",
+  "source_url": "https://www.sdbeef.org/local-beef-directory",
+  "notes": "Scout helper 2026-12-29: read homepage, /about, /products-2-vcaiT, /products-2-vcaiT/chicken, /faqs-1 and /contact-us via the web-fetch helper (quotes came back through the helper's summary; Verifier should recheck the exact verbatim wording on the FAQ page, which starts mid-sentence with the beef being mainly grass and alfalfa). FAQ: beef mainly grass/alfalfa with non-GMO corn the last ~90 days; broilers pasture-raised from 4 weeks in a moved chicken tractor, free to eat grass and bugs, plus complete feed; lambs on grass, alfalfa and an oats/corn/pellet creep feed; rotational grazing; not certified organic. Delivery free to Huron, Brookings (market season), Woonsocket, Wolsey, Wessington Springs, Alpena; small fee to Mitchell, Pierre, Sioux Falls (free with 1/4 beef or whole lamb). Ships only to SD, ND, MN, NE, IA, IL, CO by UPS Ground. Local pickup option (SD only) in the shop; contact page welcomes visitors by appointment. Second phone on contact page: 402-641-3911 (Bailey). Chicken sold out at check; several beef bundles sold out; beef bundles banner says coming early February. No eggs on the site (an older SD Fresh Connect lead mentioned eggs and Huron and Brookings markets; neither on own site, not added). Found via the SD Beef Industry Council local beef directory, which marks it grain finished. Resolves the Horak Homestead lead in ops/leads.md (site now exists)."
+}

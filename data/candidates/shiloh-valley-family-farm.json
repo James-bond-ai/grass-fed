@@ -1,0 +1,36 @@
+{
+  "id": "shiloh-valley-family-farm",
+  "slug": "shiloh-valley-family-farm",
+  "farm_name": "Shiloh Valley Family Farm",
+  "city": "Sheridan",
+  "state": "WY",
+  "zip": "82801",
+  "address": "682 US Highway 14 E, Sheridan, WY 82801",
+  "address_public": true,
+  "website": "https://www.shilohvalleyfamilyfarm.com/",
+  "phone": "307-429-8636",
+  "social_urls": ["https://www.instagram.com/shilohvalleyfarm", "https://www.facebook.com/shilohvalleyfamilyfarm"],
+  "species": ["lamb", "goat", "pork", "eggs"],
+  "products": ["Icelandic lamb cuts", "whole Icelandic lamb", "chevon (goat) cuts", "whole goat", "Berkshire pork cuts and sausages", "whole and half hogs", "pork bundles", "pasture-raised eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our Icelandic flock is raised on pasture, and grass-fed and grass-finished.",
+    "source_url": "https://www.shilohvalleyfamilyfarm.com/lamb"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "farmers-market", "farm-pickup"],
+  "farmers_markets": ["Farmers Market at Landons Greenhouse, Sheridan (Saturdays 9am to noon)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Farmers Market at Landons Greenhouse, Saturday 9am to noon (online orders)"],
+    "source_url": "https://www.shilohvalleyfamilyfarm.com/pork"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.shilohvalleyfamilyfarm.com/pork",
+  "data_source": "web-search",
+  "source_url": "https://www.shilohvalleyfamilyfarm.com/pork",
+  "notes": "Scout helper 2026-12-29: read /pork, /lamb, /chevon, /eggs and /our-story via web-fetch helper (quotes returned by the helper; Verifier should recheck exact wording). Lamb page: Icelandic flock pasture-raised, grass-fed and grass-finished. Goat page: goats on pasture browsing shrubs and weeds, no finishing wording. Pork page: Berkshire pigs pasture-raised and fed locally farmed grains, no GMOs, soy or corn. Eggs page: heritage hens free-range and pasture-raised, fed farm-milled grain plus orchard scraps and winter hay. Category set from the lamb (the only grass-finished claim); pork and eggs are pastured with grain, so Verifier may prefer a more cautious category. Online orders are delivered or picked up the following Saturday at the Farmers Market at Landons Greenhouse; on-farm sales by phone; site says no farm store yet. Whole and half hogs, whole lamb and whole goat are custom processed and preordered (bulk_shares true). Several lamb and goat items marked sold out at time of reading. Also sells honey, orchard fruit, wool and alpaca fiber and livestock guardian dogs (not listed). Address, zip and phone come from the farm's own pages. Did not read /blog, /custom-reservations or /get-in-touch."
+}

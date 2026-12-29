@@ -1,0 +1,37 @@
+{
+  "id": "ranchers-daughters-reserve",
+  "slug": "ranchers-daughters-reserve",
+  "farm_name": "Rancher's Daughter's Reserve",
+  "city": "Kalaheo",
+  "state": "HI",
+  "zip": "96741",
+  "address_public": true,
+  "address": "2-2880 Kaumualii Hwy, Kalaheo, HI 96741",
+  "website": "https://www.ranchers-daughters-reserve.com/",
+  "phone": "(808) 639-7474",
+  "social_urls": ["https://www.instagram.com/ranchers.daughters.reserve/", "https://www.facebook.com/ranchersdaughtersreserve"],
+  "species": ["beef"],
+  "products": ["dry-aged beef cuts", "ground beef", "organ meats", "bone broth", "monthly beef box", "quarter and half beef freezer bundles", "tallow skincare"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass-finished. Pasture raised. No feedlot, no grain finishing. They eat grass that grows naturally from Hawai\u2018i soil.",
+    "source_url": "https://www.ranchers-daughters-reserve.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "online-order", "retail"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Minnie's Mercantile ranch store, Kalaheo"],
+    "source_url": "https://www.ranchers-daughters-reserve.com/faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.ranchers-daughters-reserve.com/butcher-shop",
+  "resold_note": "Also carries local lamb, pork, chicken, bison and eggs, plus wild-caught salmon, without naming the source farms.",
+  "data_source": "web-search",
+  "source_url": "https://www.kauaigrown.org/andrade-cattle-company",
+  "notes": "Scout helper 2026-12-29: read homepage, /faq, /butcher-shop and /the-ranch via the web-fetch helper (quotes returned by the helper; Verifier should recheck exact wording, including the okina characters in the verbatim). Leads file listed the town as Lawai; the farm's own site gives the store address in Kalaheo, and the FAQ says cattle rotate through Konale'a, Koloa and Omao pastures on Kauai. Family ranch (Andrade Cattle Company), beef processed at the family's Andrade Slaughterhouse on Kauai. FAQ: beef is local pickup only (online reserve, pick up at Minnie's Mercantile, hours Mon to Fri 1 to 5, Sat 10 to 2); only tallow skincare ships. FAQ says no whole cows, but the butcher shop lists Beef Freezer Stock-Up Bundles in half or quarter sizes (sold out when checked) and a Monthly Beef Box, so bulk_shares set true; Verifier may want to confirm. FAQ also names Lawai Market and Kauai Juice as sales locations (hence retail channel). Lamb, pork, chicken, bison, eggs and salmon are carried but sources not named, so left out of species and put in resold_note; Verifier should check whether any of these are raised on the ranch. No farmers market named on the own site (Kauai Grown mentioned Kauai Culinary Market, not confirmed on own site)."
+}

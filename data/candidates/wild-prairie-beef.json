@@ -1,0 +1,35 @@
+{
+  "id": "wild-prairie-beef",
+  "slug": "wild-prairie-beef",
+  "farm_name": "Wild Prairie Beef (Paul Ranch)",
+  "city": "Carson",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://wildprairiebeef.org/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/PaulRanch/"],
+  "species": ["beef"],
+  "products": ["grass-fed and grass-finished beef", "prairie burger boxes"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Grass Fed and Finished on Audubon Certified Land",
+    "source_url": "https://wildprairiebeef.org/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://wildprairiebeef.org/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wildprairiebeef.org/collections/all-products",
+  "data_source": "web-search",
+  "source_url": "https://www.audubon.org/news/prairie-plate-philosophy-drives-bird-friendly-management-north-dakotas-paul-ranch",
+  "notes": "Scout helper 2026-12-29: only the homepage of wildprairiebeef.org could be read (fetch helper stored copy); /collections, /collections/all-products and product pages returned ROBOTS_UNREACHABLE. Homepage says grass fed and finished on Audubon Certified land, the family is committed to raising grass finished cattle on native North Dakota grasslands, and offers complimentary shipping on every order. Homepage names no town, people, phone or shipping area. Town Carson, owners (Daniel and Tresa Paul and sons David and Denver) and 'ship nationwide' come from the Audubon article only, so shipping was not recorded as nationwide; Verifier should read the shop, FAQ and shipping pages and confirm the town, shipping area and whether quarter/half shares are offered (search results show a 40 lb Prairie Burger Box and a 10 lb box deposit). Audubon Conservation Ranching is not one of our certification programs, so none recorded. Search results also show the brand's oxtail and tongue sold through Azure Standard (not recorded as a channel). Audubon article does not say whether calves are born on the ranch; no wording about buying cattle seen."
+}

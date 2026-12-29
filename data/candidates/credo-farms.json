@@ -1,0 +1,36 @@
+{
+  "id": "credo-farms",
+  "slug": "credo-farms",
+  "farm_name": "Credo Farms",
+  "city": "Amite",
+  "state": "LA",
+  "zip": "70422",
+  "address": "20085 Carriage Dr, Amite, LA 70422",
+  "address_public": true,
+  "website": "https://credofarms.com/",
+  "phone": "(985) 602-4508",
+  "social_urls": [],
+  "species": ["poultry", "eggs", "pork"],
+  "products": ["pasture-raised chicken (whole and cuts)", "pasture-raised eggs", "pasture-raised duck", "pork cuts", "breakfast sausage", "pork lard", "broth"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Pasture-raised chicken and eggs from our family farm in Amite",
+    "source_url": "https://credofarms.com/local-farm-food-delivery/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "farmers-market", "local-delivery", "online-order", "retail", "restaurants"],
+  "farmers_markets": ["Covington Farmers Market, 609 N Columbia St, Covington (Saturday 8:00 to 12:00 pickup)"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["New Orleans", "Metairie", "Kenner", "Covington", "Mandeville", "Madisonville", "Folsom", "Amite", "Bush", "Ponchatoula", "Southeast Louisiana"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Covington Farmers Market, Covington (Saturday)"],
+    "source_url": "https://credofarms.com/local-farm-food-delivery/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://credofarms.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://credofarms.com/",
+  "notes": "Scout helper 2026-12-29: read homepage, /shop/, /local-farm-food-delivery/ and the pork category page via web-fetch helper (quotes returned by the helper; Verifier should recheck exact wording). Homepage says the family raises chickens, laying hens and pigs outdoors on non-GMO, soy-free, corn-free feed, moved regularly to fresh pasture, chickens processed on site. Friday home delivery on a route ($100 minimum for free delivery, fees beyond the route), Saturday farm pickup 8 to 11, Saturday pickup at Covington Farmers Market. Homepage names retailers (Rouses, Robert Fresh Market, Cane River Pecan) and says to ask for Credo chicken at restaurants; a /wholesale/ page exists (not read). No shipping mentioned. Duck listed as pasture-raised from the farm. Not read: Our Farm / How We Farm pages, FAQ, wholesale page; Verifier should read them and confirm the duck and broth are the farm's own. Product page title uses the word Organic; no certifier listing checked, run organic match. Lead from a free-range chicken list in ops/leads.md."
+}

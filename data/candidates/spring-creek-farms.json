@@ -1,0 +1,36 @@
+{
+  "id": "spring-creek-farms",
+  "slug": "spring-creek-farms",
+  "farm_name": "Spring Creek Farms",
+  "city": "Salem",
+  "state": "MO",
+  "zip": "65560",
+  "address": "286 County Road 3225, Salem, MO 65560",
+  "address_public": true,
+  "website": "https://springcreek.farm/",
+  "phone": "573-247-8208",
+  "social_urls": [],
+  "species": ["beef", "lamb", "pork", "poultry", "eggs"],
+  "products": ["grass-fed and finished beef", "grass-fed and finished lamb", "pasture-raised pork", "free-range chicken", "eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grass-Fed & Finished BEEF",
+    "source_url": "https://springcreek.farm/grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery", "ships-regional", "farmers-market"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["select cities in Missouri"],
+    "local_radius_miles": null,
+    "ships_to": ["MO"],
+    "pickup_locations": [],
+    "source_url": "https://springcreek.farm/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://springcreek.farm/shop1/",
+  "data_source": "web-search",
+  "source_url": "https://springcreek.farm/",
+  "notes": "Scout helper 2026-12-29: read homepage and /grass-fed-beef/ (beef page came from the fetch tool's stored copy). Homepage: small family farm at 286 County Road 3225, Salem MO 65560, phone 573-247-8208; sells grass-fed and finished beef and lamb, non-GMO pasture-raised pork, non-GMO free-range chicken and eggs; online store, home delivery to select Missouri cities, ships most products across Missouri, has a farmers market page. Beef page says no grain, hay or silage in winter, and all beef is from their own cattle raised from birth to finish; mentions ordering enough beef to fill a freezer but no quarter or half shares were seen, so bulk_shares left false. WARNING: /pasture-raised-pork/ returned a 302 redirect to an unrelated gambling link site (linklay.io), so the site may be compromised; /about/, /shop1/, /farmers-market/ and /grass-fed-lamb/ failed to load. Verifier must check the site is safe before publishing, read the shop, farmers market (market names) and lamb pages, and check for bulk beef. Also sells livestock guardian dog puppies and jellies (not listed)."
+}

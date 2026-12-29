@@ -1,0 +1,36 @@
+{
+  "id": "muse-3-farm",
+  "slug": "muse-3-farm",
+  "farm_name": "Muse 3 Farm",
+  "city": "Greensburg",
+  "state": "LA",
+  "zip": "70441",
+  "address": "1820 Muse Rd, Greensburg, LA 70441",
+  "address_public": true,
+  "website": "https://muse3farm.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb", "eggs"],
+  "products": ["ground beef", "steaks", "beef organ meats", "half beef", "whole lamb", "eggs"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "The other 100 acres are pristine pasture land where cattle, sheep, goats and chickens feast off of Bahia grass.",
+    "source_url": "https://muse3farm.com/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://muse3farm.com/products/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://muse3farm.com/products/",
+  "data_source": "web-search",
+  "source_url": "https://muse3farm.com/",
+  "notes": "Scout helper 2026-12-29: read /about-us/, /products/, /product/eggs/, /contact-us/, /press/ and the news post /louisiana-farmed-grass-fed-beef-delivered-to-zachary-schools/ via web-fetch helper (quotes returned by the helper; Verifier should recheck exact wording). Homepage not read. The farm's own news post calls its beef grass-fed (delivered to Zachary school cafeterias); about page says cattle, sheep, goats and chickens graze Bahia grass on 100 acres. Nothing about grain or finishing, so category grass-fed. Shop lists eggs, beef cuts, a half beef and a whole lamb with cart and checkout; site title also names chicken, goat and produce, but none were in the shop, so only beef, lamb and eggs listed. No pickup, delivery, shipping or market wording found; checkout says shipping is calculated at checkout. No phone (the WhatsApp link number looks like a placeholder). Site title uses the word Organic; no certifier listing checked, run organic match. Verifier should read homepage and farm tours page, confirm how orders are collected (likely farm pickup, hours 9 to 5), and recheck for a phone. Lead: LSU AgCenter Farm to School contact sheet (ops/leads.md)."
+}
