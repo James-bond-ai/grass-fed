@@ -9,7 +9,7 @@
 //   node scripts/indexnow/indexnow.mjs send new.json sent.json [--dry-run]
 //     Compares with the record kept from the last accepted notice and sends the
 //     pages that are new, changed or gone. sent.json is replaced only when the
-//     notice is accepted, so a page missed today is sent after the next deploy.
+//     notice gets through, so a page missed today is sent after the next deploy.
 //
 // The key proves the notice comes from this site. It is public by design: the
 // search engine reads it at https://grassfed.food/{KEY}.txt (public/{KEY}.txt).
@@ -64,9 +64,19 @@ export function changedPages(now, before) {
   };
 }
 
+// What to keep after a notice. A 200 settles every page. A 202 means the key
+// file was still to be checked, and a failed check would lose the notice, so
+// those pages get a "?" and go out once more with the next deploy, never twice.
+export function nextRecord(now, before, paths, checked) {
+  const next = { ...now };
+  if (checked) return next;
+  for (const p of paths) if (!before?.[p]?.endsWith('?')) next[p] = `${now[p] ?? 'gone'}?`;
+  return next;
+}
+
 const MEANING = {
   200: 'accepted',
-  202: 'received; the search engine still has to read the key file',
+  202: 'received, with the key file still to be checked, so these pages go out once more after the next deploy',
   400: 'refused: the notice is badly formed',
   403: 'refused: the key file is missing or does not match',
   422: 'refused: an address is not on this site, or the key does not fit the rules',
@@ -114,9 +124,10 @@ async function send(newFile, sentFile, dryRun) {
   list('Changed', changed);
   list('Gone', gone);
   const paths = [...added, ...changed, ...gone];
+  let checked = true;
   const accept = () => {
     fs.mkdirSync(path.dirname(sentFile), { recursive: true });
-    fs.writeFileSync(sentFile, JSON.stringify(now));
+    fs.writeFileSync(sentFile, JSON.stringify(nextRecord(now, before, paths, checked)));
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'accepted=true\n');
   };
   if (dryRun) return console.log(`Dry run: ${paths.length} addresses would be sent to ${ENDPOINT}. Nothing was sent.`);
@@ -136,6 +147,7 @@ async function send(newFile, sentFile, dryRun) {
     const line = `Bing answered ${answer.status} to ${part.length} addresses: ${answer.meaning}. ${answer.detail}`.trim();
     if (answer.status === 200 || answer.status === 202) {
       console.log(line);
+      if (answer.status === 202) checked = false;
       continue;
     }
     // A wrong key or address needs a fix, so fail. Anything else passes by
