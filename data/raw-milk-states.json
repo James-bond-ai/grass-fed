@@ -307,6 +307,7 @@
   "california": {
     "checked": "2026-12-29",
     "recheck_on": "2027-02-22",
+    "checked_against": "California's own agency pages",
     "verdict": "Legal, in stores too",
     "answer": "Yes. Raw cow, goat and sheep milk can be sold in California, stores included, if the farm and the bottling plant meet state licensing rules and the label carries the state warning.",
     "description": "Yes, raw milk is legal in California, stores included. See the brands the state has licensed, the warning label, and why herdshares follow the same rules.",
@@ -339,7 +340,7 @@
       ] }
     ],
     "unconfirmed": [
-      "Rules for very small herds. State law defines a dairy farm as having more than two cows, or six goats or sheep, in milk. We found nothing that says a smaller herd can sell without a permit.",
+      "Rules for very small herds. We found nothing from the state that says a farm with one or two cows can sell without a permit.",
       "Whether every county allows sales. We didn't check county codes one by one.",
       "Raw milk sold as pet food, and raw yogurt.",
       "The wording of the state code itself. The state's code site refused our request, so this page rests on the agencies' own summaries."

@@ -39,7 +39,7 @@ const jsonLd = [
   <div class="answer">
     <p class="verdict">{e.verdict}</p>
     <p class="says">{e.answer}</p>
-    <p class="small">Checked {fmtDate(e.checked)} against {st.name}'s own laws and agency pages. {RAW_MILK_DISCLAIMER}</p>
+    <p class="small">Checked {fmtDate(e.checked)} against {e.checked_against ?? `${st.name}'s own laws and agency pages`}. {RAW_MILK_DISCLAIMER}</p>
     {rawMilkStale(e) && <p class="small"><strong>This page is due for a recheck.</strong> Confirm with the state before you rely on it.</p>}
   </div>
 
