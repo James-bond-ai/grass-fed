@@ -12,6 +12,7 @@ import { pricedFarms } from './bulk-prices.mjs';
 import { loadPublishedFarms, loadListedFarms, loadSourcedFarms } from './farms.mjs';
 import { nearPages } from './near.mjs';
 import { TESTS, newFarmPage } from './tests.mjs';
+import { loadRawMilkStates, rawMilkPath } from './raw-milk-states.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const ARTICLES = path.join(ROOT, 'src', 'content', 'articles');
@@ -35,6 +36,7 @@ export function lastmodByPath() {
     const dairy = newest(here.filter(sellsDairy).map((f) => f.last_verified_at));
     if (dairy) out.set(`/dairy/${s.slug}/`, dairy);
   }
+  for (const [slug, e] of Object.entries(loadRawMilkStates())) out.set(rawMilkPath(slug), e.checked);
   const sourced = newest(loadSourcedFarms().map((f) => f.last_verified_at));
   if (sourced) out.set('/sourced/', sourced);
   for (const p of nearPages()) {

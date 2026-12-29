@@ -1,0 +1,114 @@
+---
+// "Is raw milk legal in {state}?" One page per state in data/raw-milk-states.json.
+// Traffic test T4 (ops/traffic-tests.md).
+import Base from '../../layouts/Base.astro';
+import FarmRow from '../../components/FarmRow.astro';
+import { loadRawMilkStates, rawMilkStatePages, rawMilkPath, rawMilkStale, sellsRawMilk, OK } from '../../data/raw-milk-states.mjs';
+import { RAW_MILK_GUIDE, RAW_MILK_DISCLAIMER, RAW_MILK_INTERSTATE, RAW_MILK_SOURCES } from '../../data/raw-milk.mjs';
+import { loadListedFarms, loadPublishedFarms } from '../../data/farms.mjs';
+import { sellsDairy } from '../../data/states.mjs';
+import { fmtDate } from '../../data/format.mjs';
+
+export function getStaticPaths() {
+  const all = loadRawMilkStates();
+  return rawMilkStatePages(all).map((st) => ({ params: { state: st.slug }, props: { st, e: all[st.slug] } }));
+}
+const { st, e } = Astro.props;
+const others = rawMilkStatePages().filter((s) => s.slug !== st.slug);
+const farms = loadListedFarms().filter((f) => f.state === st.abbr && sellsRawMilk(f));
+const hasDairyPage = loadPublishedFarms().some((f) => f.state === st.abbr && sellsDairy(f));
+const title = `Is raw milk legal in ${st.name}? What the law allows`;
+const url = `https://grassfed.food${rawMilkPath(st.slug)}`;
+const cite = (keys: string[]) => keys.map((k) => e.sources[k]);
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://grassfed.food/' },
+      { '@type': 'ListItem', position: 2, name: 'Raw milk laws', item: `https://grassfed.food${RAW_MILK_GUIDE}` },
+      { '@type': 'ListItem', position: 3, name: st.name, item: url },
+    ],
+  },
+  { '@context': 'https://schema.org', '@type': 'WebPage', url, name: title, description: e.description, dateModified: e.checked, lastReviewed: e.checked },
+];
+---
+<Base title={title} description={e.description} jsonLd={jsonLd}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href={RAW_MILK_GUIDE}>Raw milk laws</a> / {st.name}</nav>
+  <h1>Is raw milk legal in {st.name}?</h1>
+  <div class="answer">
+    <p class="verdict">{e.verdict}</p>
+    <p class="says">{e.answer}</p>
+    <p class="small">Checked {fmtDate(e.checked)} against {st.name}'s own laws and agency pages. {RAW_MILK_DISCLAIMER}</p>
+    {rawMilkStale(e) && <p class="small"><strong>This page is due for a recheck.</strong> Confirm with the state before you rely on it.</p>}
+  </div>
+
+  <h2>Ways to get raw milk in {st.name}</h2>
+  <ul class="ways">
+    {e.ways.map((w: any) => (
+      <li>
+        <span class={`ok ${w.ok}`}>{OK[w.ok as keyof typeof OK]}</span>
+        <div>
+          <strong>{w.way}</strong>
+          <p>{w.text}{cite(w.src).map((s: any) => <>{' '}<a class="src" href={s.url} rel="nofollow">{s.label}</a></>)}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
+  <p>{RAW_MILK_INTERSTATE}{' '}<a class="src" href={RAW_MILK_SOURCES['ecfr-1240-61'].url} rel="nofollow">21 CFR 1240.61</a></p>
+
+  <div class="prose">
+    {e.sections.map((x: any) => (
+      <section>
+        <h2>{x.h}</h2>
+        {x.p.map((p: any) => (
+          <>
+            <p>{p.text}{cite(p.src).map((s: any) => <>{' '}<a class="src" href={s.url} rel="nofollow">{s.label}</a></>)}</p>
+            {p.list && <ul>{p.list.map((i: string) => <li>{i}</li>)}</ul>}
+          </>
+        ))}
+      </section>
+    ))}
+  </div>
+
+  <h2>{farms.length ? `Farms in ${st.name} with raw milk` : `Raw milk farms in ${st.name}`}</h2>
+  {farms.length ? (
+    <>
+      <p>{farms.length === 1 ? 'This farm says' : 'These farms say'} on {farms.length === 1 ? 'its' : 'their'} own website that {farms.length === 1 ? 'it has' : 'they have'} raw milk. {e.farm_note} Confirm how it's sold before you go.</p>
+      <ul class="farm-list">{farms.map((f) => <FarmRow farm={f} showState={false} />)}</ul>
+    </>
+  ) : <p>{e.no_farm_note}</p>}
+  <p>{hasDairyPage ? <><a href={`/dairy/${st.slug}/`}>Grass-fed dairy farms in {st.name}</a> lists farms that sell milk, cheese or butter from their own herds.</> : <><a href={`/farms/${st.slug}/`}>Grass-fed farms in {st.name}</a> lists the farms we've checked there.</>}</p>
+
+  <div class="prose">
+    <h2>What the health agencies say</h2>
+    <p>The FDA and the CDC both advise choosing pasteurized milk. The CDC says raw milk can carry germs such as <em>E. coli</em>, <em>Listeria</em> and <em>Salmonella</em>, and that young children, older adults, pregnant people and people with weakened immune systems face a higher chance of serious illness.{' '}<a class="src" href="https://www.cdc.gov/food-safety/foods/raw-milk.html" rel="nofollow">CDC</a>{' '}<a class="src" href="https://www.fda.gov/food/buy-store-serve-safe-food/dangers-raw-milk-unpasteurized-milk-can-pose-serious-health-risk" rel="nofollow">FDA</a></p>
+    <h2>What we couldn't confirm</h2>
+    <ul>{e.unconfirmed.map((u: string) => <li>{u}</li>)}</ul>
+    <p>For the state's own answer, see <a href={e.ask.url} rel="nofollow">{e.ask.text}</a>.</p>
+    <h2>Sources</h2>
+    <ul class="small">{Object.values(e.sources).map((s: any) => <li><a href={s.url} rel="nofollow">{s.title}</a></li>)}</ul>
+  </div>
+
+  <h2>Raw milk in other states</h2>
+  <p class="state-pills">{others.map((s) => <a href={rawMilkPath(s.slug)}>{s.name}</a>)}</p>
+  <p><a href={RAW_MILK_GUIDE}>Raw milk laws in all 50 states, and how herdshares work</a></p>
+</Base>
+<style>
+  .answer { background: var(--hay-tint); border: 1px solid #e2cf96; border-radius: var(--radius-md); padding: 1.1rem 1.35rem 0.6rem; margin: 1rem 0 1.75rem; max-width: var(--measure); }
+  .verdict { font-weight: 700; font-size: 1.15rem; margin: 0 0 0.35rem; }
+  .says { font-size: 1.1rem; margin: 0 0 0.75rem; }
+  .answer .small { color: var(--ink-soft); }
+  .ways { list-style: none; padding: 0; margin: 1rem 0 1.25rem; max-width: 52rem; }
+  .ways li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.25rem 1rem; padding: 0.85rem 0; border-top: 1px solid var(--rule); }
+  .ways li:last-child { border-bottom: 1px solid var(--rule); }
+  .ways p { margin: 0.2rem 0 0; }
+  .ok { align-self: start; justify-self: start; font-size: 0.85rem; font-weight: 600; border-radius: 999px; padding: 0.2em 0.75em; background: #fff; border: 1px solid var(--rule); color: var(--ink); }
+  .ok.yes { background: var(--pasture-deep); border-color: var(--pasture-deep); color: #fff; }
+  .ok.no { background: #f6e4e0; border-color: #e6c3bb; color: #7d2a1c; }
+  .src { font-size: 0.85em; }
+  .state-pills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .state-pills a { border: 1px solid var(--rule); border-radius: 999px; padding: 0.3em 0.9em; text-decoration: none; color: var(--pasture-deep); background: #fff; }
+  .state-pills a:hover { border-color: var(--pasture); }
+  @media (max-width: 560px) { .ways li { grid-template-columns: 1fr; } }
+</style>

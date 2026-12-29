@@ -55,6 +55,8 @@ Whether you can buy raw milk depends on the state you're in. A few states allow 
 
 **This is a summary, not legal advice. Laws change; check with your state agriculture department.**
 
+**Looking for one state?** We read the law or agency pages themselves for [California](/raw-milk/california/), [Colorado](/raw-milk/colorado/), [Connecticut](/raw-milk/connecticut/), [Illinois](/raw-milk/illinois/), [North Carolina](/raw-milk/north-carolina/), [Ohio](/raw-milk/ohio/), [Oregon](/raw-milk/oregon/) and [Wisconsin](/raw-milk/wisconsin/) on December 29, 2026. Each page covers stores, farms, herdshares and pending bills.
+
 ## What "raw milk" means here
 
 Raw milk is milk that has not been pasteurized. Pasteurization means heating milk to a set temperature for a set time. Federal rules list several approved combinations, such as 161°F for 15 seconds or 145°F for 30 minutes ([21 CFR 1240.61](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-L/part-1240/subpart-D/section-1240.61)).

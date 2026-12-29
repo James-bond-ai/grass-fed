@@ -75,11 +75,25 @@ Google's records for the site start on December 22, 2026, so every "before" figu
 
 Guides published at different times can't be compared fairly on totals, so count each one's first 28 days.
 
+### T4: A raw milk answer page for each of eight states
+
+| | |
+|---|---|
+| Pages | `/raw-milk/{state}/` for California, Colorado, Connecticut, Illinois, North Carolina, Ohio, Oregon and Wisconsin. New pages. The 50-state guide links to all eight and is the comparison. |
+| Change | One page per state that answers "is raw milk legal in {state}?" in the first line, then covers stores, farms, markets, delivery and herdshares. Every statement cites the state's own law or agency page. It lists what couldn't be confirmed, and any farm in the directory there with raw milk. |
+| Why | The 50-state guide is the page Google shows most, but at position 43. At least 9 of the searches name one state, and one long page can't answer each of them well. |
+| Before | No page. The guide: 67 impressions, 2 clicks, position 43.3 (Dec 22 to 25). |
+| Success | Together the eight pages average position 30 or better on at least 100 impressions, or bring 5 clicks in 28 days, and the guide doesn't lose more clicks than they gain. |
+| Decide | Monday, February 15, 2027 |
+
+**What this can and can't show.** New pages take weeks to settle, so an early position says little. If some of the guide's state searches move to these pages, that is the point, so judge the two rows together.
+
+**If it works:** add the next states by the searches in `ops/search.md`, and only after reading each state's own law or agency page. **Upkeep:** the Compliance agent rereads each state's sources by its `recheck_on` date in `data/raw-milk-states.json`, 60 days at most. After 120 days without a check, the page tells readers it is due.
+
 ## Next, in order of expected gain
 
-1. **A raw milk answer for each state (T4).** The raw milk guide is the page Google shows most: 67 impressions in four days, at position 43. At least 9 of the searches name one state ("is raw milk legal in Ohio"), and one 50-state page can't answer them well. Build one page per state that says what the law allows, cites the state's own source, and lists farms there that sell raw milk. Start with states people already search for (Ohio, Wisconsin, Colorado, Connecticut, Illinois, North Carolina, Oregon, California), and publish a state only when its own law or agency page has been read. Risk: this is legal information that changes, so each page needs a checked date and a recheck rule.
-2. **Tell Bing the same day a page changes (T5).** On December 22 to 25, Google Analytics counted 18 visits from search engines and Google counted 13 clicks, so roughly a quarter may come from Bing, DuckDuckGo and others. AI assistants sent 46 visits in 28 days. IndexNow is a free notice that Bing and several other engines accept: a key file on the site, and a list of changed page addresses sent after each deploy. No account is needed. Measure search visits other than Google's before and after.
-3. **Prices for more states, and one national price page (T6), if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A page of typical half cow prices by state, built from farms' own posted prices, is also the kind of figure that reporters and AI answers cite, so it can earn links without contacting anyone.
+1. **Tell Bing the same day a page changes (T5).** On December 22 to 25, Google Analytics counted 18 visits from search engines and Google counted 13 clicks, so roughly a quarter may come from Bing, DuckDuckGo and others. AI assistants sent 46 visits in 28 days. IndexNow is a free notice that Bing and several other engines accept: a key file on the site, and a list of changed page addresses sent after each deploy. No account is needed. Measure search visits other than Google's before and after.
+2. **Prices for more states, and one national price page (T6), if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A page of typical half cow prices by state, built from farms' own posted prices, is also the kind of figure that reporters and AI answers cite, so it can earn links without contacting anyone.
 
 Not recommended now: head terms such as "grass-fed", "grass fed vs grass finished" and "how to cook grass fed steak". The site sits at position 67 and 71 for the first two, and large publishers and national meat brands fill the third.
 
@@ -108,3 +122,5 @@ None yet.
 - 2026-12-28: log opened; T1, T2 and T3 set up. If a test's pull request merges after December 28, set its `start` in `src/data/tests.mjs` to the day after it goes live.
 - 2026-12-28: daily numbers (pull request 26), this log and the new guide order (27), T1 (28) and T2 (29) all merged on Harry's word. A T1 farm page and the T2 Florida and Texas pages were checked live the same day. Both tests count from December 29.
 - 2026-12-28: starting rankings, Google data for December 22 to 25. T1 new pages: 255 impressions, 3 clicks, position 9.5. T1 old pages: 268 impressions, 4 clicks, position 9.4. T1 shared names: 101 impressions, 0 clicks, position 8.4. T2 Florida: 10 impressions, position 55.5. T2 Texas: 12 impressions, position 41.1. T2 other states: 13 impressions, 2 clicks, position 20.0.
+- 2026-12-29: Harry approved T4 ("Build raw milk pages"). Eight states built from their own law and agency pages. Not confirmed, and said on the pages: the text of California's code (the state site refused; the page rests on agency summaries), Ohio's agriculture department's view of herdshares, and whether an older Colorado rule on shares is still in force. Five of the eight states have no raw milk farm in the directory yet; leads added.
+- 2026-12-29: the daily numbers had not started by 8:43 am Pacific, because GitHub runs scheduled jobs here about six hours late. Run by hand, and moved four hours earlier (pull request 30).
