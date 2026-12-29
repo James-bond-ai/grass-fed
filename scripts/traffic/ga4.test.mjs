@@ -63,6 +63,7 @@ test('recentSection compares two weeks and lists days and channels', () => {
     [row(['20261221'], [10, 15]), row(['20261215'], [5, 6]), row(['20261214'], [4, 8])],
     [row(['20261221', 'US'], [6]), row(['20261221', 'DE'], [4])],
     [row(['20261221', 'Organic Search'], [7]), row(['20261221', 'Direct'], [3]), row(['20261214', 'Direct'], [4])],
+    [row(['20261221', 'google'], [5]), row(['20261221', 'bing'], [2]), row(['20261214', 'bing'], [1])],
   );
   const out = recentSection(days, '2026-12-21');
   assert.match(out, /\| Measure \| Dec 15 to Dec 21 \| Dec 8 to Dec 14 \| Change \|/);
@@ -70,6 +71,7 @@ test('recentSection compares two weeks and lists days and channels', () => {
   assert.match(out, /\| Sessions from search engines \(unpaid\) \| 7 \| 0 \| new \|/);
   assert.match(out, /\| Dec 21 \| 10 \| 15 \| 7 \| 6 \|/);
   assert.match(out, /\| Direct \| 3 \| 4 \| 7 \|/);
+  assert.match(out, /\| Search engine \|[\s\S]*\| google \| 5 \| 0 \| 5 \|\n\| bing \| 2 \| 1 \| 3 \|/);
   assert.equal((out.match(/^\| Dec \d+ \|/gm) || []).length, 14);
   assert.doesNotMatch(out, /\u2014/);
 });
@@ -111,7 +113,8 @@ test('pull signs a valid assertion and asks for the right reports', async () => 
   assert.deepEqual(requests[0].dateRanges, [{ startDate: '2025-12-01', endDate: '2026-12-21' }]);
   assert.equal(summaries.length, 2);
   const byDay = requests.filter((q) => q.dimensions[0].name === 'date');
-  assert.deepEqual(byDay.map((q) => q.dimensions[1]?.name ?? null), [null, 'countryId', 'sessionDefaultChannelGroup']);
+  assert.deepEqual(byDay.map((q) => q.dimensions[1]?.name ?? null), [null, 'countryId', 'sessionDefaultChannelGroup', 'sessionSource']);
+  assert.equal(byDay[3].dimensionFilter.filter.stringFilter.value, 'Organic Search');
   assert.deepEqual(byDay[0].dateRanges, [{ startDate: '2026-11-24', endDate: '2026-12-21' }]);
 });
 

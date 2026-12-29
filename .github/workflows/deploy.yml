@@ -42,6 +42,26 @@ jobs:
         # log, so the wording can be read before merging.
         if: github.event_name == 'pull_request'
         run: node scripts/audit/show.mjs dist /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/ /raw-milk/ohio/ /raw-milk/wisconsin/ /raw-milk/colorado/ /raw-milk/connecticut/ /raw-milk/illinois/ /raw-milk/north-carolina/ /raw-milk/oregon/ /raw-milk/california/
+      - run: node --test scripts/indexnow/indexnow.test.mjs
+      - name: Record what each page says
+        # Compared after the deploy with the last record Bing was told about.
+        run: node scripts/indexnow/indexnow.mjs record dist page-record.json
+      - name: Find the last record
+        if: github.event_name == 'pull_request'
+        uses: actions/cache/restore@v4
+        with:
+          path: sent-record
+          key: page-record-none
+          restore-keys: page-record-
+      - name: Show which pages Bing would be told about
+        if: github.event_name == 'pull_request'
+        run: node scripts/indexnow/indexnow.mjs send page-record.json sent-record/pages.json --dry-run
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          name: page-record
+          path: page-record.json
+          retention-days: 7
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
@@ -57,3 +77,34 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Tells Bing which pages are new, changed or gone (IndexNow: free, no account,
+  # public addresses only). Runs after the site is live and never holds it back.
+  # The record of what was last sent is kept in the Actions cache and saved only
+  # when the notice is accepted, so missed pages go out after the next deploy.
+  tell-bing:
+    if: github.event_name != 'pull_request'
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: page-record
+      - uses: actions/cache/restore@v4
+        with:
+          path: sent-record
+          key: page-record-none
+          restore-keys: page-record-
+      - id: send
+        run: node scripts/indexnow/indexnow.mjs send page-record.json sent-record/pages.json
+      - uses: actions/cache/save@v4
+        if: steps.send.outputs.accepted == 'true'
+        with:
+          path: sent-record
+          key: page-record-${{ github.run_id }}-${{ github.run_attempt }}

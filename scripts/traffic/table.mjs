@@ -112,12 +112,13 @@ export const SEARCH_CHANNEL = 'Organic Search'; // GA4's name for unpaid search 
 
 // byDate: rows with dimension date and metrics sessions, screenPageViews.
 // byCountry: date, countryId and sessions. byChannel: date,
-// sessionDefaultChannelGroup and sessions.
-export function daily(byDate, byCountry, byChannel) {
+// sessionDefaultChannelGroup and sessions. byEngine: date, sessionSource and
+// sessions, for unpaid search visits only.
+export function daily(byDate, byCountry, byChannel, byEngine) {
   const days = new Map();
   const day = (v) => {
     const d = fromGaDate(v);
-    if (!days.has(d)) days.set(d, { sessions: 0, pageviews: 0, target: 0, channels: new Map() });
+    if (!days.has(d)) days.set(d, { sessions: 0, pageviews: 0, target: 0, channels: new Map(), engines: new Map() });
     return days.get(d);
   };
   for (const r of byDate ?? []) {
@@ -133,11 +134,16 @@ export function daily(byDate, byCountry, byChannel) {
     const name = r.dimensionValues[1].value;
     c.set(name, (c.get(name) ?? 0) + num(r.metricValues[0].value));
   }
+  for (const r of byEngine ?? []) {
+    const e = day(r.dimensionValues[0].value).engines;
+    const name = r.dimensionValues[1].value;
+    e.set(name, (e.get(name) ?? 0) + num(r.metricValues[0].value));
+  }
   return days;
 }
 
 function sum(days, from, to) {
-  const t = { from, to, sessions: 0, pageviews: 0, target: 0, channels: new Map() };
+  const t = { from, to, sessions: 0, pageviews: 0, target: 0, channels: new Map(), engines: new Map() };
   for (let d = from; d <= to; d = addDays(d, 1)) {
     const x = days.get(d);
     if (!x) continue;
@@ -145,6 +151,7 @@ function sum(days, from, to) {
     t.pageviews += x.pageviews;
     t.target += x.target;
     for (const [k, v] of x.channels) t.channels.set(k, (t.channels.get(k) ?? 0) + v);
+    for (const [k, v] of x.engines) t.engines.set(k, (t.engines.get(k) ?? 0) + v);
   }
   return t;
 }
@@ -154,7 +161,9 @@ export function recentSection(days, throughDate) {
   const before = sum(days, addDays(throughDate, -13), addDays(throughDate, -7));
   const month = sum(days, addDays(throughDate, -27), throughDate);
   const search = (t) => t.channels.get(SEARCH_CHANNEL) ?? 0;
-  const channels = [...month.channels].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const bySize = (map) => [...map].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const channels = bySize(month.channels);
+  const engines = bySize(month.engines);
   const cell = (v) => String(v).replace(/\|/g, '\\|');
   return [
     RECENT_START,
@@ -186,6 +195,16 @@ export function recentSection(days, throughDate) {
     `| Channel | ${short(now.from)} to ${short(now.to)} | ${short(before.from)} to ${short(before.to)} | Last 28 days |`,
     '|---|---|---|---|',
     ...channels.map(([k, v]) => `| ${cell(k)} | ${fmt(now.channels.get(k) ?? 0)} | ${fmt(before.channels.get(k) ?? 0)} | ${fmt(v)} |`),
+    ...(engines.length ? [
+      '',
+      '### Search visits by search engine',
+      '',
+      'Unpaid search visits only. Bing has been told about changed pages since test T5 went live (`ops/traffic-tests.md`).',
+      '',
+      `| Search engine | ${short(now.from)} to ${short(now.to)} | ${short(before.from)} to ${short(before.to)} | Last 28 days |`,
+      '|---|---|---|---|',
+      ...engines.map(([k, v]) => `| ${cell(k)} | ${fmt(now.engines.get(k) ?? 0)} | ${fmt(before.engines.get(k) ?? 0)} | ${fmt(v)} |`),
+    ] : []),
     RECENT_END,
   ].join('\n');
 }
