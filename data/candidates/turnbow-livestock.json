@@ -1,0 +1,35 @@
+{
+  "id": "turnbow-livestock",
+  "slug": "turnbow-livestock",
+  "farm_name": "Turnbow Livestock",
+  "city": "Warrensburg",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://turnbowlivestock.farm/",
+  "phone": "660-624-0428",
+  "social_urls": ["https://m.facebook.com/TurnbowLivestock/"],
+  "species": ["beef", "pork"],
+  "products": ["steaks", "brisket", "roasts", "ground beef patties", "ground beef", "quarter and half beef", "breakfast sausage", "bratwurst", "pork chops", "Italian sausage", "ribs"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are pasture-raised on 80 acres of high quality grassland, well water, and fed daily with a custom corn mixture.",
+    "source_url": "https://turnbowlivestock.farm/"
+  },
+  "certifications": [],
+  "sales_channels": ["farmers-market", "local-delivery", "retail"],
+  "farmers_markets": ["Warrensburg summer farmers' market"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Warrensburg", "Lee's Summit", "Greenwood"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://turnbowlivestock.farm/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-30: found in the MO Farm Bureau Missouri Meat Producer Directory. The site is a single page (homepage only, no about, shop, FAQ or delivery pages linked), read in full. It says the cattle and pigs are born and pasture-raised on the farm (Turnbow Century Farm, Johnson County), and that all beef and pork is corn-fed, with the cattle fed a custom corn mixture daily, so category is grain-finished. Buying: call or email for pricing; free local delivery in Warrensburg, Lee's Summit and Greenwood; summer farmers' market in Warrensburg (no days given); products carried by 121 Farmhouse Kitchen (counted as retail). Quarter and half beef offered. No address or zip on the site. Verifier should confirm the pork is pasture-raised (the born and pasture-raised sentence covers cattle and pigs together) and whether 121 Farmhouse Kitchen is a store or restaurant."
+}

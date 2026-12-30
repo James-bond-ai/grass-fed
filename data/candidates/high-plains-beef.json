@@ -1,0 +1,43 @@
+{
+  "id": "high-plains-beef",
+  "slug": "high-plains-beef",
+  "farm_name": "High Plains Beef",
+  "city": "Wheatland",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://highplainsbeefllc.com/",
+  "phone": "307-287-1102",
+  "social_urls": ["https://www.facebook.com/hp.beef"],
+  "species": ["beef"],
+  "products": ["quarter, half and whole beef"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "We specialize in all-natural beef and raise both grass finished, as well as corn finished, depending on your preference.",
+    "source_url": "https://highplainsbeefllc.com/home/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Wheatland", "Cheyenne", "Laramie", "Torrington", "Fort Collins, CO"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://highplainsbeefllc.com/product/beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://highplainsbeefllc.com/product/beef/",
+  "animal_source": {
+    "type": "bought-in",
+    "species": ["beef"],
+    "summary": "High Plains Beef says it sources beef cattle suited to the southeastern Wyoming plains and raises them on forage near Wheatland; it does not name the ranches they come from.",
+    "verbatim": "first source high quality, all-natural, good marbling beef cattle",
+    "source_url": "https://highplainsbeefllc.com/home/about-us/",
+    "checked_on": "2026-12-30"
+  },
+  "data_source": "web-search",
+  "source_url": "https://highplainsbeefllc.com/",
+  "notes": "Scout helper 2026-12-30: found by web search. Read homepage, About and the beef product page. Homepage: the Lerwick family of Wheatland, Wyoming, sells all-natural grass fed beef raised on the high plains of eastern Wyoming, delivery July through October of 2026. About: owned by Ryler and Krista Lerwick, family homesteaded near Albin in 1908; cattle are sourced, then raised on a forage diet through the growing season, not confined; buyer chooses grass finished or corn finished. Product page (titled All-natural Grass Fed Beef): quarter, half or whole at $4.75 per lb hanging weight plus processing, deposits $100 to $400, mid-October and mid-July deliveries, delivery locations Laramie, Ft. Collins CO, Cheyenne, Torrington, Wheatland or other by calling (307) 287-1102. Verifier: the animal_source verbatim is a phrase from a longer sentence the fetch tool would not quote in full; confirm the exact wording and whether any calves are born on the ranch (no cow herd or calving mentioned). Nutrition, Testimonials and Order pages not read; 2026 deliveries are past, so check for a 2027 season."
+}

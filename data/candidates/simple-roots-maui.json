@@ -1,0 +1,35 @@
+{
+  "id": "simple-roots-maui",
+  "slug": "simple-roots-maui",
+  "farm_name": "Simple Roots Maui",
+  "city": "Kula",
+  "state": "HI",
+  "zip": "96790",
+  "address_public": false,
+  "website": "https://www.simplerootsmaui.com/",
+  "phone": "808-868-9434",
+  "social_urls": ["https://www.facebook.com/simplerootsmaui/", "https://www.youtube.com/@simplerootsmaui"],
+  "species": ["poultry"],
+  "products": ["whole pasture-raised chickens"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our chickens are solely fed a diet of grass, bugs and organic feed.",
+    "source_url": "https://www.simplerootsmaui.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.simplerootsmaui.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://simple-roots-maui.website.localline.ca/order",
+  "data_source": "web-search",
+  "source_url": "https://sourced.farm/farms/hawaii/poultry",
+  "notes": "Scout helper 2026-12-30: lead from ops/leads.md (Simple Roots Maui, Kula); surfaced again with sourced.farm/farms/hawaii/poultry in an extended search. Read simplerootsmaui.com homepage and the Local Line site pages /contact, /about-us and /faqs; /order returned a client error. Homepage: pasture-raised chicken farm in upcountry Maui, whole chickens hatched, raised and butchered locally, ordered through an online store with pickup at the buyer's closest site on a set date (sites not named), email list announces when orders open; chickens moved to fresh pasture daily. About: mobile shelters moved daily, organic non-GMO feed. FAQ: Cornish Cross chicks ordered from a local hatchery on Oahu (hatchery chicks keep it in the main list), organic grower feed from Modesto Milling. Contact: 1990 Omaopio Rd, Kula HI 96790 (not made public here), 808-868-9434, farm hours Mon, Wed, Fri, Sat 9 to 12. Verifier checks: Local Line meta description also says eggs and milk, but no page describes them, so they are left out (raw milk sales are not legal in HI; check whether milk is a herd share); pickup site names unknown because /order failed; farm also runs farm tours."
+}

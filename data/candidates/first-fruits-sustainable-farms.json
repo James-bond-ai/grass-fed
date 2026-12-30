@@ -1,0 +1,35 @@
+{
+  "id": "first-fruits-sustainable-farms",
+  "slug": "first-fruits-sustainable-farms",
+  "farm_name": "First Fruits Sustainable Farms",
+  "city": "Fallon",
+  "state": "NV",
+  "zip": "89406",
+  "address_public": false,
+  "website": "https://firstfruitssustainablefarms.com/",
+  "phone": "775-427-9401",
+  "social_urls": ["https://www.facebook.com/firstfruitssustainablefarms/"],
+  "species": ["beef", "pork", "poultry", "eggs"],
+  "products": ["beef cuts", "beef organs and bones", "pork cuts", "bacon", "sausage", "whole chickens", "chicken parts", "ground turkey", "holiday turkeys", "eggs", "honey"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% grass-fed. No hormones, no antibiotics.",
+    "source_url": "https://firstfruitssustainablefarms.com/store/grass-fed-beef"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery", "farmers-market"],
+  "farmers_markets": ["Riverside Farmers Market, Reno", "Carson City Farmers Market"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Riverside Farmers Market, 2055 Idlewild Dr, Reno (Sundays 9am to 1pm)", "Carson City Farmers Market"],
+    "source_url": "https://firstfruitssustainablefarms.com/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://firstfruitssustainablefarms.com/store",
+  "data_source": "web-search",
+  "source_url": "https://firstfruitssustainablefarms.com/",
+  "notes": "Scout helper 2026-12-30: leads.md lead (own domain previously refused); extended search on the domain surfaced its pages, which then fetched. Read homepage, /our-story, /our-mission, /store, /store/grass-fed-beef, /home-delivery, /locations/riverside-farmers-market and /locations/carson-city-farmers-market-2. Fallon NV 89406, 775-427-9401; run by the Coverston family since 2016, who say they raise beef, pork, turkey and chickens for meat and eggs on their own pastures (no sourcing wording). Store categories: Grass-Fed and Finished Beef, Heritage Pork, Pastured Poultry, Pastured Eggs, Honey; protocol tags include Grass Fed and Finished, Pasture Raised, Corn and Soy Free. Most beef cuts sold out at check (availability not set, organs still in stock). Home delivery by zip code check, $99 minimum, flat $27.99, packed with coolant; delivery towns and shipping states not stated, so left empty and no ships channel. Riverside pickup page lists Sunday dates Jan 3 to Mar 21. Verifier should read the grazecart /locations page for the full pickup list, confirm delivery area wording, and consider whether beef stock warrants availability."
+}

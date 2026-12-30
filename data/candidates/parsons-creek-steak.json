@@ -1,0 +1,35 @@
+{
+  "id": "parsons-creek-steak",
+  "slug": "parsons-creek-steak",
+  "farm_name": "Parsons Creek Steak",
+  "city": "Meadville",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://parsonscreeksteak.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/parsonscreeksteak"],
+  "species": ["beef", "poultry"],
+  "products": ["steaks", "roasts", "ground beef", "brisket and ribs", "bones and organs", "whole, half and quarter beef", "whole chickens", "chicken cuts", "bundles"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Premium Angus beef and pasture-raised chicken: born, raised, and finished on our family pastures.",
+    "source_url": "https://parsonscreeksteak.com/pages/how-it-works"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-nationwide", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://parsonscreeksteak.com/pages/how-it-works"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://parsonscreeksteak.com/collections/all",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-30: found in the MO Farm Bureau Missouri Meat Producer Directory, which describes it as corn finished. Read /about, /pages/our-farm, /pages/how-it-works (fetch tool served a stored copy from 2026-10-20), /policies/shipping-policy, /products/ribeye, /collections/whole-half-quarter-beef and /collections/chicken. Site says Angus cattle raised on regenerative pasture in northern Missouri, five generations, no antibiotics or hormones; it never mentions grain, corn or grass-fed, so category is pastured as the cautious choice. The verbatim sentence is the how-it-works page meta description. Ships to the continental US excluding Alaska and Hawaii (Mondays, dry ice, free over $159); farm pickup in Meadville at checkout; whole ($5,400), half and quarter beef; Subscribe and Save. Shop also has pork and lamb collections with no word on who raises them, so they are left out. Verifier should check for grain or corn finishing (MOFB says corn finished; if confirmed, change to grain-finished), confirm the verbatim sentence on the live page, and check who raises the pork and lamb (possible resold_note or animal_source). No phone or zip on pages read; check /pages/contact."
+}

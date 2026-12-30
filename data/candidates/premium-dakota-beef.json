@@ -1,0 +1,36 @@
+{
+  "id": "premium-dakota-beef",
+  "slug": "premium-dakota-beef",
+  "farm_name": "Premium Dakota Beef",
+  "city": "Goodwin",
+  "state": "SD",
+  "zip": "57238",
+  "address": "16961 465th Ave, Goodwin, SD 57238",
+  "address_public": true,
+  "website": "https://www.premiumdakotabeef.com/",
+  "phone": "605-881-1961",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["Wagyu cross steaks", "ground Wagyu beef", "smoked beef strips", "ring bologna", "beef packages"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Once our Wagyu cross breeds are ready for finishing, they get fed a combination of:",
+    "source_url": "https://www.premiumdakotabeef.com/pages/management-practices"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-nationwide"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": [],
+    "source_url": "https://www.premiumdakotabeef.com/pages/our-policies"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.premiumdakotabeef.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://www.premiumdakotabeef.com/",
+  "notes": "Scout helper 2026-12-30: the old grazecart store is replaced by a Shopify site at premiumdakotabeef.com. Read homepage, About Our Farm, Management Practices, Our Policies, the collections index and page 1 of All products. About: family land just north of Goodwin, first a dairy; Akaushi bulls crossed on Angus cows; switched to non-GMO corn. Management Practices: calves are born on pasture in May and July and stay with their mothers on pasture until about 500 to 600 lbs, then are weaned into a finishing program on a mixed ration of non-GMO corn, alfalfa and corn silage grown on the farm, plus minerals and probiotics. Policies: ships by UPS within the United States except Hawaii, Alaska and territories, street addresses only. Shop: 19 products, mostly individual cuts, several sold out. Verifier: category is grain-finished (corn ration), pasture only for cow-calf phase, so confirm it fits the directory; homepage beef calculator mentions a share size but no quarter or half product was seen, so bulk_shares left false (Beef Packages collection and page 2 of products unread); no pickup or local delivery wording found."
+}

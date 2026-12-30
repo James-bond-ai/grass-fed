@@ -1,0 +1,35 @@
+{
+  "id": "diamond-i-cattle-company",
+  "slug": "diamond-i-cattle-company",
+  "farm_name": "Diamond I Cattle Company",
+  "city": "Crane",
+  "state": "MO",
+  "zip": "65633",
+  "address_public": false,
+  "website": "https://diamondicattleco.com/",
+  "phone": "417-846-3898",
+  "social_urls": ["https://www.facebook.com/IsraelFarmsDiamondICattleCo/", "https://www.instagram.com/diamondicattleco/"],
+  "species": ["beef"],
+  "products": ["steaks", "roasts", "ground beef", "beef bundles", "beef tallow", "quarter, half and whole beef shares"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our beef is humanely raised and 100% grass-fed, finished on a diverse forage diet",
+    "source_url": "https://diamondicattleco.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://diamondicattleco.com/locations"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://diamondicattleco.com/store",
+  "data_source": "web-search",
+  "source_url": "https://diamondicattleco.com/",
+  "notes": "Scout helper 2026-12-30: found by web search (Crane MO grass-fed beef); own domain surfaced in results and fetched. Read homepage, /our-story, /locations, /bulk-beef-shares and /store; /faq not seen in navigation. Verbatim is the opening of the homepage sentence, which continues after a dash with 'never any grain. Ever.' (cut there to avoid the dash). Homepage invites buyers to stop by the farm to pick up orders; /locations lists no pickup sites and says home delivery by zip code is coming (email sign-up only), so no delivery areas recorded; no shipping seen. Bulk quarter, half and whole beef sold by phone, processed at an unnamed USDA-inspected processor. Address on site is PO Box 443, Crane MO 65633, so zip only. Our-story says the head of operation grew up on the land and runs rotational grazing; site does not say whether calves are born on the farm. Store also lists whole chicken and a pre-order Thanksgiving turkey under Poultry with no feeding or origin wording: Verifier should check whether these are raised on the farm (add poultry and pastured wording) or resold (resold_note). On 2026-12-30 most store cuts were marked sold out; only ground beef, marrow bones, sirloin steak, cube steak and tallow were available, so consider availability."
+}

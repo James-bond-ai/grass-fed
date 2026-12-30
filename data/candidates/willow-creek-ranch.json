@@ -1,0 +1,35 @@
+{
+  "id": "willow-creek-ranch",
+  "slug": "willow-creek-ranch",
+  "farm_name": "Willow Creek Ranch",
+  "city": "Baton Rouge",
+  "state": "LA",
+  "zip": "",
+  "address_public": false,
+  "website": "https://willowcreekranchbr.com/",
+  "phone": "225-267-8711",
+  "social_urls": [],
+  "species": ["beef", "pork", "eggs"],
+  "products": ["whole, half and quarter beef shares", "pastured pork", "eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "You hav now reserved premium quality grass-fed and grass-finished beef.",
+    "source_url": "https://willowcreekranchbr.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["South Baton Rouge (egg orders)"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://willowcreekranchbr.com/contact-us/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://willowcreekranchbr.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://willowcreekranchbr.com/",
+  "notes": "Scout helper 2026-12-30: found by web search for Louisiana pastured farms. Read homepage, /shop/, /about-our-farm/ and /contact-us/. Run by Amie and Jeremy Burnham on River Road, Baton Rouge (no street number or zip on site), 225-267-8711. Homepage: beef reserved by deposit, cuts chosen with the farm, complimentary delivery of processed beef when ready (area not stated); tagline pasture-raised beef and pork; 'We raise livestock and poultry on pasture'. Shop: whole ($2,000), half ($1,000) and quarter ($500) beef deposits for Spring-Summer 2027, dozen eggs $13 (out of stock), Pastured Pork menu category with no products listed. About: rotational grazing on perennial pastures and woods, hens also get non-GMO feed; does not say whether cattle are born on the farm. Contact: egg delivery in South Baton Rouge; for pork and beef shares, contact for delivery options. The verbatim keeps the site's typo 'hav'. Verifier should confirm the typo, check whether pork is currently sold and whether calves are born on the farm."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mothershead-ranch",
+  "slug": "mothershead-ranch",
+  "farm_name": "Mothershead Ranch",
+  "city": "Rolette",
+  "state": "ND",
+  "zip": "58366",
+  "address_public": true,
+  "address": "3743 94th Street, Rolette, ND 58366",
+  "website": "https://www.mothersheadranch.com/",
+  "phone": "406-939-0308",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef", "eighth beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "All animals on our ranch are grass-fed, while we finish those to butcher with small amounts of corn and barley grown by us",
+    "source_url": "https://www.mothersheadranch.com/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.mothersheadranch.com/beef/half-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.mothersheadranch.com/beef.html",
+  "data_source": "web-search",
+  "source_url": "https://www.mothersheadranch.com/beef/half-beef/",
+  "notes": "Scout helper 2026-12-30: found by web search for ND grass-finished beef shares. Read homepage-linked pages /about-us/, /beef.html, /beef/half-beef/, /beef/quarter-beef/ and /contact-us/. Contact page gives the Rolette address, phone 406-939-0308 (a Montana area code; the call link points to 406-939-5861) and info@mothersheadranch.com. About page: Angus/Simmental herd on the prairie south of the Turtle Mountains, closed herd apart from purchased breeding bulls, finished on a small amount of home-grown corn and barley, so category grain-finished. Shares priced at $8.00/lb hanging weight plus processing and shipping, 50% deposit, Add to Cart and Call to Order on product pages; delivery takes 3 to 4 months; no pickup, delivery area or shipping states stated, so delivery left empty. Verifier should check the exact verbatim (fetch tool returned it in two parts), whether shipping or farm pickup is offered (product pages mention shipping cost only), and which phone is current. /quarter-beef/ (without /beef/) was refused (PROVENANCE_REQUIRED)."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "j-h-cattle-co-meat-store",
+  "slug": "j-h-cattle-co-meat-store",
+  "farm_name": "J-H Cattle Co. Meat Store",
+  "city": "Joplin",
+  "state": "MO",
+  "zip": "64801",
+  "address_public": false,
+  "website": "https://jhcattlemeatstore.com/",
+  "phone": "417-309-6328",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["American Wagyu Akaushi beef cuts", "ground beef", "steaks", "short ribs", "stew meat", "beef tallow", "summer sausage", "bratwurst and sausages", "smoked meats", "meat bundles", "boxed beef (primals and grind)"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "They are grass fed and grain finished with no animal by-products from mammalian and avian sources.",
+    "source_url": "https://jhcattlemeatstore.com/pages/what-we-do"
+  },
+  "certifications": [],
+  "sales_channels": ["retail", "online-order", "ships-nationwide"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": "nationwide",
+    "pickup_locations": ["J-H Cattle Co. Meat Store, 1316 Broadway St., Joplin"],
+    "source_url": "https://jhcattlemeatstore.com/policies/shipping-policy"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://jhcattlemeatstore.com/shop/",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-30: found in the MO Farm Bureau Missouri Meat Producer Directory (listed there as jhakaushibeef.com; the live store site is jhcattlemeatstore.com, found by web search; jhakaushibeef.com itself was refused by the fetch tool). Read /shop/, /pages/about-us, /pages/what-we-do, /pages/our-fat-cattle, /pages/premium-boxed-beef, /pages/contact and /policies/shipping-policy; about-us and our-fat-cattle gave only meta text. What-we-do says the Akaushi and Angus cattle are raised at the family farm a few miles outside Joplin; contact page says the farm is just outside Asbury, MO, about 15 minutes from the Joplin store (store hours Mon to Fri 9 to 6, Sat 9 to 5, accepts SNAP/EBT). Shipping policy: ships to all physical addresses in the continental United States. No quarter, half or whole shares seen; the boxed beef page offers fat cattle and boxed primals to larger buyers and also lists feedlot states (MN, SD, CO, NE, KS, MO, IA, TX), which may mean some cattle are finished or sourced via feedlots. Verifier should check: whether any cattle are bought in or feedlot finished (apply the sourcing and feedlot hold rules), whether the pork in the bacon, brats and sausages is raised by the farm (if not, add a resold_note; pork left out of species for now), whether the Joplin store counts as retail or on-farm-store, and whether in-store pickup of online orders is offered (pickup_locations currently lists the store as a place to buy)."
+}

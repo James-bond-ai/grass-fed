@@ -1,0 +1,48 @@
+{
+  "id": "cads-farm",
+  "slug": "cads-farm",
+  "farm_name": "Cad's Farm",
+  "city": "Powell",
+  "state": "WY",
+  "zip": "82435",
+  "address_public": false,
+  "website": "https://www.cadsfarm.com/",
+  "phone": "307-271-2886",
+  "social_urls": ["https://www.facebook.com/61550326071412/"],
+  "species": ["beef"],
+  "products": ["quarter, half and whole beef", "20 lb beef bundle", "40 lb beef bundle"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Cad’s Farm sells grass-fed and finished beef with no added hormones or antibiotics.",
+    "source_url": "https://www.cadsfarm.com/blank-1"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "farm-pickup", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Wyoming Bighorn Basin", "Red Lodge, MT"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.cadsfarm.com/product-page/50lb-bundle"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.cadsfarm.com/shop",
+  "availability": {
+    "status": "sold-out",
+    "note": "Whole, half and bundle listings were out of stock, with pre-orders taken for the next batch.",
+    "checked_on": "2026-12-30"
+  },
+  "animal_source": {
+    "type": "bought-in",
+    "species": ["beef"],
+    "summary": "Cad's Farm says its cattle came from local South Fork ranches and are finished on irrigated grass pasture at its family farm in Willwood, near Powell.",
+    "verbatim": "This year, 2023, all cows came to our Willwood family farm from local South Fork ranches.",
+    "source_url": "https://www.cadsfarm.com/blank-1",
+    "checked_on": "2026-12-30"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.cadsfarm.com/",
+  "notes": "Scout helper 2026-12-30: read homepage, About Us (/blank-1), and the Half Beef, Whole Beef and 40 lb bundle product pages. Homepage: Powell, WY, phones 307.271.2886 and 307.316.3350, grass-fed for life, says the cattle have never had grain, sells direct to consumers. About: animals finished on irrigated multi-species grass pasture at the Willwood farm; order a quarter, half or whole for local delivery July through December; $100 deposit; quarter $4.15 and half or whole $3.95 per lb hanging weight plus processing. Product pages: half $2,800 and whole $5,400 with deposits, 40 lb bundle $640, all marked out of stock with a pre-order note for stock coming July 2026; bundles only for local delivery or pickup within the Wyoming Bighorn Basin and Red Lodge, MT; prices are for delivery or pickup range from Powell (zip 82435); shipping only by arrangement, so no ships_to. Verifier: the sourcing sentence is dated 2023, so confirm whether cattle are still bought in from South Fork ranches; read /shop to confirm sold-out status and whether the 20 lb bundle is listed; pickup place not named."
+}

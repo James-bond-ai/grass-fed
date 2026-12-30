@@ -1,0 +1,35 @@
+{
+  "id": "mill-creek-ranch",
+  "slug": "mill-creek-ranch",
+  "farm_name": "Mill Creek Ranch",
+  "city": "Noel",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.millcreekranch.org/",
+  "phone": "479-224-1566",
+  "social_urls": ["https://www.facebook.com/Millcreekranch3"],
+  "species": ["beef"],
+  "products": ["quarter, half and whole beef", "steaks", "ground beef", "brisket", "ground beef boxes"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Pasture-raised, grain-finished Braford/Angus & Charbray Beef serving Northwest Arkansas and SW Missouri families.",
+    "source_url": "https://www.millcreekranch.org/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["J & K Meats, Stella, MO (processor pickup for quarter, half and whole beef)"],
+    "source_url": "https://www.millcreekranch.org/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-30: found in the MO Farm Bureau Missouri Meat Producer Directory. Read the homepage (/ and /home), the blog post /post/pasture-to-plate-beef-sales-order-from-mill-creek-ranch and the price list PDF (dated 5-04-26, per-pound cut prices and 25 and 50 lb ground beef boxes). Site says pasture-raised, grain-finished beef on 400 acres near Noel, offered as 1/4, 1/2 and whole beef; buyers join a waiting list (spring beef list) by email, and pick up from the processor, J & K Meats in Stella, MO, where the ranch meets them for payment. The farm-pickup channel is the closest fit for processor pickup. No shipping, delivery or markets mentioned. The site's meta description also says grass-fed, grain-finished. Verifier should check how individual cuts and ground beef boxes from the price list are picked up, and whether calves are born on the ranch (site also sells bred heifers). The site links to an affiliate farm, Farmer Varner (pork, turkey, eggs); not counted as a Mill Creek product."
+}
