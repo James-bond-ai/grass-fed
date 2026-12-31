@@ -1,0 +1,48 @@
+{
+  "id": "a-and-a-acres",
+  "slug": "a-and-a-acres",
+  "farm_name": "A&A Acres",
+  "city": "Loranger",
+  "state": "LA",
+  "zip": "",
+  "address_public": false,
+  "social_urls": [],
+  "certifications": [],
+  "farmers_markets": [],
+  "dairy_products": [],
+  "data_source": "web-search",
+  "website": "https://www.louisianaeggs.com/",
+  "phone": "",
+  "species": [
+    "poultry",
+    "eggs"
+  ],
+  "products": [
+    "whole chickens",
+    "chicken parts (thighs, wings, leg quarters, hearts, skin)",
+    "ground chicken",
+    "Cornish hens",
+    "pasture-raised turkey",
+    "chicken eggs",
+    "goose eggs"
+  ],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our Pasture Raised Chickens move daily to fresh grass and legumes, making them the most humanely raised and flavorful chicken on the market.",
+    "source_url": "https://www.louisianaeggs.com/product/whole-chicken/70"
+  },
+  "sales_channels": [
+    "online-order"
+  ],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.louisianaeggs.com/product/whole-chicken/70"
+  },
+  "ordering_url": "https://www.louisianaeggs.com/",
+  "source_url": "https://www.louisianaeggs.com/product/whole-chicken/70",
+  "notes": "Scout helper 2026-12-31: read only product pages /product/pasture-raised-chicken-eggs/122, /product/whole-chicken/70 and /product/goose-egg/114 via WebFetch; homepage refused (PROVENANCE_REQUIRED). Pages say chickens are raised on the farm in Loranger and butchered in an on-farm state-inspected facility; diet 'supplemented from a local mill', so pastured. Hens forage a quarter acre daily. Product list (turkey, goose eggs, chicken cuts) from search result titles. Pickup, delivery, shipping, markets and phone not found; Verifier should read the homepage. FourBar Ranch, Loranger, names A&A Acres as its chicken partner."
+}

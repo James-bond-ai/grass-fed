@@ -1,0 +1,36 @@
+{
+  "id": "kranjec-valley-angus-farm",
+  "slug": "kranjec-valley-angus-farm",
+  "farm_name": "Kranjec Valley Angus Farm",
+  "city": "Marquand",
+  "state": "MO",
+  "zip": "63655",
+  "address": "1699 Madison County Rd. 318, Marquand, MO 63655",
+  "address_public": true,
+  "website": "https://kranjecvalleyangusfarm.com/",
+  "phone": "573-783-6950",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "beef bundle", "steak bundle", "90/10 ground beef", "steaks", "roasts", "organ meat"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Grass Fed and supplemented with grain",
+    "source_url": "https://kranjecvalleyangusfarm.com/about-our-beef-1"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://kranjecvalleyangusfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://kranjecvalleyangusfarm.com/beef-cuts",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2026-12-31: read homepage, /about-our-beef-1 and /beef-cuts via WebFetch (stored copies dated 2026-12-30; Verifier should recheck exact wording). About page: forages grown on the farm, supplemented with custom grain blends the family makes at its farm store (Madison County Farm Supply); 'Pasture Raised and Humanely Treated'. No finishing statement, so category percentage (mixed diet) rather than grain-finished. Homepage: 'Whole or half beef can be purchased from our farm'; cuts page lists whole, half, 87 lb beef bundle, 20 lb steak bundle and ground beef, 'CONTACT US for pricing and availability'. No pickup, delivery, shipping or processor details; farm-pickup chosen from 'purchased from our farm'. Registered Angus seedstock herd since 1996, which suggests calves are born on the farm, but the site does not say so directly. Also sells registered bulls and females. Found in MO Farm Bureau Missouri Meat Producer Directory (per ops/leads.md)."
+}

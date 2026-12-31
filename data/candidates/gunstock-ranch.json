@@ -1,0 +1,36 @@
+{
+  "id": "gunstock-ranch",
+  "slug": "gunstock-ranch",
+  "farm_name": "Gunstock Ranch",
+  "city": "Kahuku",
+  "state": "HI",
+  "zip": "96731",
+  "address": "56-250 Kamehameha Hwy, Kahuku, HI 96731",
+  "address_public": true,
+  "website": "https://gunstockranch.com/",
+  "phone": "808-341-3995",
+  "social_urls": ["https://www.facebook.com/GunstockRanch/", "https://www.instagram.com/gunstockranch/"],
+  "species": ["beef"],
+  "products": ["ground beef"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They are not given hormones, antibiotics or any grain products.",
+    "source_url": "https://gunstockranch.com/grass-fed-beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://gunstockranch.com/grass-fed-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://gunstockranch.com/contact/",
+  "data_source": "web-search",
+  "source_url": "https://gunstockranch.com/grass-fed-beef/",
+  "notes": "Scout helper 2026-12-31: read /grass-fed-beef/, /about/ and /contact/ directly with WebFetch (homepage and shop.gunstockranch.com not read). Beef page: cows 'spend their life in open meadows' and get no grain products, so grass-finished; only hamburger at $8.00/lb in vacuum-sealed packages is listed; orders picked up at the ranch with a 20% deposit; beef sales by phone or beef@gunstockranch.com. About page calls it '100% natural, hormone-free, grass-fed beef' and says cows 'spend their life in open pasture'; it also says the ranch has cattle that can be sold, but does not say whether calves are born on the ranch or bought in (no sourcing wording, so no animal_source). Mainly a horseback and tour ranch on a 900-acre North Shore property; map link shows Laie (mailing PO Box in Laie). Previously written 2026-12-29 and returned to leads."
+}

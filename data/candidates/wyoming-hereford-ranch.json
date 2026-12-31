@@ -1,0 +1,36 @@
+{
+  "id": "wyoming-hereford-ranch",
+  "slug": "wyoming-hereford-ranch",
+  "farm_name": "Wyoming Hereford Ranch",
+  "city": "Cheyenne",
+  "state": "WY",
+  "zip": "82007",
+  "address": "1114 Hereford Ranch Rd, Cheyenne, WY 82007",
+  "address_public": true,
+  "website": "https://wyomingherefordranch.com/",
+  "phone": "307-634-1905",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["whole Hereford beef", "half Hereford beef", "steaks", "roasts", "stew meat", "ground beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "grazed on mixed prairie Wyoming grasses for most of their lives and then grain finished for 160-180 days.",
+    "source_url": "https://wyomingherefordranch.com/buy-beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://wyomingherefordranch.com/buy-beef/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://wyomingherefordranch.com/buy-beef/",
+  "data_source": "web-search",
+  "source_url": "https://wyomingherefordranch.com/buy-beef/",
+  "notes": "Scout helper 2026-12-31: read homepage and /buy-beef/ (buy-beef from a stored copy dated 2026-12-30). Buy-beef page says pasture raised, grain finished Hereford beef, grazed on prairie grasses then grain finished 160 to 180 days, so category is grain-finished. Sells whole (about 380 to 420 lb, $10.50/lb) and half (about 190 to 210 lb, $11.14/lb) carcasses only, no quarters; order by Request to Purchase form or contact page with a $200 deposit; picked up at the ranch in 40 lb boxes; processed at an unnamed USDA inspected plant. No delivery or shipping wording. Homepage says a registered Hereford herd grazes the ranch pastures and the buy-beef page says cattle are calved and grazed there, so no animal_source. Owners Sloan and Anna Marie Hales since 1978. Ranch also hosts weddings and bird watching. Contact, history and cattle-history pages not read. From WY lead in ops/leads.md (2026-12-30)."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "bluestem-ranch",
+  "slug": "bluestem-ranch",
+  "farm_name": "Bluestem Ranch",
+  "city": "Finley",
+  "state": "ND",
+  "zip": "58230",
+  "address": "119 121st Avenue Southeast, Finley, ND 58230",
+  "address_public": true,
+  "website": "https://bluestemranch.us/",
+  "phone": "701-595-3736",
+  "social_urls": [],
+  "species": ["beef", "lamb", "pork", "poultry", "eggs"],
+  "products": ["grass-finished beef cuts", "ground beef", "whole, 1/2, 1/4 and 1/8 beef bundles", "beef organs, suet and bones", "grass-finished lamb", "pasture-raised pork", "pasture-raised chicken", "pasture-raised eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "100% Grass Fed & Finished, Dry Aged Beef",
+    "source_url": "https://bluestemranch.us/store/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bluestemranch.us/home-delivery"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bluestemranch.us/store",
+  "animal_source": {
+    "type": "bought-in",
+    "species": ["pork"],
+    "summary": "Bluestem Ranch says its cattle and sheep are born and raised on the ranch, while its pigs (and hatchery chicks) are sourced from local farmers and hatcheries and raised on pasture there.",
+    "verbatim": "Our pigs and chickens are sourced from local farmers and hatcheries.",
+    "source_url": "https://bluestemranch.us/",
+    "checked_on": "2026-12-31"
+  },
+  "data_source": "web-search",
+  "source_url": "https://sourced.farm/farms/north-dakota",
+  "notes": "Scout helper 2026-12-31: read homepage, /our-standards, /store/beef, /locations, /home-delivery and /farmer-s-markets with WebFetch (answers summarised by the fetch model; Verifier should recheck exact wording of both verbatim quotes, the beef one is the /store/beef page heading). Standards page: beef and lamb born and raised on the ranch, 100% grass-fed and grass-finished, no grain; pigs raised outdoors on pasture with non-GMO barley, peas and oats; chickens on pasture with non-GMO grain mix. Eggs sold as Hatch & Harvest Egg Co., run by the owners' children on the ranch. Pig origin: homepage says pigs and chickens are sourced from local farmers and hatcheries; unclear whether that means feeder pigs raised on the ranch (bought-in, as written) or finished pork from partners; Verifier please confirm type. Home delivery zone checked by zip at signup (no towns named), $75 minimum, free over $150 in 1-2 day ground, uses UPS insulated boxes; heading says 'Shipping Options Coming Soon!' so no shipping channel set. Pickup locations and farmers markets pages list none yet ('More Details Coming Soon'). Also offers ranch tours and consulting. Different farm from Bluestem Beef, Spiritwood."
+}

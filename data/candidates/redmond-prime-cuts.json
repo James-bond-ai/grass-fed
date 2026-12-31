@@ -1,0 +1,36 @@
+{
+  "id": "redmond-prime-cuts",
+  "slug": "redmond-prime-cuts",
+  "farm_name": "Redmond Prime Cuts",
+  "city": "Baltic",
+  "state": "SD",
+  "zip": "57003",
+  "address": "25271 475th Ave, Baltic, SD 57003",
+  "address_public": true,
+  "website": "https://redmondprimecuts.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["steaks", "roasts", "ground beef", "1/8, 1/4 and 1/2 beef shares", "monthly beef share subscription"],
+  "feeding_claim": {
+    "category": "unknown",
+    "verbatim": "Our cattle have ample space to graze and move around, allowing them to express their natural behaviors.",
+    "source_url": "https://www.redmondprimecuts.com/practices"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Sioux Falls and nearby communities"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://redmondprimecuts.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/redmondprimecuts/all",
+  "data_source": "web-search",
+  "source_url": "https://www.sfsimplified.com/how-subscriptions-make-locally-raised-beef-more-accessible/",
+  "notes": "Scout helper 2026-12-31: read homepage, /products/, /practices, /about and /contact via WebFetch; Barn2Door store not fetched. Own site mentions grazing and rotational grazing to preserve pasture health but never says grass-fed, grain or how cattle are finished, so category is unknown. The SF Simplified article (third party) describes the beef as 'grass-fed, grain-finished, hormone-free'; if the Verifier finds that wording on the store, category should be grain-finished. Home page: delivers to customers in Sioux Falls, SD and nearby communities; products page: 1/8, 1/4 or 1/2 beef delivered all at once or in monthly installments, delivered to your doorstep. No pickup or shipping wording. Contact page gives the Baltic address and visits by appointment only; no phone. About page says three generations of the family raise the cattle; the article says the founder raises cattle on his acreage north of Sioux Falls and his family farms near Henry, SD. Where calves come from is not stated. Formerly listed as unchecked from beefnear.me in ops/leads.md."
+}

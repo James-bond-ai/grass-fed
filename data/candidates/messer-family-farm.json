@@ -1,0 +1,36 @@
+{
+  "id": "messer-family-farm",
+  "slug": "messer-family-farm",
+  "farm_name": "Messer Family Farm",
+  "city": "Richardton",
+  "state": "ND",
+  "zip": "58652",
+  "address": "4930 81st Avenue Southwest, Richardton, ND 58652",
+  "address_public": true,
+  "website": "https://www.messerfamilyfarm.com/",
+  "phone": "701-974-3942",
+  "social_urls": [],
+  "species": ["beef", "lamb", "poultry", "eggs"],
+  "products": ["whole, half and quarter beef", "whole and half lamb", "whole pastured chickens", "stewing hens", "turkeys", "eggs"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Our cattle are grass fed for life.",
+    "source_url": "https://www.messerfamilyfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Dickinson", "Richardton"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.messerfamilyfarm.com/eggs"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://sourced.farm/farms/north-dakota",
+  "notes": "Scout helper 2026-12-31: read homepage (live), /beef, /sheep, /chickens and /eggs (stored copies of unknown date); /orders returned a server error, so ordering steps and meat pickup/delivery are unread. Beef page: 'We do not feed grain since the rumen of a cow is specially designed to digest forage', calve in May and June and keep calves on the farm until processing, beef by whole, half or quarter at $8/lb, USDA inspected processing. Sheep page: hair sheep 'grass fed for life', lamb by half or whole at $11/lb. Chickens moved daily on pasture in bottomless portable pens, fed non-GMO grain, fish meal and kelp, $3.65/lb, picked up after processing in July and August. Laying hens free ranging with portable coop and free-choice non-GMO grain; eggs $4/dozen on a regular delivery schedule to Dickinson and Richardton or farm pickup. Delivery areas are from the eggs page; meat delivery not confirmed. Turkeys page not read."
+}

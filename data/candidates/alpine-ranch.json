@@ -1,0 +1,43 @@
+{
+  "id": "alpine-ranch",
+  "slug": "alpine-ranch",
+  "farm_name": "Alpine Ranch",
+  "city": "Washoe Valley",
+  "state": "NV",
+  "zip": "",
+  "address_public": false,
+  "website": "https://alpine-ranch.com/",
+  "phone": "775-240-7273",
+  "social_urls": [],
+  "species": ["beef", "pork"],
+  "products": ["grass-finished beef cuts", "beef shares", "Berkshire pork", "raw pet loaf"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Cattle in our co-op program are grass raised and finished.",
+    "source_url": "https://alpine-ranch.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Reno", "Carson City", "Las Vegas", "North Las Vegas", "Auburn, CA", "Roseville, CA"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Bassett Furniture, Reno", "Starbucks on Topsy Lane, Carson City", "Canyon Ridge Church, 6200 W Lone Mountain Rd, Las Vegas", "Starbucks, 392 Elm Avenue, Auburn, CA", "Starbucks, 998 Sunrise Avenue, Roseville, CA"],
+    "source_url": "https://alpine-ranch.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://alpine-ranch.com/shop/",
+  "animal_source": {
+    "type": "partner-raised",
+    "species": ["beef"],
+    "summary": "Alpine Ranch raises its own Berkshire pigs at Land of Hopes Farm in Washoe Valley; its grass-finished beef comes from other ranches and farms, which the site does not name.",
+    "verbatim": "we are working with other ranches and farms who raise grass fed/grass finished cattle",
+    "source_url": "https://alpine-ranch.com/about-us/",
+    "checked_on": "2026-12-31"
+  },
+  "data_source": "web-search",
+  "source_url": "https://alpine-ranch.com/",
+  "notes": "Scout helper 2026-12-31: read homepage, /about-us/, /berkshire-pork/, /grass-fed-beef/ and /shop/ (shop from a stored copy dated 2026-12-28). Earlier lead (2026-12-03) held this back as mainly a reseller; under the 2026-12-28 sourced-farms rule it fits as partner-raised beef with its own pigs. About: 'Our pigs are raised on our Farm in Washoe Valley: Land of Hopes Farm', processed at Wolf Pack Meats; pigs raised outdoors 'with plenty of room to roam, root' and fed 'an all natural vegetarian diet', labelled Pastured Berkshire Pork, so the grass-finished category applies to the beef only. Lamb: 'Our lamb is raised in Smith Valley', grass-fed and grass-finished, owner not stated; shop showed no lamb products (categories Beef 8, Pork 5, Honey 1, For Your Dog 1), so lamb left out of species; if lamb returns it should be added to animal_source as partner-raised unless the site says it is their own. Nav lists a Dairy category but the shop had no dairy items, so none recorded. Beef page: 'When you purchase a beef share from us, you own your cow!' so bulk_shares true, but no quarter/half/whole sizes or prices shown. Homepage: customers pre-order and pick up at 5 delivery locations; dates shown (Jan 9, Auburn and Roseville TBA) have no year; also says it delivers to North Las Vegas and Auburn, CA almost every month; no shipping. Phone and email (christie@alpine-ranch.com) from the about page. Made In Nevada tag page places an Alpine Ranch in the Clan Alpine Mountains area, which may be the family's ranch; not confirmed, city set to Washoe Valley from the pig farm. Honey also sold."
+}

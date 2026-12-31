@@ -1,0 +1,43 @@
+{
+  "id": "sk-meats-and-produce",
+  "slug": "sk-meats-and-produce",
+  "farm_name": "SK Meats & Produce",
+  "city": "Winnemucca",
+  "state": "NV",
+  "zip": "89445",
+  "address_public": false,
+  "website": "https://skmeats.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "poultry"],
+  "products": ["beef cuts", "custom-cut beef", "pastured chicken"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "continual access to fresh pasture and their natural diet of grass, seeds, and insects",
+    "source_url": "https://www.skmeats.com/products"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.skmeats.com/products"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/skmeats/all",
+  "animal_source": {
+    "type": "mixed",
+    "species": ["beef"],
+    "summary": "SK Meats runs a cow/calf ranch near Winnemucca, but says its beef is raised and finished by ranchers in Northern Nevada and does not say whether its own calves are among them.",
+    "verbatim": "All of our beef is raised, finished, and packaged by ranchers and businesses in Northern Nevada.",
+    "source_url": "https://www.skmeats.com/products",
+    "checked_on": "2026-12-31"
+  },
+  "data_source": "state-program",
+  "source_url": "https://www.nevadabeef.org/recipes-cooking/local-beef-directory",
+  "notes": "Scout helper 2026-12-31: read /products, /about and /contact directly with WebFetch (Barn2Door shop not read). Products page: beef raised, finished and packaged by Northern Nevada ranchers and businesses; no feeding wording for beef; chickens raised by the family on its Winnemucca property with continual access to pasture (feeding verbatim is that phrase, so category pastured covers the chicken only); beef delivered 'to your door or a drop location near you', no areas or drop sites named; salad greens delivered biweekly or picked up at a summer farmers market (market not named, so not listed). About page: Lazy SK brand, Steve and Karlene Hall, son Shane and Heather; 'we are a cow/calf ranch, so we didn't have properly finished cattle for butchering' and since 2022 offer 'professionally finished beef raised on local ranches'. Doubt: sourcing reads as partner-raised beef, but the family has its own cow/calf herd and the site does not say whether its calves are used, so type set to mixed; Verifier may prefer to hold under the 'not plain' rule. About page also lists pastured chicken and eggs as future plans while the products page describes chicken as current; eggs left out. Nevada Beef Council directory tags SK as grass fed and grain finished with halves and quarters, but its own site names no feeding for beef and no quarters or halves (only 'order bulk meat once or twice a year' in metadata), so bulk_shares false. Contact page: 5380 Oro Vista Drive, Winnemucca, NV 89445 with a note that the map is not accurate; no phone or email, so address not published here."
+}

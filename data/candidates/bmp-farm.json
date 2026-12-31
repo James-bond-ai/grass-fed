@@ -1,0 +1,35 @@
+{
+  "id": "bmp-farm",
+  "slug": "bmp-farm",
+  "farm_name": "BMP Farm",
+  "city": "Rolla",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.bmpfarm.com/",
+  "phone": "573-308-7438",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["Belted Galloway freezer beef by the split-side, half or whole", "individual beef cuts", "registered Belted Galloway breeding stock"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "specializes in 100% grass-fed & finished \"Beltie\" beef",
+    "source_url": "https://www.bmpfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.bmpfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.bmpfarm.com/",
+  "notes": "Scout helper 2026-12-31: found by web search ('100% grass-finished beef farm Missouri'); read only the homepage via WebFetch (no other pages are linked). Site: family farm in south central Missouri (Rolla), Belted Galloway beef 'humanely pasture raised on grass and hay with no growth hormones and fresh well water daily'; 'OUR FREEZER BEEF IS SOLD BY THE SPLIT-SIDE (QUARTER EQUIVALENT), HALF OR WHOLE BEEF', processed to the buyer's specifications at a local USDA-inspected processor; individual cuts available by contacting the farm (text or phone, contact@bmpfarm.com). The site does not say how buyers receive the beef (pickup, delivery or shipping); farm-pickup is the cautious closest channel and should be confirmed. A testimonial names Swiss Meat & Sausage Company as the processor. Registered Belted Galloway breeder, which suggests its own calves, but not stated directly. No street address published."
+}

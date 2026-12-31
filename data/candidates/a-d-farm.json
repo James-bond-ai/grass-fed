@@ -1,0 +1,35 @@
+{
+  "id": "a-d-farm",
+  "slug": "a-d-farm",
+  "farm_name": "A.D. Farm",
+  "city": "Palmer",
+  "state": "AK",
+  "zip": "",
+  "address_public": false,
+  "website": "https://aksadfarm.shop/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/A.D.FarmAlaska"],
+  "species": ["pork", "eggs"],
+  "products": ["heritage pork cuts", "40 lb custom pork boxes", "half and whole hogs", "chicken eggs", "quail eggs"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Our pigs are heritage breed mutts that are raised on pasture.",
+    "source_url": "https://aksadfarm.shop/products/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "farmers-market"],
+  "farmers_markets": ["The Center Market, Anchorage"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["The Center Market, 600 E Northern Lights Blvd, Anchorage (pre-orders)"],
+    "source_url": "https://aksadfarm.shop/contact"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.packasweets.com/where-we-buy-veggies-berries-meat-and-grains/",
+  "notes": "Scout helper 2026-12-31: read homepage, /products/, /about-us and /contact with WebFetch; the 2018 blog post 'how we raise our pigs' returned a client error. Old lead adfarmorganic.com is gone; the farm now uses aksadfarm.shop (found via a packasweets.com blog). Products page: pigs raised on pasture and never fed corn or soy; laying hens fed barley fodder and a local feed without corn or soy; quail fed corn and soy. About page: 'in 2007 we added pasture raised pigs', about 300 laying hens, all livestock fed fresh barley fodder. No pasture wording for the hens, so category is pastured on the pork claim. Also sells rabbit (not an allowed species) and vegetables. Homepage says it sells at markets year-round three days a week but names none; contact page says Anchorage visitors can pre-order online and pick up at The Center Market, 600 E Northern Lights Blvd, Anchorage, which I treated as its market stall (unconfirmed). Online shop is on Barn2Door (not opened, URL not captured), so prices and current availability are unverified. Half and whole hogs offered, no prices. No phone or farm address on the site."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "prairiesun-organics",
+  "slug": "prairiesun-organics",
+  "farm_name": "Prairiesun Organics",
+  "city": "Vermillion",
+  "state": "SD",
+  "zip": "",
+  "address": "46516 316th Street, Vermillion, SD",
+  "address_public": true,
+  "website": "https://prairiesunorganics.com/",
+  "phone": "605-624-1966",
+  "social_urls": ["https://www.facebook.com/prairiesunorganic"],
+  "species": ["poultry", "eggs"],
+  "products": ["whole frozen chicken", "large brown eggs"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Pasture-raised poultry raised on certified organic pasture and fed certified organic vegetarian feed.",
+    "source_url": "https://prairiesunorganics.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": ""
+  },
+  "dairy_products": [],
+  "ordering_url": "https://prairiesunorganics.com/shop",
+  "data_source": "web-search",
+  "source_url": "https://prairiesunorganicfarm.com/",
+  "notes": "Scout helper 2026-12-31: read homepage, /shop (stored copy dated 2026-11-20), /about (stored copy dated 2026-12-23) and /contact via WebFetch; /terms-and-conditions failed (server error). prairiesunorganicfarm.com redirects to prairiesunorganics.com. Home page also says eggs are from 'laying hens raised on certified organic pastures and fed certified organic feed'; about page says the chickens and laying hens are pasture-raised and the farm is Regenerative Organic Certified (not a program in our list, not added). Shop sells eggs ($7/dozen), whole frozen chicken (from $12), plus hay, aronia berries and poultry processing facility rental (not listed as products). The site has an online cart but says nothing about pickup, delivery or shipping, so only online-order is set and delivery is empty; Verifier should confirm how orders are handed over. No beef on the own site, although beefnear.me lists it for grass-fed beef. Organic labels should come from scripts/organic/match.mjs, not added by hand. Zip not shown on the site."
+}
