@@ -28,24 +28,25 @@ Google Analytics 4, read by the daily "Traffic from Google Analytics" job (`.git
 | 2026-09 | 5 | 7 | 100% | GA4 job |
 | 2026-10 | 45 | 164 | 93% | GA4 job |
 | 2026-11 | 258 | 428 | 75% | GA4 job |
-| 2026-12 (through Dec 29) | 437 | 574 | 59% | GA4 job |
+| 2026-12 (through Dec 30) | 454 | 606 | 59% | GA4 job |
 
 <!-- recent:start (written by the GA4 job, edits are overwritten) -->
 ## Last 7 days
 
-Data through Dec 29, 2026. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.
+Data through Dec 30, 2026. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.
 
-| Measure | Dec 23 to Dec 29 | Dec 16 to Dec 22 | Change |
+| Measure | Dec 24 to Dec 30 | Dec 17 to Dec 23 | Change |
 |---|---|---|---|
-| Sessions | 85 | 93 | -9% |
-| Pageviews | 116 | 122 | -5% |
-| Sessions from search engines (unpaid) | 28 | 25 | +12% |
-| Sessions from US/UK/CA/AU/NZ | 64 | 67 | -4% |
+| Sessions | 91 | 96 | -5% |
+| Pageviews | 134 | 123 | +9% |
+| Sessions from search engines (unpaid) | 25 | 30 | -17% |
+| Sessions from US/UK/CA/AU/NZ | 65 | 71 | -8% |
 
 ### By day, last 14 days
 
 | Day | Sessions | Pageviews | From search engines | From US/UK/CA/AU/NZ |
 |---|---|---|---|---|
+| Dec 30 | 17 | 32 | 3 | 11 |
 | Dec 29 | 10 | 20 | 4 | 5 |
 | Dec 28 | 13 | 19 | 2 | 10 |
 | Dec 27 | 22 | 27 | 7 | 17 |
@@ -59,28 +60,27 @@ Data through Dec 29, 2026. Google Analytics can take a day or two to finish coun
 | Dec 19 | 15 | 16 | 3 | 11 |
 | Dec 18 | 13 | 14 | 2 | 11 |
 | Dec 17 | 8 | 9 | 4 | 7 |
-| Dec 16 | 8 | 13 | 1 | 6 |
 
 ### Where visits came from
 
 Google Analytics' own channel names. Direct means no source was recorded, which covers typed addresses, some apps and automated visits.
 
-| Channel | Dec 23 to Dec 29 | Dec 16 to Dec 22 | Last 28 days |
+| Channel | Dec 24 to Dec 30 | Dec 17 to Dec 23 | Last 28 days |
 |---|---|---|---|
-| Direct | 53 | 62 | 268 |
-| Organic Search | 28 | 25 | 105 |
-| AI Assistant | 3 | 5 | 36 |
-| Unassigned | 1 | 1 | 4 |
+| Direct | 62 | 65 | 274 |
+| Organic Search | 25 | 30 | 101 |
+| AI Assistant | 3 | 1 | 34 |
+| Unassigned | 1 | 0 | 4 |
 
 ### Search visits by search engine
 
 Unpaid search visits only. Bing has been told about changed pages since test T5 went live (`ops/traffic-tests.md`).
 
-| Search engine | Dec 23 to Dec 29 | Dec 16 to Dec 22 | Last 28 days |
+| Search engine | Dec 24 to Dec 30 | Dec 17 to Dec 23 | Last 28 days |
 |---|---|---|---|
-| google | 17 | 17 | 65 |
-| duckduckgo | 3 | 5 | 17 |
-| bing | 2 | 2 | 15 |
-| yahoo | 3 | 1 | 5 |
-| ecosia.org | 3 | 0 | 3 |
+| google | 14 | 21 | 62 |
+| duckduckgo | 4 | 4 | 18 |
+| bing | 2 | 2 | 12 |
+| yahoo | 1 | 3 | 5 |
+| ecosia.org | 4 | 0 | 4 |
 <!-- recent:end -->
