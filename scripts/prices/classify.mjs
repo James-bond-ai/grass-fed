@@ -3,20 +3,20 @@
 // deposit, a mixed box, a subscription, organ blends, or beef that isn't
 // described as grass-fed.
 export const PRODUCTS = {
-  'ground-beef': { group: 'beef', unit: 'lb', range: [5, 25], maxLb: 5, yes: /\b(ground beef|hamburger|burger meat|beef,? ground)\b/i, no: /patt(y|ies)|sausage|steak/i },
+  'ground-beef': { group: 'beef', unit: 'lb', range: [5, 25], maxLb: 5, yes: /\b(ground beef|hamburger|burger meat|beef,? ground)\b/i, no: /patt(y|ies)|sausage|steak|\bfat\b|^free\b/i },
   ribeye: { group: 'beef', unit: 'lb', range: [12, 75], maxLb: 4, yes: /\brib[ -]?eye/i, no: /roast|cap\b|tomahawk|cowboy|whole|burger|ground/i },
-  'strip-steak': { group: 'beef', unit: 'lb', range: [12, 70], maxLb: 4, yes: /\b(new york|ny|n\.y\.|kansas city|kc)\b.*\b(strip|steak)|strip (loin )?steak/i, no: /roast|whole|burger|ground|stir|strips\b/i },
-  'sirloin-steak': { group: 'beef', unit: 'lb', range: [8, 50], maxLb: 4, yes: /\bsirloin\b/i, no: /\btip\b|roast|ground|burger|kabob|cap\b|picanha|culotte|coulotte|\btri|flap|bavette|whole|ball/i },
-  filet: { group: 'beef', unit: 'lb', range: [18, 90], maxLb: 3, yes: /\b(filet|fillet|tenderloin)\b/i, no: /roast|whole|burger|ground|tips|tail|chain|medallion|teres|denver/i },
+  'strip-steak': { group: 'beef', unit: 'lb', range: [12, 70], maxLb: 4, yes: /\b(new york|ny|n\.y\.|kansas city|kc)\b.*\b(strip|steak)|strip (loin )?steak/i, no: /roast|whole|burger|ground|stir|strips\b|sirloin|slices|sandwich/i },
+  'sirloin-steak': { group: 'beef', unit: 'lb', range: [8, 50], maxLb: 4, yes: /\bsirloin\b/i, no: /\btips?\b|roast|ground|burger|kabob|cap\b|picanha|culotte|coulotte|\btri|flap|bavette|whole|ball|filet|sizzler|\bny\b|new york/i },
+  filet: { group: 'beef', unit: 'lb', range: [18, 90], maxLb: 3, yes: /\bfilet mignon\b|\btenderloin (steak|filet)|^filet steak/i, no: /roast|whole|burger|ground|\btips?\b|tail|chain|medallion|teres|denver|sirloin|salmon/i },
   'chuck-roast': { group: 'beef', unit: 'lb', range: [6, 35], maxLb: 7, yes: /\bchuck\b.*\broast\b/i, no: /ground|burger|steak/i },
-  brisket: { group: 'beef', unit: 'lb', range: [6, 35], maxLb: 18, yes: /\bbrisket\b/i, no: /ground|burger|blend|corned|smoked|cooked|bacon|jerky|hot dog|sausage/i },
+  brisket: { group: 'beef', unit: 'lb', range: [6, 35], maxLb: 18, yes: /\bbrisket\b/i, no: /ground|burger|blend|corned|smoked|cooked|bacon|jerky|hot dog|sausage|london broil/i },
   'stew-meat': { group: 'beef', unit: 'lb', range: [6, 30], maxLb: 5, yes: /\b(stew (meat|beef)|beef stew)\b/i, no: /kit|soup|cooked|ready|bone/i },
   'ground-pork': { group: 'pork', unit: 'lb', range: [4, 25], maxLb: 5, yes: /\b(ground pork|pork,? ground)\b/i, no: /patt(y|ies)|sausage|season|chorizo|brat/i },
   'pork-chops': { group: 'pork', unit: 'lb', range: [6, 35], maxLb: 5, yes: /\bpork\b.*\bchops?\b|^chops?,? pork/i, no: /smoked|cured|marinat/i },
   bacon: { group: 'pork', unit: 'lb', range: [6, 35], maxLb: 3, yes: /\bbacon\b/i, no: /\b(beef|lamb|turkey|duck|burger|brat|ends|pieces|bits|jowl|sausage|cheddar|cheese|jam|ranch|grease|fat|lard|wrapped|canadian|cottage|shoulder|buckboard|uncured pork belly|dog|treat|jerky|stick|hot|dip|salt|seasoning|cure|ground)\b/i },
   'ground-lamb': { group: 'lamb', unit: 'lb', range: [6, 35], maxLb: 5, yes: /\b(ground lamb|lamb,? ground|lamb burger)\b/i, no: /patt(y|ies)|sausage|season|merguez/i },
-  'lamb-chops': { group: 'lamb', unit: 'lb', range: [12, 65], maxLb: 4, yes: /\blamb\b.*\bchops?\b/i, no: /shoulder|sirloin|leg|blade|arm|marinat|frenched rack/i },
-  'whole-chicken': { group: 'poultry', unit: 'lb', range: [3, 15], maxLb: 8, yes: /\bwhole\b.*\bchickens?\b|\bchickens?,? whole\b|\bwhole broiler/i, no: /smoked|ground|cut[ -]?up|pieces|wing|leg|breast|stew|hen|rotisserie|eight|halved/i },
+  'lamb-chops': { group: 'lamb', unit: 'lb', range: [12, 65], maxLb: 4, yes: /\blamb\b.*\bchops?\b/i, no: /shoulder|sirloin|leg|blade|arm|neck|round|marinat|frenched rack/i },
+  'whole-chicken': { group: 'poultry', unit: 'lb', range: [3, 15], maxLb: 8, yes: /\bwhole\b.*\bchickens?\b|\bchickens?,? whole\b|\bwhole broiler/i, no: /smoked|ground|cut[ -]?up|pieces|wing|leg|breast|stew|hen|rotisserie|eight|8[ -]?way|halved/i },
   'chicken-breast': { group: 'poultry', unit: 'lb', range: [7, 35], maxLb: 6, yes: /\bchicken\b.*\bbreasts?\b|\bbreasts?,? chicken/i, no: /bone[ -]in|smoked|ground|tender|sausage|marinat|cooked|jerky|split|skin[ -]on|airline/i },
   eggs: { group: 'eggs', unit: 'dozen', range: [3, 16], yes: /\beggs?\b/i, no: /duck|goose|quail|turkey|guinea|hatch|fertil|noodle|pasta|powder|dried|steak|bundle|ball|roll|easter|donat|pullet|small|plant|bite|salad|nog|carton|basket|set\b|pet|pickled|tagliolini|apron|holder/i },
   'raw-milk': { group: 'dairy', unit: 'gallon', range: [5, 32], yes: /\braw\b.*\bmilk\b|\bmilk\b.*\braw\b/i, no: /cheese|goat|sheep|soap|kefir|yogurt|butter|cream|pet|colostrum|chocolate|powder|gouda|cheddar|feta|skim/i },
@@ -61,6 +61,9 @@ export function perPound(item, rule, isGround) {
   const stated = name.match(DOLLAR_LB);
   if (stated) return Number(stated[1]);
   if (MULTI.test(name)) return null;
+  // "Up to 0.8 lb" is a ceiling, not a weight. With two or more steaks in a pack,
+  // shops differ on whether the weight is for one steak or the pack.
+  if (/\bup to\b/i.test(name) || /\b([2-9]|two|three|four) ?(x |bone-in |boneless |tenderloin )?(steaks?|chops?|per pack|\/ ?pkg|ct)\b/i.test(name)) return null;
   const lb = pounds(item.option) ?? pounds(item.title);
   if (lb) return lb > rule.maxLb || lb < 0.3 ? null : item.price / lb;
   if (new RegExp(`\\d\\s*(${LB}|${OZ})`, 'i').test(name)) return null; // states a weight we couldn't settle

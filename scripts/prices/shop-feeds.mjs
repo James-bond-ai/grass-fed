@@ -73,7 +73,7 @@ export const plain = (html) => String(html ?? '')
 export function fromShopify(data, origin) {
   return data.products.flatMap((p) => (p.variants ?? []).map((v) => ({
     title: plain(p.title), option: v.title === 'Default Title' ? '' : plain(v.title), price: Number(v.price), available: v.available !== false,
-    grams: v.grams || null, text: `${plain(p.body_html).slice(0, 1500)}`, type: plain(p.product_type), url: `${origin}/products/${p.handle}`,
+    grams: v.grams || null, text: `${plain(p.body_html).slice(0, 8000)}`, type: plain(p.product_type), url: `${origin}/products/${p.handle}`,
   })));
 }
 export function fromWoo(list, origin) {
@@ -82,7 +82,7 @@ export function fromWoo(list, origin) {
     const range = p.prices.price_range;
     return {
       title: plain(p.name), option: '', price: Number(p.prices.price) / unit, price_high: range ? Number(range.max_amount) / unit : null,
-      available: p.is_in_stock !== false, grams: null, text: `${plain(p.short_description)} ${plain(p.description)}`.slice(0, 1500),
+      available: p.is_in_stock !== false, grams: null, text: `${plain(p.short_description)} ${plain(p.description)}`.slice(0, 8000),
       type: (p.categories ?? []).map((c) => plain(c.name)).join(', '), url: p.permalink ?? origin,
     };
   });
@@ -91,14 +91,13 @@ export function fromSquarespace(data, origin) {
   return (data.items ?? []).flatMap((p) => (p.variants ?? []).map((v) => ({
     title: plain(p.title), option: Object.values(v.attributes ?? {}).map(plain).join(' / '),
     price: Number(v.onSale ? v.salePriceMoney?.value : v.priceMoney?.value) || (v.onSale ? v.salePrice : v.price) / 100,
-    available: v.unlimited || v.qtyInStock > 0, grams: null, text: `${plain(p.excerpt)} ${plain(p.body)}`.slice(0, 1500), type: (p.categories ?? []).join(', '), url: `${origin}${p.fullUrl ?? ''}`,
+    available: v.unlimited || v.qtyInStock > 0, grams: null, text: `${plain(p.excerpt)} ${plain(p.body)}`.slice(0, 8000), type: (p.categories ?? []).join(', '), url: `${origin}${p.fullUrl ?? ''}`,
   })));
 }
 
 // Tries the farm's own site and its ordering page. Returns { system, items } or
 // { system: null, why }.
-export async function readShop(farm, fetchImpl = fetch, pause = PAUSE) {
-  const get = client(fetchImpl, pause);
+export async function readShop(farm, get = client()) {
   const starts = [...new Set([farm.ordering_url, farm.website].filter((u) => /^https?:/.test(u ?? '')))];
   const origins = [...new Set(starts.map((u) => new URL(u).origin))];
   const why = [];
