@@ -1,0 +1,35 @@
+{
+  "id": "pearsons-green-acre-meats",
+  "slug": "pearsons-green-acre-meats",
+  "farm_name": "Pearson's Green Acre Meats",
+  "city": "Wilton",
+  "state": "ND",
+  "zip": "58579",
+  "address_public": false,
+  "website": "https://www.pearsonsgreenacremeats.com",
+  "phone": "701-734-6670",
+  "social_urls": ["https://www.facebook.com/pearsonsgreenacremeats"],
+  "species": ["beef"],
+  "products": ["custom-cut beef", "ground beef", "steaks", "beef sausages and sticks", "half beef", "hind and front quarters", "beef bundles"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We are dedicated to taking care of our cattle in open, green pastures with plenty of space to roam.",
+    "source_url": "https://www.pearsonsgreenacremeats.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farmers-market"],
+  "farmers_markets": ["Farmers market truck at North Ace Hardware, Bismarck (Saturday and Sunday, 10 AM to 4 PM)"],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["North Ace Hardware, Bismarck (market truck)"],
+    "source_url": "https://www.pearsonsgreenacremeats.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.pearsonsgreenacremeats.com/about-6",
+  "data_source": "state-program",
+  "source_url": "https://www.prideofdakota.nd.gov/companies/profile/pearsonsgreenacremeats",
+  "notes": "Scout helper 2027-01-01: read homepage and /about-6 (Prices) via WebFetch (summaries from a fetch model; Verifier should recheck exact wording). Homepage: cattle kept in open, green pastures, 'Our beef raised and processed on our farm', three generations raising cattle in Wilton; retail front with hours Tue to Fri 9 to 6, Sat 9 to 2; market truck at North Ace Hardware in Bismarck weekends. Prices page: half-side beef (about 220 lb, $2,186), hind quarter ($870), front quarter ($629), variety bundle, retail cuts; order by contact form, phone, email or Facebook. No grass-fed, grain or finishing wording found anywhere, so category pastured (cautious); Verifier may prefer unknown. Also does state-inspected custom slaughter and wild game processing for customers, but the meat it sells is from its own cattle per homepage and Pride of Dakota ('born and rasied on our farm'). Site pages About Us, Services and Contact all point to the homepage; /blog not read. No shipping or delivery mentioned. Lead from ops/leads.md ND section."
+}

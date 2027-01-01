@@ -1,0 +1,36 @@
+{
+  "id": "oak-grove-family-farm",
+  "slug": "oak-grove-family-farm",
+  "farm_name": "Oak Grove Family Farm",
+  "city": "St. James",
+  "state": "MO",
+  "zip": "65559",
+  "address": "20243 Co Road 1400, St. James, MO 65559",
+  "address_public": true,
+  "website": "https://www.oakgrovefamilyfarm.com/",
+  "phone": "573-219-2799",
+  "social_urls": [],
+  "species": ["beef", "pork"],
+  "products": ["whole, half and quarter beef", "whole and half pork", "beef by the cut"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We raise the highest quality grass fed and finished beef right here in St. James from birth to butcher.",
+    "source_url": "https://www.oakgrovefamilyfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": [],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.oakgrovefamilyfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.oakgrovefamilyfarm.com/",
+  "data_source": "web-search",
+  "source_url": "https://www.oakgrovefamilyfarm.com/",
+  "notes": "Scout helper 2027-01-01: read the homepage (the only page; no other internal links) via WebFetch twice (fetch-model summaries; Verifier should recheck exact wording). Confirmed Missouri (St. James). Rotational grazing, cattle moved to fresh pasture daily, no grain wording. Bulk prices on the page: beef $5.00/lb hanging weight by the whole, half or quarter; pork $3.90/lb hanging weight by the whole or half; processing by Ozark Country Meats and Processing. 'Buy by the Cut' appears only as a flyer image. Ordering is by phone or email (oakgrovefamilyfarm@gmail.com); the site does not say where buyers collect the meat, so sales_channels is left empty: Verifier should confirm a channel (likely farm or processor pickup) before publishing. No pork feeding wording, so pork is listed as a species without a feeding claim. Search results (Yelp, MapQuest) call it a pick-your-own farm; the site shows only meat."
+}

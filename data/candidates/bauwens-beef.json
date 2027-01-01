@@ -1,0 +1,35 @@
+{
+  "id": "bauwens-beef",
+  "slug": "bauwens-beef",
+  "farm_name": "Bauwens Beef",
+  "city": "Perryville",
+  "state": "MO",
+  "zip": "63775",
+  "address_public": false,
+  "website": "https://bauwensbeef.com/",
+  "phone": "573-517-2098",
+  "social_urls": ["https://www.facebook.com/p/Bauwens-Beef-61557977383438/"],
+  "species": ["beef"],
+  "products": ["whole beef", "half beef", "quarter beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle graze on pasture and are finished on farm-grown corn right here in Perryville, Missouri",
+    "source_url": "https://bauwensbeef.com/shop/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup", "local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["within 100 miles of Perryville, MO"],
+    "local_radius_miles": 100,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://bauwensbeef.com/shop/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://bauwensbeef.com/shop/",
+  "data_source": "web-search",
+  "source_url": "https://bauwensbeef.com/",
+  "notes": "Scout helper 2027-01-01: read /shop/, /grass-fed-vs-grain-fed-beef/ and /introducing-bauwens-beef/ via WebFetch (fetch-model summaries; Verifier should recheck exact wording). Homepage fetch was refused (PROVENANCE_REQUIRED). Confirmed Missouri (Perryville, Perry County). Shop headline says grass-fed and corn-finished; only one finishing option sold (whole, half or quarter by hanging weight, $1,000 deposit), so category grain-finished. Free delivery within 100 miles of Perryville; 'Shipping is available at your cost' with no area named, so no shipping channel or states recorded. Second phone 573-768-0823. The grass-vs-grain page mentions a 'wean-to-finish' approach and 'raised right here on our farm' but never says whether calves are born on the farm or bought in: Verifier should check the about page for calf origin (possible bought-in)."
+}

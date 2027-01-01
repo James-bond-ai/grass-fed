@@ -1,0 +1,36 @@
+{
+  "id": "price-family-farms",
+  "slug": "price-family-farms",
+  "farm_name": "Price Family Farms",
+  "city": "Troy",
+  "state": "MO",
+  "zip": "63379",
+  "address": "149 Strack Farm Lane, Troy, MO 63379",
+  "address_public": true,
+  "website": "https://pricefamilyfarm.com/",
+  "phone": "636-338-1418",
+  "social_urls": ["https://www.facebook.com/thepricefamilyfarm/"],
+  "species": ["beef"],
+  "products": ["whole, half and quarter beef", "dry-aged ground beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "we supplement each beef's natural foraging diet with locally-grown (hybrid variety) shell corn.",
+    "source_url": "https://pricefamilyfarm.com/faqs/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Josephville Meat Processing, Wentzville, MO", "Davis Meat Processing, Jonesburg, MO", "Wright City Meat Company, Wright City, MO"],
+    "source_url": "https://pricefamilyfarm.com/contact/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/QMALQ/all",
+  "data_source": "web-search",
+  "source_url": "https://pricefamilyfarm.com/",
+  "notes": "Scout helper 2027-01-01: read /faqs/ (twice) and /contact/ via WebFetch (fetch-model summaries; Verifier should recheck exact wording). /products/ and /find-us/ were refused (PROVENANCE_REQUIRED), /about/ not read. FAQ: pasture grasses, legumes and forbs are the majority of the lifetime diet, with shell corn and soybean meal pellets in the final 4 months, so category grain-finished (homepage per 2026-12-31 lead: 'Grass-Fed. Supplemented with Grain.'). Angus cattle; whole, half or quarter beef ordered through the Barn2Door shop, picked up at a processor. Pickup processors differ between pages: contact page names Josephville, Davis and Wright City Meat Company; FAQ names Josephville (Wentzville), Swiss Meat & Sausage Company (Hermann) and Davis (Jonesburg). Verifier should confirm the current list; Wright City town is inferred from the company name. Second phone (Farmer Dave's cell) 636-358-8060. Calf origin not stated. No delivery, shipping or farmers market wording."
+}

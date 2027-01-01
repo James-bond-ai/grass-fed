@@ -1,0 +1,35 @@
+{
+  "id": "kapua-gulch-farms",
+  "slug": "kapua-gulch-farms",
+  "farm_name": "Kapua Gulch Farms",
+  "city": "Kapaau",
+  "state": "HI",
+  "zip": "96755",
+  "address_public": false,
+  "website": "https://www.kapuagulchfarms.com/",
+  "phone": "808-987-3285",
+  "social_urls": [],
+  "species": ["beef", "lamb", "eggs"],
+  "products": ["grass-fed beef (by inquiry)", "grass-fed lamb (by inquiry)", "eggs"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "Inquire about our grass fed beef and lamb.",
+    "source_url": "https://www.kapuagulchfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.kapuagulchfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "",
+  "data_source": "web-search",
+  "source_url": "https://www.kapuagulchfarms.com/",
+  "notes": "Scout helper 2027-01-01: read homepage and /about via WebFetch (fetch-model summaries; Verifier should recheck exact wording). /fruit-stand failed to load (client error); /contact, /whats-new and /new-products not read. Homepage: 25-acre farm in Kapaau, North Kohala, Big Island; chickens, goats, sheep and cows 'humanely raised on our 25-acre farm without growth hormones or antibiotics'; 'Inquire about our grass fed beef and lamb'; fruit stand 'Open Sundays 11 a.m. to 2 p.m.' sells eggs, honey and produce. Only sales channel seen is the on-farm fruit stand plus inquiry by phone or email for beef and lamb. RECHECK: fruit stand listing is dated 'Sundays, 2018', so the farm may be inactive or the site stale; site also offers farm stays and tours. No pasture wording for the laying hens. Found via a web search for Kohala lamb producers."
+}

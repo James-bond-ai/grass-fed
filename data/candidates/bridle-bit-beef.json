@@ -1,0 +1,41 @@
+{
+  "id": "bridle-bit-beef",
+  "slug": "bridle-bit-beef",
+  "farm_name": "Bridle Bit Beef",
+  "city": "Wheatland",
+  "state": "WY",
+  "zip": "82201",
+  "address": "26 Sybille Creek Rd., Wheatland, WY 82201",
+  "address_public": true,
+  "website": "https://www.bridle-bit.com/beef",
+  "phone": "970-978-9724",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["grass-finished beef", "grain-finished beef", "quarter, half and whole beef"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "Now accepting 2027 reservations for BOTH GRAIN AND GRASS FINISHED quarters, halves and wholes!",
+    "source_url": "https://www.bridle-bit.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["ships-regional"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Wyoming", "Northern Colorado", "Western Nebraska"],
+    "local_radius_miles": null,
+    "ships_to": ["WY", "CO", "NE"],
+    "pickup_locations": [],
+    "source_url": "https://bridlebitbeef.com/"
+  },
+  "dairy_products": [],
+  "availability": {
+    "status": "sold-out",
+    "note": "2026 grass-fed and grain-fed beef sold out; taking reservations for 2027 quarters, halves and wholes.",
+    "checked_on": "2027-01-01"
+  },
+  "ordering_url": "https://www.bridle-bit.com/beef",
+  "data_source": "web-search",
+  "source_url": "https://bridlebitbeef.com/",
+  "notes": "Scout helper 2027-01-01: read bridlebitbeef.com homepage (stored copy, date unknown), bridle-bit.com/beef (stored copy 2026-11-22) and bridle-bit.com/contact-us via WebFetch (fetch-model summaries; Verifier should recheck exact wording). bridlebitbeef.com/pages/about-us was robots unreachable and /collections/all refused (PROVENANCE_REQUIRED). The horsemanship site bridle-bit.com (same LLC, owners Amy and Steve) links 'Bridle Bit Beef' to /beef, which gives the Wheatland address and phone; bridlebitbeef.com is a separate Shopify-style beef site, so Verifier should decide which to use as website. bridlebitbeef.com says the family owns a small Hereford cow herd; grain-finished animals are on pasture until a 100 to 120 day finishing ration, grass-finished animals 'finish out on Spring and early Summer grasses in our pastures'; no hormones or feed antibiotics. It says 'we limit our delivery/shipping area to Wyoming, Northern Colorado, and Western Nebraska', so ships_to is WY, CO, NE and the wording is also in local_areas. /beef: 'We only produce to order', quarters, halves and wholes, '2026 Grain Fed: SOLD 2026 Grass Fed: SOLD'. No pickup or markets named. Lead from ops/leads.md (WY section)."
+}

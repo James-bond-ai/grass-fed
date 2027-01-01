@@ -1,0 +1,35 @@
+{
+  "id": "truly-beef",
+  "slug": "truly-beef",
+  "farm_name": "Truly Beef",
+  "city": "Sheridan",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.trulybeef.com/",
+  "phone": "307-622-1266",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["grass-finished beef", "grain-finished beef (Signature Finish)", "steaks and roasts", "ground beef", "beef bundles", "snack sticks", "tallow products", "eighth, quarter, half and whole beef"],
+  "feeding_claim": {
+    "category": "both",
+    "verbatim": "we offer two finish types: 100% grass-finished AND our Signature Finish where we grain-finish in the pasture.",
+    "source_url": "https://www.trulybeef.com/faq"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "ships-regional", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Meat processing plant, Sheridan, WY"],
+    "source_url": "https://www.trulybeef.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.trulybeef.com/order",
+  "data_source": "web-search",
+  "source_url": "https://www.trulybeef.com/",
+  "notes": "Scout helper 2027-01-01: read homepage, /faq, /order, /contact, /our-ranch and /trulybeefpolicies via WebFetch (fetch-model summaries; /order and /contact came back as stored copies from 2026-10-16 and 2026-12-23, so Verifier should recheck exact wording). FAQ: 'All our beef is born, bred, and raised on the family ranch near Sheridan, Wyoming' and the ranch runs its own USDA inspected processing plant (Western Heritage Meat Company) in Sheridan. Homepage says the buyer chooses 100% grass fed and finished or grain finished in the final 120 days, so category both. Ships by FedEx each Monday but no page names a shipping area, so ships_to left empty; homepage offers local pick up at the Sheridan processing plant. Order page: eighth, quarter, half and whole beef deposits, '2027 BULK BEEF DEPOSIT'S WILL BE OPEN OCTOBER 14TH - 28TH', so bulk may be closed now while retail cuts sell; Verifier should decide on availability. Shop also lists a Quarter Lamb and Lamb Bundle (out of stock); no page says who raises the lamb, so lamb left out of species. Lead from ops/leads.md (WY section)."
+}

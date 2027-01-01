@@ -1,0 +1,36 @@
+{
+  "id": "gray-rock-farm",
+  "slug": "gray-rock-farm",
+  "farm_name": "Gray Rock Farm",
+  "city": "Tiverton",
+  "state": "RI",
+  "zip": "02878",
+  "address": "148 Narrow Avenue, Tiverton, RI 02878",
+  "address_public": true,
+  "website": "https://grayrockbeeffarm.com/",
+  "phone": "508-994-5312",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["Angus and Red Devon grass-fed beef", "quarter, half and whole steers cut to order"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "They are never fed grain or other by-products.",
+    "source_url": "https://grayrockbeeffarm.com/about-us/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Boston area (quarters and halves, Saturday mornings, at a shopping mall on the Maine to New Bedford route)"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://grayrockbeeffarm.com/order/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://grayrockbeeffarm.com/order/",
+  "data_source": "web-search",
+  "source_url": "https://grayrockbeeffarm.com/about-us/",
+  "notes": "Scout helper 2027-01-01: read homepage, /about-us, /order and /contact-us via WebFetch (fetch-model summaries; Verifier should recheck exact wording). The old lead domain grayrockfarmri.com was empty 5 times; this is the farm's working site, found by searching the domain and town. About page: herd fed exclusively on grasses, rotated daily on pasture, never fed grain; all calves born on the farm and stay with their mothers six months, so no animal_source. Homepage also mentions pastures and homegrown haylage. Order page: quarter, half or whole steer at $6.50 per lb hanging weight, $200 deposit, processed by a USDA butcher in Westport, MA; says 'LIMITED NUMBER OF STEERS LEFT' and 'TAKING ORDERS FOR 2027' (availability not set, recheck). No pickup point for meat is named; Boston-area delivery wording is a mall meeting point, Verifier may prefer pickup_locations. Homepage fetch (stored copy 2026-11-22) gave 'Fairhaven, MA' as the town while the contact and about pages give only 148 Narrow Avenue, Tiverton, RI; phone has a 508 area code. Recheck which address is the farm. No farmers markets, shipping or social links seen."
+}
