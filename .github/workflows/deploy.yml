@@ -42,7 +42,6 @@ jobs:
         # log, so the wording can be read before merging.
         if: github.event_name == 'pull_request'
         run: node scripts/audit/show.mjs dist /grass-fed-beef-prices/ /guides/butcherbox-vs-crowd-cow/ /guides/best-grass-fed-ground-beef-delivery/ /guides/how-to-buy-a-quarter-cow/ /bulk-beef/ /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/ /raw-milk/ohio/ /raw-milk/wisconsin/ /raw-milk/colorado/ /raw-milk/connecticut/ /raw-milk/illinois/ /raw-milk/north-carolina/ /raw-milk/oregon/ /raw-milk/california/
-      - run: grep -o '<section id="price-trend".*' dist/grass-fed-beef-prices/index.html | head -c 6000; ls -la dist/_astro | grep -i hist; ls -la dist/grass-fed-beef-prices/
       - run: node --test scripts/indexnow/indexnow.test.mjs
       - name: Record what each page says
         # Compared after the deploy with the last record Bing was told about.
