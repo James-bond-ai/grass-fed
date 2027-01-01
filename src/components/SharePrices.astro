@@ -1,0 +1,50 @@
+---
+// Average quarter, half and whole cow prices. With `state`, one state's
+// averages beside the national ones.
+import { SHARE_PRODUCTS, shareDollars, cents } from '../data/prices.mjs';
+interface Props { report: any; state?: { name: string; shares: any } }
+const { report, state } = Astro.props;
+const LABEL: Record<string, string> = { 'quarter-cow': 'Quarter cow', 'half-cow': 'Half cow', 'whole-cow': 'Whole cow' };
+const rows = SHARE_PRODUCTS.filter((p) => report.products[p]);
+const near10 = (n: number) => Math.round(n / 5) * 5;
+---
+<table class="shares">
+  <caption class="visually-hidden">{state ? `Average grass-fed beef share prices in ${state.name} and nationwide, ${report.name}` : `Average grass-fed beef share prices, ${report.name}`}</caption>
+  <thead>
+    {state
+      ? <tr><th scope="col">Share</th><th scope="col">{state.name} average</th><th scope="col">National average</th><th scope="col">Beef you take home</th></tr>
+      : <tr><th scope="col">Share</th><th scope="col">Average price</th><th scope="col">Middle half of farms</th><th scope="col">Beef you take home</th><th scope="col">Per pound of that beef</th></tr>}
+  </thead>
+  <tbody>
+    {rows.map((p) => {
+      const a = report.products[p];
+      const s = state?.shares[p];
+      return (
+        <tr>
+          <th scope="row">{LABEL[p]}</th>
+          {state && <td data-label={`${state.name} average`}>{s ? <><strong>{shareDollars(s.average)}</strong><span class="sub">{s.farms} farms</span></> : <span class="sub">Too few farms post one</span>}</td>}
+          <td data-label={state ? 'National average' : 'Average price'}>{state ? shareDollars(a.average) : <strong>{shareDollars(a.average)}</strong>}<span class="sub">{a.farms} farms</span></td>
+          {!state && <td data-label="Middle half of farms">{shareDollars(a.low)} to {shareDollars(a.high)}</td>}
+          <td data-label="Beef you take home">{a.perLb ? <>About {near10(a.perLb.lbs)} lb{state && <span class="sub">national average</span>}</> : 'Too few farms say'}</td>
+          {!state && <td data-label="Per pound of that beef">{a.perLb ? <>{cents(a.perLb.average)}<span class="sub">{a.perLb.farms} farms that give a weight</span></> : 'Too few farms say'}</td>}
+        </tr>
+      );
+    })}
+  </tbody>
+</table>
+<style>
+  .shares { border-collapse: collapse; width: 100%; max-width: 56rem; margin: 1rem 0 1.25rem; font-variant-numeric: tabular-nums; }
+  .shares th, .shares td { text-align: left; vertical-align: top; padding: 0.75rem 0.9rem 0.75rem 0; border-bottom: 1px solid var(--rule); }
+  .shares thead th { font-size: 0.85rem; color: var(--ink-soft); font-weight: 600; border-bottom-width: 2px; }
+  .shares tbody th { font-weight: 600; }
+  .sub { display: block; font-size: 0.85rem; font-weight: 400; color: var(--ink-soft); }
+  @media (max-width: 680px) {
+    .shares, .shares tbody, .shares tr, .shares th, .shares td { display: block; }
+    .shares thead { display: none; }
+    .shares tr { border-bottom: 1px solid var(--rule); padding: 0.9rem 0; }
+    .shares tbody th, .shares td { border: 0; padding: 0.2rem 0; }
+    .shares td::before { content: attr(data-label) ': '; color: var(--ink-soft); font-size: 0.85rem; }
+    .sub { display: inline; margin-left: 0.35em; }
+    .sub::before { content: '('; } .sub::after { content: ')'; }
+  }
+</style>

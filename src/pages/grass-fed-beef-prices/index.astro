@@ -1,0 +1,111 @@
+---
+// Average prices by month, never a single farm's price (Harry, January 1, 2027).
+// Numbers come from src/data/prices.mjs; traffic test T6 (ops/traffic-tests.md).
+import Base from '../../layouts/Base.astro';
+import PriceTable from '../../components/PriceTable.astro';
+import SharePrices from '../../components/SharePrices.astro';
+import { loadPublishedFarms } from '../../data/farms.mjs';
+import { priceReport, GROUPS, PRICES_URL, MIN_FARMS, shareDollars, cents } from '../../data/prices.mjs';
+import { fmtDate } from '../../data/format.mjs';
+
+const r = priceReport(loadPublishedFarms());
+if (!r?.products['half-cow'] || !r.products['ground-beef']) throw new Error('The price page needs half cow and ground beef averages; see data/prices/');
+const half = r.products['half-cow'];
+const ground = r.products['ground-beef'];
+const read = r.from === r.to ? `on ${fmtDate(r.from)}` : `between ${fmtDate(r.from)} and ${fmtDate(r.to)}`;
+const title = 'Grass-fed beef prices: half a cow, ground beef, steaks';
+const description = `Half a grass-fed cow averaged ${shareDollars(half.average)} in ${r.name}, and ground beef ${cents(ground.average)} a pound. Average prices from ${r.farms} US farms, updated monthly.`;
+const groups = GROUPS.filter((g) => g.products.some(([p]) => r.products[p]));
+const url = `https://grassfed.food${PRICES_URL}`;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://grassfed.food/' },
+    { '@type': 'ListItem', position: 2, name: 'Grass-fed beef prices', item: url },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'WebPage', url, name: title, description, dateModified: r.to },
+];
+const NOTE: Record<string, string> = {
+  cuts: 'Each price is worked out per pound from the pack or cut size the farm lists. A farm with several sizes counts once.',
+  lamb: 'From farms in our directory that raise sheep.',
+  'chicken-pork-eggs': "Chickens and pigs eat grain as well as pasture, so these foods aren't grass-fed. The prices are from farms in our directory that raise the animals.",
+};
+---
+<Base title={title} description={description} jsonLd={jsonLd}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Grass-fed beef prices</nav>
+  <h1>Average grass-fed beef prices, {r.name}</h1>
+  <div class="answer">
+    <p class="says"><strong>Half a grass-fed cow costs about {shareDollars(half.average)} on average, and grass-fed ground beef about {cents(ground.average)} a pound.</strong></p>
+    <p>Those are averages from our review of the prices {r.farms} farms in {r.states} states posted on their own websites, read {read}. We read them again each month.</p>
+  </div>
+
+  <h2 id="half-cow">How much does half a cow cost?</h2>
+  <p>Half a grass-fed cow averaged <strong>{shareDollars(half.average)}</strong> across {half.farms} farms in {r.name}. The middle half of those farms charged between {shareDollars(half.low)} and {shareDollars(half.high)}.{half.perLb && <> Where the farm says how much beef you take home, it averaged about {Math.round(half.perLb.lbs / 5) * 5} pounds, which works out to {cents(half.perLb.average)} for each pound, steaks and roasts included.</>}</p>
+  <SharePrices report={r} />
+  <p class="small muted">Full prices for beef the farm describes as grass-fed or grass-finished, picked up where the farm offers that, before sales tax. We leave out deposits, and farms that quote only a price per pound of hanging weight or bill cutting and wrapping separately, because those figures aren't the full cost. Cow sizes vary, so compare the pounds you take home as well as the total.</p>
+  <p>A half cow is also called a side of beef. To see who sells one near you, start with <a href="/bulk-beef/">bulk beef farms by state</a>.</p>
+
+  {groups.map((g) => (
+    <section id={g.id}>
+      <h2>{g.title}</h2>
+      {g.id === 'raw-milk'
+        ? <p>From farms that sell raw cow's milk. It's legal to sell only in some states: see <a href="/guides/raw-milk-laws-by-state/">raw milk laws by state</a>. The FDA and the CDC advise choosing pasteurized milk, because raw milk can carry germs that make people seriously ill. <a href="https://www.cdc.gov/food-safety/foods/raw-milk.html" rel="nofollow">CDC</a></p>
+        : <p>{NOTE[g.id]}</p>}
+      <PriceTable report={r} products={g.products} caption={`${g.title}: average prices, ${r.name}`} />
+    </section>
+  ))}
+
+  <div class="prose">
+    <h2>Why one farm says $5 a pound and another says $14</h2>
+    <p>Farms price a share on one of three weights, so two quotes can look far apart and cost the same.</p>
+    <ul>
+      <li><strong>Live weight</strong> is the animal before slaughter.</li>
+      <li><strong>Hanging weight</strong> is the carcass before it's cut up. Clemson Extension puts it at 62 to 64 percent of live weight, and Penn State Extension at about 63 percent on average.</li>
+      <li><strong>Packaged weight</strong> is what goes in your freezer. In Clemson's example it's 68 percent of hanging weight, and in Wisconsin Extension's about 65 percent. Boneless cuts bring it down.</li>
+    </ul>
+    <p>Here is one made-up half priced all three ways, using a 1,000 pound steer, a 62 percent carcass and a 65 percent take-home yield:</p>
+    <table>
+      <thead><tr><th scope="col">Priced by</th><th scope="col">Pounds in a half</th><th scope="col">Price a pound</th><th scope="col">Total</th></tr></thead>
+      <tbody>
+        <tr><td>Live weight</td><td>500</td><td>$5.40</td><td>$2,700</td></tr>
+        <tr><td>Hanging weight</td><td>310</td><td>$8.70</td><td>$2,697</td></tr>
+        <tr><td>Packaged weight</td><td>About 200</td><td>$13.50</td><td>$2,700</td></tr>
+      </tbody>
+    </table>
+
+    <h2>How to compare a farm's offer with the average</h2>
+    <ol>
+      <li>Ask which weight the price is on: live, hanging or packaged.</li>
+      <li>Ask what's included: slaughter, cutting and wrapping, delivery.</li>
+      <li>Ask how many pounds you should expect to take home.</li>
+      <li>Divide the full cost by those pounds, and compare that with the last column of the half cow table.</li>
+    </ol>
+    <p>Then add what the price doesn't cover. That can include delivery and <a href="/guides/freezer-space-for-beef/">a freezer big enough to hold it</a>. Our guides cover <a href="/guides/how-to-buy-a-quarter-cow/">how to buy a quarter cow</a> and <a href="/guides/quarter-vs-half-vs-whole-cow/">which share size fits your household</a>.</p>
+
+    <h2>How these compare with USDA's figures</h2>
+    <p>USDA's Agricultural Marketing Service asks farms what they charge and publishes a grass-fed beef report each quarter. Its October to December 2026 report, from 84 producers, averaged $12.70 a pound of packaged beef for a half, $10.92 for ground beef that is 80 to 89 percent lean and $29.35 for ribeye steak. Parts of that report aren't labeled as grass-fed, so use it as a rough check.</p>
+
+    <h2>How we work out the averages</h2>
+    <ul>
+      <li><strong>Where prices come from:</strong> each farm's own website or online shop. Farms in our <a href="/methodology/">directory</a> don't pay to be listed and didn't send us these prices.</li>
+      <li><strong>What counts as grass-fed beef:</strong> beef from a farm that describes all its beef as grass-fed or grass-finished. If a farm sells both kinds, only items it labels that way count.</li>
+      <li><strong>One farm, one vote:</strong> if a farm lists several sizes or grades of a product, we use the middle price. Each average is the plain mean of the farms' prices.</li>
+      <li><strong>Left out:</strong> mixed boxes, subscriptions, organ blends, anything with no clear weight, and meat a farm says came from another farm.</li>
+      <li><strong>At least {MIN_FARMS} farms:</strong> a product with fewer isn't listed, which is why you won't see butter or cheese here.</li>
+      <li><strong>What the averages can't tell you:</strong> only farms that post prices are counted, so a farm near you may charge more or less. Confirm the price with the farm before you order.</li>
+    </ul>
+
+    <h2>Sources</h2>
+    <ul class="small">
+      <li>Farm prices: {r.farms} farms' own websites, read {read}</li>
+      <li><a href="https://www.ams.usda.gov/mnreports/lsmngfbeef.pdf" rel="nofollow">USDA Agricultural Marketing Service: National Grass Fed Beef Report, 2026 Quarter 4, December 18, 2026</a></li>
+      <li><a href="https://lgpress.clemson.edu/publication/a-guide-to-buying-local-beef/" rel="nofollow">Clemson Cooperative Extension: A guide to buying local beef, 2021</a></li>
+      <li><a href="https://extension.psu.edu/understanding-beef-carcass-yields-and-losses-during-processing" rel="nofollow">Penn State Extension: Understanding beef carcass yields and losses during processing, 2025</a></li>
+      <li><a href="https://livestock.extension.wisc.edu/articles/how-much-meat-should-a-beef-animal-yield" rel="nofollow">University of Wisconsin-Madison Extension: How much meat should a beef animal yield?</a></li>
+    </ul>
+  </div>
+</Base>
+<style>
+  .answer { background: var(--hay-tint); border: 1px solid #e2cf96; border-radius: var(--radius-md); padding: 1.1rem 1.35rem 0.4rem; margin: 1rem 0 1.75rem; max-width: var(--measure); }
+  .says { font-size: 1.15rem; margin: 0 0 0.6rem; }
+  section > p { max-width: var(--measure); }
+</style>

@@ -19,7 +19,7 @@ export const PRODUCTS = {
   'whole-chicken': { group: 'poultry', unit: 'lb', range: [3, 15], maxLb: 8, yes: /\bwhole\b.*\bchickens?\b|\bchickens?,? whole\b|\bwhole broiler/i, no: /smoked|ground|cut[ -]?up|pieces|wing|leg|breast|stew|hen|rotisserie|eight|8[ -]?way|halved/i },
   'chicken-breast': { group: 'poultry', unit: 'lb', range: [7, 35], maxLb: 6, yes: /\bchicken\b.*\bbreasts?\b|\bbreasts?,? chicken/i, no: /bone[ -]in|smoked|ground|tender|sausage|marinat|cooked|jerky|split|skin[ -]on|airline/i },
   eggs: { group: 'eggs', unit: 'dozen', range: [3, 16], yes: /\beggs?\b/i, no: /duck|goose|quail|turkey|guinea|hatch|fertil|noodle|pasta|powder|dried|steak|bundle|ball|roll|easter|donat|pullet|small|plant|bite|salad|nog|carton|basket|set\b|pet|pickled|tagliolini|apron|holder/i },
-  'raw-milk': { group: 'dairy', unit: 'gallon', range: [5, 32], yes: /\braw\b.*\bmilk\b|\bmilk\b.*\braw\b/i, no: /cheese|goat|sheep|soap|kefir|yogurt|butter|cream|pet|colostrum|chocolate|powder|gouda|cheddar|feta|skim/i },
+  'raw-milk': { group: 'dairy', unit: 'half gallon', range: [2.5, 16], yes: /\braw\b.*\bmilk\b|\bmilk\b.*\braw\b/i, no: /cheese|goat|sheep|soap|kefir|yogurt|butter|cream|pet|colostrum|chocolate|powder|gouda|cheddar|feta|skim/i },
 };
 const MIXED = /\b(box|bundle|sampler|variety|combo|package deal|subscription|subscribe|share|csa|club|deposit|reserv|pre-?order|gift|donat|balance|wholesale|restaurant|case|kit|bulk|half (beef|cow|hog|pig)|quarter (beef|cow)|assort|mix(ed)?|season(ed|ing)|marinat|jerky|broth|cooked|dog|pet|membership|ticket|class|refill|sticker|shirt|recipe)\b/i;
 const ORGAN = /primal|ancestral|ancestor|caveman|organ\b|organs\b|liver|heart|kidney|keto|nose to tail|\bblend with\b/i;
@@ -86,12 +86,11 @@ export function perDozen(item) {
   if (/\b(\d{2,})\b/.test(name)) return null;
   return /\b(1|one|a|per|by the) dozen\b|\bdozen eggs\b/i.test(item.text) ? item.price : null;
 }
-export function perGallon(item) {
+// Milk is compared by the half gallon, the size most farms sell. A gallon
+// usually costs less than two halves, so gallons are left out.
+export function perHalfGallon(item) {
   const name = `${item.title} ${item.option}`;
-  if (/\bhalf[ -]?gal|1\/2 ?gal|\b0?\.5 ?gal|\b64 ?oz/i.test(name)) return item.price * 2;
-  if (/quart|pint|\boz\b|liter/i.test(name)) return null;
-  if (/\bgal(lon)?\b/i.test(name)) return item.price;
-  return null;
+  return /\bhalf[ -]?gal|1\/2 ?gal|\b0?\.5 ?gal|\b64 ?oz/i.test(name) && !/deposit|jar|glass/i.test(name) ? item.price : null;
 }
 const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 
@@ -119,7 +118,7 @@ export function farmPrices(farm, items) {
       if (OTHER_MEAT[rule.group].test(name) || BOUGHT_IN.test(item.text)) continue;
       if (/\bwagyu\b/i.test(name) && rule.group === 'beef' && !GRASS.test(`${name} ${item.text}`)) continue;
       if (rule.group === 'beef' && !grassBeef(farm, item)) continue;
-      const price = rule.unit === 'lb' ? perPound(item, rule, key.startsWith('ground-') || key === 'stew-meat') : rule.unit === 'dozen' ? perDozen(item) : perGallon(item);
+      const price = rule.unit === 'lb' ? perPound(item, rule, key.startsWith('ground-') || key === 'stew-meat') : rule.unit === 'dozen' ? perDozen(item) : perHalfGallon(item);
       if (price == null || !(price >= rule.range[0] && price <= rule.range[1])) continue; // no weight, or a mistake or a different product
       hits.push({ price, available: item.available, item });
     }
