@@ -10,7 +10,7 @@ US shoppers who want to buy grass-fed meat or dairy and don't know the jargon. P
 
 - Every number, rule, date or factual claim must come from a source you opened, and that source goes in the frontmatter `sources` list. Prefer primary sources: USDA, FSIS, certifier standards, university extension services, state agencies, peer-reviewed papers.
 - Write in your own words. Quote at most one short phrase (under 15 words) from any source.
-- Prices vary by region and year: give ranges, name the source and year, and tell readers to confirm with the farm.
+- Prices vary by region and year: give averages or ranges, name the source and the month or year, and tell readers to confirm with the farm. Link to `/grass-fed-beef-prices/` for what grass-fed farms charge. Don't quote a single farm's price unless the guide reviews that seller.
 - If sources disagree, say so.
 
 ## Claims you must not make

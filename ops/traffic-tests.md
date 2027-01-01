@@ -48,20 +48,21 @@ Google's records for the site start on December 22, 2026, so every "before" figu
 
 **Counted apart:** Freedom Farm SC and Hidden Creek Farm. Many unrelated farms share those names, so most of their 101 impressions come from people looking for a different farm, and no title can win those. They have the new version but stay out of both groups. Farms in the "Sourced from other farms" category are not in the test.
 
-### T2: Posted share prices on the Florida and Texas bulk beef pages
+### T2: Average share prices on the Florida and Texas bulk beef pages
 
 | | |
 |---|---|
 | Pages | `/bulk-beef/florida/` and `/bulk-beef/texas/`. The other states' bulk beef pages are the comparison. |
-| Change | A table of the quarter, half and whole cow prices each farm posts on its own site, with weight, deposit and pickup, each linked to its source. The title and opening use the words people search ("half cow for sale"). Notes on how shares work in each state. |
-| Why | On December 28, two pages that came up for these searches led with prices: one titled "Half a Cow in Florida: $1,885-3,435", and one listing 26 Texas farms' half cow prices. Ours had none. |
+| Change | The state's average quarter, half and whole cow price beside the national average, with how many farms each rests on and the month it covers. The title and opening use the words people search ("half cow for sale"). Notes on how shares work in each state. |
+| Why | On December 28, two pages that came up for these searches led with prices. Ours had none. |
+| Restarted January 1, 2027 | From December 28 to January 1 the pages showed each farm's own price. Harry asked for neutral averages that can't go out of date when a farm changes its site, so the test starts again on January 2 and the four days before count as neither version. |
 | Before (Dec 22 to 25) | Florida: 10 impressions, position 55.5. Texas: 12 impressions, position 41.1. No clicks. Other states together: 13 impressions, 2 clicks, position 20.0. |
 | Success | Each page averages position 30 or better on at least 100 impressions, or the two together bring 5 clicks in 28 days, while the other states don't rise by as much. |
-| Decide | Monday, February 8, 2027 |
+| Decide | Monday, February 15, 2027 |
 
 **What this can and can't show.** Ten or twelve impressions is too small a base to trust, so judge the "after" figures against the goal more than against "before". Title, table and notes changed together, so the test shows whether the whole package works, not which part did. Texas also has its own guide; Florida doesn't.
 
-**Upkeep:** the Verifier rechecks prices older than 45 days. Prices older than 90 days leave the page by themselves, and with fewer than five fresh prices the page goes back to its old form.
+**Upkeep:** see T6. With fewer than four priced farms for a half in the state, the page goes back to its old form by itself.
 
 ### T3: Guide order
 
@@ -106,9 +107,27 @@ Guides published at different times can't be compared fairly on totals, so count
 
 **What it can't do:** a notice doesn't promise that Bing lists a page or ranks it higher, and it doesn't reach Google.
 
+### T6: One page of average grass-fed prices
+
+| | |
+|---|---|
+| Page | `/grass-fed-beef-prices/`. The two guides on share sizes are the comparison. |
+| Change | A new page that answers "how much does half a cow cost" and gives average prices for beef by the cut, lamb, chicken, pork, eggs and raw milk. It takes over the half cow guide (queue #40), which was never published. |
+| Why | Searches such as "how much is a side of beef" and "how much is a cow in florida" found the site at 59 to 96 (December 22 to 25), and the pages that rank answer with prices. |
+| Before | No page. |
+| Success | Position 30 or better on at least 150 impressions, or 5 clicks in 28 days. |
+| Start | January 2, 2027 |
+| Decide | Monday, February 22, 2027 |
+
+**Rules for prices (Harry, January 1, 2027).** Show averages "based on our review", for a stated month, never one farm's price. Never label a month that wasn't read.
+
+**How it stays true.** "Average prices" (`.github/workflows/prices.yml`) runs on the 2nd of each month. It reads farms' online shops, following each site's robots.txt, and checks whether each hand-read price in `data/prices/posted.json` is still on the farm's page. It writes `data/prices/YYYY-MM.json`, and the next deploy shows that month. A price that changed or can't be found is left out and listed under `reread` for the Verifier. If too little could be read, the run fails and the page keeps showing the last month that was read, under that month's name.
+
+**What counts.** A product needs 8 farms nationwide, and a share needs 4 in a state. The rules for sorting shop items are in `scripts/prices/classify.mjs`, with tests.
+
 ## Next, in order of expected gain
 
-1. **Prices for more states, and one national price page (T6), if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A page of typical half cow prices by state, built from farms' own posted prices, is also the kind of figure that reporters and AI answers cite, so it can earn links without contacting anyone.
+1. **Average share prices on more states' bulk beef pages, if T2 works.** Georgia, Oklahoma, Nebraska, Mississippi, Kansas and Missouri have 13 to 17 bulk beef farms each. A state needs four farms with a full half cow price first.
 
 Not recommended now: head terms such as "grass-fed", "grass fed vs grass finished" and "how to cook grass fed steak". The site sits at position 67 and 71 for the first two, and large publishers and national meat brands fill the third.
 
@@ -119,7 +138,7 @@ Search data (Dec 22 to 25) argues against moving every buying guide ahead of eve
 | New order | Guide | Reason |
 |---|---|---|
 | 1 | Bone broth and collagen labels (new) | The best near miss on record: one question seen 5 times at 11.4, plus a collagen question at 9.0, and no guide answers either. |
-| 2 | What half a cow costs (new) | Searches for "how much is a side of beef", "how much is a cow in Florida" and "NC grass fed beef prices" find the site at 59 to 96. Rivals answer them with prices, and the site now holds prices from 21 farms. |
+| 2 | What half a cow costs (new) | Searches for "how much is a side of beef", "how much is a cow in Florida" and "NC grass fed beef prices" find the site at 59 to 96. Rivals answer them with prices. Became the average price page (T6) on January 1. |
 | 3 | Georgia bulk beef | 14 bulk beef farms, the most of any state without a guide apart from Nebraska and Mississippi, which tie. Only one state guide until T2 shows whether prices on the state page work better. |
 | 4 | Organic vs grass-fed milk | A narrow label question, the kind that already ranks. |
 | 5 | USDA grades and grass-fed beef | Same. |
@@ -143,3 +162,4 @@ None yet.
 - 2026-12-29: Harry approved T5 ("Yes, tell Bing"). The first notice holds the eight raw milk pages; later ones hold whatever changed.
 - 2026-12-29: T5 live (pull requests 32 and 33). Bing answered 202 (received, key still to be checked) to the eight raw milk pages at 10:54 am Pacific and 200 (accepted) when they went out again at 11:06 am. The test counts from December 30.
 - 2026-12-29: guides with the same date swapped places between builds, so the home page and the guides list were sent to Bing without a real change. Fixed the order (pull request 34).
+- 2027-01-01: Harry asked for neutral averages in place of farms' own prices ("You make the right decision and implement it"). One price page (T6) built from the half cow guide, and the Florida and Texas pages switched to averages, so T2 starts again.

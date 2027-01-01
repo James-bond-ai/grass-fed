@@ -8,10 +8,10 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { STATES, sellsDairy } from './states.mjs';
 import { sellsBulkBeef } from './bulk.mjs';
-import { pricedFarms } from './bulk-prices.mjs';
+import { priceReport, PRICES_URL } from './prices.mjs';
 import { loadPublishedFarms, loadListedFarms, loadSourcedFarms } from './farms.mjs';
 import { nearPages } from './near.mjs';
-import { TESTS, newFarmPage } from './tests.mjs';
+import { TESTS, newFarmPage, PRICED_STATES } from './tests.mjs';
 import { loadRawMilkStates, rawMilkPath } from './raw-milk-states.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -27,12 +27,13 @@ export function lastmodByPath() {
   // Farm pages rewritten for test T1 changed on the day it went live.
   const t1 = TESTS.find((t) => t.id === 'T1')?.start;
   for (const f of farms) if (t1 && newFarmPage(f.slug)) out.set(`/farm/${f.slug}/`, newest([f.last_verified_at, t1]));
+  const prices = priceReport(farms);
+  if (prices) out.set(PRICES_URL, prices.to);
   for (const s of STATES) {
     const here = farms.filter((f) => f.state === s.abbr);
     const all = newest(here.map((f) => f.last_verified_at));
     if (all) out.set(`/farms/${s.slug}/`, all);
-    const priced = pricedFarms(s.slug, here.filter(sellsBulkBeef));
-    if (priced) out.set(`/bulk-beef/${s.slug}/`, newest([priced.checked, ...priced.rows.map((r) => r.farm.last_verified_at)]));
+    if (prices && PRICED_STATES.includes(s.slug)) out.set(`/bulk-beef/${s.slug}/`, newest([prices.to, ...here.filter(sellsBulkBeef).map((f) => f.last_verified_at)]));
     const dairy = newest(here.filter(sellsDairy).map((f) => f.last_verified_at));
     if (dairy) out.set(`/dairy/${s.slug}/`, dairy);
   }

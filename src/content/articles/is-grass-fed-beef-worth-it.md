@@ -43,7 +43,7 @@ USDA's Agricultural Marketing Service (AMS) surveys farms that sell grass-fed be
 | Strip steak | $26.42 a pound | Not tracked by BLS |
 | Share of an animal, price per pound of meat you take home | $11.90 (whole) to $13.47 (eighth) | Not applicable |
 
-The AMS figures are averages across the farms surveyed, and individual farms ranged widely (regular ground beef ran from $7.00 to $16.15 a pound). AMS updates the report each quarter, so check the [current AMS report](https://www.ams.usda.gov/mnreports/lsmngfbeef.pdf) for the latest numbers.
+The AMS figures are averages across the farms surveyed, and individual farms ranged widely (regular ground beef ran from $7.00 to $16.15 a pound). AMS updates the report each quarter, so check the [current AMS report](https://www.ams.usda.gov/mnreports/lsmngfbeef.pdf) for the latest numbers. We also work out [average grass-fed beef prices](/grass-fed-beef-prices/) each month from the prices farms post themselves.
 
 On ground beef, the most common purchase, the grass-fed premium works out to roughly $4.00 to $5.30 a pound, or about 60 percent. For a household that eats 2 pounds of ground beef a week, that is about $400 to $550 more a year. Prices also vary a lot by region and by farm, so always confirm with the farm before you budget.
 

@@ -1,0 +1,773 @@
+{
+ "month": "2027-01",
+ "read_from": "2027-01-01",
+ "read_to": "2027-01-01",
+ "shops": {
+  "1915-farm": {
+   "ground-beef": 11.99,
+   "ribeye": 25.06,
+   "strip-steak": 45.98,
+   "chuck-roast": 11.6,
+   "brisket": 10.06,
+   "stew-meat": 13.99,
+   "ground-pork": 8.99,
+   "pork-chops": 17.46,
+   "whole-chicken": 7.43,
+   "chicken-breast": 17.77
+  },
+  "alderspring-ranch": {
+   "ground-beef": 16.7,
+   "strip-steak": 50.4,
+   "chuck-roast": 20.23,
+   "brisket": 20.73,
+   "pork-chops": 20.24
+  },
+  "ale-sheep-company": {
+   "ground-lamb": 15,
+   "lamb-chops": 32
+  },
+  "alleluia-acres-heritage-farm": {
+   "eggs": 8.5
+  },
+  "alluvial-farms": {
+   "pork-chops": 15,
+   "bacon": 18
+  },
+  "apple-creek-farm": {
+   "ground-beef": 12,
+   "ribeye": 26,
+   "brisket": 14,
+   "stew-meat": 14.28,
+   "ground-lamb": 21,
+   "chicken-breast": 17,
+   "eggs": 8
+  },
+  "apsey-farms": {
+   "ground-beef": 13.99,
+   "ribeye": 48.99,
+   "strip-steak": 40.58,
+   "sirloin-steak": 37.98,
+   "chuck-roast": 16.66,
+   "brisket": 16.99,
+   "stew-meat": 16.99,
+   "ground-pork": 12.99,
+   "pork-chops": 24.59,
+   "bacon": 24.99,
+   "whole-chicken": 10.57,
+   "chicken-breast": 28.74
+  },
+  "arrowhead-beef": {
+   "ground-pork": 7,
+   "pork-chops": 12.5
+  },
+  "ballerina-farm": {
+   "ground-pork": 12
+  },
+  "beck-ranch-premium-beef": {
+   "ground-beef": 16.99,
+   "ribeye": 45.54,
+   "strip-steak": 60.59,
+   "sirloin-steak": 49.85,
+   "filet": 84.7,
+   "brisket": 22.45,
+   "stew-meat": 15.99
+  },
+  "becker-farms": {
+   "pork-chops": 12,
+   "bacon": 15,
+   "whole-chicken": 6.13,
+   "chicken-breast": 12.4,
+   "eggs": 8
+  },
+  "bela-brook-farm": {
+   "ground-beef": 13.99,
+   "ribeye": 23
+  },
+  "big-oak-beef": {
+   "stew-meat": 17.5
+  },
+  "black-dog-farm": {
+   "pork-chops": 17,
+   "bacon": 20.12,
+   "whole-chicken": 8.5,
+   "chicken-breast": 19.17,
+   "eggs": 9
+  },
+  "blackwater-pastures": {
+   "ground-beef": 12.99,
+   "ribeye": 37.28,
+   "strip-steak": 32.98,
+   "sirloin-steak": 29.53,
+   "brisket": 19.16,
+   "stew-meat": 16.18
+  },
+  "bp-farms": {
+   "ground-beef": 10.95,
+   "ribeye": 36.95,
+   "sirloin-steak": 26.95,
+   "filet": 39.95,
+   "brisket": 16.95,
+   "stew-meat": 12.95,
+   "ground-pork": 9.95,
+   "pork-chops": 16.95,
+   "bacon": 18.95
+  },
+  "brass-family-farm": {
+   "brisket": 19
+  },
+  "campfire-farms": {
+   "ground-pork": 9,
+   "pork-chops": 11.2,
+   "bacon": 20
+  },
+  "canyon-valley-provisions": {
+   "brisket": 17
+  },
+  "carter-country-meats": {
+   "ground-beef": 11,
+   "ribeye": 53
+  },
+  "chama-valley-meat-co": {
+   "ground-beef": 9.75,
+   "ribeye": 33.97,
+   "strip-steak": 30.36,
+   "sirloin-steak": 19.57,
+   "chuck-roast": 13.17,
+   "brisket": 12.01,
+   "stew-meat": 12.31
+  },
+  "clover-farms-of-florida": {
+   "ground-beef": 12.5,
+   "strip-steak": 39.36,
+   "chuck-roast": 15.82,
+   "brisket": 11.18,
+   "stew-meat": 16.25,
+   "whole-chicken": 10.58,
+   "eggs": 11
+  },
+  "clover-leaf-farm-meats": {
+   "bacon": 15
+  },
+  "cloverleaf-grass-farm": {
+   "ground-beef": 10,
+   "sirloin-steak": 14.7,
+   "chuck-roast": 8.4
+  },
+  "cotton-cattle-company": {
+   "ribeye": 44.22,
+   "strip-steak": 38,
+   "sirloin-steak": 26.48,
+   "filet": 71.4,
+   "chuck-roast": 16.28,
+   "brisket": 16.25
+  },
+  "crossroads-beef": {
+   "ground-beef": 12,
+   "ribeye": 36.34,
+   "strip-steak": 35.01,
+   "sirloin-steak": 27.99,
+   "filet": 51.5,
+   "chuck-roast": 12.25,
+   "brisket": 14,
+   "stew-meat": 13
+  },
+  "dry-creek-meats": {
+   "ground-beef": 11.9,
+   "ribeye": 37,
+   "sirloin-steak": 29,
+   "chuck-roast": 14.98,
+   "brisket": 13.75,
+   "stew-meat": 14.99
+  },
+  "etta-hills-farm": {
+   "ground-beef": 12,
+   "sirloin-steak": 40,
+   "filet": 42,
+   "chuck-roast": 15,
+   "stew-meat": 14,
+   "ground-pork": 11,
+   "pork-chops": 10.91,
+   "bacon": 16,
+   "ground-lamb": 15,
+   "lamb-chops": 24,
+   "whole-chicken": 4,
+   "chicken-breast": 17,
+   "eggs": 7
+  },
+  "fifth-season-farms": {
+   "ribeye": 15.17,
+   "chuck-roast": 7.27
+  },
+  "five-marys-ranch": {
+   "ground-pork": 14,
+   "ground-lamb": 18,
+   "lamb-chops": 37.33
+  },
+  "flying-b-bar-ranch": {
+   "ground-beef": 12.99,
+   "strip-steak": 39.43,
+   "filet": 79.37,
+   "chuck-roast": 16.02,
+   "brisket": 17
+  },
+  "foxhollow-farm": {
+   "ground-beef": 15,
+   "ribeye": 28.4,
+   "strip-steak": 28.34,
+   "sirloin-steak": 23.23,
+   "chuck-roast": 17.75,
+   "brisket": 19.39,
+   "stew-meat": 16
+  },
+  "freedom-valley-farm": {
+   "ground-pork": 10.99
+  },
+  "gonsoulin-land-and-cattle": {
+   "ground-beef": 9,
+   "ribeye": 22.25,
+   "strip-steak": 19.5,
+   "sirloin-steak": 15.25,
+   "filet": 34.2,
+   "chuck-roast": 8.65,
+   "brisket": 12.65,
+   "stew-meat": 8.75
+  },
+  "grand-view-beef": {
+   "ground-beef": 14,
+   "chuck-roast": 15.09,
+   "brisket": 14.97,
+   "stew-meat": 16
+  },
+  "graze-and-roam-ranch": {
+   "ground-beef": 14.9,
+   "ribeye": 40.51,
+   "strip-steak": 38.87,
+   "sirloin-steak": 18.29,
+   "filet": 53.29,
+   "chuck-roast": 15.33,
+   "brisket": 17.78,
+   "stew-meat": 16,
+   "pork-chops": 14.54
+  },
+  "gypsum-hills-natural": {
+   "ground-beef": 9.5,
+   "stew-meat": 12
+  },
+  "harmon-creek-farms": {
+   "ground-beef": 11.5,
+   "ribeye": 24.5,
+   "strip-steak": 22,
+   "sirloin-steak": 19,
+   "filet": 39,
+   "brisket": 13,
+   "pork-chops": 10,
+   "bacon": 14,
+   "whole-chicken": 5.75,
+   "chicken-breast": 12.5,
+   "eggs": 5.5
+  },
+  "heritage-hills-farmstead": {
+   "ground-beef": 13.99,
+   "ribeye": 36.34,
+   "strip-steak": 31.98,
+   "sirloin-steak": 15.6,
+   "filet": 52,
+   "chuck-roast": 12.86,
+   "brisket": 14,
+   "ground-pork": 12.99,
+   "bacon": 26.09,
+   "whole-chicken": 14.2
+  },
+  "hidden-creek-farm": {
+   "ground-pork": 9,
+   "whole-chicken": 4.75,
+   "chicken-breast": 10.75,
+   "eggs": 6.5
+  },
+  "home-place-pastures": {
+   "ground-beef": 10.99,
+   "ribeye": 37.32,
+   "strip-steak": 30.65,
+   "sirloin-steak": 17.99,
+   "filet": 77.31,
+   "chuck-roast": 13,
+   "brisket": 9.91,
+   "stew-meat": 11.99,
+   "ground-pork": 7.99,
+   "pork-chops": 16.88,
+   "bacon": 15.99
+  },
+  "horstmann-cattle-company": {
+   "ground-beef": 12.25,
+   "ribeye": 33.7,
+   "strip-steak": 31.95,
+   "sirloin-steak": 23.41,
+   "chuck-roast": 16.34,
+   "brisket": 15.75,
+   "stew-meat": 14.99
+  },
+  "howling-flats-farm": {
+   "brisket": 8.67
+  },
+  "hunter-cattle-company": {
+   "ground-beef": 10.49,
+   "ribeye": 30.44,
+   "ground-pork": 9.26,
+   "chicken-breast": 11.54
+  },
+  "jako-farm": {
+   "ground-beef": 11.75,
+   "stew-meat": 12.5
+  },
+  "karl-family-farms": {
+   "ground-beef": 11,
+   "ribeye": 36,
+   "strip-steak": 32,
+   "filet": 48,
+   "stew-meat": 13,
+   "lamb-chops": 36
+  },
+  "knob-hill-farm": {
+   "ground-pork": 8.25
+  },
+  "kropf-meadows-farm": {
+   "eggs": 4
+  },
+  "lazy-a-ranch": {
+   "ribeye": 40,
+   "eggs": 9
+  },
+  "lilly-valley-farm": {
+   "eggs": 9
+  },
+  "lmac-ranch": {
+   "ground-beef": 10,
+   "sirloin-steak": 24,
+   "brisket": 15
+  },
+  "meadow-haven-farm": {
+   "ground-beef": 7,
+   "brisket": 9,
+   "eggs": 6.25
+  },
+  "montana-better-beef": {
+   "ground-beef": 8.5,
+   "ribeye": 29.24,
+   "strip-steak": 21.2,
+   "sirloin-steak": 21.46,
+   "chuck-roast": 8.27,
+   "brisket": 9.15,
+   "stew-meat": 8.85
+  },
+  "north-44-farm": {
+   "ground-beef": 13,
+   "brisket": 14.88,
+   "stew-meat": 17,
+   "ground-lamb": 15,
+   "whole-chicken": 7.65
+  },
+  "null-ridge-premium-beef": {
+   "ground-beef": 14
+  },
+  "off-the-shelf-farm": {
+   "ground-pork": 12,
+   "bacon": 19,
+   "eggs": 8
+  },
+  "okeechobee-farms": {
+   "ground-beef": 13,
+   "stew-meat": 10,
+   "ground-lamb": 22
+  },
+  "oreganic-beef-co": {
+   "ground-beef": 11,
+   "chuck-roast": 10
+  },
+  "painted-quarters-cattle-co": {
+   "whole-chicken": 7.78
+  },
+  "pats-pastured": {
+   "ground-beef": 15,
+   "ribeye": 31.32,
+   "strip-steak": 33.33,
+   "sirloin-steak": 30.14,
+   "filet": 50,
+   "chuck-roast": 10.07,
+   "brisket": 11.45,
+   "ground-pork": 15,
+   "pork-chops": 18.79,
+   "bacon": 29.33,
+   "whole-chicken": 9.55,
+   "chicken-breast": 19.89
+  },
+  "primal-pastures": {
+   "strip-steak": 40.8,
+   "brisket": 17.67,
+   "ground-pork": 17.99,
+   "whole-chicken": 11.43
+  },
+  "promised-land-meats": {
+   "pork-chops": 13.03
+  },
+  "rebel-pastures": {
+   "ground-beef": 13.95,
+   "ribeye": 52.69,
+   "strip-steak": 50.4,
+   "chuck-roast": 18.56,
+   "brisket": 17,
+   "stew-meat": 16.67,
+   "lamb-chops": 60
+  },
+  "robie-farm": {
+   "ground-pork": 8.99,
+   "pork-chops": 10.58,
+   "bacon": 13.59,
+   "chicken-breast": 11.69
+  },
+  "schenker-family-farms": {
+   "ground-beef": 12,
+   "chuck-roast": 13.45,
+   "ground-pork": 10,
+   "ground-lamb": 14,
+   "eggs": 7
+  },
+  "sedleys-grassfed-beef": {
+   "ground-beef": 11,
+   "ribeye": 34,
+   "strip-steak": 26,
+   "filet": 65,
+   "chuck-roast": 16,
+   "brisket": 12.5
+  },
+  "slash-j-beef-co": {
+   "ground-beef": 9
+  },
+  "stack-rock-ranch": {
+   "ground-beef": 10,
+   "ribeye": 34.76,
+   "strip-steak": 40,
+   "sirloin-steak": 28,
+   "chuck-roast": 12,
+   "brisket": 11.61
+  },
+  "stemple-creek-ranch": {
+   "ground-beef": 15.49,
+   "stew-meat": 19.99,
+   "ground-pork": 12.99,
+   "pork-chops": 29.99,
+   "ground-lamb": 16.99
+  },
+  "stillman-quality-meats": {
+   "ground-beef": 15,
+   "ribeye": 33.45,
+   "strip-steak": 38,
+   "filet": 58.41,
+   "chuck-roast": 22.57,
+   "brisket": 20,
+   "stew-meat": 21.33,
+   "ground-pork": 14,
+   "pork-chops": 24,
+   "ground-lamb": 19,
+   "lamb-chops": 35.91,
+   "chicken-breast": 17.53
+  },
+  "sugar-hill-farmstead": {
+   "ground-beef": 15,
+   "chuck-roast": 18.95,
+   "pork-chops": 18,
+   "eggs": 9
+  },
+  "sunnyside-up-pastures": {
+   "ground-beef": 10,
+   "ground-pork": 8.95
+  },
+  "svec-farm": {
+   "ground-beef": 11.97,
+   "ribeye": 28,
+   "strip-steak": 25,
+   "sirloin-steak": 18.84,
+   "filet": 33.33,
+   "chuck-roast": 12,
+   "brisket": 12,
+   "stew-meat": 13.33,
+   "ground-lamb": 18,
+   "lamb-chops": 25
+  },
+  "tennessee-grass-fed": {
+   "ground-beef": 11,
+   "whole-chicken": 7.89,
+   "chicken-breast": 23.82
+  },
+  "the-farm-at-spring-creek": {
+   "sirloin-steak": 16.99,
+   "chuck-roast": 7.91,
+   "stew-meat": 11.99
+  },
+  "the-high-lonesome-ranch": {
+   "ground-beef": 13,
+   "ribeye": 22.4,
+   "strip-steak": 35.94,
+   "sirloin-steak": 12.67
+  },
+  "triple-c-angus": {
+   "ground-pork": 12,
+   "pork-chops": 13.8,
+   "bacon": 14.32,
+   "chicken-breast": 13
+  },
+  "tyner-pond-farm": {
+   "ground-beef": 13,
+   "ribeye": 39.61,
+   "sirloin-steak": 40.98,
+   "filet": 72.95,
+   "chuck-roast": 11.41,
+   "stew-meat": 17,
+   "whole-chicken": 8,
+   "chicken-breast": 20.8
+  },
+  "vfr-beef": {
+   "strip-steak": 25.65,
+   "sirloin-steak": 21.33,
+   "filet": 40.85,
+   "chuck-roast": 12.47,
+   "brisket": 7.55
+  },
+  "walker-farms-mn": {
+   "ground-beef": 9,
+   "stew-meat": 14,
+   "ground-pork": 8,
+   "ground-lamb": 16
+  },
+  "wanda-farms": {
+   "ground-beef": 15.49,
+   "chuck-roast": 16.12,
+   "brisket": 16.33,
+   "stew-meat": 16.49,
+   "ground-pork": 11.99,
+   "bacon": 23,
+   "whole-chicken": 6.5,
+   "chicken-breast": 22
+  },
+  "watson-farms-sc": {
+   "ground-beef": 11.72,
+   "sirloin-steak": 25.5,
+   "chuck-roast": 11.99,
+   "brisket": 20.54,
+   "ground-pork": 8.99,
+   "bacon": 15.94
+  },
+  "west-fork-farmstead": {
+   "ground-beef": 12,
+   "ribeye": 27.96,
+   "strip-steak": 24.85,
+   "sirloin-steak": 16.69,
+   "filet": 34.02,
+   "chuck-roast": 13.97,
+   "brisket": 11.03,
+   "pork-chops": 12.1,
+   "bacon": 11.53,
+   "whole-chicken": 5.73,
+   "chicken-breast": 7.47
+  },
+  "what-the-cluck-farms": {
+   "pork-chops": 24.44
+  },
+  "white-angus-ranch": {
+   "ground-beef": 7.5,
+   "ribeye": 24,
+   "sirloin-steak": 24,
+   "chuck-roast": 7.5,
+   "stew-meat": 8
+  },
+  "white-oak-pastures": {
+   "ground-beef": 14.99,
+   "ribeye": 45.7,
+   "sirloin-steak": 26.99,
+   "chuck-roast": 17.5,
+   "brisket": 15,
+   "ground-pork": 10.99,
+   "pork-chops": 25.32,
+   "ground-lamb": 15.99,
+   "whole-chicken": 8.74,
+   "chicken-breast": 22.39
+  },
+  "whitehurst-farm": {
+   "chuck-roast": 12,
+   "pork-chops": 17.4,
+   "bacon": 19.99,
+   "eggs": 8.95
+  },
+  "wholly-cow-market": {
+   "ribeye": 32.67,
+   "brisket": 12.89,
+   "whole-chicken": 10
+  },
+  "wild-earth-farm": {
+   "ground-lamb": 22,
+   "lamb-chops": 27.86
+  },
+  "wishbone-heritage-farms": {
+   "ribeye": 40.22,
+   "strip-steak": 35.88,
+   "sirloin-steak": 20.26,
+   "filet": 51.07,
+   "chuck-roast": 15.19,
+   "brisket": 17.08,
+   "ground-pork": 12.74,
+   "pork-chops": 23.93,
+   "whole-chicken": 8.19,
+   "eggs": 10
+  },
+  "zoe-farms": {
+   "ground-beef": 15,
+   "ground-pork": 11
+  }
+ },
+ "confirmed": [
+  "1915-farm/half-cow",
+  "1915-farm/whole-cow",
+  "7-star-ranch/half-cow",
+  "7-star-ranch/quarter-cow",
+  "apple-valley-creamery/raw-milk",
+  "bastrop-cattle-co/half-cow",
+  "bastrop-cattle-co/whole-cow",
+  "bear-meadows-farm/raw-milk",
+  "beck-ranch-premium-beef/half-cow",
+  "beck-ranch-premium-beef/quarter-cow",
+  "beck-ranch-premium-beef/whole-cow",
+  "bela-brook-farm/quarter-cow",
+  "blackwater-pastures/half-cow",
+  "blackwater-pastures/quarter-cow",
+  "blue-wildrye-farm/raw-milk",
+  "brass-family-farm/half-cow",
+  "brass-family-farm/quarter-cow",
+  "brass-family-farm/whole-cow",
+  "brookford-farm/quarter-cow",
+  "brookford-farm/raw-milk",
+  "buck-creek-meats/half-cow",
+  "buck-creek-meats/quarter-cow",
+  "buck-creek-meats/whole-cow",
+  "canyon-valley-provisions/half-cow",
+  "canyon-valley-provisions/quarter-cow",
+  "canyon-valley-provisions/whole-cow",
+  "carter-country-meats/half-cow",
+  "carter-country-meats/quarter-cow",
+  "carter-country-meats/whole-cow",
+  "chama-valley-meat-co/half-cow",
+  "chama-valley-meat-co/whole-cow",
+  "clover-farms-of-florida/half-cow",
+  "clover-farms-of-florida/quarter-cow",
+  "clover-farms-of-florida/whole-cow",
+  "cooper-ranch/half-cow",
+  "cooper-ranch/quarter-cow",
+  "countryside-mercantile/raw-milk",
+  "cowgirl-meat-co/half-cow",
+  "cowgirl-meat-co/quarter-cow",
+  "cowgirl-meat-co/whole-cow",
+  "cricket-creek-farm/raw-milk",
+  "cunningham-pastured-meats/half-cow",
+  "dirty-dog-farm/half-cow",
+  "dirty-dog-farm/quarter-cow",
+  "dirty-dog-farm/whole-cow",
+  "dry-creek-meats/half-cow",
+  "dry-creek-meats/quarter-cow",
+  "dry-creek-meats/whole-cow",
+  "ebersole-cattle-co/half-cow",
+  "ebersole-cattle-co/quarter-cow",
+  "etta-hills-farm/half-cow",
+  "etta-hills-farm/quarter-cow",
+  "etta-hills-farm/whole-cow",
+  "fontenot-beef/half-cow",
+  "fontenot-beef/quarter-cow",
+  "fort-mccoy-ranch/half-cow",
+  "fort-mccoy-ranch/quarter-cow",
+  "fort-mccoy-ranch/whole-cow",
+  "foxhollow-farm/half-cow",
+  "foxhollow-farm/quarter-cow",
+  "foxhollow-farm/whole-cow",
+  "grand-view-beef/half-cow",
+  "grand-view-beef/quarter-cow",
+  "grand-view-beef/whole-cow",
+  "gypsum-hills-natural/half-cow",
+  "gypsum-hills-natural/quarter-cow",
+  "gypsum-hills-natural/whole-cow",
+  "heritage-homestead-farms/half-cow",
+  "heritage-homestead-farms/whole-cow",
+  "holy-cow-beef/half-cow",
+  "holy-cow-beef/quarter-cow",
+  "holy-cow-beef/whole-cow",
+  "home-place-pastures/half-cow",
+  "home-place-pastures/quarter-cow",
+  "home-place-pastures/whole-cow",
+  "horstmann-cattle-company/quarter-cow",
+  "hunter-cattle-company/half-cow",
+  "hunter-cattle-company/quarter-cow",
+  "hunter-cattle-company/whole-cow",
+  "i6-cattle-co/half-cow",
+  "i6-cattle-co/whole-cow",
+  "kansas-city-grass-fed-beef/half-cow",
+  "kansas-city-grass-fed-beef/quarter-cow",
+  "kansas-city-grass-fed-beef/whole-cow",
+  "kropf-meadows-farm/half-cow",
+  "kropf-meadows-farm/quarter-cow",
+  "larson-farm/raw-milk",
+  "lockhart-cattle-company/half-cow",
+  "lockhart-cattle-company/quarter-cow",
+  "lockhart-cattle-company/whole-cow",
+  "montana-better-beef/half-cow",
+  "montana-better-beef/quarter-cow",
+  "north-44-farm/half-cow",
+  "north-44-farm/quarter-cow",
+  "north-44-farm/whole-cow",
+  "north-country-creamery/raw-milk",
+  "null-ridge-premium-beef/half-cow",
+  "old-ford-farm/raw-milk",
+  "osage-creek-farms/half-cow",
+  "osage-creek-farms/quarter-cow",
+  "osage-creek-farms/whole-cow",
+  "pasture-104-grass-fed-meats/half-cow",
+  "pasture-104-grass-fed-meats/quarter-cow",
+  "pasture-104-grass-fed-meats/whole-cow",
+  "pats-pastured/quarter-cow",
+  "pleasant-meadow-farm/half-cow",
+  "pleasant-meadow-farm/quarter-cow",
+  "pleasant-meadow-farm/whole-cow",
+  "rebel-pastures/quarter-cow",
+  "sampson-family-farm/half-cow",
+  "sampson-family-farm/quarter-cow",
+  "sampson-family-farm/whole-cow",
+  "schenker-family-farms/half-cow",
+  "sedleys-grassfed-beef/half-cow",
+  "sedleys-grassfed-beef/quarter-cow",
+  "sedleys-grassfed-beef/whole-cow",
+  "solstice-beef-company/half-cow",
+  "solstice-beef-company/quarter-cow",
+  "stack-rock-ranch/half-cow",
+  "stack-rock-ranch/whole-cow",
+  "stillman-quality-meats/quarter-cow",
+  "sugar-hill-farmstead/half-cow",
+  "sugar-hill-farmstead/quarter-cow",
+  "tennessee-grass-fed/half-cow",
+  "tennessee-grass-fed/quarter-cow",
+  "the-five-mile-beef/half-cow",
+  "the-five-mile-beef/quarter-cow",
+  "the-five-mile-beef/whole-cow",
+  "triple-r-pastures/half-cow",
+  "tyner-pond-farm/half-cow",
+  "tyner-pond-farm/quarter-cow",
+  "utah-natural-meat/raw-milk",
+  "wanda-farms/half-cow",
+  "wanda-farms/quarter-cow",
+  "wanda-farms/whole-cow",
+  "white-angus-ranch/half-cow",
+  "white-angus-ranch/quarter-cow",
+  "white-angus-ranch/whole-cow",
+  "white-oak-pastures/half-cow",
+  "white-oak-pastures/quarter-cow",
+  "wholly-cow-market/half-cow",
+  "wholly-cow-market/whole-cow",
+  "wild-harmony-farm/half-cow",
+  "zoe-farms/half-cow"
+ ],
+ "reread": []
+}

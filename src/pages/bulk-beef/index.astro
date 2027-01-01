@@ -8,12 +8,14 @@ import BulkPlanner from '../../components/BulkPlanner.astro';
 import SourcedSection from '../../components/SourcedSection.astro';
 import { sourcedSelling } from '../../data/sourced.mjs';
 import { sellsBulkBeef, loadBulkBeefFarms, bulkBeefStates, bulkIndexable, BULK_GUIDE } from '../../data/bulk.mjs';
-import { pricedFarms } from '../../data/bulk-prices.mjs';
+import { loadPublishedFarms } from '../../data/farms.mjs';
+import { priceReport, shareDollars, PRICES_URL } from '../../data/prices.mjs';
 
 const farms = loadBulkBeefFarms();
 const sourced = sourcedSelling(['beef']).filter(sellsBulkBeef);
 const states = bulkBeefStates(farms).sort((a, b) => a.st.name.localeCompare(b.st.name));
-const withPrices = states.filter(({ st, farms: sf }) => pricedFarms(st.slug, sf));
+const report = priceReport(loadPublishedFarms());
+const half = report?.products['half-cow'];
 ---
 <Base title="Buy a quarter or half cow: bulk grass-fed beef by state" description={`${farms.length} verified US farms selling grass-fed beef by the quarter, half or whole animal, listed by state with feeding claims, pickup and delivery.`} noindex={!bulkIndexable(farms.length)}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Bulk beef</nav>
@@ -22,7 +24,7 @@ const withPrices = states.filter(({ st, farms: sf }) => pricedFarms(st.slug, sf)
   {states.length > 0 && (
     <p class="state-pills">{states.map(({ st, farms: sf }) => <a href={`/bulk-beef/${st.slug}/`}>{st.name} <span>{sf.length}</span></a>)}</p>
   )}
-  {withPrices.length > 0 && <p>See what farms charge for a quarter, half or whole cow in {withPrices.map(({ st }, i) => <>{i > 0 && (i === withPrices.length - 1 ? ' and ' : ', ')}<a href={`/bulk-beef/${st.slug}/#prices`}>{st.name}</a></>)}, from each farm's own website.</p>}
+  {half && <p>Half a grass-fed cow averaged <strong>{shareDollars(half.average)}</strong> across {half.farms} farms in {report.name}. <a href={PRICES_URL}>See average grass-fed beef prices</a></p>}
   <BulkPlanner count={farms.length} target="bulk-farms" />
   {farms.length ? (
     <>

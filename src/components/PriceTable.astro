@@ -1,0 +1,38 @@
+---
+// Average prices for a list of products, with how many farms each rests on.
+import { UNIT, cents } from '../data/prices.mjs';
+interface Props { report: any; products: string[][]; caption: string }
+const { report, products, caption } = Astro.props;
+const rows = products.filter(([p]) => report.products[p]).map(([p, name, size]) => ({ p, name, size, a: report.products[p] }));
+const changes = rows.some((r) => r.a.change);
+const sign = (c: any) => (Math.abs(c.percent) < 0.5 ? 'No change' : `${c.percent > 0 ? 'Up' : 'Down'} ${Math.abs(c.percent).toFixed(0)}%`);
+---
+<table class="avg">
+  <caption class="visually-hidden">{caption}</caption>
+  <thead><tr><th scope="col">Product</th><th scope="col">Average</th><th scope="col">Middle half of farms</th>{changes && <th scope="col">Since {report.prevName}</th>}<th scope="col">Farms</th></tr></thead>
+  <tbody>
+    {rows.map(({ p, name, size, a }) => (
+      <tr>
+        <th scope="row">{name}{size && <span class="sub">{size}</span>}</th>
+        <td data-label="Average"><strong>{cents(a.average)}</strong> {UNIT[p as keyof typeof UNIT] ?? 'a pound'}</td>
+        <td data-label="Middle half of farms">{cents(a.low)} to {cents(a.high)}</td>
+        {changes && <td data-label={`Since ${report.prevName}`}>{a.change ? sign(a.change) : 'Too few farms to say'}</td>}
+        <td data-label="Farms">{a.farms}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+<style>
+  .avg { border-collapse: collapse; width: 100%; max-width: 52rem; margin: 1rem 0 1.25rem; font-variant-numeric: tabular-nums; }
+  .avg th, .avg td { text-align: left; vertical-align: top; padding: 0.65rem 0.8rem 0.65rem 0; border-bottom: 1px solid var(--rule); }
+  .avg thead th { font-size: 0.85rem; color: var(--ink-soft); font-weight: 600; border-bottom-width: 2px; }
+  .avg tbody th { font-weight: 600; }
+  .sub { display: block; font-size: 0.85rem; font-weight: 400; color: var(--ink-soft); }
+  @media (max-width: 620px) {
+    .avg, .avg tbody, .avg tr, .avg th, .avg td { display: block; }
+    .avg thead { display: none; }
+    .avg tr { border-bottom: 1px solid var(--rule); padding: 0.8rem 0; }
+    .avg tbody th, .avg td { border: 0; padding: 0.15rem 0; }
+    .avg td::before { content: attr(data-label) ': '; color: var(--ink-soft); font-size: 0.85rem; }
+  }
+</style>
