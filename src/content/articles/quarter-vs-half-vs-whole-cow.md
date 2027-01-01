@@ -88,7 +88,7 @@ Bigger shares usually cost less per pound, but you pay more at once. The most re
 | Half | $5.76 | $12.39 |
 | Whole | $5.90 | $11.90 |
 
-The same report lists processing at an average of $0.94 per pound of hanging weight and a slaughter fee averaging $125 per head. Because these are averages across whatever farms reported, the pattern is not perfectly tidy: this quarter, whole carcasses averaged slightly more per hanging pound than halves. The packaged-weight prices show the clearer trend, with each step up in size a little cheaper per pound. These are not grass-fed prices, and grass-finished farms may charge more or less. Prices vary by region and year, so confirm the current price with the farm.
+The same report lists processing at an average of $0.94 per pound of hanging weight and a slaughter fee averaging $125 per head. Because these are averages across whatever farms reported, the pattern is not perfectly tidy: this quarter, whole carcasses averaged slightly more per hanging pound than halves. The packaged-weight prices show the clearer trend, with each step up in size a little cheaper per pound. These are not grass-fed prices, and grass-finished farms may charge more or less. Our [average grass-fed beef prices](/grass-fed-beef-prices/) show what grass-fed farms post for each share, updated monthly. Prices vary by region and year, so confirm the current price with the farm.
 
 Using those averages and our estimated grass-finished hanging weights, here is roughly what you would pay up front (beef plus processing plus your part of the slaughter fee):
 

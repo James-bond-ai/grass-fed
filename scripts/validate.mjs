@@ -15,9 +15,9 @@ import { STATES, STATE_BY_ABBR, SPECIES, FEEDING, CHANNELS, CERTIFICATIONS, DAIR
 import { RAW_MILK, RAW_MILK_SOURCES, RAW_MILK_CHECKED } from '../src/data/raw-milk.mjs';
 import { GEO_DIR, farmCoords } from '../src/data/geo.mjs';
 import { SOURCE_TYPES } from '../src/data/sourced.mjs';
-import { loadBulkPrices } from '../src/data/bulk-prices.mjs';
+import { loadPrices } from '../src/data/prices.mjs';
 import { loadAllFarms } from '../src/data/farms.mjs';
-import { checkBulkPrices } from './bulk-prices/check.mjs';
+import { checkPrices } from './prices/check.mjs';
 import { loadRawMilkStates } from '../src/data/raw-milk-states.mjs';
 import { checkRawMilkStates } from './raw-milk/check.mjs';
 
@@ -325,10 +325,10 @@ if (explicit.length || explicitJson.length) {
     }
   }
 
-  // Share prices farms post on their own sites, shown on the bulk beef state pages.
-  const bp = path.join(ROOT, 'data/bulk-prices.json');
+  // Prices read from farms' own sites, shown only as averages.
+  const bp = path.join(ROOT, 'data/prices');
   try {
-    const r = checkBulkPrices(loadBulkPrices(), loadAllFarms(), today);
+    const r = checkPrices(loadPrices(), loadAllFarms(), today);
     r.errors.forEach((m) => err(bp, m));
     r.warnings.forEach((m) => warn(bp, m));
   } catch (e) {

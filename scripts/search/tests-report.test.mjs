@@ -20,7 +20,7 @@ test('the split is even, stable and covers every farm that raises its own animal
 });
 
 test('state pages fall in one T2 group and other pages in none', () => {
-  assert.equal(T2.groups.find((g) => g.match('/bulk-beef/florida/')).name, 'Florida, with prices');
+  assert.equal(T2.groups.find((g) => g.match('/bulk-beef/florida/')).name, 'Florida, with averages');
   assert.equal(T2.groups.find((g) => g.match('/bulk-beef/ohio/')).role, 'comparison');
   assert.equal([...T1.groups, ...T2.groups].filter((g) => g.match('/bulk-beef/') || g.match('/guides/x/') || g.match('/farms/ohio/')).length, 0);
 });

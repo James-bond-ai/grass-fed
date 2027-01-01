@@ -32,7 +32,7 @@ jobs:
         run: npm run validate
       - name: Build site
         run: npm run build
-      - run: node --test scripts/audit/seo.test.mjs
+      - run: node --test scripts/audit/seo.test.mjs scripts/prices/prices.test.mjs
       - name: Search engine audit
         # Fails only on errors (missing title, description or canonical, broken
         # internal links, a noindex page in the sitemap). Warnings are printed.
@@ -41,7 +41,7 @@ jobs:
         # Pull requests only: prints their title, description and text to the
         # log, so the wording can be read before merging.
         if: github.event_name == 'pull_request'
-        run: node scripts/audit/show.mjs dist /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/ /raw-milk/ohio/ /raw-milk/wisconsin/ /raw-milk/colorado/ /raw-milk/connecticut/ /raw-milk/illinois/ /raw-milk/north-carolina/ /raw-milk/oregon/ /raw-milk/california/
+        run: node scripts/audit/show.mjs dist /grass-fed-beef-prices/ /bulk-beef/ /bulk-beef/florida/ /bulk-beef/texas/ /bulk-beef/ohio/ /farm/bartl-farms/ /farm/7-star-ranch/ /farm/hidden-creek-farm/ /farm/barton-beef/ /farm/baldwin-beef/ /raw-milk/ohio/ /raw-milk/wisconsin/ /raw-milk/colorado/ /raw-milk/connecticut/ /raw-milk/illinois/ /raw-milk/north-carolina/ /raw-milk/oregon/ /raw-milk/california/
       - run: node --test scripts/indexnow/indexnow.test.mjs
       - name: Record what each page says
         # Compared after the deploy with the last record Bing was told about.

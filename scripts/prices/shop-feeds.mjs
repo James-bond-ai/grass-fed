@@ -3,6 +3,10 @@
 // WooCommerce (/wp-json/wc/store/v1/products) and Squarespace (?format=json).
 // Shops on other systems are skipped. Respects robots.txt, asks each site for
 // one thing at a time and waits between requests.
+//
+// Shopify shops show prices in the currency of the country a visitor seems to
+// be in, and GitHub's computers can be anywhere. So we ask as a US visitor, and
+// skip a shop that answers in another currency.
 export const UA = 'Mozilla/5.0 (compatible; grassfed.food-prices/1.0; +https://grassfed.food/methodology/)';
 const PAUSE = 1000;
 const MAX_PAGES = 6;
@@ -44,8 +48,8 @@ export function robotsAllow(rules, target) {
 export function client(fetchImpl = fetch, pause = PAUSE) {
   const robots = new Map();
   const get = async (url, accept) => {
-    const res = await fetchImpl(url, { headers: { 'User-Agent': UA, Accept: accept }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
-    return { ok: res.ok, status: res.status, url: res.url || url, type: res.headers.get('content-type') ?? '', text: await res.text() };
+    const res = await fetchImpl(url, { headers: { 'User-Agent': UA, Accept: accept, 'Accept-Language': 'en-US,en', Cookie: 'localization=US; cart_currency=USD' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+    return { ok: res.ok, status: res.status, url: res.url || url, currency: (res.headers.get('set-cookie') ?? '').match(/cart_currency=([A-Z]{3})/)?.[1] ?? null, text: await res.text() };
   };
   return async (url, accept = 'application/json') => {
     const u = new URL(url);
@@ -104,15 +108,18 @@ export async function readShop(farm, get = client()) {
   for (const origin of origins) {
     try {
       const items = [];
+      let currency = null;
       for (let page = 1; page <= MAX_PAGES; page++) {
-        const r = await get(`${origin}/products.json?limit=250&page=${page}`);
+        const r = await get(`${origin}/products.json?limit=250&page=${page}&country=US&currency=USD`);
         if (r.status === 'robots') why.push('robots.txt');
         const d = json(r);
         if (!Array.isArray(d?.products)) break;
+        if (r.currency && r.currency !== 'USD') return { system: null, why: `prices shown in ${r.currency}` };
+        currency = r.currency;
         items.push(...fromShopify(d, new URL(r.url).origin));
         if (d.products.length < 250) break;
       }
-      if (items.length) return { system: 'shopify', items };
+      if (items.length) return { system: 'shopify', currency, items };
       for (let page = 1; page <= MAX_PAGES; page++) {
         const r = await get(`${origin}/wp-json/wc/store/v1/products?per_page=100&page=${page}`);
         const d = json(r);

@@ -35,7 +35,7 @@ const sourced = new Set(loadSourcedFarms().map((f) => f.slug));
 export const newFarmPage = (slug) => !sourced.has(slug) && (SHARED_NAME_FARMS.includes(slug) || half(slug, FARM_PAGE_SALT) === 1);
 const inFarmTest = (slug) => !!slug && !sourced.has(slug) && !SHARED_NAME_FARMS.includes(slug);
 
-// ---- T2: posted prices on bulk beef state pages ----------------------------
+// ---- T2: average share prices on bulk beef state pages ----------------------
 export const PRICED_STATES = ['florida', 'texas'];
 
 // ---- T4: raw milk state pages are listed in data/raw-milk-states.json --------
@@ -57,13 +57,13 @@ export const TESTS = [
   },
   {
     id: 'T2',
-    name: 'Posted share prices on the Florida and Texas bulk beef pages',
-    start: '2026-12-29',
-    judge: '2027-02-08',
+    name: 'Average share prices on the Florida and Texas bulk beef pages',
+    start: '2027-01-02', // restarted: single farms' prices became averages on January 1
+    judge: '2027-02-15',
     compare: 'position',
     groups: [
-      { name: 'Florida, with prices', role: 'changed', match: (p) => bulkState(p) === 'florida' },
-      { name: 'Texas, with prices', role: 'changed', match: (p) => bulkState(p) === 'texas' },
+      { name: 'Florida, with averages', role: 'changed', match: (p) => bulkState(p) === 'florida' },
+      { name: 'Texas, with averages', role: 'changed', match: (p) => bulkState(p) === 'texas' },
       { name: 'Other states, no prices', role: 'comparison', match: (p) => { const s = bulkState(p); return !!s && !PRICED_STATES.includes(s); } },
     ],
   },
@@ -76,6 +76,17 @@ export const TESTS = [
     groups: [
       { name: 'Raw milk state pages', role: 'changed', match: (p) => /^\/raw-milk\/[^/]+\/?$/.test(p) },
       { name: 'The 50-state raw milk guide', role: 'comparison', match: (p) => /^\/guides\/raw-milk-laws-by-state\/?$/.test(p) },
+    ],
+  },
+  {
+    id: 'T6',
+    name: 'One page of average grass-fed prices by month',
+    start: '2027-01-02',
+    judge: '2027-02-22',
+    compare: 'position',
+    groups: [
+      { name: 'Average price page', role: 'changed', match: (p) => /^\/grass-fed-beef-prices\/?$/.test(p) },
+      { name: 'The two share size guides', role: 'comparison', match: (p) => /^\/guides\/(how-to-buy-a-quarter-cow|quarter-vs-half-vs-whole-cow)\/?$/.test(p) },
     ],
   },
 ];

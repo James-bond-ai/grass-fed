@@ -39,7 +39,8 @@ async function main() {
     const get = client();
     let shop = { system: null, why: 'error' };
     try { shop = await readShop(farm, get); } catch (e) { shop.why = e.message; }
-    systems[shop.system ?? 'none'] = (systems[shop.system ?? 'none'] ?? 0) + 1;
+    const kind = shop.system ? `${shop.system}${shop.currency ? ` ${shop.currency}` : ''}` : /currency|shown in/.test(shop.why) ? shop.why : 'none';
+    systems[kind] = (systems[kind] ?? 0) + 1;
     if (shop.items) {
       const found = farmPrices(farm, shop.items);
       if (DRY) for (const [k, v] of Object.entries(found)) console.log(`OBS|${k}|${farm.slug}|${v.price}|${v.items}|${v.example.title.slice(0, 70)}|${v.example.option.slice(0, 40)}|${v.example.price}`);

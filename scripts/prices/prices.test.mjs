@@ -28,6 +28,12 @@ test('a shop that disallows its product list is not read', async () => {
   assert.deepEqual(asked, ['https://f.com/robots.txt']);
 });
 
+test('a shop that answers in another currency is skipped', async () => {
+  const shop = (cookie) => client(async (url) => ({ ok: !url.endsWith('robots.txt'), status: 200, url, headers: new Headers({ 'set-cookie': cookie }), text: async () => JSON.stringify({ products: [{ title: 'Eggs', handle: 'eggs', variants: [{ title: '1 Dozen', price: '8.00' }] }] }) }), 0);
+  assert.equal((await readShop({ website: 'https://f.com/' }, shop('cart_currency=USD; path=/'))).items.length, 1);
+  assert.equal((await readShop({ website: 'https://f.com/' }, shop('cart_currency=CAD; path=/'))).why, 'prices shown in CAD');
+});
+
 test('weights', () => {
   const cases = { '1.25 - 1.5 lbs': 1.375, '12 oz': 0.75, '80/20 - 16oz Package': 1, '.51 lbs': 0.51, '1 1/2 lb': 1.5, '10#': 10, '3 lb 4 oz': null, 'Large': null };
   for (const [t, w] of Object.entries(cases)) assert.equal(pounds(t), w, t);

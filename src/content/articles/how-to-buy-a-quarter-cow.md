@@ -94,7 +94,9 @@ The most recent national figures we found come from the USDA Agricultural Market
 | Processing, per lb hanging weight, paid to processor | $0.57 to $1.25 | $0.94 |
 | Slaughter fee, per head | $100 to $150 | $125 |
 
-These numbers sit in the general direct-to-consumer section of the report, not its grass-fed section, so they are not grass-fed prices. Treat them as a starting point: a grass-finished farm may charge more or less. The same table lists quarters priced with processing included at $5.25 to $12.95 per pound of hanging weight (average $8.04), and quarters priced by packaged meat weight at $8.50 to $19.00 per pound (average $13.09). Prices vary by region and year, so confirm the current price with the farm.
+For grass-fed shares, see our [average grass-fed beef prices](/grass-fed-beef-prices/), worked out each month from what farms post on their own websites.
+
+The USDA numbers above sit in the general direct-to-consumer section of the report, not its grass-fed section, so they are not grass-fed prices. Treat them as a starting point: a grass-finished farm may charge more or less. The same table lists quarters priced with processing included at $5.25 to $12.95 per pound of hanging weight (average $8.04), and quarters priced by packaged meat weight at $8.50 to $19.00 per pound (average $13.09). Prices vary by region and year, so confirm the current price with the farm.
 
 ### A worked example
 
