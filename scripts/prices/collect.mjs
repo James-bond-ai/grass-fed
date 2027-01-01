@@ -23,7 +23,8 @@ export function postedInShop(entry, items) {
   const here = items.filter((i) => samePage(i.url, entry.url));
   return here.length ? here.some((i) => entry.find.some((f) => i.price === Number(String(f).replace(/[$,]/g, '')) || hasPrice(`${i.title} ${i.option} ${i.text}`, f))) : null;
 }
-export function postedOnPage(entry, html) {
+export function postedOnPage(entry, source) {
+  const html = source.replace(/&quot;/g, '"').replace(/&#0?36;/g, '$'); // some shops keep their data in attributes
   const text = plain(html);
   return entry.find.some((f) => hasPrice(text, f) || hasPrice(html, f) || new RegExp(`"(?:price|amount|unit_price)\\w*"\\s*:\\s*"?${String(f).replace(/[$,]/g, '').replace('.', '\\.')}(?:\\.0+)?"?[,}]`).test(html));
 }
@@ -55,6 +56,7 @@ async function main() {
         if (!pages.has(p.url)) { try { pages.set(p.url, await get(p.url, 'text/html')); } catch (e) { pages.set(p.url, { ok: false, status: e.cause?.code ?? e.message }); } }
         const r = pages.get(p.url);
         ok = r.ok ? postedOnPage(p, r.text) : false;
+        if (DRY && r.ok && !ok) { const t = r.text.replace(/(\d),(?=\d{3})/g, '$1'); const n = String(p.find[0]).replace(/[$,]/g, '').replace(/\.0+$/, ''); const at = t.indexOf(n); console.log(`DEBUG|${keyOf(p)}|${r.url}|${t.length} characters|${at < 0 ? 'absent' : t.slice(Math.max(0, at - 90), at + 40).replace(/\s+/g, ' ')}`); }
         why = r.ok ? 'price not found on the page' : `page answered ${r.status}`;
       }
       if (ok) month.confirmed.push(keyOf(p));
