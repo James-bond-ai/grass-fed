@@ -3,9 +3,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseRobots, robotsAllow, fromWoo, readShop, client } from './shop-feeds.mjs';
 import { pounds, farmPrices } from './classify.mjs';
-import { hasPrice, postedInShop, postedOnPage, mergeMonth } from './collect.mjs';
-import { observations, average, change, priceReport, loadPrices, keyOf } from '../../src/data/prices.mjs';
+import { hasPrice, postedInShop, postedOnPage, mergeMonth, keepMonths } from './collect.mjs';
+import { observations, average, change, priceReport, loadPrices, handPrices, priceHistory } from '../../src/data/prices.mjs';
+import { chartHtml, geometry, runs, ticks } from '../../src/data/price-chart.mjs';
+import { readOn, recheckDue, loadSellerPrices } from '../../src/data/seller-prices.mjs';
 import { checkPrices } from './check.mjs';
+import { checkSellers, shows } from './sellers.mjs';
 import { loadPublishedFarms, loadAllFarms } from '../../src/data/farms.mjs';
 
 const item = (title, option, price, more = {}) => ({ title, option, price, available: true, grams: null, text: '', url: 'https://f.com/products/x', ...more });
@@ -114,4 +117,58 @@ test('the saved price files are valid and make a page', () => {
   const r = priceReport(loadPublishedFarms());
   assert.ok(r.products['half-cow'].farms >= 8 && r.products['ground-beef'].farms >= 8);
   assert.ok(r.from.startsWith(r.month) && r.to.startsWith(r.month));
+});
+
+test("reading a price again doesn't change a month already saved", () => {
+  const jan = { month: '2027-01', shops: {}, confirmed: ['a/half-cow'] };
+  const posted = Array.from({ length: 8 }, (_, i) => ({ slug: `f${i}`, product: 'half-cow', price: [2000 + i * 100], read_on: '2027-01-04' }));
+  keepMonths([jan], posted, new Set(posted.map((p) => p.slug)));
+  const before = priceHistory({ months: [jan], posted })['half-cow'][0];
+  const later = posted.slice(1).map((p) => ({ ...p, price: [5000], read_on: '2027-02-07' })); // one farm took its price down, the rest went up
+  const feb = { month: '2027-02', shops: {}, confirmed: [] };
+  const h = priceHistory({ months: [jan, feb], posted: later })['half-cow'];
+  assert.deepEqual(h, [before]); // February has 7 farms, one short
+  assert.equal(before.average, 2350);
+  // Fixed the same month, the new figure wins.
+  assert.equal(handPrices(jan, [{ ...posted[0], price: [2200], read_on: '2027-01-10' }])[0].price, 2200);
+});
+
+const point = (month, average) => ({ month, name: month, farms: 9, average, low: average * 0.9, high: average * 1.1 });
+test('the chart needs two months and never fills one in', () => {
+  const s = { product: 'ground-beef', label: 'Ground beef', unit: 'a pound', points: [point('2027-01', 12)] };
+  assert.equal(chartHtml(s), '');
+  s.points.push(point('2027-02', 12.5), point('2027-04', 13));
+  const html = chartHtml(s);
+  assert.equal(html.match(/ph-dot/g).length, 3);
+  assert.equal(html.match(/<polyline/g).length, 1); // March wasn't read, so April stands alone
+  assert.deepEqual(runs(s.points).map((r) => r.length), [2, 1]);
+  assert.match(html, /\$12\.00 in 2027-01, \$13\.00 in 2027-04/);
+  const g = geometry(s.points);
+  assert.ok(Math.abs((g.px('2027-02') - g.px('2027-01')) * 3 - (g.px('2027-04') - g.px('2027-01'))) < 1e-6); // a missing month keeps its width
+  assert.ok(g.y[0] <= 10.8 && g.y.at(-1) >= 14.3 && g.y.length <= 6);
+  for (const [lo, hi] of [[5, 5], [6.1, 9.4], [2350, 3100], [40, 67]]) { const t = ticks(lo, hi); assert.ok(t[0] <= lo && t.at(-1) >= hi && t.length >= 2 && t.length <= 7, `${lo} ${hi}: ${t}`); }
+});
+
+test('seller prices match the guides that show them', () => {
+  assert.equal(shows('now $14.99 a pound', '$14.99'), true);
+  assert.equal(shows('the box is $1,181.79', '$1'), false);
+  assert.equal(shows('from $179.', '$179'), true);
+  assert.equal(shows('from $179.50', '$179'), false);
+  const page = { guide: 'g', seller: 'S', url: 'https://s.com/p', read_on: '2027-01-04', figures: { Ribeye: '$20.00' } };
+  const data = { pace: 'monthly', last_recheck: null, pages: [page] };
+  assert.deepEqual(checkSellers(data, { g: { kind: 'review', body: 'Ribeye $20.00' } }, '2027-01-05'), { errors: [], warnings: [] });
+  assert.equal(checkSellers(data, { g: { kind: 'review', body: 'Ribeye $21.00' } }, '2027-01-05').errors.length, 1);
+  assert.equal(checkSellers(data, { g: { kind: 'review', body: 'Ribeye $20.00' } }, '2027-04-05').warnings.length, 1);
+  assert.equal(checkSellers({ ...data, pages: [] }, { g: { kind: 'review', body: '$20.00' } }, '2027-01-05').warnings.length, 1);
+  assert.deepEqual(readOn('g', { pages: [page, { ...page, read_on: '2026-12-07' }] }), { from: '2026-12-07', to: '2027-01-04' });
+});
+
+test('the recheck runs on the first Monday of a month, or every Monday', () => {
+  const at = (pace, last, today) => recheckDue({ pace, last_recheck: last }, today);
+  assert.equal(at('monthly', null, '2027-01-04'), true);
+  assert.equal(at('monthly', '2027-01-04', '2027-01-11'), false);
+  assert.equal(at('monthly', '2027-01-04', '2027-02-01'), true);
+  assert.equal(at('weekly', '2027-01-04', '2027-01-11'), true);
+  assert.equal(at('weekly', '2027-01-04', '2027-01-04'), false);
+  assert.ok(loadSellerPrices().pages.length);
 });

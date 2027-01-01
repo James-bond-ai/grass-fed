@@ -123,6 +123,8 @@ Guides published at different times can't be compared fairly on totals, so count
 
 **How it stays true.** "Average prices" (`.github/workflows/prices.yml`) runs on the 2nd of each month. It reads farms' online shops, following each site's robots.txt, and checks whether each hand-read price in `data/prices/posted.json` is still on the farm's page. It writes `data/prices/YYYY-MM.json`, and the next deploy shows that month. A price that changed or can't be found is left out and listed under `reread` for the Verifier. If too little could be read, the run fails and the page keeps showing the last month that was read, under that month's name.
 
+**The line chart (Harry, January 1, 2027).** "It would be cool to have a line chart that shows the average over a period of time as we grab it." Every month's file is kept, with a copy of the hand-read prices it counted, so an old month never changes. The chart appears by itself when a second month has been read. It draws only months that were read: a missed month is a gap. One month is never drawn as a line, and nothing is backfilled.
+
 **What counts.** A product needs 8 farms nationwide, and a share needs 4 in a state. The rules for sorting shop items are in `scripts/prices/classify.mjs`, with tests.
 
 ## Next, in order of expected gain
@@ -164,3 +166,4 @@ None yet.
 - 2026-12-29: guides with the same date swapped places between builds, so the home page and the guides list were sent to Bing without a real change. Fixed the order (pull request 34).
 - 2027-01-01: Harry asked for neutral averages in place of farms' own prices ("You make the right decision and implement it"). One price page (T6) built from the half cow guide, and the Florida and Texas pages switched to averages, so T2 starts again.
 - 2027-01-01: T6 and the new T2 pages live (pull request 35), checked live on desktop and at phone width, and accepted by Bing the same day. January's averages rest on 124 farms in 45 states. In testing, some shops answered in the currency of the computer's country, so the reader now asks as a US visitor and skips any shop that answers in another currency. The first scheduled run is January 2; it adds to January's figures.
+- 2027-01-01: Harry: "Recheck them Monday, but make sure readers know this is just guidance and they should visit the sellers page for any updates." Every page that shows a price now says so near the top, with the day sellers' prices were last read. The T2 and T6 pages got the note before those tests began on January 2. The Compliance agent rechecks 42 seller pages on the first Monday of each month, from January 4. The T6 page gains its chart when February is read; note that date here.

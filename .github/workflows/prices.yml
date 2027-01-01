@@ -4,12 +4,11 @@ name: Average prices
 on:
   schedule:
     - cron: '23 7 2 * *'
+  # By hand: "dry" shows what would be read and saves nothing. Use it sparingly:
+  # every run asks farms' websites again, and some stop answering.
   workflow_dispatch:
-  pull_request:
-    paths:
-      - 'scripts/prices/**'
-      - 'data/prices/posted.json'
-      - '.github/workflows/prices.yml'
+    inputs:
+      dry: { type: boolean, default: true, description: Show what would be read, save nothing }
 
 permissions:
   contents: write
@@ -23,13 +22,13 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Show what would be read
-        if: github.event_name == 'pull_request'
+        if: inputs.dry
         run: node scripts/prices/collect.mjs --dry
       - name: Read this month's prices
-        if: github.event_name != 'pull_request'
+        if: ${{ !inputs.dry }}
         run: node scripts/prices/collect.mjs
       - name: Commit
-        if: github.event_name != 'pull_request'
+        if: ${{ !inputs.dry }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

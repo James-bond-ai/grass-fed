@@ -1,0 +1,663 @@
+{
+ "about": "Prices of national sellers that our guides show, and the seller's page each was read on. Rules: ops/agents/compliance.md, step 3. Pace is \"monthly\" (first Monday of the month) or \"weekly\" (every Monday).",
+ "pace": "monthly",
+ "last_recheck": null,
+ "pages": [
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/products/single-pack-ground-beef",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef 85/15, 1 lb": "$8.00"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/pages/faqs",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Box, up to 21 lb": "$179",
+    "Box, up to 31 lb": "$249",
+    "Box, up to 42 lb": "$319"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/85-lean-ground-beef-1-lb-package",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef 85% lean, 1 lb": "$13.98"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/85-ground-beef-bundle-25-lbs",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef 85% lean, 25 lb bundle, sale": "$297"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "Grass Roots Farmers' Cooperative",
+   "url": "https://grassrootscoop.com/products/grass-fed-ground-beef",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef 80/20, 1 lb": "$13.95",
+    "Ground beef 80/20, 5 lb": "$62.75"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "Grass Roots Farmers' Cooperative",
+   "url": "https://grassrootscoop.com/pages/faq",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Free shipping from": "$149",
+    "Shipping below that": "$35"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/collections/grassfed-beef",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef 90/10, 1 lb": "$14.99"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/products/grassfed-ground-beef-bundle",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef 90/10, 25 lb bundle": "$374.75"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/policies/shipping-policy",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Free shipping over": "$249",
+    "Reduced shipping over": "$149",
+    "Reduced shipping": "$15"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "Force of Nature",
+   "url": "https://forceofnature.com/products/regenerative-ground-beef",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef, 1 lb": "$14.99"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "Force of Nature",
+   "url": "https://forceofnature.com/pages/shipping",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Free shipping from": "$189",
+    "Shipping below that": "$40"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/shop/beef/100-grass-fed",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Ground beef, Certified Piedmontese, 2 lb": "$29.98",
+    "Ground beef, Uruguay, 2 lb": "$27.98"
+   }
+  },
+  {
+   "guide": "best-grass-fed-beef-delivery",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/support/shipping",
+   "read_on": "2026-11-02",
+   "figures": {
+    "Free shipping from": "$149",
+    "Shipping below that": "$19.99"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/collections/ground-beef-burgers",
+   "read_on": "2026-12-14",
+   "figures": {
+    "1 lb pack, 55% lean": "$11.67",
+    "1 lb pack, 90% lean": "$14.55",
+    "25 lb bundle 75% lean, per lb, sale": "$10.31",
+    "25 lb bundle 90% lean, per lb, sale": "$12.37",
+    "25 lb bundle 75% lean, per lb, regular": "$12.13"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/85-lean-ground-beef-1-lb-package",
+   "read_on": "2026-12-14",
+   "figures": {
+    "1 lb pack, 85% lean": "$13.98"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/products/grassfed-ground-beef",
+   "read_on": "2026-12-14",
+   "figures": {
+    "1 lb pack, 90/10": "$14.99"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/policies/shipping-policy",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Free shipping over": "$249",
+    "Reduced shipping over": "$149",
+    "Reduced shipping": "$15"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "Grass Roots Farmers' Cooperative",
+   "url": "https://grassrootscoop.com/products/grass-fed-ground-beef",
+   "read_on": "2026-12-14",
+   "figures": {
+    "80/20, 1 lb": "$13.95",
+    "80/20, 5 lb, per lb": "$12.55",
+    "80/20, 5 lb, per lb with a subscription": "$11.92"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "Grass Roots Farmers' Cooperative",
+   "url": "https://grassrootscoop.com/products/extra-lean-grass-fed-ground-beef",
+   "read_on": "2026-12-14",
+   "figures": {
+    "90/10, 1 lb": "$15.95"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "Grass Roots Farmers' Cooperative",
+   "url": "https://grassrootscoop.com/pages/faq",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Free shipping from": "$149",
+    "Shipping below that": "$35"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "Force of Nature",
+   "url": "https://forceofnature.com/products/regenerative-ground-beef",
+   "read_on": "2026-12-14",
+   "figures": {
+    "85/15, 1 lb": "$14.99"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "Force of Nature",
+   "url": "https://forceofnature.com/pages/shipping",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Free shipping from": "$189"
+   }
+  },
+  {
+   "guide": "best-grass-fed-ground-beef-delivery",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/shop/beef/100-grass-fed",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef, 1 lb": "$14.99"
+   }
+  },
+  {
+   "guide": "butcherbox-grass-fed-review",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/pages/faqs",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Medium box": "$179",
+    "Large box": "$249",
+    "Extra-large box": "$319"
+   }
+  },
+  {
+   "guide": "butcherbox-grass-fed-review",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Price range per lb, low": "$8.52",
+    "Price range per lb, high": "$15.23",
+    "Free item, valued at up to": "$422"
+   }
+  },
+  {
+   "guide": "butcherbox-grass-fed-review",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/products/single-pack-ground-beef",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef 85/15, 1 lb": "$8.00"
+   }
+  },
+  {
+   "guide": "butcherbox-grass-fed-review",
+   "seller": "ButcherBox",
+   "url": "https://shop.butcherbox.com/market/products/ribeyes",
+   "read_on": "2026-11-04",
+   "figures": {
+    "Ribeyes, 2 x 10 oz": "$38.50"
+   }
+  },
+  {
+   "guide": "butcherbox-vs-crowd-cow",
+   "seller": "ButcherBox",
+   "url": "https://shop.butcherbox.com/market/shop-all",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef 85/15, 1 lb": "$8.00",
+    "Ground beef 85/15, 2 lb": "$16.50",
+    "Organic ground beef 93/7, 1.75 lb": "$19.80",
+    "Burger patties, 6 x 5.3 oz": "$16.00",
+    "Ribeye, 2 x 10 oz": "$38.50",
+    "New York strip, 2 x 10 oz": "$38.50",
+    "Free shipping as low as": "$50"
+   }
+  },
+  {
+   "guide": "butcherbox-vs-crowd-cow",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/pages/get-started",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Medium box": "$179",
+    "Large box": "$249",
+    "Extra-large box": "$319"
+   }
+  },
+  {
+   "guide": "butcherbox-vs-crowd-cow",
+   "seller": "ButcherBox",
+   "url": "https://www.butcherbox.com/",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Price range per lb, low": "$8.52",
+    "Price range per lb, high": "$15.23",
+    "Free item, valued at up to": "$422"
+   }
+  },
+  {
+   "guide": "butcherbox-vs-crowd-cow",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/shop/beef/100-grass-fed",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef, 1 lb": "$14.99",
+    "Burger patties, 1 lb": "$14.99",
+    "Ribeye, 12 oz": "$45.00",
+    "New York strip, 10 oz": "$38.99",
+    "Ribeye, Uruguay, 16 oz": "$42.49",
+    "New York strip, Uruguay, 12 oz": "$29.49",
+    "Filet mignon, per lb": "$53.08",
+    "Tri-tip, per lb": "$21.60"
+   }
+  },
+  {
+   "guide": "butcherbox-vs-crowd-cow",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/support/shipping",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Free shipping from": "$149",
+    "Shipping below that": "$19.99",
+    "Priority shipping": "$39.99"
+   }
+  },
+  {
+   "guide": "crowd-cow-grass-fed",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/shop/beef/100-grass-fed",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Hot dogs, 12 oz": "$8.99",
+    "Ground beef, 1 lb": "$14.99",
+    "Burger patties, 1 lb": "$14.99",
+    "Stir fry, 1 lb": "$17.99",
+    "Maple beef bacon, 14 oz": "$17.99",
+    "Tri-tip, 2.5 lb": "$54.00",
+    "Top sirloin, 8 oz": "$19.99",
+    "Flat iron, 8 oz": "$21.99",
+    "Filet mignon, 8 oz, sale": "$26.54",
+    "Filet mignon, 8 oz, list": "$29.49",
+    "Ribeye, 12 oz": "$45.00",
+    "New York strip, 10 oz": "$38.99",
+    "Tenderloin medallions, 8 oz": "$56.99"
+   }
+  },
+  {
+   "guide": "crowd-cow-grass-fed",
+   "seller": "Crowd Cow",
+   "url": "https://www.crowdcow.com/support/shipping",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Free shipping from": "$149",
+    "Shipping below that": "$19.99",
+    "Priority shipping": "$39.99",
+    "Holiday surcharge, December 14 to 31": "$9.99"
+   }
+  },
+  {
+   "guide": "force-of-nature-profile",
+   "seller": "Force of Nature",
+   "url": "https://forceofnature.com/collections/all",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef 85/15, 16 oz": "$14.99",
+    "Ground beef 90/10, 16 oz": "$15.99",
+    "Ancestral Blend, 16 oz": "$14.99",
+    "Chuck roast, about 2.25 lb": "$39.99",
+    "Ribeye, 10 oz": "$23.99",
+    "NY strip, 10 oz": "$21.99",
+    "Tenderloin filet, 6 oz": "$24.99",
+    "Ground bison, 14 oz": "$18.99",
+    "Ground elk, 14 oz": "$15.99",
+    "Ground venison, 14 oz": "$14.99",
+    "Ground Beef Box, sale": "$251",
+    "Ground Beef Box, regular": "$279.80",
+    "Ancestral Blends Box": "$218"
+   }
+  },
+  {
+   "guide": "force-of-nature-profile",
+   "seller": "Force of Nature",
+   "url": "https://forceofnature.com/pages/shipping",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Free shipping from": "$189",
+    "Shipping below that": "$40",
+    "Package protection": "$3.99"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/75-ground-beef-bundle-25-lbs",
+   "read_on": "2026-12-14",
+   "figures": {
+    "75% lean, 25 lb, sale": "$257.75",
+    "75% lean, 25 lb, regular": "$303.25"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/85-ground-beef-bundle-25-lbs",
+   "read_on": "2026-12-14",
+   "figures": {
+    "85% lean, 25 lb, sale": "$297.00",
+    "85% lean, 25 lb, regular": "$349.50"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/90-lean-ground-beef-bundle",
+   "read_on": "2026-12-14",
+   "figures": {
+    "90% lean, 25 lb, sale": "$309.25",
+    "90% lean, 25 lb, regular": "$363.75"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/large-top-sirloin",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Top sirloin, 1.75 lb": "$36.19"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/striploin-primal",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Whole striploin primal, 7.25 lb": "$165.50"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/whole-ribeye-primal",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Whole ribeye primal, 6.25 lb": "$173.00"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/ribeye-steak-15-oz",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Ribeye steak, 15 oz": "$32.98"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/ny-strip-steak-14-oz",
+   "read_on": "2026-12-14",
+   "figures": {
+    "NY strip steak, 14 oz": "$31.93"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/collections/ground-beef-burgers",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Variety Ground Beef Bundle, sale": "$425.10"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/collections/cheese",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Cheese, 8 oz block": "$12.82"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/truly-grass-fed-unsalted-butter-8-oz",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Truly Grass-fed butter, 8 oz": "$8.52"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/pages/customer-service",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Alaska and Hawaii shipping": "$35",
+    "Puerto Rico shipping": "$120"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://grasslandbeef.com/products/85-lean-ground-beef-1-lb-package",
+   "read_on": "2026-10-28",
+   "figures": {
+    "85% lean, 1 lb": "$13.98"
+   }
+  },
+  {
+   "guide": "us-wellness-meats-profile",
+   "seller": "US Wellness Meats",
+   "url": "https://discover.grasslandbeef.com/blog/uswm-shipping-delivery-faq/",
+   "read_on": "2026-12-14",
+   "figures": {
+    "Shipping under 15 lb": "$15"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/collections/grassfed-beef",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef, 1 lb": "$14.99",
+    "Picanha, 2 lb": "$29.99",
+    "Chuck roast, 2 lb": "$34.99",
+    "Sirloin, 16 oz": "$26.99",
+    "NY strip, 8 oz": "$21.99",
+    "Boneless ribeye, 8 oz, from": "$23.59",
+    "Filet mignon, 6 oz": "$35.99"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/products/grassfed-ground-beef-bundle",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ground beef 90/10, 25 lb": "$374.75",
+    "Ground beef 90/10, 25 lb, subscribe and save": "$337.28"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/products/1-4-cow-bundle",
+   "read_on": "2026-12-07",
+   "figures": {
+    "1/4 cow": "$1,181.79",
+    "1/4 cow, subscribe and save": "$1,122.70"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/products/1-2-cow-bundle",
+   "read_on": "2026-12-07",
+   "figures": {
+    "1/2 cow": "$2,391.50",
+    "1/2 cow, subscribe and save": "$2,271.93"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/products/grassfed-beef-bundle-box",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Grassfed Beef Bundle": "$209.10",
+    "Grassfed Beef Bundle, subscribe and save": "$188.19"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/collections/easy-delivery-bundles",
+   "read_on": "2026-12-07",
+   "figures": {
+    "1/8 cow": "$605.30"
+   }
+  },
+  {
+   "guide": "white-oak-pastures-profile",
+   "seller": "White Oak Pastures",
+   "url": "https://whiteoakpastures.com/policies/shipping-policy",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Free shipping over": "$249",
+    "Reduced shipping over": "$149",
+    "Reduced shipping": "$15"
+   }
+  },
+  {
+   "guide": "grocery-store-grass-fed-beef",
+   "seller": "Walmart",
+   "url": "https://www.walmart.com/ip/147307377",
+   "read_on": "2026-12-28",
+   "figures": {
+    "Marketside 80/20, 1 lb": "$6.26"
+   }
+  },
+  {
+   "guide": "grocery-store-grass-fed-beef",
+   "seller": "Walmart",
+   "url": "https://www.walmart.com/ip/49769689",
+   "read_on": "2026-12-28",
+   "figures": {
+    "Marketside Organic 85/15, 1 lb, sale": "$6.57",
+    "Marketside Organic 85/15, 1 lb, regular": "$7.47"
+   }
+  },
+  {
+   "guide": "grocery-store-grass-fed-beef",
+   "seller": "Walmart",
+   "url": "https://www.walmart.com/ip/133893542",
+   "read_on": "2026-12-28",
+   "figures": {
+    "Marketside Organic 93/7, 1 lb, sale": "$7.44",
+    "Marketside Organic 93/7, 1 lb, regular": "$8.27"
+   }
+  },
+  {
+   "guide": "grocery-store-grass-fed-beef",
+   "seller": "Walmart",
+   "url": "https://www.walmart.com/ip/Marketside-Grass-Fed-Beef-Chuck-Roast-1-5-2-5-lb/409114643",
+   "read_on": "2026-12-28",
+   "figures": {
+    "Marketside chuck roast, per lb": "$10.34"
+   }
+  },
+  {
+   "guide": "grass-fed-beef-sticks",
+   "seller": "Chomps",
+   "url": "https://chomps.com/products/original-beef-sticks",
+   "read_on": "2026-12-07",
+   "figures": {
+    "10 sticks": "$25.60",
+    "24 sticks": "$54.99"
+   }
+  },
+  {
+   "guide": "grass-fed-beef-sticks",
+   "seller": "Paleovalley",
+   "url": "https://paleovalley.com/store/beef-sticks",
+   "read_on": "2026-12-07",
+   "figures": {
+    "Ten 1 oz sticks": "$24.99"
+   }
+  }
+ ]
+}

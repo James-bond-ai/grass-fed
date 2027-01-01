@@ -3,6 +3,8 @@
 // Numbers come from src/data/prices.mjs; traffic test T6 (ops/traffic-tests.md).
 import Base from '../../layouts/Base.astro';
 import PriceTable from '../../components/PriceTable.astro';
+import PriceHistory from '../../components/PriceHistory.astro';
+import PriceNote from '../../components/PriceNote.astro';
 import SharePrices from '../../components/SharePrices.astro';
 import { loadPublishedFarms } from '../../data/farms.mjs';
 import { priceReport, GROUPS, PRICES_URL, MIN_FARMS, shareDollars, cents } from '../../data/prices.mjs';
@@ -35,14 +37,17 @@ const NOTE: Record<string, string> = {
   <h1>Average grass-fed beef prices, {r.name}</h1>
   <div class="answer">
     <p class="says"><strong>Half a grass-fed cow costs about {shareDollars(half.average)} on average, and grass-fed ground beef about {cents(ground.average)} a pound.</strong></p>
-    <p>Those are averages from our review of the prices {r.farms} farms in {r.states} states posted on their own websites, read {read}. We read them again each month.</p>
+    <p>Those are averages from our review of the prices {r.farms} farms in {r.states} states posted on their own websites, read {read}. We read them again each month.{!r.prevName && <> {r.name} is the first month, so the chart of how prices move starts with the next one.</>}</p>
   </div>
+  <PriceNote />
 
   <h2 id="half-cow">How much does half a cow cost?</h2>
   <p>Half a grass-fed cow averaged <strong>{shareDollars(half.average)}</strong> across {half.farms} farms in {r.name}. The middle half of those farms charged between {shareDollars(half.low)} and {shareDollars(half.high)}.{half.perLb && <> Where the farm says how much beef you take home, it averaged about {Math.round(half.perLb.lbs / 5) * 5} pounds, which works out to {cents(half.perLb.average)} for each pound, steaks and roasts included.</>}</p>
   <SharePrices report={r} />
   <p class="small muted">Full prices for beef the farm describes as grass-fed or grass-finished, picked up where the farm offers that, before sales tax. We leave out deposits, and farms that quote only a price per pound of hanging weight or bill cutting and wrapping separately, because those figures aren't the full cost. Cow sizes vary, so compare the pounds you take home as well as the total.</p>
   <p>A half cow is also called a side of beef. To see who sells one near you, start with <a href="/bulk-beef/">bulk beef farms by state</a>.</p>
+
+  <PriceHistory />
 
   {groups.map((g) => (
     <section id={g.id}>

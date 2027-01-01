@@ -1,0 +1,91 @@
+---
+// Line chart of each product's monthly averages. Shows nothing until two months
+// have been read: one point has no trend, and we never draw one.
+import { GROUPS, SHARE_PRODUCTS, UNIT, priceHistory } from '../data/prices.mjs';
+import { chartHtml, MIN_MONTHS } from '../data/price-chart.mjs';
+const history: Record<string, any[]> = priceHistory();
+const LABEL: Record<string, string> = { 'quarter-cow': 'Quarter cow', 'half-cow': 'Half cow', 'whole-cow': 'Whole cow' };
+const sets = [
+  { title: 'Quarter, half and whole cows', items: SHARE_PRODUCTS.map((p) => ({ product: p, label: LABEL[p], unit: '', points: history[p] })) },
+  ...GROUPS.map((g) => ({ title: g.title, items: g.products.map(([p, name]) => ({ product: p, label: name, unit: UNIT[p as keyof typeof UNIT] ?? 'a pound', points: history[p] })) })),
+].map((s) => ({ ...s, items: s.items.filter((i) => i.points.length >= MIN_MONTHS) })).filter((s) => s.items.length);
+const all = sets.flatMap((s) => s.items);
+const first = all.find((i) => i.product === 'half-cow') ?? all[0];
+---
+{first && (
+  <section id="price-trend" class="ph">
+    <h2>How average prices have moved</h2>
+    <p>Each point is one month's average from the farms that posted a price. Those farms change a little from month to month, so a small move may not mean prices changed.</p>
+    <p class="ph-pick" hidden>
+      <label for="ph-product">Show</label>
+      <select id="ph-product">
+        {sets.map((s) => <optgroup label={s.title}>{s.items.map((i) => <option value={i.product} selected={i.product === first.product}>{i.label}</option>)}</optgroup>)}
+      </select>
+    </p>
+    <h3 class="ph-title">{first.label}</h3>
+    <div class="ph-chart" set:html={chartHtml(first)} />
+    <script type="application/json" id="ph-data" set:html={JSON.stringify(all).replace(/</g, '\\u003c')} />
+  </section>
+)}
+<script>
+  import { chartHtml, readout, nearest, markX } from '../data/price-chart.mjs';
+  const root = document.getElementById('price-trend');
+  const data = document.getElementById('ph-data');
+  if (root && data) {
+    const all: any[] = JSON.parse(data.textContent ?? '[]');
+    const box = root.querySelector<HTMLElement>('.ph-chart')!;
+    const title = root.querySelector<HTMLElement>('.ph-title')!;
+    const select = root.querySelector<HTMLSelectElement>('#ph-product')!;
+    const pick = root.querySelector<HTMLElement>('.ph-pick')!;
+    let now = all.find((i) => i.product === select.value) ?? all[0];
+    const show = (p: any, mark: boolean) => {
+      const read = box.querySelector('.ph-read');
+      const line = box.querySelector('.ph-mark');
+      const text = readout(now, p);
+      if (read && read.innerHTML !== text) read.innerHTML = text;
+      if (line) {
+        const x = String(markX(now.points, p));
+        line.setAttribute('x1', x);
+        line.setAttribute('x2', x);
+        line.setAttribute('visibility', mark ? 'visible' : 'hidden');
+      }
+    };
+    const move = (e: PointerEvent) => {
+      const svg = (e.target as Element).closest?.('.ph-svg');
+      if (!svg) return;
+      const r = svg.getBoundingClientRect();
+      show(nearest(now.points, (e.clientX - r.left) / r.width), true);
+    };
+    box.addEventListener('pointermove', move);
+    box.addEventListener('pointerdown', move);
+    box.addEventListener('pointerleave', () => show(now.points.at(-1), false));
+    select.addEventListener('change', () => {
+      now = all.find((i) => i.product === select.value) ?? now;
+      title.textContent = now.label;
+      box.innerHTML = chartHtml(now);
+    });
+    pick.hidden = false;
+  }
+</script>
+<style is:global>
+  .ph { margin: 2rem 0; max-width: 42rem; }
+  .ph-pick label { font-weight: 600; margin-right: 0.5rem; }
+  .ph-pick select { font: inherit; padding: 0.45rem 0.7rem; min-height: 44px; border: 1px solid var(--rule); border-radius: var(--radius-sm); background: #fff; color: var(--ink); max-width: 100%; }
+  .ph-title { margin: 1rem 0 0.25rem; }
+  .ph-read { margin: 0 0 0.5rem; min-height: 3.2em; }
+  .ph-svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+  .ph-grid { stroke: var(--rule); stroke-width: 1; }
+  .ph-mark { stroke: var(--ink-soft); stroke-width: 1; }
+  .ph-text, .ph-end { font-family: var(--body); font-size: 13px; fill: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .ph-end { fill: var(--ink); font-weight: 600; }
+  .ph-band { fill: var(--pasture); fill-opacity: 0.12; }
+  .ph-line { fill: none; stroke: var(--pasture); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .ph-dot { fill: var(--pasture); stroke: var(--paper); stroke-width: 2; }
+  .ph-key { font-size: 0.85rem; color: var(--ink-soft); margin: 0.25rem 0 0.75rem; }
+  .ph-k-line, .ph-k-band { display: inline-block; width: 1.4em; vertical-align: middle; background: var(--pasture); height: 2px; margin-right: 0.25em; }
+  .ph-k-band { height: 0.8em; opacity: 0.2; margin-left: 0.9em; }
+  .ph-table summary { cursor: pointer; }
+  .ph-table table { border-collapse: collapse; margin: 0.75rem 0; font-variant-numeric: tabular-nums; }
+  .ph-table th, .ph-table td { text-align: left; padding: 0.4rem 1rem 0.4rem 0; border-bottom: 1px solid var(--rule); font-weight: 400; }
+  @media (max-width: 620px) { .ph-text, .ph-end { font-size: 16px; } }
+</style>

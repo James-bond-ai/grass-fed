@@ -1,8 +1,10 @@
 ---
 import GuideFarms from '../../components/GuideFarms.astro';
+import PriceNote from '../../components/PriceNote.astro';
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { fmtDate } from '../../data/format.mjs';
+import { showsPrice } from '../../data/seller-prices.mjs';
 import { AFFILIATES_ENABLED } from '../../data/site.mjs';
 
 export async function getStaticPaths() {
@@ -84,6 +86,7 @@ const jsonLd = [
       {isComparison && (
         <p class="disclosure method-note">This comparison is based on each company's published information: prices, sourcing statements, and third-party certifications. We have not taste-tested these products. <a href="/methodology/">Our method</a></p>
       )}
+      {showsPrice(article.body) && <PriceNote guide={article.id} />}
     </header>
     {sections.length > 0 && (
       <aside class="guide-rail">

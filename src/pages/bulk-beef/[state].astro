@@ -11,6 +11,7 @@ import { fmtDate } from '../../data/format.mjs';
 import { loadPublishedFarms } from '../../data/farms.mjs';
 import { priceReport, shareDollars, PRICES_URL } from '../../data/prices.mjs';
 import { PRICED_STATES } from '../../data/tests.mjs';
+import PriceNote from '../../components/PriceNote.astro';
 import SharePrices from '../../components/SharePrices.astro';
 import BulkHow from '../../components/BulkHow.astro';
 
@@ -68,6 +69,7 @@ const jsonLd = [
       <p>Half a grass-fed cow averaged <strong>{shareDollars(avg.average)}</strong> at the {avg.farms} {st.name} farms whose full price we could read in {report.name}. The national average was {shareDollars(report.products['half-cow'].average)}, across {report.products['half-cow'].farms} farms.</p>
       <SharePrices report={report} state={{ name: st.name, shares }} />
       <p class="small muted">From the prices farms post on their own websites for beef they describe as grass-fed or grass-finished, before sales tax. With so few farms in one state, treat the {st.name} figure as a guide. <a href={PRICES_URL}>How we work out the averages, and prices by the pound</a></p>
+      <PriceNote />
     </section>
   )}
   <BulkPlanner count={n} stateName={st.name} target="bulk-farms" />

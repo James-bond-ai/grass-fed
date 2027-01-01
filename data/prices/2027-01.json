@@ -769,5 +769,871 @@
   "wild-harmony-farm/half-cow",
   "zoe-farms/half-cow"
  ],
- "reread": []
+ "reread": [],
+ "hand": [
+  {
+   "slug": "1915-farm",
+   "product": "half-cow",
+   "price": 2499,
+   "lbs": 175
+  },
+  {
+   "slug": "1915-farm",
+   "product": "whole-cow",
+   "price": 4999,
+   "lbs": 350
+  },
+  {
+   "slug": "7-star-ranch",
+   "product": "half-cow",
+   "price": 2500,
+   "lbs": 200
+  },
+  {
+   "slug": "7-star-ranch",
+   "product": "quarter-cow",
+   "price": 1300,
+   "lbs": 100
+  },
+  {
+   "slug": "apple-valley-creamery",
+   "product": "raw-milk",
+   "price": 4.9,
+   "lbs": null
+  },
+  {
+   "slug": "bastrop-cattle-co",
+   "product": "half-cow",
+   "price": 2499,
+   "lbs": null
+  },
+  {
+   "slug": "bastrop-cattle-co",
+   "product": "whole-cow",
+   "price": 4704,
+   "lbs": null
+  },
+  {
+   "slug": "bear-meadows-farm",
+   "product": "raw-milk",
+   "price": 3.75,
+   "lbs": null
+  },
+  {
+   "slug": "beck-ranch-premium-beef",
+   "product": "half-cow",
+   "price": 2997,
+   "lbs": 175
+  },
+  {
+   "slug": "beck-ranch-premium-beef",
+   "product": "quarter-cow",
+   "price": 1295,
+   "lbs": 75
+  },
+  {
+   "slug": "beck-ranch-premium-beef",
+   "product": "whole-cow",
+   "price": 5775,
+   "lbs": 350
+  },
+  {
+   "slug": "bela-brook-farm",
+   "product": "quarter-cow",
+   "price": 1050,
+   "lbs": 75
+  },
+  {
+   "slug": "blackwater-pastures",
+   "product": "half-cow",
+   "price": 3400,
+   "lbs": 240
+  },
+  {
+   "slug": "blackwater-pastures",
+   "product": "quarter-cow",
+   "price": 1800,
+   "lbs": 115
+  },
+  {
+   "slug": "blue-wildrye-farm",
+   "product": "raw-milk",
+   "price": 12,
+   "lbs": null
+  },
+  {
+   "slug": "brass-family-farm",
+   "product": "half-cow",
+   "price": 3200,
+   "lbs": 195
+  },
+  {
+   "slug": "brass-family-farm",
+   "product": "quarter-cow",
+   "price": 1675,
+   "lbs": 97.5
+  },
+  {
+   "slug": "brass-family-farm",
+   "product": "whole-cow",
+   "price": 6100,
+   "lbs": 390
+  },
+  {
+   "slug": "brookford-farm",
+   "product": "quarter-cow",
+   "price": 1659,
+   "lbs": 97.5
+  },
+  {
+   "slug": "brookford-farm",
+   "product": "raw-milk",
+   "price": 11,
+   "lbs": null
+  },
+  {
+   "slug": "buck-creek-meats",
+   "product": "half-cow",
+   "price": 2880,
+   "lbs": 240
+  },
+  {
+   "slug": "buck-creek-meats",
+   "product": "quarter-cow",
+   "price": 1440,
+   "lbs": 120
+  },
+  {
+   "slug": "buck-creek-meats",
+   "product": "whole-cow",
+   "price": 5760,
+   "lbs": 480
+  },
+  {
+   "slug": "canyon-valley-provisions",
+   "product": "half-cow",
+   "price": 3013,
+   "lbs": 160
+  },
+  {
+   "slug": "canyon-valley-provisions",
+   "product": "quarter-cow",
+   "price": 1489,
+   "lbs": 80
+  },
+  {
+   "slug": "canyon-valley-provisions",
+   "product": "whole-cow",
+   "price": 5502,
+   "lbs": 320
+  },
+  {
+   "slug": "carter-country-meats",
+   "product": "half-cow",
+   "price": 3130,
+   "lbs": 225
+  },
+  {
+   "slug": "carter-country-meats",
+   "product": "quarter-cow",
+   "price": 1700,
+   "lbs": 115
+  },
+  {
+   "slug": "carter-country-meats",
+   "product": "whole-cow",
+   "price": 5600,
+   "lbs": 425
+  },
+  {
+   "slug": "chama-valley-meat-co",
+   "product": "half-cow",
+   "price": 2400,
+   "lbs": 220
+  },
+  {
+   "slug": "chama-valley-meat-co",
+   "product": "whole-cow",
+   "price": 4600,
+   "lbs": 440
+  },
+  {
+   "slug": "clover-farms-of-florida",
+   "product": "half-cow",
+   "price": 3350,
+   "lbs": 240
+  },
+  {
+   "slug": "clover-farms-of-florida",
+   "product": "quarter-cow",
+   "price": 1725,
+   "lbs": 110
+  },
+  {
+   "slug": "clover-farms-of-florida",
+   "product": "whole-cow",
+   "price": 6650,
+   "lbs": 490
+  },
+  {
+   "slug": "cooper-ranch",
+   "product": "half-cow",
+   "price": 3500,
+   "lbs": null
+  },
+  {
+   "slug": "cooper-ranch",
+   "product": "quarter-cow",
+   "price": 1800,
+   "lbs": 100
+  },
+  {
+   "slug": "countryside-mercantile",
+   "product": "raw-milk",
+   "price": 6,
+   "lbs": null
+  },
+  {
+   "slug": "cowgirl-meat-co",
+   "product": "half-cow",
+   "price": 2550,
+   "lbs": null
+  },
+  {
+   "slug": "cowgirl-meat-co",
+   "product": "quarter-cow",
+   "price": 1325,
+   "lbs": null
+  },
+  {
+   "slug": "cowgirl-meat-co",
+   "product": "whole-cow",
+   "price": 4995,
+   "lbs": null
+  },
+  {
+   "slug": "cricket-creek-farm",
+   "product": "raw-milk",
+   "price": 7,
+   "lbs": null
+  },
+  {
+   "slug": "cunningham-pastured-meats",
+   "product": "half-cow",
+   "price": 2490,
+   "lbs": 200
+  },
+  {
+   "slug": "dirty-dog-farm",
+   "product": "half-cow",
+   "price": 3570,
+   "lbs": 200
+  },
+  {
+   "slug": "dirty-dog-farm",
+   "product": "quarter-cow",
+   "price": 1797,
+   "lbs": 100
+  },
+  {
+   "slug": "dirty-dog-farm",
+   "product": "whole-cow",
+   "price": 6940,
+   "lbs": 400
+  },
+  {
+   "slug": "dry-creek-meats",
+   "product": "half-cow",
+   "price": 3300,
+   "lbs": 200
+  },
+  {
+   "slug": "dry-creek-meats",
+   "product": "quarter-cow",
+   "price": 1700,
+   "lbs": 100
+  },
+  {
+   "slug": "dry-creek-meats",
+   "product": "whole-cow",
+   "price": 6400,
+   "lbs": 400
+  },
+  {
+   "slug": "ebersole-cattle-co",
+   "product": "half-cow",
+   "price": 3700,
+   "lbs": 180
+  },
+  {
+   "slug": "ebersole-cattle-co",
+   "product": "quarter-cow",
+   "price": 2050,
+   "lbs": 90
+  },
+  {
+   "slug": "etta-hills-farm",
+   "product": "half-cow",
+   "price": 2895,
+   "lbs": null
+  },
+  {
+   "slug": "etta-hills-farm",
+   "product": "quarter-cow",
+   "price": 1495,
+   "lbs": 110
+  },
+  {
+   "slug": "etta-hills-farm",
+   "product": "whole-cow",
+   "price": 5595,
+   "lbs": null
+  },
+  {
+   "slug": "fontenot-beef",
+   "product": "half-cow",
+   "price": 2312.5,
+   "lbs": null
+  },
+  {
+   "slug": "fontenot-beef",
+   "product": "quarter-cow",
+   "price": 1156.25,
+   "lbs": null
+  },
+  {
+   "slug": "fort-mccoy-ranch",
+   "product": "half-cow",
+   "price": 3099,
+   "lbs": 213
+  },
+  {
+   "slug": "fort-mccoy-ranch",
+   "product": "quarter-cow",
+   "price": 1599,
+   "lbs": 94
+  },
+  {
+   "slug": "fort-mccoy-ranch",
+   "product": "whole-cow",
+   "price": 5699,
+   "lbs": 427
+  },
+  {
+   "slug": "foxhollow-farm",
+   "product": "half-cow",
+   "price": 2750,
+   "lbs": 165
+  },
+  {
+   "slug": "foxhollow-farm",
+   "product": "quarter-cow",
+   "price": 1400,
+   "lbs": 88
+  },
+  {
+   "slug": "foxhollow-farm",
+   "product": "whole-cow",
+   "price": 5250,
+   "lbs": 345
+  },
+  {
+   "slug": "grand-view-beef",
+   "product": "half-cow",
+   "price": 2475,
+   "lbs": 165
+  },
+  {
+   "slug": "grand-view-beef",
+   "product": "quarter-cow",
+   "price": 1233,
+   "lbs": 82
+  },
+  {
+   "slug": "grand-view-beef",
+   "product": "whole-cow",
+   "price": 4950,
+   "lbs": 330
+  },
+  {
+   "slug": "gypsum-hills-natural",
+   "product": "half-cow",
+   "price": 2400,
+   "lbs": 200
+  },
+  {
+   "slug": "gypsum-hills-natural",
+   "product": "quarter-cow",
+   "price": 1200,
+   "lbs": 100
+  },
+  {
+   "slug": "gypsum-hills-natural",
+   "product": "whole-cow",
+   "price": 4800,
+   "lbs": 400
+  },
+  {
+   "slug": "heritage-homestead-farms",
+   "product": "half-cow",
+   "price": 2900,
+   "lbs": 200
+  },
+  {
+   "slug": "heritage-homestead-farms",
+   "product": "whole-cow",
+   "price": 4000,
+   "lbs": 400
+  },
+  {
+   "slug": "holy-cow-beef",
+   "product": "half-cow",
+   "price": 2750,
+   "lbs": 225
+  },
+  {
+   "slug": "holy-cow-beef",
+   "product": "quarter-cow",
+   "price": 1375,
+   "lbs": 110
+  },
+  {
+   "slug": "holy-cow-beef",
+   "product": "whole-cow",
+   "price": 5500,
+   "lbs": 450
+  },
+  {
+   "slug": "home-place-pastures",
+   "product": "half-cow",
+   "price": 1749,
+   "lbs": null
+  },
+  {
+   "slug": "home-place-pastures",
+   "product": "quarter-cow",
+   "price": 880,
+   "lbs": null
+  },
+  {
+   "slug": "home-place-pastures",
+   "product": "whole-cow",
+   "price": 3450,
+   "lbs": null
+  },
+  {
+   "slug": "horstmann-cattle-company",
+   "product": "quarter-cow",
+   "price": 1449.99,
+   "lbs": 100
+  },
+  {
+   "slug": "hunter-cattle-company",
+   "product": "half-cow",
+   "price": 2700,
+   "lbs": 250
+  },
+  {
+   "slug": "hunter-cattle-company",
+   "product": "quarter-cow",
+   "price": 1447.5,
+   "lbs": 125
+  },
+  {
+   "slug": "hunter-cattle-company",
+   "product": "whole-cow",
+   "price": 5000,
+   "lbs": 500
+  },
+  {
+   "slug": "i6-cattle-co",
+   "product": "half-cow",
+   "price": 2337,
+   "lbs": null
+  },
+  {
+   "slug": "i6-cattle-co",
+   "product": "whole-cow",
+   "price": 4674.5,
+   "lbs": null
+  },
+  {
+   "slug": "kansas-city-grass-fed-beef",
+   "product": "half-cow",
+   "price": 2306.25,
+   "lbs": 184.5
+  },
+  {
+   "slug": "kansas-city-grass-fed-beef",
+   "product": "quarter-cow",
+   "price": 1000,
+   "lbs": 80
+  },
+  {
+   "slug": "kansas-city-grass-fed-beef",
+   "product": "whole-cow",
+   "price": 5000,
+   "lbs": 400
+  },
+  {
+   "slug": "kropf-meadows-farm",
+   "product": "half-cow",
+   "price": 1569,
+   "lbs": 127.5
+  },
+  {
+   "slug": "kropf-meadows-farm",
+   "product": "quarter-cow",
+   "price": 783,
+   "lbs": 62.5
+  },
+  {
+   "slug": "larson-farm",
+   "product": "raw-milk",
+   "price": 9.5,
+   "lbs": null
+  },
+  {
+   "slug": "lockhart-cattle-company",
+   "product": "half-cow",
+   "price": 2100,
+   "lbs": 175
+  },
+  {
+   "slug": "lockhart-cattle-company",
+   "product": "quarter-cow",
+   "price": 1050,
+   "lbs": 87.5
+  },
+  {
+   "slug": "lockhart-cattle-company",
+   "product": "whole-cow",
+   "price": 4200,
+   "lbs": 350
+  },
+  {
+   "slug": "montana-better-beef",
+   "product": "half-cow",
+   "price": 2322.5,
+   "lbs": null
+  },
+  {
+   "slug": "montana-better-beef",
+   "product": "quarter-cow",
+   "price": 1260,
+   "lbs": null
+  },
+  {
+   "slug": "north-44-farm",
+   "product": "half-cow",
+   "price": 3200,
+   "lbs": 200
+  },
+  {
+   "slug": "north-44-farm",
+   "product": "quarter-cow",
+   "price": 1600,
+   "lbs": 100
+  },
+  {
+   "slug": "north-44-farm",
+   "product": "whole-cow",
+   "price": 6400,
+   "lbs": 400
+  },
+  {
+   "slug": "north-country-creamery",
+   "product": "raw-milk",
+   "price": 9,
+   "lbs": null
+  },
+  {
+   "slug": "null-ridge-premium-beef",
+   "product": "half-cow",
+   "price": 1450,
+   "lbs": 115
+  },
+  {
+   "slug": "old-ford-farm",
+   "product": "raw-milk",
+   "price": 9,
+   "lbs": null
+  },
+  {
+   "slug": "osage-creek-farms",
+   "product": "half-cow",
+   "price": 2350,
+   "lbs": 200
+  },
+  {
+   "slug": "osage-creek-farms",
+   "product": "quarter-cow",
+   "price": 1400,
+   "lbs": 100
+  },
+  {
+   "slug": "osage-creek-farms",
+   "product": "whole-cow",
+   "price": 4200,
+   "lbs": null
+  },
+  {
+   "slug": "pasture-104-grass-fed-meats",
+   "product": "half-cow",
+   "price": 2308,
+   "lbs": null
+  },
+  {
+   "slug": "pasture-104-grass-fed-meats",
+   "product": "quarter-cow",
+   "price": 1219,
+   "lbs": null
+  },
+  {
+   "slug": "pasture-104-grass-fed-meats",
+   "product": "whole-cow",
+   "price": 4227,
+   "lbs": null
+  },
+  {
+   "slug": "pats-pastured",
+   "product": "quarter-cow",
+   "price": 1500,
+   "lbs": 90
+  },
+  {
+   "slug": "pleasant-meadow-farm",
+   "product": "half-cow",
+   "price": 2200,
+   "lbs": null
+  },
+  {
+   "slug": "pleasant-meadow-farm",
+   "product": "quarter-cow",
+   "price": 1100,
+   "lbs": null
+  },
+  {
+   "slug": "pleasant-meadow-farm",
+   "product": "whole-cow",
+   "price": 4400,
+   "lbs": null
+  },
+  {
+   "slug": "rebel-pastures",
+   "product": "quarter-cow",
+   "price": 1899.96,
+   "lbs": null
+  },
+  {
+   "slug": "sampson-family-farm",
+   "product": "half-cow",
+   "price": 2886.5,
+   "lbs": 220
+  },
+  {
+   "slug": "sampson-family-farm",
+   "product": "quarter-cow",
+   "price": 1600,
+   "lbs": 100
+  },
+  {
+   "slug": "sampson-family-farm",
+   "product": "whole-cow",
+   "price": 5492.5,
+   "lbs": 437.5
+  },
+  {
+   "slug": "schenker-family-farms",
+   "product": "half-cow",
+   "price": 2420,
+   "lbs": 220
+  },
+  {
+   "slug": "sedleys-grassfed-beef",
+   "product": "half-cow",
+   "price": 2825,
+   "lbs": 187.5
+  },
+  {
+   "slug": "sedleys-grassfed-beef",
+   "product": "quarter-cow",
+   "price": 1550,
+   "lbs": 100
+  },
+  {
+   "slug": "sedleys-grassfed-beef",
+   "product": "whole-cow",
+   "price": 5300,
+   "lbs": 412.5
+  },
+  {
+   "slug": "solstice-beef-company",
+   "product": "half-cow",
+   "price": 2751,
+   "lbs": 237.5
+  },
+  {
+   "slug": "solstice-beef-company",
+   "product": "quarter-cow",
+   "price": 1393.5,
+   "lbs": 107.5
+  },
+  {
+   "slug": "stack-rock-ranch",
+   "product": "half-cow",
+   "price": 3100,
+   "lbs": null
+  },
+  {
+   "slug": "stack-rock-ranch",
+   "product": "whole-cow",
+   "price": 6200,
+   "lbs": null
+  },
+  {
+   "slug": "stillman-quality-meats",
+   "product": "quarter-cow",
+   "price": 1275,
+   "lbs": 85
+  },
+  {
+   "slug": "sugar-hill-farmstead",
+   "product": "half-cow",
+   "price": 3000,
+   "lbs": 200
+  },
+  {
+   "slug": "sugar-hill-farmstead",
+   "product": "quarter-cow",
+   "price": 1560,
+   "lbs": 100
+  },
+  {
+   "slug": "tennessee-grass-fed",
+   "product": "half-cow",
+   "price": 2200,
+   "lbs": 200
+  },
+  {
+   "slug": "tennessee-grass-fed",
+   "product": "quarter-cow",
+   "price": 1125,
+   "lbs": 100
+  },
+  {
+   "slug": "the-five-mile-beef",
+   "product": "half-cow",
+   "price": 2200,
+   "lbs": 180
+  },
+  {
+   "slug": "the-five-mile-beef",
+   "product": "quarter-cow",
+   "price": 1200,
+   "lbs": 90
+  },
+  {
+   "slug": "the-five-mile-beef",
+   "product": "whole-cow",
+   "price": 4200,
+   "lbs": 360
+  },
+  {
+   "slug": "triple-r-pastures",
+   "product": "half-cow",
+   "price": 2450,
+   "lbs": null
+  },
+  {
+   "slug": "tyner-pond-farm",
+   "product": "half-cow",
+   "price": 2690,
+   "lbs": 170
+  },
+  {
+   "slug": "tyner-pond-farm",
+   "product": "quarter-cow",
+   "price": 1345,
+   "lbs": 85
+  },
+  {
+   "slug": "utah-natural-meat",
+   "product": "raw-milk",
+   "price": 6.5,
+   "lbs": null
+  },
+  {
+   "slug": "wanda-farms",
+   "product": "half-cow",
+   "price": 3198,
+   "lbs": 200
+  },
+  {
+   "slug": "wanda-farms",
+   "product": "quarter-cow",
+   "price": 1699,
+   "lbs": 100
+  },
+  {
+   "slug": "wanda-farms",
+   "product": "whole-cow",
+   "price": 6396,
+   "lbs": 400
+  },
+  {
+   "slug": "white-angus-ranch",
+   "product": "half-cow",
+   "price": 1850,
+   "lbs": 180
+  },
+  {
+   "slug": "white-angus-ranch",
+   "product": "quarter-cow",
+   "price": 950,
+   "lbs": 90
+  },
+  {
+   "slug": "white-angus-ranch",
+   "product": "whole-cow",
+   "price": 3700,
+   "lbs": 375
+  },
+  {
+   "slug": "white-oak-pastures",
+   "product": "half-cow",
+   "price": 2391.5,
+   "lbs": 128
+  },
+  {
+   "slug": "white-oak-pastures",
+   "product": "quarter-cow",
+   "price": 1181.79,
+   "lbs": 64
+  },
+  {
+   "slug": "wholly-cow-market",
+   "product": "half-cow",
+   "price": 3300,
+   "lbs": 225
+  },
+  {
+   "slug": "wholly-cow-market",
+   "product": "whole-cow",
+   "price": 6000,
+   "lbs": 425
+  },
+  {
+   "slug": "wild-harmony-farm",
+   "product": "half-cow",
+   "price": 2989.99,
+   "lbs": 160
+  },
+  {
+   "slug": "zoe-farms",
+   "product": "half-cow",
+   "price": 3250,
+   "lbs": null
+  }
+ ]
 }
