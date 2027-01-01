@@ -52,12 +52,11 @@ async function main() {
     for (const p of posted.filter((x) => x.slug === farm.slug)) {
       let ok = shop.items ? postedInShop(p, shop.items) : null;
       let why = ok === false ? 'price changed' : '';
-      if (ok === null) {
+      if (!ok) { // not in the shop's product list; some farms print the full price only on the page
         if (!pages.has(p.url)) { try { pages.set(p.url, await get(p.url, 'text/html')); } catch (e) { pages.set(p.url, { ok: false, status: e.cause?.code ?? e.message }); } }
         const r = pages.get(p.url);
         ok = r.ok ? postedOnPage(p, r.text) : false;
-        if (DRY && r.ok && !ok) { const t = r.text.replace(/(\d),(?=\d{3})/g, '$1'); const n = String(p.find[0]).replace(/[$,]/g, '').replace(/\.0+$/, ''); const at = t.indexOf(n); console.log(`DEBUG|${keyOf(p)}|${r.url}|${t.length} characters|${at < 0 ? 'absent' : t.slice(Math.max(0, at - 90), at + 40).replace(/\s+/g, ' ')}`); }
-        why = r.ok ? 'price not found on the page' : `page answered ${r.status}`;
+        why ||= r.ok ? 'price not found on the page' : `page answered ${r.status}`;
       }
       if (ok) month.confirmed.push(keyOf(p));
       else { month.reread.push(keyOf(p)); console.log(`REREAD|${keyOf(p)}|${why}|${p.url}`); }

@@ -53,7 +53,7 @@ test('renderTests says not started, too early, too few, then a verdict', () => {
   assert.match(at('2027-01-28', 6, 3), /Too few clicks to judge: 6 against 3/);
   const done = at('2027-01-28', 60, 30);
   assert.match(done, /higher click rate/);
-  assert.match(done, /Florida, with prices: average position 60\.0 before, 28\.0 after \(the earlier figure rests on only 9 impressions\)/);
-  assert.match(done, /Texas, with prices: too few impressions/);
+  assert.match(done, /Florida, with averages: average position 60\.0 before, 28\.0 after \(the earlier figure rests on only 9 impressions\)/);
+  assert.match(done, /Texas, with averages: too few impressions/);
   assert.doesNotMatch(done, /\u2014|NaN|undefined/);
 });
