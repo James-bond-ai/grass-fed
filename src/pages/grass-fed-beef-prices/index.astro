@@ -37,7 +37,7 @@ const NOTE: Record<string, string> = {
   <h1>Average grass-fed beef prices, {r.name}</h1>
   <div class="answer">
     <p class="says"><strong>Half a grass-fed cow costs about {shareDollars(half.average)} on average, and grass-fed ground beef about {cents(ground.average)} a pound.</strong></p>
-    <p>Those are averages from our review of the prices {r.farms} farms in {r.states} states posted on their own websites, read {read}. We read them again each month.{!r.prevName && <> {r.name} is the first month, so the chart of how prices move starts with the next one.</>}</p>
+    <p>Those are averages from our review of the prices {r.farms} farms in {r.states} states posted on their own websites, read {read}. We read them again each month.{!r.prevName && <>{' '}{r.name} is the first month, so the chart of how prices move starts with the next one.</>}</p>
   </div>
   <PriceNote />
 
