@@ -40,9 +40,9 @@ const OZ = String.raw`(?:oz|ounces?)(?![a-z])`;
 // The weight in pounds a piece of text states, or null when it states none or
 // more than one. A range counts as its middle.
 export function pounds(text) {
-  const s = ` ${text.replace(/[–—]/g, '-').replace(/,/g, ' ')} `;
+  const s = ` ${text.replace(/[\u2013\u2014]/g, '-').replace(/\b\d{2} ?\/ ?\d{1,2}\b/g, ' ').replace(/,/g, ' ')} `; // 80/20 is lean to fat
   const found = [];
-  const re = new RegExp(`(?<![\\d./$])(${N})\\s*(${LB}|${OZ})?\\.?\\s*(?:-|to|–)\\s*(${N})[\\s-]*(${LB}|${OZ})|(?<![\\d./$])(${N})[\\s-]*(${LB}|${OZ})`, 'gi');
+  const re = new RegExp(`(?<![\\d./$])(${N})\\s*(${LB}|${OZ})?\\.?\\s*(?:-|to)\\s*(${N})[\\s-]*(${LB}|${OZ})|(?<![\\d./$])(${N})[\\s-]*(${LB}|${OZ})`, 'gi');
   for (const m of s.matchAll(re)) {
     const unit = (u) => (/^(oz|ounce)/i.test(u) ? 16 : 1);
     if (m[3]) found.push((num(m[1]) / unit(m[2] ?? m[4]) + num(m[3]) / unit(m[4])) / 2);
