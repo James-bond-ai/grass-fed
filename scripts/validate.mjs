@@ -18,6 +18,8 @@ import { SOURCE_TYPES } from '../src/data/sourced.mjs';
 import { loadPrices } from '../src/data/prices.mjs';
 import { loadAllFarms } from '../src/data/farms.mjs';
 import { checkPrices } from './prices/check.mjs';
+import { checkSellers } from './prices/sellers.mjs';
+import { loadSellerPrices } from '../src/data/seller-prices.mjs';
 import { loadRawMilkStates } from '../src/data/raw-milk-states.mjs';
 import { checkRawMilkStates } from './raw-milk/check.mjs';
 
@@ -333,6 +335,21 @@ if (explicit.length || explicitJson.length) {
     r.warnings.forEach((m) => warn(bp, m));
   } catch (e) {
     err(bp, `can't be read: ${e.message}`);
+  }
+
+  // National sellers' prices shown in guides, reread by the Compliance agent.
+  const sp = path.join(bp, 'sellers.json');
+  try {
+    const dir = path.join(ROOT, 'src/content/articles');
+    const articles = Object.fromEntries(fs.readdirSync(dir).filter((n) => n.endsWith('.md')).map((n) => {
+      const [, head, body] = fs.readFileSync(path.join(dir, n), 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/) ?? [null, '', ''];
+      return [n.replace(/\.md$/, ''), { kind: head.match(/^kind: (\w+)/m)?.[1], body }];
+    }));
+    const r = checkSellers(loadSellerPrices(), articles, today);
+    r.errors.forEach((m) => err(sp, m));
+    r.warnings.forEach((m) => warn(sp, m));
+  } catch (e) {
+    err(sp, `can't be read: ${e.message}`);
   }
 
   // Raw milk answers for single states (/raw-milk/{state}/).

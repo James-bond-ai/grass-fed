@@ -3,12 +3,14 @@
 // data/prices/posted.json: still on the page means it counts for this month;
 // gone means the Verifier agent needs to read that page again ("reread").
 // Runs on GitHub (.github/workflows/prices.yml). --dry prints without writing.
+// --keep reads nothing: it saves a copy of the hand-read prices each month counts,
+// so editing posted.json later can't change a month already shown in the chart.
 import fs from 'node:fs';
 import path from 'node:path';
 import { client, readShop, plain } from './shop-feeds.mjs';
 import { farmPrices } from './classify.mjs';
 import { loadPublishedFarms } from '../../src/data/farms.mjs';
-import { PRICES_DIR, loadPrices, observations, average, ALL_PRODUCTS, keyOf } from '../../src/data/prices.mjs';
+import { PRICES_DIR, loadPrices, observations, average, ALL_PRODUCTS, keyOf, handPrices } from '../../src/data/prices.mjs';
 
 const DRY = process.argv.includes('--dry');
 const WORKERS = 24;
@@ -34,14 +36,24 @@ export function postedOnPage(entry, source) {
 export function mergeMonth(old, now) {
   if (!old) return now;
   const confirmed = [...new Set([...old.confirmed, ...now.confirmed])].sort();
-  return { ...now, read_from: old.read_from, shops: { ...old.shops, ...now.shops }, confirmed, reread: now.reread.filter((k) => !confirmed.includes(k)) };
+  return { ...now, ...(old.hand && { hand: old.hand }), read_from: old.read_from, shops: { ...old.shops, ...now.shops }, confirmed, reread: now.reread.filter((k) => !confirmed.includes(k)) };
 }
+
+// Copies the hand-read prices that count into each month's own file.
+export function keepMonths(months, posted, slugs) {
+  for (const m of months) m.hand = handPrices(m, posted).filter((h) => slugs.has(h.slug) || m.hand?.some((x) => keyOf(x) === keyOf(h)));
+  return months;
+}
+const save = (m) => fs.writeFileSync(path.join(PRICES_DIR, `${m.month}.json`), `${JSON.stringify(m, null, 1)}\n`);
 
 async function main() {
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
   let month = { month: today.slice(0, 7), read_from: today, read_to: today, shops: {}, confirmed: [], reread: [] };
   const farms = loadPublishedFarms();
   const { months, posted } = loadPrices();
+  const slugs = new Set(farms.map((f) => f.slug));
+  if (!DRY) keepMonths(months, posted, slugs).forEach(save);
+  if (process.argv.includes('--keep')) { console.log(`Saved the hand-read prices counted in ${months.map((m) => m.month).join(', ')}`); return; }
   const systems = {};
   let next = 0;
   const one = async (farm) => {
@@ -75,6 +87,7 @@ async function main() {
   month.shops = Object.fromEntries(Object.entries(month.shops).sort(([a], [b]) => a.localeCompare(b)));
   month.confirmed.sort();
   month.reread.sort();
+  keepMonths([month], posted, slugs);
 
   console.log('Shops:', JSON.stringify(systems));
   const obs = observations(month, posted);
@@ -85,7 +98,6 @@ async function main() {
     console.error(`::error::Only ${obs.length} prices read, against ${before} last month. Nothing was saved; the page keeps showing ${last.month}.`);
     process.exit(1);
   }
-  const text = `${JSON.stringify(month, null, 1)}\n`;
-  if (DRY) { console.log('FILE-START'); console.log(Object.entries(month.shops).map(([k, v]) => `SHOP|${k}|${JSON.stringify(v)}`).join('\n')); console.log(`CONF|${month.confirmed.join(' ')}`); console.log(`RE|${month.reread.join(' ')}`); } else fs.writeFileSync(path.join(PRICES_DIR, `${month.month}.json`), text);
+  if (DRY) { console.log('FILE-START'); console.log(Object.entries(month.shops).map(([k, v]) => `SHOP|${k}|${JSON.stringify(v)}`).join('\n')); console.log(`CONF|${month.confirmed.join(' ')}`); console.log(`RE|${month.reread.join(' ')}`); } else save(month);
 }
 if (process.argv[1]?.endsWith('collect.mjs')) await main();

@@ -1,0 +1,19 @@
+---
+// Says that prices are guidance and the seller's page has the current one.
+// `guide` is for articles; without it, the note fits pages of farm averages.
+import { readOn, loadSellerPrices, PACES } from '../data/seller-prices.mjs';
+import { fmtDate } from '../data/format.mjs';
+interface Props { guide?: string }
+const { guide } = Astro.props;
+const sellers = guide ? loadSellerPrices() : null;
+const read = guide ? readOn(guide, sellers) : null;
+const when = read && (read.from === read.to ? `on ${fmtDate(read.from)}` : `between ${fmtDate(read.from)} and ${fmtDate(read.to)}`);
+---
+{!guide
+  ? <p class="disclosure price-note"><strong>These averages are only a guide.</strong> Farms change their prices, so visit the farm's own page for the current price before you order.</p>
+  : read
+    ? <p class="disclosure price-note"><strong>Prices here are only a guide.</strong> Sellers change them often, so visit the seller's own page for the current price before you order. We last read the sellers' prices {when}, and we recheck them {PACES[sellers.pace as keyof typeof PACES]}.</p>
+    : <p class="disclosure price-note"><strong>Prices here are only a guide.</strong> They come from the sources and dates given in the text. Visit the farm's or seller's own page for the current price before you buy.</p>}
+<style>
+  .price-note { background: var(--paper-2); border-left-color: var(--pasture); }
+</style>

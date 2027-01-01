@@ -3,7 +3,9 @@
 // farms fall in, and how many farms it rests on.
 //
 // data/prices/YYYY-MM.json  prices read from farms' online shops that month
-//                           (scripts/prices/collect.mjs)
+//                           (scripts/prices/collect.mjs). `hand` keeps a copy of
+//                           the hand-read prices that counted, so an old month's
+//                           averages stay the same when a price is read again
 // data/prices/posted.json   prices read by hand on farms' own pages. One counts
 //                           for a month when it was read that month, or when the
 //                           collector found the same price still posted.
@@ -43,10 +45,18 @@ export function loadPrices(dir = PRICES_DIR) {
   return { months, posted };
 }
 
+// The hand-read prices that count for a month: read in it, or read earlier and
+// found again in it. One read later says nothing about that month.
+export function handPrices(month, posted) {
+  const confirmed = new Set(month.confirmed ?? []);
+  const now = posted.filter((p) => p.read_on.slice(0, 7) === month.month || (confirmed.has(keyOf(p)) && p.read_on.slice(0, 7) < month.month)).map((p) => ({ slug: p.slug, product: p.product, price: mean(p.price), lbs: p.lbs ? mean(p.lbs) : null }));
+  const seen = new Set(now.map(keyOf));
+  return [...now, ...(month.hand ?? []).filter((h) => !seen.has(keyOf(h)))].sort((x, y) => keyOf(x).localeCompare(keyOf(y)));
+}
+
 // One row per farm and product for a month: { slug, product, price, lbs }.
 export function observations(month, posted) {
-  const confirmed = new Set(month.confirmed ?? []);
-  const hand = posted.filter((p) => p.read_on.slice(0, 7) === month.month || confirmed.has(keyOf(p))).map((p) => ({ slug: p.slug, product: p.product, price: mean(p.price), lbs: p.lbs ? mean(p.lbs) : null }));
+  const hand = handPrices(month, posted);
   const seen = new Set(hand.map(keyOf));
   const shops = Object.entries(month.shops ?? {}).flatMap(([slug, ps]) => Object.entries(ps).map(([product, price]) => ({ slug, product, price, lbs: null })));
   return [...hand, ...shops.filter((o) => !seen.has(keyOf(o)))];
@@ -73,6 +83,16 @@ export function change(now, before, product, min = MIN_FARMS) {
   const pairs = now.filter((o) => o.product === product && old.has(o.slug)).map((o) => [o.price, old.get(o.slug)]);
   if (pairs.length < min) return null;
   return { farms: pairs.length, percent: (mean(pairs.map((p) => p[0])) / mean(pairs.map((p) => p[1])) - 1) * 100 };
+}
+
+// Each product's averages for every month read, oldest first, for the chart.
+// Only months that were read appear; nothing is filled in between them.
+export function priceHistory({ months, posted } = loadPrices()) {
+  const rows = months.map((m) => ({ month: m.month, obs: observations(m, posted) }));
+  return Object.fromEntries(ALL_PRODUCTS.map((p) => [p, rows.map(({ month, obs }) => {
+    const a = average(obs, p);
+    return a && { month, name: monthName(month), farms: a.farms, average: a.average, low: a.low, high: a.high };
+  }).filter(Boolean)]));
 }
 
 const readDates = (month, posted) => {
