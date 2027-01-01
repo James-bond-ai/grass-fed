@@ -120,7 +120,7 @@ export function farmPrices(farm, items) {
       if (/\bwagyu\b/i.test(name) && rule.group === 'beef' && !GRASS.test(`${name} ${item.text}`)) continue;
       if (rule.group === 'beef' && !grassBeef(farm, item)) continue;
       const price = rule.unit === 'lb' ? perPound(item, rule, key.startsWith('ground-') || key === 'stew-meat') : rule.unit === 'dozen' ? perDozen(item) : perGallon(item);
-      if (price == null || !(price >= rule.range[0] && price <= rule.range[1])) { if (price != null) (out._outside ??= []).push(`${key} ${name} ${item.price} => ${price.toFixed(2)}`); continue; }
+      if (price == null || !(price >= rule.range[0] && price <= rule.range[1])) continue; // no weight, or a mistake or a different product
       hits.push({ price, available: item.available, item });
     }
     // What a shopper could buy that day, or the posted prices when all of it is sold out.
