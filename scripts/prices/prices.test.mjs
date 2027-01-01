@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseRobots, robotsAllow, fromWoo, readShop, client } from './shop-feeds.mjs';
 import { pounds, farmPrices } from './classify.mjs';
-import { hasPrice, postedInShop, postedOnPage } from './collect.mjs';
+import { hasPrice, postedInShop, postedOnPage, mergeMonth } from './collect.mjs';
 import { observations, average, change, priceReport, loadPrices, keyOf } from '../../src/data/prices.mjs';
 import { checkPrices } from './check.mjs';
 import { loadPublishedFarms, loadAllFarms } from '../../src/data/farms.mjs';
@@ -95,6 +95,12 @@ test('a hand-read price counts only for a month it was read or found again', () 
   const posted = [{ slug: 'a', product: 'half-cow', price: [2000, 3000], lbs: [200], read_on: '2027-01-04' }, { slug: 'b', product: 'half-cow', price: [2600], read_on: '2027-01-04' }];
   assert.equal(observations({ month: '2027-01', shops: {} }, posted).length, 2);
   assert.deepEqual(observations({ month: '2027-02', shops: {}, confirmed: ['a/half-cow'] }, posted).map((o) => [o.slug, o.price, o.lbs]), [['a', 2500, 200]]);
+});
+
+test('a second run in a month keeps what the first one read', () => {
+  const old = { month: '2027-01', read_from: '2027-01-01', read_to: '2027-01-01', shops: { a: { eggs: 7 }, b: { eggs: 8 } }, confirmed: ['x/half-cow'], reread: ['y/half-cow'] };
+  const now = { month: '2027-01', read_from: '2027-01-02', read_to: '2027-01-02', shops: { b: { eggs: 9 } }, confirmed: ['y/half-cow'], reread: ['x/half-cow', 'z/half-cow'] };
+  assert.deepEqual(mergeMonth(old, now), { month: '2027-01', read_from: '2027-01-01', read_to: '2027-01-02', shops: { a: { eggs: 7 }, b: { eggs: 9 } }, confirmed: ['x/half-cow', 'y/half-cow'], reread: ['z/half-cow'] });
 });
 
 test('the change since last month compares the same farms', () => {

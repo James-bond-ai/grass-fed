@@ -29,9 +29,17 @@ export function postedOnPage(entry, source) {
   return entry.find.some((f) => hasPrice(text, f) || hasPrice(html, f) || new RegExp(`"(?:price|amount|unit_price)\\w*"\\s*:\\s*"?${String(f).replace(/[$,]/g, '').replace('.', '\\.')}(?:\\.0+)?"?[,}]`).test(html));
 }
 
+// A second run in the same month adds to the first: a shop that didn't answer
+// this time keeps the prices already read that month.
+export function mergeMonth(old, now) {
+  if (!old) return now;
+  const confirmed = [...new Set([...old.confirmed, ...now.confirmed])].sort();
+  return { ...now, read_from: old.read_from, shops: { ...old.shops, ...now.shops }, confirmed, reread: now.reread.filter((k) => !confirmed.includes(k)) };
+}
+
 async function main() {
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' });
-  const month = { month: today.slice(0, 7), read_from: today, read_to: today, shops: {}, confirmed: [], reread: [] };
+  let month = { month: today.slice(0, 7), read_from: today, read_to: today, shops: {}, confirmed: [], reread: [] };
   const farms = loadPublishedFarms();
   const { months, posted } = loadPrices();
   const systems = {};
@@ -63,6 +71,7 @@ async function main() {
     }
   };
   await Promise.all(Array.from({ length: WORKERS }, async () => { while (next < farms.length) await one(farms[next++]); }));
+  month = mergeMonth(months.find((m) => m.month === month.month), month);
   month.shops = Object.fromEntries(Object.entries(month.shops).sort(([a], [b]) => a.localeCompare(b)));
   month.confirmed.sort();
   month.reread.sort();

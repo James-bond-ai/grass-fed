@@ -737,6 +737,9 @@
   "sampson-family-farm/quarter-cow",
   "sampson-family-farm/whole-cow",
   "schenker-family-farms/half-cow",
+  "sedleys-grassfed-beef/half-cow",
+  "sedleys-grassfed-beef/quarter-cow",
+  "sedleys-grassfed-beef/whole-cow",
   "solstice-beef-company/half-cow",
   "solstice-beef-company/quarter-cow",
   "stack-rock-ranch/half-cow",
@@ -766,9 +769,5 @@
   "wild-harmony-farm/half-cow",
   "zoe-farms/half-cow"
  ],
- "reread": [
-  "sedleys-grassfed-beef/half-cow",
-  "sedleys-grassfed-beef/quarter-cow",
-  "sedleys-grassfed-beef/whole-cow"
- ]
+ "reread": []
 }

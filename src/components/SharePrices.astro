@@ -22,11 +22,11 @@ const near10 = (n: number) => Math.round(n / 5) * 5;
       return (
         <tr>
           <th scope="row">{LABEL[p]}</th>
-          {state && <td data-label={`${state.name} average`}>{s ? <><strong>{shareDollars(s.average)}</strong><span class="sub">{s.farms} farms</span></> : <span class="sub">Too few farms post one</span>}</td>}
+          {state && <td data-label={`${state.name} average`}>{s ? <><strong>{shareDollars(s.average)}</strong><span class="sub">{s.farms} farms</span></> : <span class="sub">Too few farms to average</span>}</td>}
           <td data-label={state ? 'National average' : 'Average price'}>{state ? shareDollars(a.average) : <strong>{shareDollars(a.average)}</strong>}<span class="sub">{a.farms} farms</span></td>
           {!state && <td data-label="Middle half of farms">{shareDollars(a.low)} to {shareDollars(a.high)}</td>}
-          <td data-label="Beef you take home">{a.perLb ? <>About {near10(a.perLb.lbs)} lb{state && <span class="sub">national average</span>}</> : 'Too few farms say'}</td>
-          {!state && <td data-label="Per pound of that beef">{a.perLb ? <>{cents(a.perLb.average)}<span class="sub">{a.perLb.farms} farms that give a weight</span></> : 'Too few farms say'}</td>}
+          <td data-label="Beef you take home">{a.perLb ? <>About {near10(a.perLb.lbs)} lb{state && <span class="sub">national average</span>}</> : 'Too few farms to average'}</td>
+          {!state && <td data-label="Per pound of that beef">{a.perLb ? <>{cents(a.perLb.average)}<span class="sub">{a.perLb.farms} farms that give a weight</span></> : 'Too few farms to average'}</td>}
         </tr>
       );
     })}
