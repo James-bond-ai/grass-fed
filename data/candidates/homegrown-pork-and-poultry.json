@@ -1,0 +1,36 @@
+{
+  "id": "homegrown-pork-and-poultry",
+  "slug": "homegrown-pork-and-poultry",
+  "farm_name": "Homegrown Pork and Poultry",
+  "city": "Batesland",
+  "state": "SD",
+  "zip": "57716",
+  "address": "79 County Road 16, Batesland, SD 57716",
+  "address_public": true,
+  "website": "https://homegrownporkandpoultry.com",
+  "phone": "401-207-7176",
+  "social_urls": [],
+  "species": ["pork", "poultry"],
+  "products": ["pork chops", "ham", "bacon", "sausage", "bratwurst", "hot dogs", "ribs", "lard", "whole chickens"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "Both our pork and poultry are raised truly on pasture.",
+    "source_url": "https://homegrownporkandpoultry.com/about-our-farm"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "farmers-market", "local-delivery"],
+  "farmers_markets": ["Black Hills Farmers Market, Rapid City", "Martin, SD (seasonal)"],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": ["Western South Dakota"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://homegrownporkandpoultry.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://homegrownporkandpoultry.com/store",
+  "data_source": "web-search",
+  "source_url": "https://homegrownporkandpoultry.com/",
+  "notes": "Scout helper 2027-01-02: read homegrownporkandpoultry.com home, /about-our-farm, /store, /locations and /contact via WebFetch (fetch-model summaries; Verifier should recheck exact wording). Home says 'Serving Western South Dakota' and 'Pasture-raised pork, chicken and more!'; meta says South Western South Dakota including the Black Hills. About: owner AJ, farm 'located on the Pine Ridge Reservation in southwestern South Dakota', sells at the Black Hills Farmers Market in Rapid City and seasonally in Martin, keeps its own breeding stock, pasture chickens in rotated chicken tractors (testimonial). Contact page gives 79 County Road 16, Batesland, SD 57716 and phone 4012077176 (written here with hyphens; 401 is a Rhode Island area code, worth a check). Store (GrazeCart): Pastured Pork, Pastured Poultry, Pastured Turkey and Bulk Pork categories; turkey and bulk pork empty, many pork cuts sold out, chicken item is a '2024 Pasture Raised Chicken Pre-Order' (sold out), so poultry may not be current; Verifier may want availability set. /locations shows no pickup points, only a popup offering home delivery in the visitor's zip code; delivery area taken from 'Serving Western South Dakota'. No grain or grass wording on the pages read. Fresh search lead."
+}

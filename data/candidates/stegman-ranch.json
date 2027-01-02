@@ -1,0 +1,40 @@
+{
+  "id": "stegman-ranch",
+  "slug": "stegman-ranch",
+  "farm_name": "Stegman Ranch",
+  "city": "Cavalier",
+  "state": "ND",
+  "zip": "58220",
+  "address_public": false,
+  "website": "https://www.stegmanranch.com",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb"],
+  "products": ["quarter beef", "half beef", "whole beef", "live lambs for meat"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We move our livestock to fresh grass every 1 to 7 days.",
+    "source_url": "https://www.stegmanranch.com/about/"
+  },
+  "certifications": [],
+  "sales_channels": ["local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Grand Forks", "Devils Lake", "Grafton", "Langdon", "Cavalier"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.stegmanranch.com/how-to-order/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.stegmanranch.com/how-to-order/",
+  "availability": {
+    "status": "sold-out",
+    "note": "Beef sold out for 2026; ewe and wether lambs offered for fall 2026 (page dated February 2026).",
+    "checked_on": "2027-01-02"
+  },
+  "data_source": "web-search",
+  "source_url": "https://www.stegmanranch.com/",
+  "notes": "Scout helper 2027-01-02: read homepage, /about/, /how-to-order/ and /order-beef/ (What's Available) via WebFetch (fetch-model summaries; Verifier should recheck exact wording). Pasture based diversified farm near Cavalier raising cattle and Katahdin sheep with rotational grazing; page title 'North Dakota Born & Grazed. Hormone free beef'. No grass-fed, grain or finishing wording anywhere, so pastured (cautious); Verifier may prefer unknown. Sells 1/4, half and whole beef by hanging weight plus processing; farm delivers the live animal to a butcher (not named). How-to-order page offers delivery near Grand Forks (Grand Forks, Devils Lake, Grafton, Langdon, Cavalier areas) and says 'We hope to offer freezer beef and lamb to our area again in the future'; What's Available (updated Feb 7, 2026) says beef sold out for 2026 and lambs available 'this fall' as breeding stock or meat animal, so lamb is likely sold live. Contact email only, no phone. Also sells breeding stock and guardian dogs and offers custom grazing. Lead from ops/leads.md ND unchecked names."
+}

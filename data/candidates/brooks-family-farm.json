@@ -1,0 +1,35 @@
+{
+  "id": "brooks-family-farm",
+  "slug": "brooks-family-farm",
+  "farm_name": "Brooks Family Farm",
+  "city": "Quincy",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "https://www.thebrooksfamilyfarm.com/",
+  "phone": "",
+  "social_urls": ["https://www.facebook.com/Brooks-Family-Farm-105835351941133/", "https://www.instagram.com/brooks_family_farm", "https://www.youtube.com/@brooksfamilyfarm8969"],
+  "species": ["pork", "poultry", "eggs"],
+  "products": ["pasture-raised pork", "pasture-raised poultry", "eggs", "lard skincare"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We began farming in 2016 with just a few cows, and began selling our pasture raised pork and poultry at markets in 2022.",
+    "source_url": "https://www.thebrooksfamilyfarm.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["farmers-market", "local-delivery", "online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Farm retail store, Lee's Summit, MO (opened 2026)"],
+    "source_url": "https://www.thebrooksfamilyfarm.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://brooksfamilyfarm.grazecart.com/",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2027-01-02: read homepage, /shop and /contact with WebFetch (shop from a stored copy dated 2026-11-08). Found in the MO Farm Bureau meat producer directory. It is in Missouri, not Illinois: homepage says 'our farm is just south of Osceola, Missouri' and footer and contact page say 'Quincy, MO' (Quincy in Hickory County). Homepage: 'In 2026 we opened our retail stre in Lee's Summit' (farm's typo, no street address); also sells at markets (not named) and has 'Order for Delivery' (redirects to brooksfamilyfarm.grazecart.com, fetch refused, so delivery areas unknown) and 'Order for Shipping' (/shop lists skincare only, so no meat shipping recorded). Homepage mentions 'raising your meat and eggs'; no beef offered despite 'a few cows'. No grass wording; pasture raised only, so category pastured. Verifier: read the GrazeCart store for delivery areas, products and market names."
+}

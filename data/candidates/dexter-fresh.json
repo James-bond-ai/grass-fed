@@ -1,0 +1,35 @@
+{
+  "id": "dexter-fresh",
+  "slug": "dexter-fresh",
+  "farm_name": "Dexter Fresh",
+  "city": "Dexter",
+  "state": "MO",
+  "zip": "63841",
+  "address_public": false,
+  "website": "https://dexterfresh.com/",
+  "phone": "573-625-9459",
+  "social_urls": ["https://www.facebook.com/dexfresh/"],
+  "species": ["beef", "pork"],
+  "products": ["beef cuts", "pork"],
+  "feeding_claim": {
+    "category": "percentage",
+    "verbatim": "Our cattle eat an all natural, organic diet, that consists of range-fed wild grasses, herbs, and grain",
+    "source_url": "https://dexterfresh.com/beef/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": false,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://dexterfresh.com/order/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://dexterfresh.com/order/",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2027-01-02: read homepage, /about/, /beef/, /order/ and /contact/ with WebFetch (contact from a stored copy dated 2026-12-18). Found in the MO Farm Bureau meat producer directory. Contact page: 'Our Farm 9255 County Road 637 Dexter, MO 63841', phone 573-625-9459; address not made public. Homepage title 'Locally raised beef and pork'. Beef page says the diet includes grain alongside grasses, and also has a generic line 'Grass-fed and finished beef is naturally lower in calories and fat than grain fed beef' and 'Our grass-fed beef is available in a variety of individual cuts', so category set cautiously to percentage. Ordering is an embedded Google Form only; the site does not say pickup, delivery or shipping, so channel is online-order only. No pork feeding wording. 'Organic' is the farm's own word, not certified; not added. Footer carries an unrelated essay-site link. Verifier: confirm how buyers receive the meat."
+}

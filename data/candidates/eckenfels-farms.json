@@ -1,0 +1,35 @@
+{
+  "id": "eckenfels-farms",
+  "slug": "eckenfels-farms",
+  "farm_name": "Eckenfels Farms",
+  "city": "Ste. Genevieve",
+  "state": "MO",
+  "zip": "63670",
+  "address_public": false,
+  "website": "https://www.eckenfelsfarms.com/",
+  "phone": "573-883-0337",
+  "social_urls": [],
+  "species": ["beef", "pork", "poultry", "eggs"],
+  "products": ["grass-fed beef cuts", "quarter, half and whole beef", "pork cuts", "half and whole hog", "whole chicken", "eggs"],
+  "feeding_claim": {
+    "category": "grass-fed",
+    "verbatim": "We are committed to providing 100% pure grass-fed beef that our customers can feel good about feeding to their families.",
+    "source_url": "https://www.eckenfelsfarms.com/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.eckenfelsfarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.eckenfelsfarms.com/collections/all",
+  "data_source": "web-search",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2027-01-02: read homepage, /pages/contact and the beef, pork and poultry collections via WebFetch (quotes returned by the fetch model; Verifier should recheck exact wording). Lead from MO Farm Bureau directory. Homepage heading 'We are 100% Grass-Fed Beef'; South Poll herd; beef page says unlimited access to pasture. Category kept at grass-fed because no finishing or 'for life' wording was seen; Verifier may upgrade if a page says grass-finished or no grain. Berkshire pigs are fed the farm's own grain and corn mix in a lot (not pastured). Hens 'roam freely', no pasture wording. Beef sold as cuts plus 1/4, 1/2 and whole beef deposits; half and whole hog. Homepage says 'Serving the greater St. Louis area + Southeastern Missouri & Southern Illinois' and 'To place an order please call or text us'; no pickup, delivery or shipping terms stated beyond Shopify 'shipping calculated at checkout', so delivery left empty. Contact page gives 19075 Highway 32, Ste. Genevieve, MO 63670 (Matt and Emily Eckenfels)."
+}

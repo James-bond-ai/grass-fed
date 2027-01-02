@@ -1,0 +1,36 @@
+{
+  "id": "silver-shade-farms",
+  "slug": "silver-shade-farms",
+  "farm_name": "Silver Shade Farms",
+  "city": "Lebanon",
+  "state": "MO",
+  "zip": "65536",
+  "address": "19931 Silver Dr, Lebanon, MO 65536",
+  "address_public": true,
+  "website": "https://silvershadefarms.com/",
+  "phone": "573-247-1125",
+  "social_urls": [],
+  "species": ["beef", "poultry"],
+  "products": ["grass-finished beef by the cut", "quarter beef", "pastured chicken"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "We feed them only natural grasses and use only natural, safe products to build a healthy, living soil!",
+    "source_url": "https://silvershadefarms.com/beef"
+  },
+  "certifications": [],
+  "sales_channels": ["local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Lebanon"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Saturday mornings 8am to noon, King Cash Saver parking lot, Lebanon"],
+    "source_url": "https://silvershadefarms.com/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://silvershadefarms.com/contact-us/",
+  "data_source": "web-search",
+  "source_url": "https://silvershadefarms.com/",
+  "notes": "Scout helper 2027-01-02: read homepage, beef and chicken pages via WebFetch (fetch-model summaries; Verifier should recheck exact wording). Homepage: 'grass-fed and finished non-GMO beef' and cattle have never tasted grain; beef page: 'Our cattle have NEVER tasted even one bite of grain in their lives!' Sells Saturday mornings in the King Cash Saver parking lot in Lebanon (may count as a farmers-market style stand) and offers free weekly local delivery in Lebanon. Beef page gives a quarter beef example (about $800 including processing); whole and half not mentioned. Chicken page only says 'Pastured Chicken Now Available', no feeding detail. Also sells produce, baked goods and Angus-type seed stock. Site does not say whether cattle are born on the farm. About and contact pages not read."
+}

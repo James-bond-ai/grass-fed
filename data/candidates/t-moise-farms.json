@@ -1,0 +1,43 @@
+{
+  "id": "t-moise-farms",
+  "slug": "t-moise-farms",
+  "farm_name": "T. Moise Farms",
+  "city": "Sunset",
+  "state": "LA",
+  "zip": "70584",
+  "address_public": false,
+  "website": "https://www.tmoisefarms.com/",
+  "phone": "(337) 520-0529",
+  "social_urls": [],
+  "species": ["pork", "beef", "lamb", "poultry", "eggs"],
+  "products": ["Berkshire pork", "grass-fed and grass-finished beef", "lamb", "chicken", "eggs", "honey", "custom cuts"],
+  "feeding_claim": {
+    "category": "pastured",
+    "verbatim": "We raise Berkshire pigs exclusively on pasture with non-GMO feed, producing richly flavored, high-quality pork.",
+    "source_url": "https://www.tmoisefarms.com/"
+  },
+  "animal_source": {
+    "type": "partner-raised",
+    "species": ["beef"],
+    "summary": "T. Moise Farms raises its own Berkshire pigs near Sunset. Its grass-fed beef comes from other local farms, which the site does not name.",
+    "verbatim": "Grass-fed and grass-finished beef sourced with care from trusted local farms to provide the quality you expect.",
+    "source_url": "https://www.tmoisefarms.com/",
+    "checked_on": "2027-01-02"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "online-order", "farmers-market"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://www.tmoisefarms.com/on-farm-storefront"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://app.barn2door.com/5mORr/all",
+  "data_source": "web-search",
+  "source_url": "https://www.tmoisefarms.com/",
+  "notes": "Scout helper 2027-01-02: read homepage, /on-farm-storefront and /farmers-market via WebFetch (www host; non-www host has failed before). Storefront at 755 Bearb Rd, Mon-Fri 8-5, Sat 8:30-2:30; whole or half animal orders placed separately. Also a state-inspected slaughter and custom processing plant with private-label services, so Verifier should confirm it is mainly a farm. Lamb described as pasture-raised but the site does not say who raises it; chicken and eggs source also unstated. Farmers market page names no markets (only 'Acadiana-area markets'). No delivery or shipping wording; 'Areas We Serve' lists towns without saying delivery. Second phone (504) 812-1508 on storefront page."
+}

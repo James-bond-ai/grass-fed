@@ -1,0 +1,35 @@
+{
+  "id": "sunshine-valley-ranch",
+  "slug": "sunshine-valley-ranch",
+  "farm_name": "Sunshine Valley Ranch",
+  "city": "Evansville",
+  "state": "WY",
+  "zip": "",
+  "address_public": false,
+  "website": "https://wyomingsunshine.com/ranch-info/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["whole beef", "steaks", "roasts", "ground beef", "ground beef patties", "organ meats", "bones", "tallow and suet"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "No grain ever.",
+    "source_url": "https://wyomingsunshine.com/ranch-info/"
+  },
+  "certifications": [],
+  "sales_channels": ["online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": [],
+    "source_url": "https://sunshinevalleyranch.grazecart.com/locations"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://sunshinevalleyranch.grazecart.com/store",
+  "data_source": "web-search",
+  "source_url": "https://wyoextension.org/specialty-crop/directory/wyoming-sunshine-farm-and-ftp-food-truck/",
+  "notes": "Scout helper 2027-01-02: read wyomingsunshine.com (home, /ranch-info/, /farm/) and the GrazeCart store sunshinevalleyranch.grazecart.com (/store, /store/grass-fed-beef page 1, /locations, /about-our-farm stored copy 2026-10-26) via WebFetch (fetch-model summaries; Verifier should recheck exact wording). /ranch-info/ says the ranch has produced beef cattle for nearly a century in Converse County, run by Joan and Wayne Neumiller; 'All of our cattle are home raised.'; 'They receive no antibiotics, no grain, no GMO's and no feed additives.'; 'No grain ever.' Store beef page: '100% grass-fed. No hormones, no antibiotics.' About page: ranch is in the Thunder Basin National Grassland, beef 'Pasture Raised from calf hood to finished beef'. Town: own site names only Converse County and Thunder Basin; Evansville comes from the UW Extension directory and wyomingauthenticbeef.com lists the ranch under Casper, so Verifier should confirm city. Whole Beef offered at $6.00/lb, so bulk_shares true. /locations shows no pickup points, only a popup saying home delivery is offered in the visitor's zip code; delivery area not stated, so local-delivery is weak and local_areas left empty. Store also has Pastured Poultry, Pastured Pork and Pastured Eggs categories, but no page read says whether the ranch raises them, so species kept to beef only; Verifier may add them if the farm pages confirm. Also lists the ranch on wyomingauthenticbeef.com (a snack brand sourcing from Wyoming ranches). No phone on own site; email ranch@wyomingsunshine.com. Lead from ops/leads.md (WY section)."
+}

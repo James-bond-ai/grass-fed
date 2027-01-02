@@ -1,0 +1,43 @@
+{
+  "id": "yellowstone-river-beef",
+  "slug": "yellowstone-river-beef",
+  "farm_name": "Yellowstone River Beef",
+  "city": "Williston",
+  "state": "ND",
+  "zip": "",
+  "address_public": false,
+  "website": "https://yellowstoneriverbeef.com",
+  "phone": "701-577-6328",
+  "social_urls": ["https://www.facebook.com/YELLOWSTONERIVERBEEF/", "https://www.instagram.com/yellowstoneriverbeef"],
+  "species": ["beef"],
+  "products": ["retail beef cuts", "quarter beef", "half beef", "whole beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "They spend a majority of their life out in the pasture on green grass. The last few months we do feed a ration of corn, silage, and hay to increase marbling.",
+    "source_url": "https://yellowstoneriverbeef.com/pages/frequently-asked-questions-faq"
+  },
+  "certifications": [],
+  "sales_channels": ["on-farm-store", "farm-pickup", "online-order", "local-delivery"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": ["Watford City", "larger North Dakota cities (by request)"],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Retail store, Williston"],
+    "source_url": "https://yellowstoneriverbeef.com/pages/frequently-asked-questions-faq"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://yellowstoneriverbeef.com/collections/beef-apparel-seasoning",
+  "animal_source": {
+    "type": "mixed",
+    "species": ["beef"],
+    "summary": "Yellowstone River Beef sells cattle from the owners' family ranch together with cattle from nearby ranches, so buyers can't tell which ranch raised their beef.",
+    "verbatim": "Some come from CJ and Calli Thorne's ranch, and others come from nearby ranches in the area.",
+    "source_url": "https://yellowstoneriverbeef.com/pages/frequently-asked-questions-faq",
+    "checked_on": "2027-01-02"
+  },
+  "data_source": "web-search",
+  "source_url": "https://yellowstoneriverbeef.com/",
+  "notes": "Scout helper 2027-01-02: read homepage, /pages/our-story and /pages/frequently-asked-questions-faq via WebFetch (fetch-model summaries; Verifier must recheck exact wording of both verbatims, the animal_source verbatim in particular may be paraphrased). It is a USDA-inspected processing plant with a retail store in Williston, owned by ranchers CJ and Calli Thorne; Our Story says they 'partner directly with trusted ranchers across North Dakota and Montana' and the homepage says beef is sourced from 'the rolling plains of North Dakota and Montana' (FAQ says born and raised locally). Fit as processor/mixed sourcing needs review. Corn ration in the last few months, so grain-finished; not stated whether finishing is on a ranch or at a feedlot. No shipping ('We currently do not ship beef'); local pickup, delivery by call to Watford City or larger ND cities. Quarter, half and whole beef with $200 deposit online. Also sells apparel and seasonings. Zip and street address not on site. Lead from ops/leads.md ND unchecked names."
+}

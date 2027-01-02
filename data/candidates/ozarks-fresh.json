@@ -1,0 +1,35 @@
+{
+  "id": "ozarks-fresh",
+  "slug": "ozarks-fresh",
+  "farm_name": "Ozarks Fresh",
+  "city": "Mansfield",
+  "state": "MO",
+  "zip": "",
+  "address_public": false,
+  "website": "http://www.ozarksfresh.com/",
+  "phone": "",
+  "social_urls": [],
+  "species": ["beef", "lamb", "pork"],
+  "products": ["grass-finished beef sides", "grass-finished lamb", "pastured pork sides"],
+  "feeding_claim": {
+    "category": "grass-finished",
+    "verbatim": "Ozarks Fresh grass fed & grass finished beef and lamb, and pastured pork are all sustainably raised",
+    "source_url": "http://www.ozarksfresh.com/sustainable.html"
+  },
+  "certifications": [],
+  "sales_channels": ["csa", "farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Gibson Processing, Seymour, MO (whole and half beef)"],
+    "source_url": "http://www.ozarksfresh.com/join.html"
+  },
+  "dairy_products": [],
+  "ordering_url": "http://www.ozarksfresh.com/join.html",
+  "data_source": "state-program",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2027-01-02: read homepage, /meats.html, /join.html and /sustainable.html with WebFetch (homepage from a stored copy dated 2027-01-01). Found in the MO Farm Bureau meat producer directory. Sustainable page says the animals are raised 'on our family farm' in the Mansfield, MO area; join page: 'We raise our cattle in Mansfield, MO on grass pasture 100% of the time.' Meats page: cattle 'are never fed corn'; lamb 'grassfed and grass finished'; pork 'fed locally grown corn and alfalfa' and raised in wooded areas (pastured). Homepage calls the outlet 'our farmers' co-op' and mentions locally grown produce; no other farm is named, so treated as one family farm (the meats page may name it 7 Springs Farm; Verifier to confirm). Sales are 'CSA Shares' meaning a side or whole animal: $500 deposit per beef side, $4/lb hanging weight; pork waitlist $300 deposit per side; lamb currently unavailable. Whole or half beef picked up at the processor in Seymour; meats page says quarter beef is picked up at the farm in Mansfield. No phone, zip or year on the site; lamb 'sold out for 2023' wording suggests the site may be dated, so Verifier should confirm sales are current."
+}

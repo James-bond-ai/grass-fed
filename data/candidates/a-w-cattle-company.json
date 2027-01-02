@@ -1,0 +1,35 @@
+{
+  "id": "a-w-cattle-company",
+  "slug": "a-w-cattle-company",
+  "farm_name": "A&W Cattle Company",
+  "city": "Clarksville",
+  "state": "MO",
+  "zip": "63336",
+  "address_public": false,
+  "website": "https://www.awcattlecompany.com/",
+  "phone": "573-721-7668",
+  "social_urls": [],
+  "species": ["beef"],
+  "products": ["beef by the cut", "half and whole beef"],
+  "feeding_claim": {
+    "category": "grain-finished",
+    "verbatim": "Our cattle are fed grass/hay in conjunction with additional grains supplementing their diet.",
+    "source_url": "https://www.awcattlecompany.com/beef-sales/"
+  },
+  "certifications": [],
+  "sales_channels": ["farm-pickup"],
+  "farmers_markets": [],
+  "bulk_shares": true,
+  "delivery": {
+    "local_areas": [],
+    "local_radius_miles": null,
+    "ships_to": [],
+    "pickup_locations": ["Brown's Smokehouse (processor) or another facility within 30 miles chosen by the buyer"],
+    "source_url": "https://www.awcattlecompany.com/beef-sales/"
+  },
+  "dairy_products": [],
+  "ordering_url": "https://www.awcattlecompany.com/beef-sales/",
+  "data_source": "web-search",
+  "source_url": "https://mofb.org/missouri-meat-producers/",
+  "notes": "Scout helper 2027-01-02: read /beef-sales/ and /about-our-farm/ via WebFetch (quotes returned by the fetch model; Verifier should recheck exact wording). Listed by MO Farm Bureau as Steinhage Farm; site names Steinhage Farms L.L.C. and A&W Cattle Company, 19537 Pike 229, Clarksville. Beef page: cattle have grass/hay their entire lives, get a corn/soybean mix after weaning, and 'We are not \"Only grass finished\"'; about page says they are given grain to finish. Orders by call or text to Tab (573) 721-7668 or Amanda (573) 560-2215. Whole and half beef are bought live and delivered to Brown's Smokehouse or a processor within 30 miles; single cuts also sold, pickup method for cuts not stated (farm-pickup assumed, Verifier check). Also a Gelbvieh/Tarentaise seedstock operation (bulls, heifers). Site does not say whether calves are born on the farm; wording is 'what we raise'."
+}
