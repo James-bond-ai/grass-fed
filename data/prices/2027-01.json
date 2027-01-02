@@ -1,7 +1,7 @@
 {
  "month": "2027-01",
  "read_from": "2027-01-01",
- "read_to": "2027-01-01",
+ "read_to": "2027-01-02",
  "shops": {
   "1915-farm": {
    "ground-beef": 11.99,
@@ -68,7 +68,7 @@
    "ribeye": 45.54,
    "strip-steak": 60.59,
    "sirloin-steak": 49.85,
-   "filet": 84.7,
+   "filet": 79.98,
    "brisket": 22.45,
    "stew-meat": 15.99
   },
@@ -473,8 +473,8 @@
   },
   "sugar-hill-farmstead": {
    "ground-beef": 15,
+   "sirloin-steak": 16,
    "chuck-roast": 18.95,
-   "pork-chops": 18,
    "eggs": 9
   },
   "sunnyside-up-pastures": {
@@ -495,7 +495,7 @@
   },
   "tennessee-grass-fed": {
    "ground-beef": 11,
-   "whole-chicken": 7.89,
+   "whole-chicken": 7.82,
    "chicken-breast": 23.82
   },
   "the-farm-at-spring-creek": {
@@ -516,7 +516,7 @@
    "chicken-breast": 13
   },
   "tyner-pond-farm": {
-   "ground-beef": 13,
+   "ground-beef": 13.5,
    "ribeye": 39.61,
    "sirloin-steak": 40.98,
    "filet": 72.95,
