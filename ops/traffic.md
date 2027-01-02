@@ -28,24 +28,26 @@ Google Analytics 4, read by the daily "Traffic from Google Analytics" job (`.git
 | 2026-09 | 5 | 7 | 100% | GA4 job |
 | 2026-10 | 45 | 164 | 93% | GA4 job |
 | 2026-11 | 258 | 428 | 75% | GA4 job |
-| 2026-12 | 474 | 631 | 61% | GA4 job |
+| 2026-12 | 476 | 631 | 61% | GA4 job |
+| 2027-01 (through Jan 1) | 22 | 28 | 41% | GA4 job |
 
 <!-- recent:start (written by the GA4 job, edits are overwritten) -->
 ## Last 7 days
 
-Data through Dec 31, 2026. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.
+Data through Jan 1, 2027. Google Analytics can take a day or two to finish counting, so the newest days may still rise a little.
 
-| Measure | Dec 25 to Dec 31 | Dec 18 to Dec 24 | Change |
+| Measure | Dec 26 to Jan 1 | Dec 19 to Dec 25 | Change |
 |---|---|---|---|
-| Sessions | 110 | 91 | +21% |
-| Pageviews | 151 | 122 | +24% |
-| Sessions from search engines (unpaid) | 29 | 27 | +7% |
-| Sessions from US/UK/CA/AU/NZ | 81 | 66 | +23% |
+| Sessions | 118 | 92 | +28% |
+| Pageviews | 163 | 124 | +31% |
+| Sessions from search engines (unpaid) | 31 | 30 | +3% |
+| Sessions from US/UK/CA/AU/NZ | 79 | 66 | +20% |
 
 ### By day, last 14 days
 
 | Day | Sessions | Pageviews | From search engines | From US/UK/CA/AU/NZ |
 |---|---|---|---|---|
+| Jan 1 | 22 | 28 | 7 | 9 |
 | Dec 31 | 22 | 25 | 5 | 18 |
 | Dec 30 | 17 | 32 | 3 | 11 |
 | Dec 29 | 10 | 20 | 4 | 5 |
@@ -59,16 +61,15 @@ Data through Dec 31, 2026. Google Analytics can take a day or two to finish coun
 | Dec 21 | 22 | 34 | 8 | 15 |
 | Dec 20 | 9 | 10 | 1 | 5 |
 | Dec 19 | 15 | 16 | 3 | 11 |
-| Dec 18 | 13 | 14 | 2 | 11 |
 
 ### Where visits came from
 
 Google Analytics' own channel names. Direct means no source was recorded, which covers typed addresses, some apps and automated visits.
 
-| Channel | Dec 25 to Dec 31 | Dec 18 to Dec 24 | Last 28 days |
+| Channel | Dec 26 to Jan 1 | Dec 19 to Dec 25 | Last 28 days |
 |---|---|---|---|
-| Direct | 77 | 64 | 287 |
-| Organic Search | 29 | 27 | 103 |
+| Direct | 83 | 62 | 296 |
+| Organic Search | 31 | 30 | 107 |
 | AI Assistant | 3 | 0 | 32 |
 | Unassigned | 1 | 0 | 4 |
 
@@ -76,11 +77,11 @@ Google Analytics' own channel names. Direct means no source was recorded, which 
 
 Unpaid search visits only. Bing has been told about changed pages since test T5 went live (`ops/traffic-tests.md`).
 
-| Search engine | Dec 25 to Dec 31 | Dec 18 to Dec 24 | Last 28 days |
+| Search engine | Dec 26 to Jan 1 | Dec 19 to Dec 25 | Last 28 days |
 |---|---|---|---|
-| google | 17 | 20 | 65 |
-| duckduckgo | 5 | 3 | 19 |
-| bing | 2 | 2 | 10 |
-| yahoo | 1 | 2 | 5 |
-| ecosia.org | 4 | 0 | 4 |
+| google | 20 | 22 | 69 |
+| duckduckgo | 4 | 3 | 19 |
+| bing | 3 | 2 | 11 |
+| ecosia.org | 3 | 1 | 4 |
+| yahoo | 1 | 2 | 4 |
 <!-- recent:end -->

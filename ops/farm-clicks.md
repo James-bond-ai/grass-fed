@@ -4,21 +4,22 @@ How many times visitors clicked through from grassfed.food to a farm's own websi
 
 A click is one press of a link that leaves grassfed.food for a farm's site, counted by Google Analytics' outbound click tracking and matched to the farm by the link's address. It counts clicks, not people or sales: one visitor who clicks twice counts twice, and the site can't see what happens on the farm's site. Visitors who block Google Analytics are not counted.
 
-Last 7 days: Dec 25, 2026 to Dec 31, 2026. Last 28 days: Dec 4, 2026 to Dec 31, 2026. All time: from the first recorded click on Nov 20, 2025.
+Last 7 days: Dec 26, 2026 to Jan 1, 2027. Last 28 days: Dec 5, 2026 to Jan 1, 2027. All time: from the first recorded click on Nov 20, 2025.
 
 ## Totals
 
 | | Last 7 days | Last 28 days | All time |
 |---|---|---|---|
-| Clicks to farm sites | 11 | 47 | 110 |
-| Farms clicked | 10 | 36 | 67 |
+| Clicks to farm sites | 12 | 47 | 111 |
+| Farms clicked | 11 | 37 | 68 |
 | Clicks to other outside sites | 0 | 1 | 31 |
 
 ### By month
 
 | Month | Clicks to farm sites |
 |---|---|
-| December 2026 (through Dec 31) | 55 |
+| January 2027 (through Jan 1) | 1 |
+| December 2026 | 55 |
 | November 2026 | 37 |
 | October 2026 | 7 |
 | September 2026 | 5 |
@@ -38,7 +39,7 @@ Ranked by all-time clicks, then the last 28 days.
 | 1 | [Full Quiver Farm](https://grassfed.food/farm/full-quiver-farm/) | VA | 2 | 2 | 7 |
 | 2 | [Cooper Ranch](https://grassfed.food/farm/cooper-ranch/) | AZ | 0 | 1 | 7 |
 | 3 | [Chileno Valley Ranch (Mike and Sally Gale Beef Ranch)](https://grassfed.food/farm/chileno-valley-ranch/) | CA | 1 | 3 | 5 |
-| 4 | [Rainbow Meadow Farms](https://grassfed.food/farm/rainbow-meadow-farms/) | NC | 0 | 4 | 4 |
+| 4 | [Rainbow Meadow Farms](https://grassfed.food/farm/rainbow-meadow-farms/) | NC | 0 | 3 | 4 |
 | 5 | [Salmon Creek Ranch](https://grassfed.food/farm/salmon-creek-ranch/) | CA | 1 | 1 | 4 |
 | 6 | [Stemple Creek Ranch](https://grassfed.food/farm/stemple-creek-ranch/) | CA | 1 | 1 | 4 |
 | 7 | [7 Star Ranch](https://grassfed.food/farm/7-star-ranch/) | FL | 0 | 3 | 3 |
@@ -53,7 +54,7 @@ Ranked by all-time clicks, then the last 28 days.
 | 1 | [Full Quiver Farm](https://grassfed.food/farm/full-quiver-farm/) | VA | 2 | 2 | 7 |
 | 2 | [Cooper Ranch](https://grassfed.food/farm/cooper-ranch/) | AZ | 0 | 1 | 7 |
 | 3 | [Chileno Valley Ranch (Mike and Sally Gale Beef Ranch)](https://grassfed.food/farm/chileno-valley-ranch/) | CA | 1 | 3 | 5 |
-| 4 | [Rainbow Meadow Farms](https://grassfed.food/farm/rainbow-meadow-farms/) | NC | 0 | 4 | 4 |
+| 4 | [Rainbow Meadow Farms](https://grassfed.food/farm/rainbow-meadow-farms/) | NC | 0 | 3 | 4 |
 | 5 | [Salmon Creek Ranch](https://grassfed.food/farm/salmon-creek-ranch/) | CA | 1 | 1 | 4 |
 | 6 | [Stemple Creek Ranch](https://grassfed.food/farm/stemple-creek-ranch/) | CA | 1 | 1 | 4 |
 | 7 | [7 Star Ranch](https://grassfed.food/farm/7-star-ranch/) | FL | 0 | 3 | 3 |
@@ -71,52 +72,53 @@ Ranked by all-time clicks, then the last 28 days.
 | 19 | [Riverdog Farm](https://grassfed.food/farm/riverdog-farm/) | CA | 0 | 0 | 2 |
 | 20 | [Chaguanas Ranch](https://grassfed.food/farm/chaguanas-ranch/) | GA | 1 | 1 | 1 |
 | 21 | [Morris Grassfed](https://grassfed.food/farm/morris-grassfed/) | CA | 1 | 1 | 1 |
-| 22 | [Weber Pastures](https://grassfed.food/farm/weber-pastures/) | WI | 1 | 1 | 1 |
-| 23 | [1915 Farm](https://grassfed.food/farm/1915-farm/) | TX | 0 | 1 | 1 |
-| 24 | [Bamber Ranch](https://grassfed.food/farm/bamber-ranch/) | CO | 0 | 1 | 1 |
-| 25 | [Barton Beef](https://grassfed.food/farm/barton-beef/) | FL | 0 | 1 | 1 |
-| 26 | [Bates Grass-Fed Beef](https://grassfed.food/farm/bates-grass-fed-beef/) | CA | 0 | 1 | 1 |
-| 27 | [Black Butte Beef](https://grassfed.food/farm/black-butte-beef/) | MT | 0 | 1 | 1 |
-| 28 | [Canal Junction Farm](https://grassfed.food/farm/canal-junction-farm/) | OH | 0 | 1 | 1 |
-| 29 | [Chiricahua Pasture Raised Meats](https://grassfed.food/farm/chiricahua-pasture-raised-meats/) | AZ | 0 | 1 | 1 |
-| 30 | [Harris Homeplace Farm](https://grassfed.food/farm/harris-homeplace-farm/) | NC | 0 | 1 | 1 |
-| 31 | [Hickory Lake Beef](https://grassfed.food/farm/hickory-lake-beef/) | TX | 0 | 1 | 1 |
-| 32 | [Kurtz Family Farm](https://grassfed.food/farm/kurtz-family-farm/) | MO | 0 | 1 | 1 |
-| 33 | [North Country Creamery](https://grassfed.food/farm/north-country-creamery/) | NY | 0 | 1 | 1 |
-| 34 | [Osage Creek Farms](https://grassfed.food/farm/osage-creek-farms/) | AR | 0 | 1 | 1 |
-| 35 | [Purely Pastured Farm](https://grassfed.food/farm/purely-pastured-farm/) | AL | 0 | 1 | 1 |
-| 36 | [Saguaro Juniper](https://grassfed.food/farm/saguaro-juniper/) | AZ | 0 | 1 | 1 |
-| 37 | San Rafael Valley Grass Fed Beef (no longer listed) | AZ | 0 | 1 | 1 |
-| 38 | [Stuart Family Farm](https://grassfed.food/farm/stuart-family-farm/) | CT | 0 | 1 | 1 |
-| 39 | [Weatherbury Farm](https://grassfed.food/farm/weatherbury-farm/) | PA | 0 | 1 | 1 |
-| 40 | [Windy N Ranch](https://grassfed.food/farm/windy-n-ranch/) | WA | 0 | 1 | 1 |
-| 41 | [Against the Grain Farm](https://grassfed.food/farm/against-the-grain-farm/) | NC | 0 | 0 | 1 |
-| 42 | [Bar X Cattle Company](https://grassfed.food/farm/bar-x-cattle-company/) | MO | 0 | 0 | 1 |
-| 43 | [Booth Family Farm](https://grassfed.food/farm/booth-family-farm/) | WI | 0 | 0 | 1 |
-| 44 | [Burgundy Pasture Beef](https://grassfed.food/farm/burgundy-pasture-beef/) | TX | 0 | 0 | 1 |
-| 45 | [Canyon of the Ancients Guest Ranch](https://grassfed.food/farm/canyon-of-the-ancients-guest-ranch/) | CO | 0 | 0 | 1 |
-| 46 | [Cross T Brand (Waypoint Farm)](https://grassfed.food/farm/cross-t-brand/) | TX | 0 | 0 | 1 |
-| 47 | [Fantello Farmstead Creamery](https://grassfed.food/farm/fantello-farmstead-creamery/) | WA | 0 | 0 | 1 |
-| 48 | [Grove Creek Farm](https://grassfed.food/farm/grove-creek-farm/) | GA | 0 | 0 | 1 |
-| 49 | [Heritage Homestead Farms](https://grassfed.food/farm/heritage-homestead-farms/) | IN | 0 | 0 | 1 |
-| 50 | [James Ranch](https://grassfed.food/farm/james-ranch/) | CO | 0 | 0 | 1 |
-| 51 | [Kansas City Grass-Fed Beef](https://grassfed.food/farm/kansas-city-grass-fed-beef/) | MO | 0 | 0 | 1 |
-| 52 | [Karl Family Farms](https://grassfed.food/farm/karl-family-farms/) | NY | 0 | 0 | 1 |
-| 53 | [Legacy Lamb](https://grassfed.food/farm/legacy-lamb/) | WA | 0 | 0 | 1 |
-| 54 | [Lucky 3 Farm](https://grassfed.food/farm/lucky-3-farm/) | NC | 0 | 0 | 1 |
-| 55 | [Nordic Creamery](https://grassfed.food/farm/nordic-creamery/) | WI | 0 | 0 | 1 |
-| 56 | [Northstar Bison](https://grassfed.food/farm/northstar-bison/) | WI | 0 | 0 | 1 |
-| 57 | [Parker Ranch](https://grassfed.food/farm/parker-ranch/) | HI | 0 | 0 | 1 |
-| 58 | [Patterson Ranch](https://grassfed.food/farm/patterson-ranch/) | TX | 0 | 0 | 1 |
-| 59 | [Pleasant Meadow Farm](https://grassfed.food/farm/pleasant-meadow-farm/) | IN | 0 | 0 | 1 |
-| 60 | [Rossotti Ranch](https://grassfed.food/farm/rossotti-ranch/) | CA | 0 | 0 | 1 |
-| 61 | [Sedley's Grassfed Beef](https://grassfed.food/farm/sedleys-grassfed-beef/) | TX | 0 | 0 | 1 |
-| 62 | [Seven Seeds Farm](https://grassfed.food/farm/seven-seeds-farm/) | WI | 0 | 0 | 1 |
-| 63 | [Square Mile Ranch](https://grassfed.food/farm/square-mile-ranch/) | OR | 0 | 0 | 1 |
-| 64 | [Together Farms](https://grassfed.food/farm/together-farms/) | WI | 0 | 0 | 1 |
-| 65 | [Valley Springs Farm](https://grassfed.food/farm/valley-springs-farm/) | WI | 0 | 0 | 1 |
-| 66 | [White Clover Farm](https://grassfed.food/farm/white-clover-farm/) | OH | 0 | 0 | 1 |
-| 67 | [White Oak Pastures](https://grassfed.food/farm/white-oak-pastures/) | GA | 0 | 0 | 1 |
+| 22 | [Powers Farm](https://grassfed.food/farm/powers-farm/) | DE | 1 | 1 | 1 |
+| 23 | [Weber Pastures](https://grassfed.food/farm/weber-pastures/) | WI | 1 | 1 | 1 |
+| 24 | [1915 Farm](https://grassfed.food/farm/1915-farm/) | TX | 0 | 1 | 1 |
+| 25 | [Bamber Ranch](https://grassfed.food/farm/bamber-ranch/) | CO | 0 | 1 | 1 |
+| 26 | [Barton Beef](https://grassfed.food/farm/barton-beef/) | FL | 0 | 1 | 1 |
+| 27 | [Bates Grass-Fed Beef](https://grassfed.food/farm/bates-grass-fed-beef/) | CA | 0 | 1 | 1 |
+| 28 | [Black Butte Beef](https://grassfed.food/farm/black-butte-beef/) | MT | 0 | 1 | 1 |
+| 29 | [Canal Junction Farm](https://grassfed.food/farm/canal-junction-farm/) | OH | 0 | 1 | 1 |
+| 30 | [Chiricahua Pasture Raised Meats](https://grassfed.food/farm/chiricahua-pasture-raised-meats/) | AZ | 0 | 1 | 1 |
+| 31 | [Harris Homeplace Farm](https://grassfed.food/farm/harris-homeplace-farm/) | NC | 0 | 1 | 1 |
+| 32 | [Hickory Lake Beef](https://grassfed.food/farm/hickory-lake-beef/) | TX | 0 | 1 | 1 |
+| 33 | [Kurtz Family Farm](https://grassfed.food/farm/kurtz-family-farm/) | MO | 0 | 1 | 1 |
+| 34 | [North Country Creamery](https://grassfed.food/farm/north-country-creamery/) | NY | 0 | 1 | 1 |
+| 35 | [Osage Creek Farms](https://grassfed.food/farm/osage-creek-farms/) | AR | 0 | 1 | 1 |
+| 36 | [Purely Pastured Farm](https://grassfed.food/farm/purely-pastured-farm/) | AL | 0 | 1 | 1 |
+| 37 | [Saguaro Juniper](https://grassfed.food/farm/saguaro-juniper/) | AZ | 0 | 1 | 1 |
+| 38 | San Rafael Valley Grass Fed Beef (no longer listed) | AZ | 0 | 1 | 1 |
+| 39 | [Stuart Family Farm](https://grassfed.food/farm/stuart-family-farm/) | CT | 0 | 1 | 1 |
+| 40 | [Weatherbury Farm](https://grassfed.food/farm/weatherbury-farm/) | PA | 0 | 1 | 1 |
+| 41 | [Windy N Ranch](https://grassfed.food/farm/windy-n-ranch/) | WA | 0 | 1 | 1 |
+| 42 | [Against the Grain Farm](https://grassfed.food/farm/against-the-grain-farm/) | NC | 0 | 0 | 1 |
+| 43 | [Bar X Cattle Company](https://grassfed.food/farm/bar-x-cattle-company/) | MO | 0 | 0 | 1 |
+| 44 | [Booth Family Farm](https://grassfed.food/farm/booth-family-farm/) | WI | 0 | 0 | 1 |
+| 45 | [Burgundy Pasture Beef](https://grassfed.food/farm/burgundy-pasture-beef/) | TX | 0 | 0 | 1 |
+| 46 | [Canyon of the Ancients Guest Ranch](https://grassfed.food/farm/canyon-of-the-ancients-guest-ranch/) | CO | 0 | 0 | 1 |
+| 47 | [Cross T Brand (Waypoint Farm)](https://grassfed.food/farm/cross-t-brand/) | TX | 0 | 0 | 1 |
+| 48 | [Fantello Farmstead Creamery](https://grassfed.food/farm/fantello-farmstead-creamery/) | WA | 0 | 0 | 1 |
+| 49 | [Grove Creek Farm](https://grassfed.food/farm/grove-creek-farm/) | GA | 0 | 0 | 1 |
+| 50 | [Heritage Homestead Farms](https://grassfed.food/farm/heritage-homestead-farms/) | IN | 0 | 0 | 1 |
+| 51 | [James Ranch](https://grassfed.food/farm/james-ranch/) | CO | 0 | 0 | 1 |
+| 52 | [Kansas City Grass-Fed Beef](https://grassfed.food/farm/kansas-city-grass-fed-beef/) | MO | 0 | 0 | 1 |
+| 53 | [Karl Family Farms](https://grassfed.food/farm/karl-family-farms/) | NY | 0 | 0 | 1 |
+| 54 | [Legacy Lamb](https://grassfed.food/farm/legacy-lamb/) | WA | 0 | 0 | 1 |
+| 55 | [Lucky 3 Farm](https://grassfed.food/farm/lucky-3-farm/) | NC | 0 | 0 | 1 |
+| 56 | [Nordic Creamery](https://grassfed.food/farm/nordic-creamery/) | WI | 0 | 0 | 1 |
+| 57 | [Northstar Bison](https://grassfed.food/farm/northstar-bison/) | WI | 0 | 0 | 1 |
+| 58 | [Parker Ranch](https://grassfed.food/farm/parker-ranch/) | HI | 0 | 0 | 1 |
+| 59 | [Patterson Ranch](https://grassfed.food/farm/patterson-ranch/) | TX | 0 | 0 | 1 |
+| 60 | [Pleasant Meadow Farm](https://grassfed.food/farm/pleasant-meadow-farm/) | IN | 0 | 0 | 1 |
+| 61 | [Rossotti Ranch](https://grassfed.food/farm/rossotti-ranch/) | CA | 0 | 0 | 1 |
+| 62 | [Sedley's Grassfed Beef](https://grassfed.food/farm/sedleys-grassfed-beef/) | TX | 0 | 0 | 1 |
+| 63 | [Seven Seeds Farm](https://grassfed.food/farm/seven-seeds-farm/) | WI | 0 | 0 | 1 |
+| 64 | [Square Mile Ranch](https://grassfed.food/farm/square-mile-ranch/) | OR | 0 | 0 | 1 |
+| 65 | [Together Farms](https://grassfed.food/farm/together-farms/) | WI | 0 | 0 | 1 |
+| 66 | [Valley Springs Farm](https://grassfed.food/farm/valley-springs-farm/) | WI | 0 | 0 | 1 |
+| 67 | [White Clover Farm](https://grassfed.food/farm/white-clover-farm/) | OH | 0 | 0 | 1 |
+| 68 | [White Oak Pastures](https://grassfed.food/farm/white-oak-pastures/) | GA | 0 | 0 | 1 |
 
 ## Other outside sites
 
